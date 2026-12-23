@@ -24,7 +24,7 @@ CONTENT = {
     "intro": (
         "En Corinto miraste quién divide a quién. Aquí das vuelta la mirada: dado un "
         "número, ¿qué números lo contienen un número exacto de veces? La respuesta tiene "
-        "una propiedad que la de los divisores no tiene, y esa diferencia es todo el nodo."
+        "una propiedad que la de los divisores no tiene, y esa diferencia es toda la lección."
     ),
     # --- Bloque 2 · Mini-diagnóstico -----------------------------------------
     "diagnostic": {
@@ -76,7 +76,7 @@ CONTENT = {
         "eyebrow": "KatIA · En el faro de Rodas",
         "title": "La campana que nunca terminaba de sonar",
         "body": (
-            "El faro de Rodas tiene una campana de niebla. El vigía la hace sonar cada 4 "
+            "El faro de Rodas tiene una campana de bronce. El vigía la hace sonar cada 4 "
             "golpes de remo del bote guía, para que las naves sepan a qué ritmo entrar. "
             "Cada toque marca un número: 4, 8, 12, 16…\n\n"
             "Un aprendiz recibió el encargo de anotar «todos los toques posibles» en una "
@@ -113,14 +113,14 @@ CONTENT = {
                 "label": "Caso que se acaba",
                 "context": "Los DIVISORES de 6: quién cabe en 6 un número exacto de veces",
                 "fraction": r"D(6)",
-                "division": r"D(6)=\{1,2,3,6\}",
+                "division": r"D(6)=\{1;\ 2;\ 3;\ 6\}",
                 "note": "Cuatro y se acabó. Ningún número mayor que 6 puede dividirlo.",
             },
             {
                 "label": "Caso que no se acaba",
                 "context": "Los MÚLTIPLOS de 6: dónde cabe el 6 un número exacto de veces",
                 "fraction": r"M(6)",
-                "division": r"M(6)=\{0,6,12,18,24,\ldots\}",
+                "division": r"M(6)=\{0;\ 6;\ 12;\ 18;\ 24;\ \ldots\}",
                 "note": "Nunca se acaban: siempre puedes sumar 6 más y seguir.",
             },
         ],
@@ -132,11 +132,12 @@ CONTENT = {
         ),
     },
     "definition_title": "Los múltiplos",
-    "definition_katex": r"M(b)=\{b\times k\ :\ k\in\mathbb{Z}\}",
+    "definition_katex": r"M(b)=\{b\times k\ :\ k\in\mathbb{N}\}",
     "definition": (
-        "Un múltiplo de b es cualquier número que se obtiene multiplicando b por un entero. "
-        "Todo número es múltiplo de sí mismo (k = 1) y el 0 es múltiplo de todos (k = 0). "
-        "Un número tiene finitos divisores pero infinitos múltiplos."
+        "Un múltiplo de b es cualquier número que se obtiene multiplicando b por un número "
+        "natural (0, 1, 2, 3…). Todo número es múltiplo de sí mismo (k = 1) y el 0 es "
+        "múltiplo de todos (k = 0). Todo número distinto de 0 tiene finitos divisores e "
+        "infinitos múltiplos; el 0 es al revés: su único múltiplo es el 0."
     ),
     "definition_symbols": [
         {
@@ -152,7 +153,7 @@ CONTENT = {
         {
             "symbol": r"k",
             "reads": "cuántas veces",
-            "means": "puede ser cualquier entero, y por eso la lista no tiene techo",
+            "means": "puede ser cualquier natural: 0, 1, 2, 3…, y por eso la lista no tiene techo",
         },
         {
             "symbol": r"b\in M(b)",
@@ -179,10 +180,10 @@ CONTENT = {
                 "El aprendiz quiere anotar todos los múltiplos positivos de 4. ¿Dónde "
                 "termina la lista?"
             ),
-            "latex": r"M(4)=\{4,8,12,16,\ldots\}",
+            "latex": r"M(4)=\{4;\ 8;\ 12;\ 16;\ \ldots\}",
             "image_slot": False,
             "steps": [
-                "Escribo los primeros: 4 × 1 = 4, 4 × 2 = 8, 4 × 3 = 12, 4 × 4 = 16.",
+                "Escribo los primeros: 4 × 1 = 4; 4 × 2 = 8; 4 × 3 = 12; 4 × 4 = 16.",
                 "Supongo que llegué al último y lo llamo N. Entonces N = 4 × k para algún k.",
                 "Pero N + 4 = 4 × (k + 1) también es múltiplo de 4, y es mayor que N.",
                 "Así que N no era el último. El razonamiento vale para cualquier N que elija.",
@@ -204,13 +205,16 @@ CONTENT = {
             "latex": r"D(12)\cap M(12)=\{12\}",
             "image_slot": False,
             "steps": [
-                "Divisores: busco parejas que multiplicadas den 12 → 1×12, 2×6, 3×4.",
-                "Los ordeno: D(12) = {1, 2, 3, 4, 6, 12}. Seis en total, y se acabó.",
+                "Divisores: busco parejas que multiplicadas den 12 → 1 × 12; 2 × 6; 3 × 4.",
+                "Los ordeno: D(12) = {1; 2; 3; 4; 6; 12}. Seis en total, y se acabó.",
                 "Múltiplos: 12, 24, 36, 48… sin final.",
                 "El único número en las dos listas es el 12: es divisor de sí mismo y múltiplo de sí mismo.",
-                "Los divisores van del 1 al propio número; los múltiplos van del propio número hacia arriba.",
+                (
+                    "Los divisores van del 1 al propio número; los múltiplos positivos van del "
+                    "propio número hacia arriba."
+                ),
             ],
-            "solution": r"$D(12)=\{1,2,3,4,6,12\}$ (seis); $M(12)$ infinito; comparten el 12",
+            "solution": r"$D(12)=\{1;\ 2;\ 3;\ 4;\ 6;\ 12\}$ (seis); $M(12)$ infinito; comparten el 12",
         },
         {
             "eyebrow": "Trampa común",
@@ -219,16 +223,16 @@ CONTENT = {
                 "El aprendiz entrega la tablilla: «Múltiplos de 10: son 1, 2, 5 y 10. Ya "
                 "están todos, por eso me sobró sitio»."
             ),
-            "latex": r"M(10)=\{1,2,5,10\}",
+            "latex": r"M(10)=\{1;\ 2;\ 5;\ 10\}",
             "trap": True,
             "image_slot": True,
             "image": "/leccion/04-prealg-n4-puerto/c02-trampa-lista.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
-            "error_latex": r"M(10)=\{\underline{1,2,5},10\}",
+            "error_latex": r"M(10)=\{\underline{1;\ 2;\ 5};\ 10\}",
             "error_note": "Esos son los DIVISORES de 10. Anotó la lista de al lado.",
             "correct_version": {
-                "wrong_latex": r"M(10)=\{1,2,5,10\}",
-                "right_latex": r"M(10)=\{10,20,30,40,\ldots\}",
+                "wrong_latex": r"M(10)=\{1;\ 2;\ 5;\ 10\}",
+                "right_latex": r"M(10)=\{10;\ 20;\ 30;\ 40;\ \ldots\}",
                 "rows": [
                     {
                         "wrong": "Los múltiplos de 10 son los que caben en 10",
@@ -241,12 +245,12 @@ CONTENT = {
             "steps": [
                 "Comprueba con la definición: ¿existe un entero k con 10 × k = 2?",
                 "Tendría que ser k = 0,2, que no es entero. El 2 no es múltiplo de 10.",
-                "Los múltiplos se construyen multiplicando: 10×1 = 10, 10×2 = 20, 10×3 = 30…",
+                "Los múltiplos se construyen multiplicando: 10 × 1 = 10; 10 × 2 = 20; 10 × 3 = 30…",
             ],
             "solution": (
                 "Truco para no volver a cambiarlas: los divisores son más PEQUEÑOS o iguales "
-                "que el número, los múltiplos más GRANDES o iguales. Si tu lista va bajando, "
-                "estás en la lista equivocada."
+                "que el número; los múltiplos positivos, más GRANDES o iguales. Si tu lista va "
+                "bajando, estás en la lista equivocada."
             ),
         },
     ],
@@ -270,7 +274,7 @@ CONTENT = {
                 "missing": "middle",
                 "statement": "¿Cuántos divisores tiene 18? Búscalos por parejas.",
                 "given_steps": [
-                    r"1\times 18,\quad 2\times 9,\quad 3\times 6",
+                    r"1\times 18;\quad 2\times 9;\quad 3\times 6",
                 ],
                 "blanks": [
                     {"id": "P2-b1", "label": r"\text{cantidad de divisores}=", "answer": "6"},
@@ -304,7 +308,7 @@ CONTENT = {
             {
                 "label": "Método 1 · Probar uno por uno",
                 "steps": [
-                    r"1,2,3,4,6,9,12,18,36",
+                    r"1;\ 2;\ 3;\ 4;\ 6;\ 9;\ 12;\ 18;\ 36",
                     r"\text{probando del 1 al 36}",
                     r"=9\text{ divisores}",
                 ],
@@ -313,7 +317,7 @@ CONTENT = {
             {
                 "label": "Método 2 · Buscar por parejas",
                 "steps": [
-                    r"1\times 36,\ 2\times 18,\ 3\times 12,\ 4\times 9,\ 6\times 6",
+                    r"1\times 36;\ 2\times 18;\ 3\times 12;\ 4\times 9;\ 6\times 6",
                     r"\text{parar en }\sqrt{36}=6",
                     r"=9\text{ divisores}",
                 ],
@@ -352,7 +356,7 @@ CONTENT = {
             "answer": "6",
             "hints": {
                 "n1": "Búscalos por parejas que multiplicadas den 20.",
-                "n2": "1×20, 2×10, 4×5.",
+                "n2": "1 × 20; 2 × 10; 4 × 5.",
                 "n3": "Tres parejas, ninguna repetida.",
             },
         },
@@ -373,9 +377,9 @@ CONTENT = {
             "expected": ["n7", "n14", "n21", "n35"],
             "trap_options": ["n1"],
             "hints": {
-                "n1": "Un múltiplo de 7 se obtiene multiplicando 7 por un entero.",
+                "n1": "Un múltiplo de 7 se obtiene multiplicando 7 por un número natural.",
                 "n2": "El 1 es DIVISOR de 7, no múltiplo: no hay entero k con 7 × k = 1.",
-                "n3": "7×5 = 35, y 7×7 = 49, así que 50 no es.",
+                "n3": "7 × 5 = 35, y 7 × 7 = 49, así que 50 no es.",
             },
         },
         {
@@ -486,28 +490,28 @@ CONTENT = {
     # --- Bloque 9 · Cierre -----------------------------------------------------
     "closure": {
         "eyebrow": "¿La lista se acaba o no?",
-        "title": "Conjuntos que este nodo pone lado a lado",
+        "title": "Conjuntos que esta lección pone lado a lado",
         "intro": "La pregunta de la columna es siempre la misma: ¿esta lista tiene un último elemento?",
         "rows": [
             {
                 "symbol": r"M(1)",
                 "name": "Múltiplos de 1",
                 "closed": "no",
-                "latex": r"\{1,2,3,4,\ldots\}",
+                "latex": r"\{1;\ 2;\ 3;\ 4;\ \ldots\}",
                 "note": "Todos los números son múltiplos de 1. Infinitos.",
             },
             {
                 "symbol": r"M(7)",
                 "name": "Múltiplos de 7",
                 "closed": "no",
-                "latex": r"\{7,14,21,\ldots\}",
+                "latex": r"\{7;\ 14;\ 21;\ \ldots\}",
                 "note": "Infinitos: a cualquiera le sumas 7 y sigues.",
             },
             {
                 "symbol": r"M(100)",
                 "name": "Múltiplos de 100",
                 "closed": "no",
-                "latex": r"\{100,200,300,\ldots\}",
+                "latex": r"\{100;\ 200;\ 300;\ \ldots\}",
                 "note": "Que empiecen grandes no los hace menos infinitos.",
             },
             {
@@ -521,14 +525,14 @@ CONTENT = {
                 "symbol": r"D(12)",
                 "name": "Divisores de 12",
                 "closed": "yes",
-                "latex": r"\{1,2,3,4,6,12\}",
+                "latex": r"\{1;\ 2;\ 3;\ 4;\ 6;\ 12\}",
                 "note": "Seis. Encerrados entre 1 y 12: ninguno puede pasarse.",
             },
             {
                 "symbol": r"D(97)",
                 "name": "Divisores de 97",
                 "closed": "yes",
-                "latex": r"\{1,97\}",
+                "latex": r"\{1;\ 97\}",
                 "note": "Solo dos. Los números con exactamente dos divisores tienen nombre, y es el próximo destino.",
             },
         ],
@@ -539,7 +543,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"M(4)", r"D(12)", r"M(10)"],
         "options": [
             {

@@ -202,8 +202,9 @@ CONTENT = {
             "eyebrow": "Ejemplo 2 · La deuda del granero",
             "title": "Cuando el valor es negativo",
             "statement": (
-                "En las fichas de barro una deuda se anota con signo. El registro 5 − d "
-                "mide lo que queda, y hoy d vale −3. ¿Cuánto queda?"
+                "Los escribas de Kemet no usaban números negativos, pero KatIA anota las "
+                "deudas con signo, como se hace hoy. En su registro, 5 − d mide lo que queda, "
+                "y hoy d vale −3. ¿Cuánto queda?"
             ),
             "latex": r"5-d",
             "image_slot": False,
@@ -292,7 +293,7 @@ CONTENT = {
                     "Recuerda el paréntesis."
                 ),
                 "given_steps": [],
-                "blanks": [{"id": "P3-b1", "label": r"6-(-2)=", "answer": "8"}],
+                "blanks": [{"id": "P3-b1", "label": r"\text{valor}=", "answer": "8"}],
             },
         ],
     },
@@ -306,7 +307,7 @@ CONTENT = {
                 "steps": [
                     r"7-2n",
                     r"7-2\cdot -4",
-                    r"\text{¿}-2\cdot 4\text{ o }-(2\cdot 4)\text{?}",
+                    r"\text{¿}7-2\cdot 4\text{ o }7-2\cdot(-4)\text{?}",
                 ],
                 "note": "Se escribe rápido y deja una cuenta ambigua justo donde hay un signo.",
             },
@@ -540,7 +541,10 @@ CONTENT = {
                 "name": "Menos delante de la letra",
                 "closed": "partial",
                 "latex": r"-(-4)=4",
-                "note": "Se sustituye igual que los demás, pero el resultado sale positivo: ese menos no dice «negativo», dice «el opuesto».",
+                "note": (
+                    "Se sustituye igual que los demás; con n = −4 el resultado sale positivo, "
+                    "porque ese menos no dice «negativo», dice «el opuesto»."
+                ),
             },
         ],
         "outro": (
@@ -551,7 +555,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres arqueos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres arqueos trabajados en esta lección?",
         "thumbnails": [r"5r+8", r"5-d", r"3n"],
         "options": [
             {
@@ -561,7 +565,10 @@ CONTENT = {
             },
             {
                 "id": "order",
-                "text": "En los tres el resultado depende de operar en el orden correcto",
+                "text": (
+                    "En los tres, después de sustituir todavía hay que operar: no basta con "
+                    "leer lo que quede"
+                ),
                 "correct": True,
             },
             {

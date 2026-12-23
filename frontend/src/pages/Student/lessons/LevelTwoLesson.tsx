@@ -73,7 +73,7 @@ function LevelTwoHub({ lesson, courseId, onBack, onFinish, finishing }: Props) {
           <p>{content?.welcome_text}</p>
         </header>
 
-        <div className="level-presentation-media" role="img" aria-label="Imagen de KatIA aquí">
+        <div className="level-presentation-media" role="img" aria-label="KatIA frente a la ciudad de las operaciones">
           <img src="/leccion/02-prealg-n2-mercado/e00-hub-mercado-v4.webp" alt="" loading="lazy" />
         </div>
 
@@ -102,9 +102,11 @@ function LevelTwoHub({ lesson, courseId, onBack, onFinish, finishing }: Props) {
           Abre los 6 edificios para desbloquear las operaciones · {opened.size}/{buildings.length} abiertos
         </p>
 
-        <section className="n2-city" aria-label="Ciudad de operaciones basicas">
+        <section className="n2-city" aria-label="Ciudad de las operaciones básicas">
           {buildings.map((building, index) => {
             const isOpened = opened.has(building.id);
+            // `operation` es la clave interna (sin tildes); el nombre visible viene en `name`.
+            const name = (building as typeof building & { name?: string }).name ?? building.operation;
             return (
               <article className={`n2-building ${isOpened ? "opened" : ""}`} key={building.id}>
                 <button
@@ -113,7 +115,7 @@ function LevelTwoHub({ lesson, courseId, onBack, onFinish, finishing }: Props) {
                     if (!isOpened) mutation.mutate(building.id);
                   }}
                   aria-pressed={isOpened}
-                  aria-label={`Explorar ${building.operation}`}
+                  aria-label={`Explorar ${name}`}
                   disabled={mutation.isPending}
                 >
                   <HubDestinationArt id={building.id}>
@@ -122,11 +124,11 @@ function LevelTwoHub({ lesson, courseId, onBack, onFinish, finishing }: Props) {
                   </HubDestinationArt>
                 </button>
                 <div className={`n2-card ${isOpened ? "revealed" : ""}`}>
-                  <h2>{building.operation}</h2>
+                  <h2>{name}</h2>
                   {isOpened ? (
                     <p>{building.card}</p>
                   ) : (
-                    <p className="n2-card-closed">Haz click en el edificio para abrir su cartel.</p>
+                    <p className="n2-card-closed">Haz clic en el edificio para abrir su cartel.</p>
                   )}
                   {allOpened && (
                     <button
@@ -146,7 +148,7 @@ function LevelTwoHub({ lesson, courseId, onBack, onFinish, finishing }: Props) {
 
         <footer className="lesson-footer trigger-footer">
           <div>
-            <span>Gating de exploracion</span>
+            <span>Para seguir</span>
             <p>Abre los seis carteles para habilitar los edificios del Nivel 2.</p>
           </div>
           <Button size="lg" disabled={!allOpened} loading={finishing} onClick={onFinish}>

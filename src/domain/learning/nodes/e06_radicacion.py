@@ -80,8 +80,8 @@ CONTENT = {
             "con poleas, cinceles y una plomada colgando. Aquí los encargos llegan al "
             "revés que en el Taller de Mosaicos — no te dicen cuánto mide el lado, te "
             "dicen cuánta superficie quieren y tú tienes que deducir el lado.\n\n"
-            "Llegó un encargo de dos losas cuadradas, una de 9 palmos² y otra de 16, para "
-            "fundirlas en una sola losa cuadrada. El cantero calculó el lado de la losa "
+            "Llegó un encargo: cambiar dos losas cuadradas, una de 9 palmos² y otra de 16, "
+            "por una sola losa cuadrada que cubra lo mismo. El cantero calculó el lado de la losa "
             "nueva sumando los lados de las dos: 3 y 4, siete palmos. Cortó la piedra. "
             "No encajó."
         ),
@@ -122,7 +122,7 @@ CONTENT = {
                 "context": "Una losa cuadrada de 2 palmos² de superficie",
                 "fraction": r"\sqrt{2}",
                 "division": r"\sqrt{2}=1{,}41421\ldots",
-                "note": "El lado existe y se puede trazar con la plomada, pero ninguna fracción lo escribe.",
+                "note": "El lado existe y se puede trazar con una cuerda, pero ninguna fracción lo escribe.",
             },
         ],
         "resolution": (
@@ -133,10 +133,14 @@ CONTENT = {
         ),
     },
     "definition_title": "La radicación",
-    "definition_katex": r"\sqrt[n]{a}=b\iff b^{n}=a",
+    "definition_katex": (
+        r"\sqrt[n]{a}=b\iff b^{n}=a,\qquad\text{con }a\ge 0\text{ y }b\ge 0"
+        r"\text{ si }n\text{ es par}"
+    ),
     "definition": (
         "La raíz deshace la potencia: buscar la raíz n-ésima de a es preguntar qué número "
-        "elevado a n da a. En la cantera, la raíz cuadrada de la superficie es el lado."
+        "elevado a n da a. Si n es par, se toma el número positivo: √25 = 5, no −5. En la "
+        "cantera, la raíz cuadrada de la superficie es el lado."
     ),
     "definition_symbols": [
         {
@@ -158,12 +162,12 @@ CONTENT = {
         {
             "symbol": r"\sqrt{a\times b}=\sqrt{a}\times\sqrt{b}",
             "reads": "sí se reparte sobre el producto",
-            "means": "esta sí vale",
+            "means": "esta sí vale, con a y b no negativos",
         },
         {
             "symbol": r"\sqrt{a+b}\neq\sqrt{a}+\sqrt{b}",
             "reads": "no se reparte sobre la suma",
-            "means": "esta NO vale, y es el error de este nodo",
+            "means": "esta NO vale, y es el error de esta lección",
         },
     ],
     # --- Bloque 5 · Ejemplos resueltos ----------------------------------------
@@ -173,7 +177,8 @@ CONTENT = {
             "title": "La losa que sí encaja",
             "statement": (
                 "Encargan una losa cuadrada que cubra 9 palmos² y otra que cubra 16. "
-                "Al fundirlas, la losa nueva debe cubrir toda esa superficie. ¿Cuánto mide su lado?"
+                "Si se cambian por una sola losa cuadrada, la nueva debe cubrir toda esa "
+                "superficie. ¿Cuánto mide su lado?"
             ),
             "latex": r"\sqrt{9+16}",
             "image_slot": True,
@@ -183,7 +188,7 @@ CONTENT = {
                 "Ahora busco el lado del cuadrado de 25 palmos²: √25.",
                 "¿Qué número por sí mismo da 25? 5 × 5 = 25.",
                 "El lado es 5 palmos. Compruebo: 5 × 5 = 25, y 25 es lo que sumé.",
-                "El cantero había cortado 7. Con 7 la losa habría cubierto 49 palmos²: casi el doble de piedra desperdiciada.",
+                "El cantero había cortado 7. Con 7 la losa habría cubierto 49 palmos²: casi el doble de la piedra necesaria, con 24 palmos² de desperdicio.",
             ],
             "solution": r"$\sqrt{9+16}=\sqrt{25}=5$",
             "self_explanation": {
@@ -223,7 +228,7 @@ CONTENT = {
             "image": "/leccion/02-prealg-n2-mercado/e06-trampa-losa.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"\sqrt{9+16}\;\underline{=}\;\sqrt{9}+\sqrt{16}",
-            "error_note": "Ese signo igual es el error: la raíz se reparte sobre el PRODUCTO, nunca sobre la suma.",
+            "error_note": "Ese signo igual es el error: la raíz se reparte sobre el PRODUCTO, pero no sobre la suma.",
             "correct_version": {
                 "wrong_latex": r"\sqrt{9+16}=7",
                 "right_latex": r"\sqrt{9+16}=\sqrt{25}=5",
@@ -241,7 +246,7 @@ CONTENT = {
             "explain_prompt": "¿Por qué 7 no puede ser el lado? Escribe la cuenta corregida.",
             "steps": [
                 "Comprueba al revés: una losa de lado 7 cubre 7 × 7 = 49 palmos².",
-                "Pero solo se encargaron 9 + 16 = 25 palmos². Sobran 24: casi el doble de piedra.",
+                "Pero solo se encargaron 9 + 16 = 25 palmos². Sobran 24: casi tanta piedra como la que se necesitaba.",
                 "El lado correcto es √25 = 5. Con la multiplicación sí funcionaría: √(9×16) = 3 × 4 = 12.",
             ],
             "solution": (
@@ -270,7 +275,10 @@ CONTENT = {
             {
                 "id": "P2",
                 "missing": "middle",
-                "statement": "Dos losas cuadradas de 4 y 25 palmos² se cortan de un mismo bloque rectangular.",
+                "statement": (
+                    "Una losa cuadrada debe cubrir 4 × 25 palmos². Saca su lado repartiendo la "
+                    "raíz sobre el producto."
+                ),
                 "given_steps": [
                     r"\sqrt{4\times 25}=\sqrt{4}\times\sqrt{25}",
                 ],
@@ -284,7 +292,7 @@ CONTENT = {
                 "missing": "statement_only",
                 "presentation": "avanzado",
                 "statement": (
-                    "Solo el planteamiento: una losa cúbica de 27 palmos³ de volumen. "
+                    "Solo el planteamiento: un bloque cúbico de 27 palmos³ de volumen. "
                     "¿Cuánto mide su arista?"
                 ),
                 "given_steps": [],
@@ -301,7 +309,7 @@ CONTENT = {
         "methods": [
             {
                 "label": "Método 1 · Buscar el cuadrado",
-                "steps": [r"10^{2}=100,\ 11^{2}=121", r"12^{2}=144", r"\sqrt{144}=12"],
+                "steps": [r"10^{2}=100;\ 11^{2}=121", r"12^{2}=144", r"\sqrt{144}=12"],
                 "note": "Tanteo dirigido: sirve cuando el número es un cuadrado conocido.",
             },
             {
@@ -314,12 +322,12 @@ CONTENT = {
                 "note": "Reparte la raíz sobre el producto, que sí está permitido.",
             },
         ],
-        "question": "¿Cuál usarías con √3600? ¿Y qué pasa si intentas el método 2 escribiendo 144 como 100 + 44?",
+        "question": "¿Cuál usarías con √3 600? ¿Y qué pasa si intentas el método 2 escribiendo 144 como 100 + 44?",
         "insight": (
             "El método 2 funciona porque 144 = 16 × 9, un PRODUCTO. Si lo escribes como "
             "100 + 44 y repartes la raíz, obtienes 10 + 6,63… = 16,63, que no es 12. Ese "
-            "fracaso es el contenido del nodo: la raíz se reparte sobre el producto y nunca "
-            "sobre la suma. Descomponer en factores es lo que vas a hacer en Factorización prima (Nivel 4)."
+            "fracaso es el contenido de la lección: la raíz se reparte sobre el producto, pero "
+            "no sobre la suma. Descomponer en factores es lo que vas a hacer en Factorización prima (Nivel 4)."
         ),
     },
     # --- Bloque 8 · Práctica ---------------------------------------------------
@@ -430,8 +438,8 @@ CONTENT = {
             "kind": "numeric",
             "tipo": "transferencia",
             "prompt": (
-                "Se funden dos losas cuadradas, una de 45 palmos² y otra de 76, en una sola "
-                "losa cuadrada. ¿Cuánto mide su lado?"
+                "Dos losas cuadradas, una de 45 palmos² y otra de 76, se cambian por una sola "
+                "losa cuadrada que cubra lo mismo. ¿Cuánto mide su lado?"
             ),
             "expr": r"\sqrt{45+76}",
             "answer": "11",
@@ -521,14 +529,14 @@ CONTENT = {
             },
         ],
         "outro": (
-            "Recorriste los seis edificios. Suma y multiplicación no rompieron nada; la resta "
-            "trajo los enteros, la división trajo los racionales, la potencia y la raíz "
+            "Recorriste los seis edificios. Suma y multiplicación no obligaron a inventar "
+            "ningún conjunto; la resta trajo los enteros, la división trajo los racionales, la potencia y la raíz "
             "trajeron los irracionales y dejaron entreabierta la puerta de los complejos. "
             "La escalera de conjuntos no fue un capricho: la construyeron las operaciones."
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"\sqrt{9+16}", r"\sqrt{2}", r"\sqrt{9}+\sqrt{16}"],
         "options": [
             {
@@ -556,8 +564,8 @@ CONTENT = {
     "closing_item": {
         "id": "CIERRE",
         "statement": (
-            "Último encargo de la cantera: fundir dos losas cuadradas, una de 60 palmos² y "
-            "otra de 109, en una sola losa cuadrada. ¿Cuánto mide su lado?"
+            "Último encargo de la cantera: cambiar dos losas cuadradas, una de 60 palmos² y "
+            "otra de 109, por una sola losa cuadrada que cubra lo mismo. ¿Cuánto mide su lado?"
         ),
         "polya": {
             "comprender": "Me dan dos superficies y me piden el lado de la losa que las cubre a las dos.",
@@ -668,7 +676,7 @@ CONTENT = {
         ),
     },
     "closing": (
-        "La raíz deshace la potencia y se reparte sobre el producto, nunca sobre la suma. "
+        "La raíz deshace la potencia y se reparte sobre el producto, pero no sobre la suma. "
         "Con ella termina la ciudad de las operaciones: las seis construyeron, entre todas, "
         "la escalera de conjuntos que ya conocías."
     ),

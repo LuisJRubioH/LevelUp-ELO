@@ -65,7 +65,7 @@ CONTENT = {
                 "tipo": "diagnostico",
                 "prompt": r"¿La pareja $x=2,\ y=5$ cumple la ecuación $3x-y=1$?",
                 "options": [
-                    {"id": "yes", "text": r"Sí: $6-5=1$"},
+                    {"id": "yes", "text": "Sí"},
                     {"id": "no", "text": "No"},
                     {"id": "cant", "text": "No se puede saber sin otra ecuación"},
                 ],
@@ -574,7 +574,7 @@ CONTENT = {
     # --- Bloque 9 · Cierre -----------------------------------------------------
     "closure": {
         "eyebrow": "¿Es LA solución?",
-        "title": "Una, ninguna o todas",
+        "title": "Una, ninguna o infinitas",
         "intro": (
             "Cada fila es una pareja puesta sobre el tablero junto a un sistema. La pregunta "
             "no es si cumple alguna ecuación: es si es la solución del sistema."
@@ -707,7 +707,7 @@ CONTENT = {
                 "tipo": "postdiagnostico",
                 "prompt": r"¿La pareja $x=3,\ y=2$ cumple la ecuación $2x-y=4$?",
                 "options": [
-                    {"id": "yes", "text": r"Sí: $6-2=4$"},
+                    {"id": "yes", "text": "Sí"},
                     {"id": "no", "text": "No"},
                     {"id": "cant", "text": "No se puede saber sin otra ecuación"},
                 ],

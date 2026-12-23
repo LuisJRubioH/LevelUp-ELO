@@ -146,7 +146,7 @@ CONTENT = {
             "todo, hasta que le encargaron una junta que el cincel no lograba. Entonces "
             "consiguió una gubia.\n\n"
             "Después vino un encargo que la gubia tampoco resolvía, y consiguió un "
-            "berbiquí. Y así, herramienta tras herramienta, hasta llenar la pared del "
+            "taladro de arco. Y así, herramienta tras herramienta, hasta llenar la pared del "
             "taller. Hoy tiene once herramientas colgadas."
         ),
         "question": (
@@ -164,7 +164,7 @@ CONTENT = {
                 {"id": "c", "text": "Lo guardó por si acaso, pero ya no lo usa"},
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber cuál de las "
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber cuál de las "
                 "tres describe lo que pasa con los conjuntos de números."
             ),
         },
@@ -176,12 +176,12 @@ CONTENT = {
         "body": (
             "Ningún conjunto nuevo apareció porque a alguien se le ocurrió. Cada uno "
             "apareció porque había una cuenta concreta sin respuesta. Mira las dos que "
-            "abrieron los dos primeros peldaños."
+            "abrieron los peldaños de ℤ y de ℚ."
         ),
         "cases": [
             {
                 "label": "La cuenta que abrió ℤ",
-                "context": "Prestó 5 cinceles y solo tenía 3",
+                "context": "Le pidieron prestados 5 cinceles y solo tenía 3",
                 "fraction": r"3-5",
                 "division": r"3-5\notin\mathbb{N}",
                 "note": (
@@ -210,7 +210,7 @@ CONTENT = {
     "definition_title": "La cadena de inclusión",
     "definition_katex": r"\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}",
     "definition": (
-        "La frase del nodo: cada conjunto CONTIENE al anterior. Subir un peldaño es ganar "
+        "La frase de la lección: cada conjunto CONTIENE al anterior. Subir un peldaño es ganar "
         "números, nunca perderlos."
     ),
     "definition_symbols": [
@@ -232,7 +232,7 @@ CONTENT = {
         },
         {
             "symbol": r"\mathbb{R}\setminus\mathbb{Q}",
-            "reads": "los irracionales",
+            "reads": "los irracionales, 𝕀",
             "means": "el único que NO contiene a los anteriores: rellena, no envuelve",
         },
         {
@@ -256,7 +256,7 @@ CONTENT = {
                 "¿Está en la recta completa? Sí → 7 ∈ ℝ.",
                 "7 pertenece a los cuatro. No cambió de conjunto: cada conjunto nuevo lo recibió.",
             ],
-            "solution": r"$7\in\mathbb{N},\ 7\in\mathbb{Z},\ 7\in\mathbb{Q},\ 7\in\mathbb{R}$",
+            "solution": r"$7\in\mathbb{N};\ 7\in\mathbb{Z};\ 7\in\mathbb{Q};\ 7\in\mathbb{R}$",
             # Bloque 5 · UNA sola autoexplicación focal en todo el nodo.
             "self_explanation": {
                 "step_index": 2,
@@ -285,7 +285,7 @@ CONTENT = {
             "eyebrow": "Trampa común",
             "title": "El número al que le quitaron su casa",
             "statement": (
-                "Un discípulo resumió el nodo así. Está mal: «Cuando llegamos a los "
+                "Un discípulo resumió la lección así. Está mal: «Cuando llegamos a los "
                 "racionales, el 5 dejó de ser natural y pasó a ser racional. Un número "
                 "está en el peldaño al que llegó, no en los de abajo»."
             ),
@@ -302,7 +302,7 @@ CONTENT = {
             ),
             "correct_version": {
                 "wrong_latex": r"5\in\mathbb{Q}\ \Rightarrow\ 5\notin\mathbb{N}",
-                "right_latex": r"5\in\mathbb{N}\ \Rightarrow\ 5\in\mathbb{Z},\ \mathbb{Q},\ \mathbb{R}",
+                "right_latex": r"5\in\mathbb{N}\ \Rightarrow\ 5\in\mathbb{Z};\ \mathbb{Q};\ \mathbb{R}",
                 "rows": [
                     {
                         "wrong": "Un número vive en un solo conjunto",
@@ -399,7 +399,7 @@ CONTENT = {
                     r"\mathbb{N}\ \to\ \mathbb{Z}\ \to\ \mathbb{Q}\ \to\ \mathbb{R}",
                     r"\text{uno tras otro}",
                 ],
-                "note": "Muestra bien el ORDEN histórico y la necesidad que abrió cada peldaño.",
+                "note": "Muestra bien el ORDEN de la escalera y la necesidad que abrió cada peldaño.",
             },
             {
                 "label": "Dibujo 2 · Cajas anidadas",
@@ -416,7 +416,7 @@ CONTENT = {
         ),
         "insight": (
             "Ninguno de los dos alcanza solo, y ahí está el contenido: el de escalones "
-            "cuenta la historia pero sugiere que uno reemplaza al otro; el de cajas cuenta "
+            "cuenta la necesidad pero sugiere que uno reemplaza al otro; el de cajas cuenta "
             "la estructura pero esconde la necesidad. La escalera de arriba usa los dos a "
             "la vez a propósito. Y ojo: los irracionales no encajan en ninguno de los dos "
             "limpiamente — no contienen a nadie, rellenan huecos."
@@ -556,7 +556,10 @@ CONTENT = {
                 "me alcanza para todo». ¿Qué encargo NO va a poder resolver con su clase?"
             ),
             "options": [
-                {"id": "debt", "text": "Anotar cuánto queda debiendo un puesto del mercado"},
+                {
+                    "id": "debt",
+                    "text": "Anotar el saldo de un puesto que gastó más de lo que tenía",
+                },
                 {"id": "count", "text": "Contar cuántas columnas tiene el pórtico"},
                 {"id": "add", "text": "Sumar las mercancías de dos puestos"},
                 {"id": "compare", "text": "Decir cuál de dos puestos tiene más"},
@@ -603,7 +606,7 @@ CONTENT = {
                 "sum": "suma_no_es_cerrada",
             },
             "hints": {
-                "n1": "Cada peldaño lleva el nombre de la operación que lo rompió.",
+                "n1": "Cada peldaño nació de una operación que se salía del anterior.",
                 "n2": "La resta abrió ℤ. ¿Cuál abrió ℚ?",
                 "n3": "Repartir 3 entre 4 cae entre 0 y 1: eso es dividir.",
             },
@@ -619,21 +622,21 @@ CONTENT = {
                 "symbol": r"\mathbb{N}",
                 "name": "Naturales",
                 "closed": "yes",
-                "latex": r"0,1,2,3,\ldots",
+                "latex": r"0;\ 1;\ 2;\ 3;\ \ldots",
                 "note": "Contar. Se rompe con la resta.",
             },
             {
                 "symbol": r"\mathbb{Z}",
                 "name": "Enteros",
                 "closed": "yes",
-                "latex": r"\mathbb{N}\cup\{-1,-2,\ldots\}",
+                "latex": r"\mathbb{N}\cup\{-1;\ -2;\ \ldots\}",
                 "note": "Agrega el lado izquierdo. Se rompe con la división.",
             },
             {
                 "symbol": r"\mathbb{Q}",
                 "name": "Racionales",
                 "closed": "yes",
-                "latex": r"\mathbb{Z}\cup\left\{\tfrac{a}{b}\right\}",
+                "latex": r"\left\{\tfrac{a}{b}\ :\ a,b\in\mathbb{Z},\ b\neq0\right\}",
                 "note": "Agrega las partes. Se rompe con la diagonal del cuadrado.",
             },
             {
@@ -682,7 +685,7 @@ CONTENT = {
     "closing_item": {
         "id": "CIERRE",
         "statement": (
-            "Toma estos cinco números: 3 · −2 · 0,25 · √5 · 0. ¿Cuántos de ellos " "pertenecen a ℤ?"
+            "Toma estos cinco números: 3; −2; 0,25; √5; 0. ¿Cuántos de ellos pertenecen a ℤ?"
         ),
         "polya": {
             "comprender": (
@@ -694,11 +697,12 @@ CONTENT = {
                 "número con coma o con raíz normalmente no lo es."
             ),
             "ejecutar": (
-                "3 ✓ · −2 ✓ (negativo pero sin partes) · 0,25 ✗ (cae entre 0 y 1) · "
-                "√5 ✗ (ni siquiera es racional) · 0 ✓. Van 3."
+                "3 ✓; −2 ✓ (negativo pero sin partes); 0,25 ✗ (cae entre 0 y 1); "
+                "√5 ✗ (ni siquiera es racional); 0 ✓. Van 3."
             ),
             "comprobar": (
-                "Los tres que conté no tienen parte decimal y sí signo o cero. ✓ Y noto "
+                "Los tres que conté no tienen parte decimal: son positivos, negativos o "
+                "cero. ✓ Y noto "
                 "que los tres también están en ℚ y en ℝ: pertenecer a ℤ no los saca de ahí."
             ),
         },
@@ -798,7 +802,7 @@ CONTENT = {
             "fracciones. → Di qué relación tienen ℚ y 𝕀 entre sí."
         ),
         "fb_b03_e5_trap": (
-            "Ese es justo el error del nodo: ℕ ⊂ ℝ significa que todo natural TAMBIÉN es "
+            "Ese es justo el error de la lección: ℕ ⊂ ℝ significa que todo natural TAMBIÉN es "
             "real, no que deje de ser natural. La caja grande no vacía a la pequeña. → "
             "Escribe a qué conjuntos pertenece el 4."
         ),
@@ -815,12 +819,12 @@ CONTENT = {
             "conjunto. → Busca el encargo que obliga a bajar del 0."
         ),
         "fb_b03_e7_integers": (
-            "La resta es correcta, pero abrió el peldaño ANTERIOR: los enteros. → Di qué "
+            "La resta sí abrió un peldaño, pero el ANTERIOR: los enteros. → Di qué "
             "operación se sale de ℤ."
         ),
         "fb_b03_e7_irrationals": (
-            "La raíz rompe el peldaño SIGUIENTE: √2 se sale de ℚ, no de ℤ. → Di qué "
-            "operación se sale de los enteros."
+            "La raíz abrió un peldaño posterior: √2 no cabe ni siquiera en las fracciones, "
+            "así que no fue la que creó ℚ. → Busca la operación que da partes de una unidad."
         ),
         "fb_b03_e7_sum": (
             "La suma nunca se sale: sumar dos naturales da un natural. Por eso no abrió "

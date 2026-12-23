@@ -34,6 +34,7 @@ RENDERER_READS = {
     ".feedback.correct",
     ".icebreaker.items[].options[].text",
     ".buildings[].building",
+    ".buildings[].name",  # el nombre visible del edificio (revisión 2026-12-23)
     ".machines[].demo",
 }
 

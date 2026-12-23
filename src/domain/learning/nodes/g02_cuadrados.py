@@ -69,7 +69,10 @@ CONTENT = {
                 "id": "D3",
                 "kind": "numeric",
                 "tipo": "diagnostico",
-                "prompt": r"En $x^{2}+6x+9$, ¿cuánto vale el doble producto de las raíces de los extremos?",
+                "prompt": (
+                    r"En $x^{2}+6x+9$, ¿cuál es el coeficiente del doble producto de las "
+                    "raíces de los extremos?"
+                ),
                 "answer": "6",
             },
         ],
@@ -149,7 +152,8 @@ CONTENT = {
     "definition_katex": (r"a^{2}-b^{2} = (a+b)(a-b) \qquad a^{2}\pm 2ab+b^{2} = (a\pm b)^{2}"),
     "definition": (
         "DIFERENCIA DE CUADRADOS: dos términos, ambos cuadrados exactos, restando. Se abre "
-        "como suma por diferencia de sus raíces. La SUMA de cuadrados no se factoriza.\n\n"
+        "como suma por diferencia de sus raíces. La SUMA de dos cuadrados no sale de "
+        "multiplicar dos binomios: si no tiene factor común, se queda cerrada.\n\n"
         "TRINOMIO CUADRADO PERFECTO: tres términos; los extremos son cuadrados exactos y "
         "positivos, y el del medio es el doble producto de sus raíces. Se abre como el "
         "cuadrado de un binomio, con el signo del término del medio."
@@ -249,8 +253,8 @@ CONTENT = {
                         "right": "Dos cuadrados Y restando. La suma no tiene hoja en el catálogo",
                     },
                     {
-                        "wrong": "El signo del medio da igual",
-                        "right": "El signo es la marca: (x+3)(x−3) estampa x²−9, no x²+9",
+                        "wrong": "El signo entre los dos da igual",
+                        "right": "El signo es la marca: (x + 3)(x − 3) estampa x² − 9, no x² + 9",
                     },
                 ],
             },
@@ -261,7 +265,7 @@ CONTENT = {
             "steps": [
                 "(x + 3)(x − 3) = x² − 9. Deja un menos, no un más.",
                 "Con x = 1: x² + 9 vale 10, y (x + 3)(x − 3) vale 4 · (−2) = −8.",
-                "No solo son distintas: una es positiva y la otra negativa.",
+                "Se separan 18 (de 10 a −8), y una es positiva y la otra negativa.",
                 "Regla para no volver a caer: dos términos que SUMAN y son cuadrados → el fardo se devuelve cerrado.",
             ],
             "solution": (
@@ -288,13 +292,13 @@ CONTENT = {
                 "blanks": [
                     {
                         "id": "P2-b1",
-                        "label": r"2\cdot x\cdot 5\ \text{, coeficiente}=",
+                        "label": r"\text{coeficiente de }2\cdot x\cdot 5=",
                         "answer": "10",
                     },
                     {
                         "id": "P2-b2",
-                        "label": r"\text{términos del binomio resultante}=",
-                        "answer": "2",
+                        "label": r"(x+\square)^{2},\ \square=",
+                        "answer": "5",
                     },
                 ],
             },
@@ -373,7 +377,7 @@ CONTENT = {
             "misconception_by_option": {
                 "sq": "confunde_diferencia_con_cuadrado_perfecto",
                 "half": "no_saca_la_raiz_del_coeficiente",
-                "none": "suma_de_cuadrados_es_factorizable",
+                "none": "cree_que_la_diferencia_de_cuadrados_no_se_abre",
             },
             "hints": {
                 "n1": "Dos términos que restan: busca las raíces de cada uno.",
@@ -489,8 +493,8 @@ CONTENT = {
             "tipo": "trampa",
             "confidence": "fija",
             "prompt": (
-                "¿Verdadera o falsa? «Si una expresión tiene dos términos y los dos son "
-                "cuadrados exactos, se puede factorizar.»"
+                "¿Verdadera o falsa? «Si una expresión tiene dos términos sin factor común y "
+                "los dos son cuadrados exactos, se puede factorizar.»"
             ),
             "options": [
                 {"id": "false", "text": "Falsa: solo si RESTAN. Si suman, no hay troquel"},
@@ -519,7 +523,7 @@ CONTENT = {
             "hints": {
                 "n1": "Prueba a estampar (x + 3)(x − 3) y mira qué signo deja.",
                 "n2": "Deja x² − 9.",
-                "n3": "Con x = 1, x² + 9 vale 10 y (x+3)(x−3) vale −8.",
+                "n3": "Con x = 1, x² + 9 vale 10 y (x + 3)(x − 3) vale −8.",
             },
         },
         {
@@ -619,9 +623,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": (
-            "Los tres tienen dos cuadrados exactos. ¿Qué es lo único que decide si se abren?"
-        ),
+        "prompt": ("Los tres tienen dos cuadrados exactos. ¿Qué decide si se abren?"),
         "thumbnails": [
             r"x^{2}-9",
             r"x^{2}+9",
@@ -699,7 +701,7 @@ CONTENT = {
                 ],
                 "expected": "sum",
                 "misconception_by_option": {
-                    "dif": "suma_de_cuadrados_es_factorizable",
+                    "dif": "cree_que_la_diferencia_de_cuadrados_no_se_abre",
                     "tcp": "no_verifica_el_doble_producto",
                 },
             },
@@ -707,7 +709,10 @@ CONTENT = {
                 "id": "Q3",
                 "kind": "numeric",
                 "tipo": "postdiagnostico",
-                "prompt": r"En $x^{2}+12x+36$, ¿cuánto vale el doble producto de las raíces de los extremos?",
+                "prompt": (
+                    r"En $x^{2}+12x+36$, ¿cuál es el coeficiente del doble producto de las "
+                    "raíces de los extremos?"
+                ),
                 "answer": "12",
             },
         ],
@@ -760,16 +765,16 @@ CONTENT = {
             "es x² − 4."
         ),
         "fb_g02_e5_err": (
-            "La factorización está bien: (x²+4)(x²−4) estampa x⁴ − 16. Lo que falta es seguir "
-            "abriendo."
+            "La factorización está bien: (x² + 4)(x² − 4) estampa x⁴ − 16. Lo que falta es "
+            "seguir abriendo."
         ),
         "fb_g02_e6_trap": (
             "Solo si restan. (x + 3)(x − 3) deja x² − 9; no hay ningún par de binomios que "
             "deje x² + 9."
         ),
         "fb_g02_e6_order": (
-            "El orden de los factores no cambia el signo del resultado: (x+3)(x−3) y "
-            "(x−3)(x+3) dan lo mismo, x² − 9."
+            "El orden de los factores no cambia el signo del resultado: (x + 3)(x − 3) y "
+            "(x − 3)(x + 3) dan lo mismo, x² − 9."
         ),
         "fb_g02_e6_never": (
             "Te pasaste al otro lado: con dos términos sí se puede, siempre que sean "

@@ -66,7 +66,7 @@ CONTENT = {
                         "text": "Depende de la operación: hay uno para sumar y otro para multiplicar",
                     },
                     {"id": "sign", "text": "El mismo número con el signo cambiado"},
-                    {"id": "fraction", "text": "El número dado vuelta como fracción"},
+                    {"id": "fraction", "text": "El número volteado como fracción"},
                 ],
                 "expected": "depends",
                 "misconception_by_option": {
@@ -161,7 +161,7 @@ CONTENT = {
         {
             "symbol": r"-(-a)=a",
             "reads": "el opuesto del opuesto",
-            "means": "quitar el contrapeso deja la carga original",
+            "means": "el contrapeso del contrapeso es la carga original",
         },
         {
             "symbol": r"a-b=a+(-b)",
@@ -310,7 +310,7 @@ CONTENT = {
             {
                 "label": "Método 1 · Multiplicar por el recíproco",
                 "steps": [r"\dfrac{3}{4}\times\dfrac{8}{3}", r"=\dfrac{24}{12}", r"=2"],
-                "note": "Usa el contrapeso del producto: dar vuelta la segunda fracción.",
+                "note": "Usa el contrapeso del producto: voltear la segunda fracción.",
             },
             {
                 "label": "Método 2 · Contar cuántos caben",
@@ -322,7 +322,7 @@ CONTENT = {
                 "note": "Vuelve al significado de dividir, sin recíprocos.",
             },
         ],
-        "question": "¿Por qué el método 1 «da vuelta» la segunda fracción y no la primera?",
+        "question": "¿Por qué el método 1 «voltea» la segunda fracción y no la primera?",
         "insight": (
             "Porque dividir entre b es multiplicar por el contrapeso de b, y el contrapeso "
             "del producto es el recíproco. La primera fracción no se cancela: se conserva. "
@@ -393,7 +393,7 @@ CONTENT = {
                 "none": "fb_m05_e4_none",
             },
             "misconception_by_option": {
-                "sign": "confunde_inverso_con_neutro",
+                "sign": "reciproco_es_el_mismo_numero",
                 "arith": "habito_error_de_calculo_no_de_metodo",
                 "none": "inverso_es_solo_cambiar_el_signo",
             },
@@ -414,7 +414,7 @@ CONTENT = {
                     "id": "false_zero",
                     "text": "Falsa: el 0 no tiene, porque nada multiplicado por 0 da 1",
                 },
-                {"id": "true", "text": "Verdadera: basta darle vuelta"},
+                {"id": "true", "text": "Verdadera: basta voltearlo"},
                 {"id": "false_negatives", "text": "Falsa: los negativos no tienen recíproco"},
                 {"id": "false_irrationals", "text": "Falsa: los irracionales no tienen recíproco"},
             ],
@@ -514,14 +514,14 @@ CONTENT = {
                 "name": "Racionales",
                 "closed": "yes",
                 "latex": r"\dfrac{a}{b}\times\dfrac{b}{a}=1",
-                "note": "Aparece el RECÍPROCO: dar vuelta la fracción. Para esto nacieron los racionales. Única excepción: el 0.",
+                "note": "Aparece el RECÍPROCO: voltear la fracción. Para esto nacieron los racionales. Única excepción: el 0.",
             },
             {
                 "symbol": r"\mathbb{I}",
                 "name": "Irracionales",
                 "closed": "partial",
                 "latex": r"\dfrac{1}{\sqrt{2}}=\dfrac{\sqrt{2}}{2}\in\mathbb{I}",
-                "note": "Cada irracional tiene opuesto y recíproco, y los DOS son irracionales — racionalizar es exactamente eso. Pero los neutros 0 y 1 no viven aquí, así que el hogar completo son los reales.",
+                "note": "Cada irracional tiene opuesto y recíproco, y los DOS son irracionales: racionalizar solo cambia cómo se escribe el recíproco. Pero los neutros 0 y 1 no viven aquí, así que el hogar completo son los reales.",
             },
             {
                 "symbol": r"\mathbb{R}",
@@ -663,7 +663,7 @@ CONTENT = {
             "contrapeso correcto."
         ),
         "fb_m05_e5_trap": (
-            "Prueba a darle vuelta al 0: 1/0 no es ningún número. → Di si existe algún x "
+            "Prueba a voltear el 0: 1/0 no es ningún número. → Di si existe algún x "
             "con 0 × x = 1."
         ),
         "fb_m05_e5_negatives": (

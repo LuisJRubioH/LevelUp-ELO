@@ -104,14 +104,14 @@ CONTENT = {
                 "label": "Caso que se reparte",
                 "context": "Cargamento de 12 piezas",
                 "fraction": r"D(12)",
-                "division": r"\{1,2,3,4,6,12\}\ \to\ 6\ \text{divisores}",
+                "division": r"\{1;\ 2;\ 3;\ 4;\ 6;\ 12\}\ \to\ 6\ \text{divisores}",
                 "note": "Más de dos: hay lotes intermedios posibles. Se llama compuesto.",
             },
             {
                 "label": "Caso que no se reparte",
                 "context": "Cargamento de 13 piezas",
                 "fraction": r"D(13)",
-                "division": r"\{1,13\}\ \to\ 2\ \text{divisores}",
+                "division": r"\{1;\ 13\}\ \to\ 2\ \text{divisores}",
                 "note": "Exactamente dos: solo 1 y él mismo. Se llama primo.",
             },
         ],
@@ -138,7 +138,7 @@ CONTENT = {
         {
             "symbol": r"|D(p)|",
             "reads": "cuántos divisores tiene p",
-            "means": "el número de la lista de Rodas (Múltiplos)",
+            "means": "cuántos elementos tiene la lista de divisores, como las que armaste en Rodas",
         },
         {
             "symbol": r"|D(1)|=1",
@@ -170,11 +170,11 @@ CONTENT = {
             "steps": [
                 "No hace falta probar del 2 al 96: los divisores vienen en parejas (lo viste en Múltiplos).",
                 "En cada pareja uno es menor o igual que √97 ≈ 9,8, así que basta probar hasta el 9.",
-                "Y solo con primos: 2 (97 es impar, no), 3 (9+7 = 16, no), 5 (no acaba en 0 ni 5, no), 7 (7×13 = 91, 7×14 = 98, no).",
+                "Y solo con primos: 2 (97 es impar, no), 3 (9 + 7 = 16, no), 5 (no acaba en 0 ni 5, no), 7 (7 × 13 = 91; 7 × 14 = 98, no).",
                 "Ningún primo hasta 9 lo divide, así que no hay ninguna pareja: solo quedan 1 y 97.",
                 "97 es primo. Cuatro pruebas en vez de noventa y cinco.",
             ],
-            "solution": r"$97$ es primo: $D(97)=\{1,97\}$",
+            "solution": r"$97$ es primo: $D(97)=\{1;\ 97\}$",
             "self_explanation": {
                 "step_index": 1,
                 "prompt": "En el paso 2 se para en √97. ¿Por qué probar más allá no puede encontrar nada nuevo?",
@@ -192,7 +192,7 @@ CONTENT = {
                 "Impar, así que el 2 queda descartado. No acaba en 0 ni 5, así que el 5 también.",
                 "Falta el criterio del 3: sumo las cifras, 5 + 1 = 6.",
                 "6 es múltiplo de 3, así que 3 divide a 51.",
-                "51 ÷ 3 = 17, entonces D(51) = {1, 3, 17, 51}: cuatro divisores.",
+                "51 ÷ 3 = 17, entonces D(51) = {1; 3; 17; 51}: cuatro divisores.",
                 "51 es compuesto. Que sea impar no lo hace primo — hay que probar TODOS los primos hasta la raíz.",
             ],
             "solution": r"$51=3\times 17$: compuesto",
@@ -209,7 +209,7 @@ CONTENT = {
             "image_slot": True,
             "image": "/leccion/04-prealg-n4-puerto/c03-trampa-uno.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
-            "error_latex": r"D(1)=\{1,\underline{1}\}",
+            "error_latex": r"D(1)=\{1;\ \underline{1}\}",
             "error_note": "«1 y él mismo» son el MISMO número. No son dos divisores, es uno contado dos veces.",
             "correct_version": {
                 "wrong_latex": r"|D(1)|=2\ \Rightarrow\ 1\ \text{primo}",
@@ -227,7 +227,7 @@ CONTENT = {
             },
             "explain_prompt": "Escribe D(1) sin repetir elementos y di cuántos tiene.",
             "steps": [
-                "Escribe el conjunto de divisores del 13: {1, 13}. Dos elementos distintos.",
+                "Escribe el conjunto de divisores del 13: {1; 13}. Dos elementos distintos.",
                 "Ahora el del 1: {1}. Un solo elemento, porque «él mismo» ES el 1.",
                 "La definición pide exactamente dos, así que el 1 no cumple. No es primo, y tampoco compuesto.",
             ],
@@ -248,7 +248,7 @@ CONTENT = {
                 "statement": "¿Cuántos divisores tiene el 29?",
                 "given_steps": [
                     r"\sqrt{29}\approx 5{,}4",
-                    r"2\nmid 29,\ 3\nmid 29,\ 5\nmid 29",
+                    r"2\nmid 29;\ 3\nmid 29;\ 5\nmid 29",
                 ],
                 "blanks": [
                     {"id": "P1-b1", "label": r"|D(29)|=", "answer": "2"},
@@ -259,7 +259,7 @@ CONTENT = {
                 "missing": "middle",
                 "statement": "¿Es primo el 91? Prueba los primos hasta su raíz.",
                 "given_steps": [
-                    r"\sqrt{91}\approx 9{,}5;\quad 2\nmid,\ 3\nmid,\ 5\nmid",
+                    r"\sqrt{91}\approx 9{,}5;\quad 2\nmid 91;\ 3\nmid 91;\ 5\nmid 91",
                 ],
                 "blanks": [
                     {"id": "P2-b1", "label": r"91\div 7=", "answer": "13"},
@@ -298,7 +298,7 @@ CONTENT = {
                 "label": "Método 2 · Criba de Eratóstenes",
                 "steps": [
                     r"\text{escribo }2\ldots 30",
-                    r"\text{tacho los múltiplos de }2,3,5",
+                    r"\text{tacho los múltiplos de }2;\ 3\text{ y }5\text{ (sin tacharlos a ellos)}",
                     r"\text{lo que queda es primo}",
                 ],
                 "note": "En vez de buscar divisores, tacha los múltiplos de lo ya encontrado.",
@@ -306,10 +306,11 @@ CONTENT = {
         ],
         "question": "¿Por qué en el método 2 basta con tachar los múltiplos de 2, 3 y 5, y no hace falta seguir con 7?",
         "insight": (
-            "Porque los múltiplos de 7 menores que 30 que aún no estuvieran tachados "
-            "tendrían que ser 7 × algo ≥ 7, es decir al menos 49, que ya se pasa de 30. La "
-            "regla general: basta cribar con los primos hasta √30 ≈ 5,5. Es la misma idea "
-            "de las parejas de divisores que usaste en Rodas."
+            "Porque los múltiplos de 7 que caben antes de 30 son 14, 21 y 28, y ya quedaron "
+            "tachados al cribar con 2 y 3 (14 = 2 × 7; 21 = 3 × 7; 28 = 4 × 7). El primero "
+            "que seguiría sin tachar es 7 × 7 = 49, que ya se pasa de 30. La regla general: "
+            "basta cribar con los primos hasta √30 ≈ 5,5. Es la misma idea de las parejas "
+            "de divisores que usaste en Rodas."
         ),
     },
     # --- Bloque 8 · Práctica ---------------------------------------------------
@@ -359,7 +360,7 @@ CONTENT = {
             "hints": {
                 "n1": "Cuenta los divisores de cada uno: primo es exactamente dos.",
                 "n2": "El 1 tiene uno solo. El 9 tiene tres (1, 3, 9).",
-                "n3": "El 51 engaña por impar: 5+1 = 6, así que el 3 lo divide.",
+                "n3": "El 51 engaña por impar: 5 + 1 = 6, así que el 3 lo divide.",
             },
         },
         {
@@ -391,7 +392,7 @@ CONTENT = {
             "hints": {
                 "n1": "La definición no dice nada sobre pares o impares: cuenta divisores.",
                 "n2": "Escribe D(2).",
-                "n3": "D(2) = {1, 2}: dos elementos distintos.",
+                "n3": "D(2) = {1; 2}: dos elementos distintos.",
             },
         },
         {
@@ -421,7 +422,7 @@ CONTENT = {
             "hints": {
                 "n1": "Para tumbar un «todos» basta UN caso.",
                 "n2": "Busca un primo par.",
-                "n3": "D(2) = {1, 2}: dos divisores, y 2 es par.",
+                "n3": "D(2) = {1; 2}: dos divisores, y 2 es par.",
             },
         },
         {
@@ -484,35 +485,35 @@ CONTENT = {
                 "symbol": r"2",
                 "name": "El dos",
                 "closed": "yes",
-                "latex": r"D(2)=\{1,2\}",
+                "latex": r"D(2)=\{1;\ 2\}",
                 "note": "Dos divisores: primo. Y el único primo par que existe.",
             },
             {
                 "symbol": r"9",
                 "name": "El nueve",
                 "closed": "no",
-                "latex": r"D(9)=\{1,3,9\}",
+                "latex": r"D(9)=\{1;\ 3;\ 9\}",
                 "note": "Tres divisores: compuesto. Impar, pero no primo.",
             },
             {
                 "symbol": r"17",
                 "name": "El diecisiete",
                 "closed": "yes",
-                "latex": r"D(17)=\{1,17\}",
+                "latex": r"D(17)=\{1;\ 17\}",
                 "note": "Dos divisores: primo. Basta probar hasta √17 ≈ 4,1.",
             },
             {
                 "symbol": r"51",
                 "name": "El cincuenta y uno",
                 "closed": "no",
-                "latex": r"D(51)=\{1,3,17,51\}",
+                "latex": r"D(51)=\{1;\ 3;\ 17;\ 51\}",
                 "note": "Cuatro divisores: compuesto. Engaña porque es impar y no acaba en 5.",
             },
             {
                 "symbol": r"97",
                 "name": "El noventa y siete",
                 "closed": "yes",
-                "latex": r"D(97)=\{1,97\}",
+                "latex": r"D(97)=\{1;\ 97\}",
                 "note": "Dos divisores: primo. Cuatro pruebas bastan (2, 3, 5, 7).",
             },
         ],
@@ -522,7 +523,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"D(97)", r"D(51)", r"D(1)"],
         "options": [
             {
@@ -537,7 +538,7 @@ CONTENT = {
             },
             {
                 "id": "sqrt",
-                "text": "En los tres basta probar divisores hasta la raíz",
+                "text": "En los tres se escribe la lista de divisores sin repetir ninguno",
                 "correct": True,
             },
             {"id": "prime", "text": "Los tres son primos", "correct": False},
@@ -552,7 +553,7 @@ CONTENT = {
         "polya": {
             "comprender": "Me piden decidir si 113 admite lotes, es decir, si es primo.",
             "planear": "Pruebo solo los primos hasta √113 ≈ 10,6: 2, 3, 5 y 7.",
-            "ejecutar": "113 es impar (no 2); 1+1+3 = 5 (no 3); no acaba en 0 ni 5 (no 5); 7×16 = 112 (no 7). Ninguno divide.",
+            "ejecutar": "113 es impar (no 2); 1 + 1 + 3 = 5 (no 3); no acaba en 0 ni 5 (no 5); 7 × 16 = 112 (no 7). Ninguno divide.",
             "comprobar": "El siguiente primo es 11, y 11 × 11 = 121 > 113: ya me pasé del tope. No hay más que probar.",
         },
         "prompt": "¿Cuántos divisores tiene 113?",
@@ -624,7 +625,7 @@ CONTENT = {
         "correct": "Correcto. Sigue.",
         "default": "Escribe la lista de divisores y cuéntala antes de decidir.",
         "fb_c03_e4_one": (
-            "D(2) = {1, 2}: son dos números distintos. → Escribe la lista y cuéntala."
+            "D(2) = {1; 2}: son dos números distintos. → Escribe la lista y cuéntala."
         ),
         "fb_c03_e4_three": (
             "«2» y «él mismo» son el mismo número: no se cuenta dos veces. → Escribe D(2) "
@@ -634,8 +635,8 @@ CONTENT = {
             "La definición de primo no menciona pares ni impares. → Cuenta los divisores de 2."
         ),
         "fb_c03_e5_trap": (
-            "Un par se divide entre 2, sí — pero eso solo lo saca de la lista si el 2 es "
-            "distinto de él mismo. → Cuenta los divisores del 2."
+            "Un par se divide entre 2, sí — pero eso solo le da un divisor extra si el "
+            "número no es el propio 2. → Cuenta los divisores del 2."
         ),
         "fb_c03_e5_many": (
             "Solo hay UNO: cualquier otro par tiene al 2 como tercer divisor. → Nómbralo."

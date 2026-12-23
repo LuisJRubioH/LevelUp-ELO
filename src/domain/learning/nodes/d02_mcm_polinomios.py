@@ -91,7 +91,7 @@ CONTENT = {
     "katia": {
         "image": "/leccion/11-alg-n4-mexico/d02-calendarios-katia.webp",
         "eyebrow": "KatIA · En la plaza de los dos calendarios",
-        "title": "La fecha que llegó cinco veces tarde",
+        "title": "La fecha que tardó cinco veces más",
         "body": (
             "En la plaza, Itzel ha trazado en el suelo dos ruedas. La pequeña tiene 260 "
             "casillas y la grande 365. Cada día las dos avanzan una casilla, y la pareja de "
@@ -101,8 +101,8 @@ CONTENT = {
             "«Un aprendiz quiso saber cuándo volverían a coincidir. Pensó: si una da vueltas "
             "de 260 y la otra de 365, coinciden cuando pasen 260 × 365 días. Grabó 94 900.»\n\n"
             "«Las ruedas coincidieron mucho antes: a los 18 980 días, 52 vueltas de la grande. "
-            "La fecha que grabó él no es falsa, también es una coincidencia, pero llegó cinco "
-            "veces tarde.»"
+            "La fecha que grabó él no es falsa, también es una coincidencia, pero tardó cinco "
+            "veces más en llegar.»"
         ),
         "question": (
             "Si las dos cuentas comparten un factor, ¿cuántas veces debe aparecer en el día "
@@ -359,7 +359,7 @@ CONTENT = {
                 "label": "Método 1 · ¿Contiene a las dos?",
                 "steps": [
                     r"(x+1)^{3}(x-1)\div(x+1)^{2}=(x+1)(x-1)",
-                    r"(x+1)^{3}(x-1)\div(x+1)(x-1)=(x+1)^{2}",
+                    r"(x+1)^{3}(x-1)\div\big[(x+1)(x-1)\big]=(x+1)^{2}",
                     r"\text{divide exacto a las dos}\ \checkmark",
                 ],
                 "note": "Confirma que es una coincidencia. Cualquier múltiplo común la pasa.",
@@ -418,7 +418,7 @@ CONTENT = {
             "kind": "numeric",
             "tipo": "estandar",
             "prompt": r"¿Cuál es el coeficiente del MCM de $9ab^{3}$ y $15a^{3}b^{2}$?",
-            "expr": r"\text{MCM}(9,15)",
+            "expr": r"\text{MCM}(9,\ 15)",
             "answer": "45",
             "hints": {
                 "n1": "La parte numérica del MCM es el MCM de los coeficientes.",
@@ -572,7 +572,7 @@ CONTENT = {
             "feedback_by_option": {"ok1": "correct", "ok2": "correct"},
             "misconception_by_option": {
                 "no1": "mcm_polinomios_repite_factores_comunes",
-                "no2": "mcm_polinomios_repite_factores_comunes",
+                "no2": "aplica_el_mayor_exponente_a_todos_los_factores",
             },
             "hints": {
                 "n1": "El denominador común más pequeño es el MCM de los denominadores.",
@@ -593,7 +593,7 @@ CONTENT = {
             {
                 "name": "Las dos ruedas, con el 5 una vez",
                 "symbol": r"18\,980",
-                "latex": r"\text{MCM}(260,365)=2^{2}\cdot 5\cdot 13\cdot 73",
+                "latex": r"\text{MCM}(260,\ 365)=2^{2}\cdot 5\cdot 13\cdot 73",
                 "closed": "yes",
                 "note": "52 vueltas de la grande y 73 de la pequeña.",
             },
@@ -646,7 +646,7 @@ CONTENT = {
     "abstraction_question": {
         "prompt": "Los tres MCM de abajo son correctos. ¿Qué tienen en común?",
         "thumbnails": [
-            r"\text{MCM}(260,365)=2^{2}\cdot 5\cdot 13\cdot 73",
+            r"\text{MCM}(260,\ 365)=2^{2}\cdot 5\cdot 13\cdot 73",
             r"\text{MCM}\big(x^{2}-1,\ x^{2}+2x+1\big)=(x+1)^{2}(x-1)",
             r"\text{MCM}\big(4x^{2}-8x,\ 6x^{2}-24\big)=12x(x-2)(x+2)",
         ],

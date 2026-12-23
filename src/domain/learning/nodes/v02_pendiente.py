@@ -274,13 +274,16 @@ CONTENT = {
                 "explica por qué no llegas a la otra estaca."
             ),
             "steps": [
-                "Con m = 1/2, cuatro pasos suben 4 · 1/2 = 2 palmos: de la altura 1 a la 3.",
+                (
+                    r"Con $m=\dfrac{1}{2}$, cuatro pasos suben $4\cdot\dfrac{1}{2}=2$ palmos: "
+                    "de la altura 1 a la 3."
+                ),
                 "Pero la otra estaca está a la altura 9. No se llega.",
                 "Con m = 8 ÷ 4 = 2, cuatro pasos suben 8 palmos: de 1 a 9 ✓.",
                 "Regla para no volver a caer: después de dividir, camina. Si desde una estaca no llegas a la otra, la división está al revés.",
             ],
             "solution": (
-                "La pendiente es 2. La del aprendiz, 1/2, es la del tramo que se levantó "
+                r"La pendiente es 2. La del aprendiz, $\dfrac{1}{2}$, es la del tramo que se levantó "
                 "tendido: pasos por palmo en vez de palmos por paso."
             ),
         },
@@ -340,7 +343,7 @@ CONTENT = {
                 "label": "Método 2 · Caminar de una estaca a la otra",
                 "steps": [
                     r"\text{de }x=2\text{ a }x=6:\ 4\text{ pasos}",
-                    r"m=\tfrac{1}{2}:\ 1+4\cdot\tfrac{1}{2}=3\neq 9",
+                    r"m=\dfrac{1}{2}:\ 1+4\cdot\dfrac{1}{2}=3\neq 9",
                     r"m=2:\ 1+4\cdot 2=9\ \checkmark",
                 ],
                 "note": "Usa la pendiente para lo que significa, y por eso ve si significa otra cosa.",
@@ -349,7 +352,8 @@ CONTENT = {
         "question": "¿Cuál de los dos avisa si dividiste al revés?",
         "insight": (
             "El segundo. Repetir la división en el otro orden da el mismo número aunque esté "
-            "volteada, porque los dos errores son simétricos. Caminar no: parte de una estaca, "
+            "volteada, porque cambiar el orden cambia el signo arriba y abajo a la vez, y la "
+            "división sigue al revés. Caminar no: parte de una estaca, "
             "multiplica los pasos por tu pendiente y mira si llegas a la altura de la otra. "
             "Si no llegas, lo que dividiste no eran palmos por paso. Esa es la comprobación "
             "de esta muralla."
@@ -491,7 +495,10 @@ CONTENT = {
             "options": [
                 {
                     "id": "false",
-                    "text": "Falsa: 4 sube cuatro palmos por paso; 1/4 sube uno cada cuatro pasos",
+                    "text": (
+                        r"Falsa: 4 sube cuatro palmos por paso; $\dfrac{1}{4}$ sube uno cada "
+                        "cuatro pasos"
+                    ),
                 },
                 {"id": "true", "text": "Verdadera: los dos usan el 1 y el 4"},
                 {"id": "true_pos", "text": "Verdadera, siempre que las dos sean positivas"},
@@ -514,7 +521,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Camina 4 pasos con cada pendiente desde la misma estaca.",
-                "n2": "Con 4 subes 16 palmos; con 1/4, uno.",
+                "n2": r"Con 4 subes 16 palmos; con $\dfrac{1}{4}$, uno.",
                 "n3": "Un muro que trepa y uno casi plano no son el mismo tramo.",
             },
         },
@@ -771,7 +778,7 @@ CONTENT = {
         ),
         "fb_v02_e6_trap": (
             "Usar el 1 y el 4 no las hace iguales. Con 4 se suben 16 palmos en 4 pasos; con "
-            "1/4, uno solo. Una es la otra dividida al revés."
+            r"$\dfrac{1}{4}$, uno solo. Una es la otra dividida al revés."
         ),
         "fb_v02_e6_pos": (
             "Ser positivas dice que las dos suben, no cuánto. Una sube 16 veces más deprisa "

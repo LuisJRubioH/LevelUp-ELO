@@ -22,7 +22,7 @@ CONTENT = {
     "finish_label": "Continuar al detective",
     "title": "El mismo número, varias casas",
     "intro": (
-        "En el nodo anterior buscabas el peldaño más bajo. Aquí vas a hacer lo contrario: "
+        "En la lección anterior buscabas el peldaño más bajo. Aquí vas a hacer lo contrario: "
         "listar TODOS los conjuntos a los que pertenece un número. Suena a más trabajo y "
         "en realidad es una sola idea: la cadena de inclusión hace casi todo el trabajo."
     ),
@@ -62,7 +62,7 @@ CONTENT = {
                 "tipo": "diagnostico",
                 "prompt": r"¿Puede un número ser racional e irracional a la vez?",
                 "options": [
-                    {"id": "never", "text": "Nunca: son los únicos dos que se excluyen"},
+                    {"id": "never", "text": "Nunca: ℚ e 𝕀 no comparten ningún número"},
                     {"id": "sometimes", "text": "Sí, algunos son los dos"},
                     {"id": "always", "text": "Todos los reales son los dos"},
                 ],
@@ -100,7 +100,7 @@ CONTENT = {
                 {"id": "c", "text": "En uno, pero con una nota que remita a los demás"},
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber por qué "
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber por qué "
                 "con los conjuntos numéricos solo una de las tres funciona."
             ),
         },
@@ -110,7 +110,7 @@ CONTENT = {
         "eyebrow": "Descubrimiento guiado",
         "title": "Dos números y sus listas de pertenencia",
         "body": (
-            "Abajo hay dos números. Para cada uno pregúntate las cinco veces: ¿está en "
+            "Abajo hay dos números. Para cada uno hazte las cinco preguntas: ¿está en "
             "ℕ? ¿en ℤ? ¿en ℚ? ¿en 𝕀? ¿en ℝ? Fíjate en cuántas veces la respuesta es sí."
         ),
         "cases": [
@@ -145,8 +145,9 @@ CONTENT = {
     "definition_title": "Pertenencia múltiple",
     "definition_katex": r"x\in\mathbb{N}\ \Rightarrow\ x\in\mathbb{Z}\ \Rightarrow\ x\in\mathbb{Q}\ \Rightarrow\ x\in\mathbb{R}\qquad \mathbb{Q}\cap\mathbb{I}=\varnothing",
     "definition": (
-        "La frase del nodo: pertenecer a un conjunto no te saca de ningún otro. Solo ℚ y "
-        "𝕀 se excluyen entre sí, y por eso ℝ es la unión de los dos."
+        "La frase de la lección: pertenecer a un conjunto de la cadena te mete en todos los "
+        "de arriba. La única separación del mapa es entre ℚ e 𝕀 (por eso ℕ y ℤ también "
+        "quedan fuera de 𝕀), y juntos forman ℝ."
     ),
     "definition_symbols": [
         {
@@ -172,12 +173,12 @@ CONTENT = {
         {
             "symbol": r"x\in\mathbb{Z},\ x\notin\mathbb{N}",
             "reads": "entero pero no natural",
-            "means": "solo los negativos: −4, −17…",
+            "means": "solo los negativos: −4; −17…",
         },
         {
             "symbol": r"x\in\mathbb{Q},\ x\notin\mathbb{Z}",
             "reads": "racional pero no entero",
-            "means": "las fracciones con parte decimal: 1/2, −2,75…",
+            "means": "las fracciones con parte decimal: 1/2; −2,75…",
         },
     ],
     # --- Bloque 5 · Ejemplos resueltos (a, b, trampa) ------------------------
@@ -214,7 +215,7 @@ CONTENT = {
             "steps": [
                 "¿Está en ℕ? No. ¿En ℤ? No: no es un número sin partes.",
                 "¿Está en ℚ? No: no se puede escribir como fracción de enteros.",
-                "Aquí la cadena no me sirve: no encontré ningún peldaño donde entrara.",
+                "Aquí la cadena no me sirve: no entró en ℕ, ni en ℤ, ni en ℚ.",
                 "¿Está en 𝕀? Sí, justamente por no ser fracción. Ese es su único conjunto propio.",
                 "¿Está en ℝ? Sí: ℝ = ℚ ∪ 𝕀, y π está en 𝕀. Total: dos conjuntos.",
             ],
@@ -305,7 +306,7 @@ CONTENT = {
                 "presentation": "avanzado",
                 "statement": (
                     "Solo el planteamiento: ¿a cuántos de los cinco conjuntos pertenece el "
-                    "número 0? Cuidado con los dos casos límite del curso."
+                    "número 0? Cuidado: recuerda qué decidimos sobre el 0 en los naturales."
                 ),
                 "given_steps": [],
                 "blanks": [
@@ -343,10 +344,10 @@ CONTENT = {
             r"método 2 a $\sqrt{3}$?"
         ),
         "insight": (
-            "Con √3 el método 2 se queda mudo: no hay peldaño de la cadena donde entre, "
-            "así que no hay desde dónde marcar hacia arriba. Ese silencio ES la respuesta "
-            "— significa irracional. Los irracionales no están en la cadena, y por eso "
-            "necesitan que les preguntes aparte."
+            "Con √3 el método 2 se queda corto: no entra en ℕ, ni en ℤ, ni en ℚ, y el primer "
+            "peldaño donde entra es ℝ. Marcar desde ahí te da solo ℝ y se te escapa 𝕀. Ese "
+            "hueco ES la señal: significa irracional. Los irracionales no están en la "
+            "cadena, y por eso necesitan que les preguntes aparte."
         ),
     },
     # --- Bloque 8 · Práctica independiente -----------------------------------
@@ -479,7 +480,7 @@ CONTENT = {
             "options": [
                 {
                     "id": "lowest",
-                    "text": "Hallar el conjunto más bajo y marcar todos los de arriba; preguntar por 𝕀 solo si no entró en ninguno",
+                    "text": "Hallar el conjunto más bajo y marcar todos los de arriba; preguntar por 𝕀 si no entró en ℚ",
                 },
                 {"id": "one_each", "text": "Un número, un registro: el que mejor lo describa"},
                 {"id": "all_five", "text": "Marcar los cinco siempre: así nunca falta ninguno"},
@@ -527,7 +528,7 @@ CONTENT = {
                 "true_irr": "no_reconoce_inclusion",
             },
             "hints": {
-                "n1": "Tres de las cuatro son inclusiones que ya usaste en el nodo.",
+                "n1": "Tres de las cuatro son inclusiones que ya usaste en la lección.",
                 "n2": "ℕ ⊂ ℝ, ℤ ⊂ ℚ e 𝕀 ⊂ ℝ son las tres verdaderas.",
                 "n3": "Irracional significa «no racional»: no se puede ser los dos.",
             },
@@ -572,17 +573,17 @@ CONTENT = {
                 "name": "Irracional",
                 "closed": "no",
                 "latex": r"\mathbb{I},\mathbb{R}",
-                "note": "Dos, pero por fuera de la cadena: 𝕀 no contiene a nadie.",
+                "note": "Dos, pero por fuera de la cadena: 𝕀 no contiene a ningún otro conjunto del mapa.",
             },
         ],
         "outro": (
-            "Lee la columna de la derecha de arriba abajo: 4, 4, 3, 2, 2. Cuanto más "
+            "Lee la columna de la derecha de arriba abajo: 4; 4; 3; 2; 2. Cuanto más "
             "arriba entra un número, en menos registros aparece. Y la última fila es la "
             "única que llega por otro camino."
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué regla estructural explica todos los casos de este nodo?",
+        "prompt": "¿Qué regla estructural explica todos los casos de esta lección?",
         "thumbnails": [r"7", r"-6", r"\sqrt{2}"],
         "options": [
             {
@@ -592,7 +593,7 @@ CONTENT = {
             },
             {
                 "id": "exclusive",
-                "text": "ℚ e 𝕀 son los únicos dos que se excluyen entre sí",
+                "text": "La única separación del mapa es entre ℚ e 𝕀",
                 "correct": True,
             },
             {
@@ -610,7 +611,7 @@ CONTENT = {
     "closing_item": {
         "id": "CIERRE",
         "statement": (
-            "El escribano tiene cuatro números por registrar: 4 · −11 · 2/5 · √13. "
+            "El escribano tiene cuatro números por registrar: 4; −11; 2/5; √13. "
             "Sumando todos los registros de los cuatro (contando ℕ, ℤ, ℚ, 𝕀 y ℝ), "
             "¿cuántas anotaciones hace en total?"
         ),
@@ -621,11 +622,11 @@ CONTENT = {
             ),
             "planear": (
                 "Para cada número busco el peldaño más bajo de la cadena y marco hacia "
-                "arriba. Si no entra en ninguno, es irracional y va a 𝕀 y ℝ."
+                "arriba. Si no entra en ℚ, es irracional y va a 𝕀 y ℝ."
             ),
             "ejecutar": (
-                "4 → ℕ,ℤ,ℚ,ℝ = 4 · −11 → ℤ,ℚ,ℝ = 3 · 2/5 → ℚ,ℝ = 2 · "
-                "√13 → 𝕀,ℝ = 2. Total: 4 + 3 + 2 + 2 = 11."
+                "4 → ℕ, ℤ, ℚ, ℝ = 4; −11 → ℤ, ℚ, ℝ = 3; 2/5 → ℚ, ℝ = 2; "
+                "√13 → 𝕀, ℝ = 2. Total: 4 + 3 + 2 + 2 = 11."
             ),
             "comprobar": (
                 "Los cuatro aparecen en ℝ, así que ese registro debe tener 4 anotaciones. "
@@ -692,10 +693,10 @@ CONTENT = {
     },
     "feedback": {
         "correct": "Correcto. Sigue.",
-        "default": r"Pasa el número por los cinco conjuntos, uno por uno: puede estar en varios a la vez, pero nunca en $\mathbb{Q}$ y en $\mathbb{I}$ juntos.",
+        "default": "Pasa el número por los cinco conjuntos, uno por uno: puede estar en varios a la vez, pero nunca en ℚ y en 𝕀 juntos.",
         "fb_b11_e3_natural": (
             "Ese entra en cuatro, no en dos: es natural, y la cadena lo sube hasta ℝ. → "
-            "Busca el que no entra en ningún peldaño de la cadena."
+            "Busca el que no entra en ℕ, ni en ℤ, ni en ℚ."
         ),
         "fb_b11_e3_integer": (
             "−9 entra en tres: ℤ, ℚ y ℝ. Le falta ℕ por ser negativo, pero sigue siendo "
@@ -714,7 +715,7 @@ CONTENT = {
             "enteros. → Escribe esa fracción."
         ),
         "fb_b11_e5_trap": (
-            "Ese es justo el error del nodo: los conjuntos no son casillas excluyentes. "
+            "Ese es justo el error de la lección: los conjuntos no son casillas excluyentes. "
             "ℕ ⊂ ℤ significa que todo natural TAMBIÉN es entero. → Lista los conjuntos del 7."
         ),
         "fb_b11_e5_notnatural": (
@@ -743,7 +744,7 @@ CONTENT = {
     },
     "closing": (
         "Nicómaco iba en cuatro rollos, no en uno. Un número está en todos los conjuntos "
-        "que lo contienen, y solo ℚ e 𝕀 se niegan a compartir. En el siguiente nodo vas a "
+        "que lo contienen, y solo ℚ e 𝕀 se niegan a compartir. En la siguiente lección vas a "
         "usar esto para cazar afirmaciones falsas."
     ),
     "validation_status": "F1_B11_11bloques",

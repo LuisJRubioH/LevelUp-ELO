@@ -134,8 +134,9 @@ CONTENT = {
     "definition_katex": r"b\mid a\iff\exists\,k\in\mathbb{Z}:\ a=b\times k",
     "definition": (
         "b divide a a (se escribe b | a) si existe un entero k tal que a = b × k; es decir, "
-        "si la división a ÷ b tiene residuo 0. El divisor es el pequeño y el múltiplo es el "
-        "grande: la frase no se puede dar vuelta."
+        "si la división a ÷ b tiene residuo 0. Con números positivos, el divisor nunca es "
+        "mayor que el múltiplo: la frase no se puede dar vuelta, salvo cuando los dos "
+        "números son iguales (6 | 6)."
     ),
     "definition_symbols": [
         {
@@ -167,21 +168,26 @@ CONTENT = {
             "title": "Decidir sin dividir",
             "statement": (
                 "El cordelero tiene una maroma de 1 350 codos. ¿Puede cortarla en tramos "
-                "de 2? ¿De 5? ¿De 3? ¿De 9?"
+                "de 2? ¿De 5? ¿De 10? ¿De 4? ¿De 3? ¿De 9?"
             ),
-            "latex": r"1350",
+            "latex": r"1\,350",
             "image_slot": False,
             "steps": [
                 "Entre 2: miro la última cifra. Es 0, que es par → sí.",
                 "Entre 5: la última cifra es 0 o 5. Es 0 → sí.",
-                "Entre 3: sumo las cifras. 1+3+5+0 = 9, y 9 es múltiplo de 3 → sí.",
+                "Entre 10: la última cifra es 0 → sí.",
+                "Entre 4: miro las dos últimas cifras, 50; 50 no es múltiplo de 4 → no.",
+                "Entre 3: sumo las cifras. 1 + 3 + 5 + 0 = 9, y 9 es múltiplo de 3 → sí.",
                 "Entre 9: la misma suma, 9, ¿es múltiplo de 9? Sí → sí.",
-                "Cuatro respuestas sin hacer ni una división. Los criterios de 2, 5 y 10 miran el final; los de 3 y 9 miran la suma.",
+                (
+                    "Seis respuestas sin hacer ni una división. Los criterios de 2, 5 y 10 "
+                    "miran la última cifra; el de 4, las dos últimas; los de 3 y 9 miran la suma."
+                ),
             ],
-            "solution": r"$1350$ es divisible entre 2, 3, 5 y 9",
+            "solution": r"$1\,350$ es divisible entre 2, 3, 5, 9 y 10, pero no entre 4",
             "self_explanation": {
-                "step_index": 2,
-                "prompt": "En el paso 3 se suman las cifras para el 3, pero para el 2 bastaba mirar la última. ¿Por qué unos criterios miran el final y otros la suma?",
+                "step_index": 4,
+                "prompt": "En el paso 5 se suman las cifras para el 3, pero para el 2 bastaba mirar la última. ¿Por qué unos criterios miran el final y otros la suma?",
             },
         },
         {
@@ -237,9 +243,9 @@ CONTENT = {
                 "Lo verdadero es 8 | 24, con k = 3: 24 = 8 × 3.",
             ],
             "solution": (
-                "La barra de dividir y la barra de dividir A no son la misma. En a ÷ b el "
-                "grande va primero; en b | a el pequeño va primero. Léela siempre en voz "
-                "alta: «b divide a a»."
+                "El signo de dividir (÷) y la barra «divide a» (|) no son lo mismo. En a ÷ b "
+                "va primero lo que se reparte; en b | a va primero el que divide. Léela "
+                "siempre en voz alta: «b divide a a»."
             ),
         },
     ],
@@ -293,14 +299,14 @@ CONTENT = {
         "methods": [
             {
                 "label": "Método 1 · Dividir y mirar el residuo",
-                "steps": [r"2346\div 6", r"6\times 391=2346", r"r=0\ \Rightarrow\ \text{sí}"],
+                "steps": [r"2\,346\div 6", r"6\times 391=2\,346", r"r=0\ \Rightarrow\ \text{sí}"],
                 "note": "Siempre funciona, pero hay que hacer la división entera.",
             },
             {
                 "label": "Método 2 · Descomponer el 6",
                 "steps": [
                     r"6=2\times 3",
-                    r"2346\text{ termina en }6\ \Rightarrow\ \text{divisible entre }2",
+                    r"2\,346\text{ termina en }6\ \Rightarrow\ \text{divisible entre }2",
                     r"2+3+4+6=15\ \Rightarrow\ \text{divisible entre }3",
                 ],
                 "note": "Dos criterios de un vistazo en vez de una división larga.",
@@ -360,7 +366,7 @@ CONTENT = {
             "trap_options": ["seven"],
             "hints": {
                 "n1": "Aplica un criterio por candidato en vez de dividir seis veces.",
-                "n2": "Suma de cifras: 5+4+0 = 9. Eso decide el 3 y el 9.",
+                "n2": "Suma de cifras: 5 + 4 + 0 = 9. Eso decide el 3 y el 9.",
                 "n3": "Para el 4, mira las dos últimas cifras: 40. Y el 7 no tiene criterio corto: divide.",
             },
         },
@@ -482,28 +488,28 @@ CONTENT = {
                 "symbol": r"2",
                 "name": "Entre 2",
                 "closed": "yes",
-                "latex": r"1350\to 0\ \text{par}",
+                "latex": r"1\,350\to 0\ \text{par}",
                 "note": "Basta la última cifra: 0, 2, 4, 6 u 8.",
             },
             {
                 "symbol": r"5",
                 "name": "Entre 5",
                 "closed": "yes",
-                "latex": r"1350\to 0",
+                "latex": r"1\,350\to 0",
                 "note": "Basta la última cifra: 0 o 5.",
             },
             {
                 "symbol": r"10",
                 "name": "Entre 10",
                 "closed": "yes",
-                "latex": r"1350\to 0",
+                "latex": r"1\,350\to 0",
                 "note": "Basta la última cifra: 0. Es el criterio de 2 y el de 5 a la vez.",
             },
             {
                 "symbol": r"4",
                 "name": "Entre 4",
                 "closed": "partial",
-                "latex": r"1350\to 50,\ 50\div 4\ \text{no exacto}",
+                "latex": r"1\,350\to 50,\ 50\div 4\ \text{no exacto}",
                 "note": "No basta la última: hay que mirar las DOS últimas. Aquí falla.",
             },
             {
@@ -528,7 +534,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"96=6\times 16", r"92=6\times 15+2", r"8\mid 24"],
         "options": [
             {"id": "remainder", "text": "En los tres lo que decide es el residuo", "correct": True},
@@ -538,7 +544,11 @@ CONTENT = {
                 "text": "En los tres se relacionan DOS números, no uno solo",
                 "correct": True,
             },
-            {"id": "even", "text": "En los tres los números son pares", "correct": False},
+            {
+                "id": "even",
+                "text": "En los tres el número grande divide al pequeño",
+                "correct": False,
+            },
         ],
     },
     "closing_item": {
@@ -550,7 +560,7 @@ CONTENT = {
         "polya": {
             "comprender": "Tengo 918 y cinco tramos candidatos. Quiero el mayor que divida exacto.",
             "planear": "Aplico el criterio de cada uno, de mayor a menor, y me quedo con el primero que pase.",
-            "ejecutar": "9: 9+1+8 = 18, múltiplo de 9 → pasa. Ya puedo parar: es el mayor de la lista.",
+            "ejecutar": "9: 9 + 1 + 8 = 18, múltiplo de 9 → pasa. Ya puedo parar: es el mayor de la lista.",
             "comprobar": "918 ÷ 9 = 102, exacto. Y compruebo que el 5 y el 4 fallaban: termina en 8 (no 0 ni 5) y 18 no es múltiplo de 4.",
         },
         "prompt": "¿Qué tramo elige el cordelero?",
@@ -647,7 +657,7 @@ CONTENT = {
             "92 es mayor que 6 y aun así sobra. → Calcula 92 ÷ 6 y mira el residuo."
         ),
         "fb_c01_e6_only2": (
-            "232 sí pasa el criterio del 2, pero le falta el del 3: 2+3+2 = 7. → Busca el "
+            "232 sí pasa el criterio del 2, pero le falta el del 3: 2 + 3 + 2 = 7. → Busca el "
             "que pase los dos."
         ),
         "fb_c01_e6_odd": (

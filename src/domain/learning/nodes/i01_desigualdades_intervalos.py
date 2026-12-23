@@ -182,7 +182,7 @@ CONTENT = {
         },
         {
             "symbol": r"[a,\,+\infty)",
-            "reads": "intervalo cerrado desde a hasta más infinito",
+            "reads": "intervalo cerrado en a, hasta más infinito",
             "means": "no tiene tope; del lado del infinito siempre va paréntesis",
         },
         {
@@ -231,7 +231,7 @@ CONTENT = {
             "steps": [
                 "Paréntesis en −2: el −2 no cuenta. En el poste, anillo vacío en −2 y el tramo hacia arriba.",
                 "Hacia arriba no hay tope: por eso el infinito lleva paréntesis.",
-                "Enteros que cumplen: −1, 0, 1, 2, … El menor es −1.",
+                "Enteros que cumplen: −1; 0; 1; 2; … El menor es −1.",
                 "Números de todo tipo: −1,9 cumple; −1,99 también; −1,999 también.",
                 "Siempre cabe otro más cerca de −2, así que no hay «menor número»: el tramo empieza en un borde que no le pertenece.",
             ],
@@ -301,7 +301,10 @@ CONTENT = {
             {
                 "id": "P2",
                 "missing": "middle",
-                "statement": r"El aviso es $x\ge -1$ y $x<4$. Halla los enteros de los bordes.",
+                "statement": (
+                    r"El aviso es $x\ge -1$ y $x<4$. Halla el menor y el mayor entero "
+                    "que cumplen."
+                ),
                 "given_steps": [r"[-1,\,4)"],
                 "blanks": [
                     {"id": "P2-b1", "label": r"\text{menor entero que cumple}=", "answer": "-1"},
@@ -400,7 +403,7 @@ CONTENT = {
             "hints": {
                 "n1": "Decide primero qué bordes cuentan: corchete sí, paréntesis no.",
                 "n2": "El −3 entra y el 2 no.",
-                "n3": "−3, −2, −1, 0 y 1.",
+                "n3": "−3; −2; −1; 0 y 1.",
             },
         },
         {
@@ -642,7 +645,7 @@ CONTENT = {
         "polya": {
             "comprender": "Hay que pasar el aviso a una desigualdad doble y contar los enteros del tramo.",
             "planear": "Escribir −3 < x ≤ 4 y sustituir cada borde para saber si cuenta.",
-            "ejecutar": "−3 < −3 es falso, así que el −3 no cuenta; 4 ≤ 4 es cierto, así que el 4 sí. Enteros: −2, −1, 0, 1, 2, 3 y 4.",
+            "ejecutar": "−3 < −3 es falso, así que el −3 no cuenta; 4 ≤ 4 es cierto, así que el 4 sí. Enteros: −2; −1; 0; 1; 2; 3 y 4.",
             "comprobar": "Son 7. El −3 se quedó fuera y el 4 dentro, como dicen sus propias sustituciones ✓.",
         },
         "prompt": "¿Cuántos niveles enteros cumplen el aviso?",

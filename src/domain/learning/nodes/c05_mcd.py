@@ -19,7 +19,7 @@ CONTENT = {
     # --- Bloque 1 · Encabezado ------------------------------------------------
     "kicker": "Atenas · Máximo común divisor",
     "destination": "Atenas · lo más grande en común",
-    "finish_label": "Zarpar hacia Esparta",
+    "finish_label": "Seguir hacia Esparta",
     "title": "El mayor de los divisores comunes, no el mayor de los números",
     "intro": (
         "Hasta aquí mirabas un número a la vez. Ahora son dos, y la pregunta es qué "
@@ -108,14 +108,14 @@ CONTENT = {
                 "label": "Los divisores de cada uno",
                 "context": "Cargamentos de 48 y de 36",
                 "fraction": r"D(48),\ D(36)",
-                "division": r"\{1,2,3,4,6,8,12,16,24,48\}\quad\{1,2,3,4,6,9,12,18,36\}",
+                "division": r"\{1;\ 2;\ 3;\ 4;\ 6;\ 8;\ 12;\ 16;\ 24;\ 48\}\quad\{1;\ 2;\ 3;\ 4;\ 6;\ 9;\ 12;\ 18;\ 36\}",
                 "note": "Diez divisores y nueve. Todavía no dicen nada por separado.",
             },
             {
                 "label": "Los que están en las dos",
                 "context": "Los divisores COMUNES",
                 "fraction": r"D(48)\cap D(36)",
-                "division": r"\{1,2,3,4,6,12\}\ \to\ \text{el mayor es }12",
+                "division": r"\{1;\ 2;\ 3;\ 4;\ 6;\ 12\}\ \to\ \text{el mayor es }12",
                 "note": "Seis en común, y el más grande es 12. Ese es el cofre.",
             },
         ],
@@ -251,7 +251,7 @@ CONTENT = {
                 "statement": "Halla el MCD de 20 y 30 con las factorizaciones.",
                 "given_steps": [
                     r"20=2^{2}\times 5,\quad 30=2\times 3\times 5",
-                    r"\text{comunes: }2\ \text{y}\ 5,\ \text{con el exponente menor}",
+                    r"\text{comunes}\to 2\ \text{y}\ 5\ \text{con el exponente menor}",
                 ],
                 "blanks": [
                     {"id": "P1-b1", "label": r"\text{MCD}(20,30)=", "answer": "10"},
@@ -294,7 +294,7 @@ CONTENT = {
                 "steps": [
                     r"84=2^{2}\times 3\times 7",
                     r"120=2^{3}\times 3\times 5",
-                    r"\text{comunes: }2^{2}\times 3=12",
+                    r"\text{comunes}\to 2^{2}\times 3=12",
                 ],
                 "note": "Hay que descomponer los dos números primero.",
             },
@@ -366,7 +366,7 @@ CONTENT = {
             "options": [
                 {
                     "id": "too_big",
-                    "text": "50 pasa de 25: el MCD nunca supera al número menor. Es 5",
+                    "text": "50 pasa de 10: el MCD nunca supera al número menor. Es 5",
                 },
                 {"id": "arith", "text": "Se equivocó: el MCD es 10"},
                 {"id": "coprime", "text": "No tienen divisores comunes: es 1"},
@@ -380,7 +380,7 @@ CONTENT = {
                 "none": "fb_c05_e4_none",
             },
             "misconception_by_option": {
-                "arith": "mcd_es_el_mayor_de_los_numeros",
+                "arith": "mcd_es_siempre_el_menor",
                 "coprime": "no_busca_divisores_comunes",
                 "none": "confunde_mcd_con_mcm",
             },
@@ -399,7 +399,7 @@ CONTENT = {
             "options": [
                 {
                     "id": "false_unless",
-                    "text": "Falsa: solo si uno divide al otro, como MCD(15,45) = 15",
+                    "text": "Falsa: solo si uno divide al otro, como MCD(15, 45) = 15",
                 },
                 {"id": "true", "text": "Verdadera: siempre es el mayor de los dos"},
                 {"id": "false_never", "text": "Falsa: nunca puede ser uno de ellos"},
@@ -464,7 +464,7 @@ CONTENT = {
     "closure": {
         "eyebrow": "Casos que conviene reconocer de un vistazo",
         "title": "¿El MCD es uno de los dos números?",
-        "intro": "Cinco situaciones que aparecen todo el tiempo y una que hay que descartar siempre.",
+        "intro": "Seis situaciones frecuentes: en unas el MCD es uno de los dos números y en otras no.",
         "rows": [
             {
                 "symbol": r"(48,36)",
@@ -506,17 +506,22 @@ CONTENT = {
                 "name": "Con el cero",
                 "closed": "yes",
                 "latex": r"\text{MCD}(n,0)=n",
-                "note": "Todo divide al 0 (lo viste en Múltiplos), así que los comunes son los de n y el mayor es n.",
+                "note": (
+                    "Todo divide al 0 (lo viste en Múltiplos), así que los comunes son los de n y "
+                    "el mayor es n. Es la única excepción al techo: aquí el menor es 0 y el MCD lo "
+                    "pasa. Por eso el techo se dice para números positivos."
+                ),
             },
         ],
         "outro": (
             "Dos comprobaciones antes de calcular: ¿uno divide al otro? ¿comparten algún "
-            "primo? Y un techo que nunca falla: el MCD no puede pasar del número menor. En "
+            "primo? Y un techo que con números positivos nunca falla: el MCD no puede pasar "
+            "del número menor. En "
             "Esparta vas a hacer la pregunta contraria."
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"\text{MCD}(48,36)", r"\text{MCD}(25,12)", r"\text{MCD}(48,36)=48?"],
         "options": [
             {
@@ -547,7 +552,7 @@ CONTENT = {
         "polya": {
             "comprender": "Busco el mayor número que divida a 84 y a 126 a la vez.",
             "planear": "Compruebo primero si 84 divide a 126; si no, descompongo los dos y cojo los primos comunes con exponente menor.",
-            "ejecutar": "126 ÷ 84 no es exacto. 84 = 2²×3×7 y 126 = 2×3²×7 → comunes: 2¹, 3¹, 7¹ → 2×3×7 = 42.",
+            "ejecutar": "126 ÷ 84 no es exacto. 84 = 2² × 3 × 7 y 126 = 2 × 3² × 7 → comunes: 2¹; 3¹; 7¹ → 2 × 3 × 7 = 42.",
             "comprobar": "84 ÷ 42 = 2 ✓ y 126 ÷ 42 = 3 ✓. Y 42 ≤ 84, así que respeta el techo.",
         },
         "prompt": "¿De cuántas piezas es el cofre?",

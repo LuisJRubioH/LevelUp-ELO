@@ -67,7 +67,8 @@ CONTENT = {
         "moscada. Malaya lleva el registro del puerto, y cada canoa lleva pintada en el "
         "costado su carga máxima. Nadie pregunta cuánto pesa exactamente lo que se sube: "
         "pregunta si pasa de la marca. Para eso hay que saber leer una marca, despejar una "
-        "cuenta sin que se dé la vuelta, cruzar entre dos límites y contar sacos enteros."
+        "cuenta sin que el sentido quede al revés, cruzar entre dos límites y contar sacos "
+        "enteros."
     ),
     "image": "/leccion/13-alg-n6-islas/w00-hub-puerto-katia.webp",
     "cards_hint": "Abre las cuatro salas del puerto",
@@ -146,7 +147,7 @@ CONTENT = {
         "default": "Revisa la respuesta con calma antes de continuar.",
         "card_opened": "Sala abierta.",
         "fb_hub_ice2_max": (
-            "«Como mucho 70» lo cumplen 70, 50, 12,5 y muchos más. → ¿Cuántos valores caben "
+            "«Como mucho 70» lo cumplen 70; 50; 12,5 y muchos más. → ¿Cuántos valores caben "
             "en ese aviso?"
         ),
         "fb_hub_ice2_both": (
@@ -154,7 +155,7 @@ CONTENT = {
             "segundo, ¿sirve también subir 40 kg?"
         ),
         "fb_hub_ice3_no": (
-            "«No más de 70» deja fuera 71, 72… pero no el 70: subir 70 no es pasarse. → ¿Qué "
+            "«No más de 70» deja fuera 71; 72… pero no el 70: subir 70 no es pasarse. → ¿Qué "
             "sería «más de 70»?"
         ),
         "fb_hub_ice3_depends": (

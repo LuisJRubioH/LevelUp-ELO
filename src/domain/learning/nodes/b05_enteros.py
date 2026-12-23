@@ -75,8 +75,8 @@ CONTENT = {
                 "id": "D3",
                 "kind": "numeric",
                 "tipo": "diagnostico",
-                "prompt": "El agua del pozo estaba 3 palmos bajo el brocal y bajó 4 palmos más. ¿Cuántos palmos bajo el brocal está ahora?",
-                "answer": "7",
+                "prompt": "El agua del pozo estaba 3 palmos bajo el brocal y bajó 4 palmos más. ¿En qué número queda respecto al brocal? (Con signo.)",
+                "answer": "-7",
             },
         ],
     },
@@ -104,7 +104,7 @@ CONTENT = {
                 {"id": "c", "text": "No se puede comparar: las dos son deudas"},
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber por qué "
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber por qué "
                 "el número más grande puede ser el peor número."
             ),
         },
@@ -147,16 +147,16 @@ CONTENT = {
         ),
     },
     "definition_title": "Los números enteros",
-    "definition_katex": r"\mathbb{Z}=\{\ldots,-3,-2,-1,0,1,2,3,\ldots\}",
+    "definition_katex": r"\mathbb{Z}=\{\ldots;\ -3;\ -2;\ -1;\ 0;\ 1;\ 2;\ 3;\ \ldots\}",
     "definition": (
-        "La frase del nodo: el signo no es un adorno que le cuelga al número — es parte "
+        "La frase de la lección: el signo no es un adorno que le cuelga al número — es parte "
         "del número. −5 y 5 son dos números distintos, no uno con dos disfraces."
     ),
     "definition_symbols": [
         {
             "symbol": r"\mathbb{Z}",
             "reads": "los enteros",
-            "means": "del alemán Zahl, número: naturales, sus opuestos y el 0",
+            "means": "del alemán Zahl, número: los naturales (con el 0) y sus opuestos",
         },
         {
             "symbol": r"-a",
@@ -195,7 +195,7 @@ CONTENT = {
                 "Pongo el brocal en el 0: arriba positivo, abajo negativo.",
                 "El nivel de partida está bajo el brocal → −2, no 2.",
                 "«Baja 6 más» es moverse 6 pasos hacia la izquierda: −2 − 6.",
-                "Desde −2 avanzo 6 hacia la izquierda: −3, −4, −5, −6, −7, −8.",
+                "Desde −2 avanzo 6 hacia la izquierda: −3; −4; −5; −6; −7; −8.",
                 "−2 − 6 = −8. El agua está 8 palmos bajo el brocal.",
             ],
             "solution": r"$-2-6=-8$",
@@ -231,8 +231,8 @@ CONTENT = {
             "title": "La deuda que parecía mejor",
             "statement": (
                 "Un discípulo revisó el libro del prestamista y anotó esto. Está mal: "
-                "«Yo debo −5 dracmas y mi hermano debe −2. Como 5 es mayor que 2, "
-                "entonces −5 > −2: yo estoy mejor que él»."
+                "«Mi cuenta está en −5 dracmas y la de mi hermano en −2. Como 5 es mayor "
+                "que 2, entonces −5 > −2: yo estoy mejor que él»."
             ),
             "latex": r"-5>-2",
             "trap": True,
@@ -332,7 +332,7 @@ CONTENT = {
             {
                 "label": "Método 1 · Paso a paso en la recta",
                 "steps": [r"0+7=7", r"7-12=-5", r"-5+3=-2"],
-                "note": "Siempre funciona: te mueves de a un movimiento por vez.",
+                "note": "Siempre funciona: haces un movimiento a la vez.",
             },
             {
                 "label": "Método 2 · Agrupar por signo",
@@ -346,7 +346,7 @@ CONTENT = {
         ),
         "insight": (
             "El método 2 gana cuando hay muchos movimientos, porque reordena sin cambiar "
-            "el resultado. Y eso es exactamente una propiedad que todavía no has "
+            "el resultado. Y eso usa dos propiedades que todavía no has "
             "demostrado: la conmutativa y la asociativa de la suma, que se formalizan en el Nivel 3. "
             "Aquí la estás usando de contrabando; allá vas a ver por qué está permitida."
         ),
@@ -357,7 +357,7 @@ CONTENT = {
             "id": "E1",
             "kind": "numeric",
             "tipo": "estandar",
-            "prompt": "El tejedor debía 6 dracmas y pidió 5 más. ¿Cuánto debe ahora? (Responde con el entero, con signo.)",
+            "prompt": "El tejedor debía 6 dracmas y pidió 5 más. ¿En qué número queda su cuenta? (Con signo.)",
             "expr": r"-6-5",
             "answer": "-11",
             "hints": {
@@ -383,12 +383,12 @@ CONTENT = {
             "id": "E3",
             "kind": "single_select",
             "tipo": "estandar",
-            "prompt": "Ordena de MENOR a MAYOR: −7, 3, −1, 0. ¿Cuál es el orden correcto?",
+            "prompt": "Ordena de MENOR a MAYOR: −7; 3; −1; 0. ¿Cuál es el orden correcto?",
             "options": [
-                {"id": "ok", "text": "−7 · −1 · 0 · 3", "latex": r"-7<-1<0<3"},
-                {"id": "by_size", "text": "0 · −1 · 3 · −7", "latex": r"0<-1<3<-7"},
-                {"id": "neg_last", "text": "0 · 3 · −1 · −7", "latex": r"0<3<-1<-7"},
-                {"id": "neg1_first", "text": "−1 · −7 · 0 · 3", "latex": r"-1<-7<0<3"},
+                {"id": "ok", "text": "−7; −1; 0; 3", "latex": r"-7<-1<0<3"},
+                {"id": "by_size", "text": "0; −1; 3; −7", "latex": r"0<-1<3<-7"},
+                {"id": "neg_last", "text": "0; 3; −1; −7", "latex": r"0<3<-1<-7"},
+                {"id": "neg1_first", "text": "−1; −7; 0; 3", "latex": r"-1<-7<0<3"},
             ],
             "expected": "ok",
             "feedback_by_option": {
@@ -413,13 +413,14 @@ CONTENT = {
             "kind": "single_select",
             "tipo": "detecta_error",
             "prompt": (
-                "Teano revisa el libro y lee: «Debía 10, entregó 4, luego debe −14». "
+                "Teano revisa el libro y lee: «Su cuenta estaba en −10, entregó 4, luego "
+                "queda en −14». "
                 "¿Dónde está el error?"
             ),
             "options": [
                 {
                     "id": "should_subtract",
-                    "text": "Sumó la entrega a la deuda en vez de restarla: debe −6",
+                    "text": "Sumó la entrega a la deuda en vez de restarla: queda en −6",
                 },
                 {"id": "sign", "text": "El resultado debía ser positivo: +14"},
                 {"id": "initial", "text": "La deuda inicial estaba mal escrita"},
@@ -469,7 +470,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Marca −8 y −3 en la recta. ¿Cuál queda más a la izquierda?",
-                "n2": "Con negativos, cuanto más grande el número, más a la izquierda cae.",
+                "n2": "Con negativos, cuanto más grande el tamaño (sin el signo), más a la izquierda cae.",
                 "n3": "−8 < −3. El tamaño (8 > 3) es cierto, pero el orden se invierte.",
             },
         },
@@ -573,7 +574,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué estructura comparten los tres problemas de este nodo?",
+        "prompt": "¿Qué estructura comparten los tres problemas de esta lección?",
         "thumbnails": [r"-2-6", r"-9+9", r"-5<-2"],
         "options": [
             {
@@ -597,8 +598,8 @@ CONTENT = {
     "closing_item": {
         "id": "CIERRE",
         "statement": (
-            "El prestamista cierra la semana: el lunes le entregaron 15 dracmas, el "
-            "martes prestó 23, el jueves le entregaron 6 y el viernes prestó 4. "
+            "El prestamista cierra la semana: el primer día le entregaron 15 dracmas, el "
+            "segundo prestó 23, el cuarto le entregaron 6 y el quinto prestó 4. "
             "¿Con qué número cierra la semana?"
         ),
         "polya": {
@@ -613,8 +614,8 @@ CONTENT = {
             "ejecutar": "Entra: 15 + 6 = 21. Sale: 23 + 4 = 27. Saldo: 21 − 27 = −6.",
             "comprobar": (
                 "Paso a paso: 0 + 15 = 15 → 15 − 23 = −8 → −8 + 6 = −2 → −2 − 4 = −6. ✓ "
-                "Mismo resultado por los dos caminos. Y el signo importa: cierra debiendo, "
-                "no teniendo."
+                "Mismo resultado por los dos caminos. Y el signo importa: su caja cierra "
+                "con 6 dracmas menos de las que tenía, no con 6 más."
             ),
         },
         "prompt": "¿Con qué número cierra la semana? (Con signo.)",
@@ -686,7 +687,7 @@ CONTENT = {
         "default": "Decide primero el signo —¿debes o tienes?, ¿sube o baja?— y después haz la cuenta.",
         "fb_b05_e3_size": (
             "Ordenaste por tamaño y te olvidaste del lado. En la recta, los negativos "
-            "van todos ANTES del 0, y el más grande es el que queda más lejos a la "
+            "van todos ANTES del 0, y el de mayor tamaño es el que queda más lejos a la "
             "izquierda. → Marca los cuatro en la recta y léelos de izquierda a derecha."
         ),
         "fb_b05_e3_negatives": (
@@ -702,12 +703,12 @@ CONTENT = {
             "al aplicar la entrega. → Haz −10 + 4 y compara con lo que anotó."
         ),
         "fb_b05_e4_none": (
-            "Compruébalo al revés: si debe −14 después de entregar 4, entregar le habría "
+            "Compruébalo al revés: si queda en −14 después de entregar 4, entregar le habría "
             "AUMENTADO la deuda. → Di si entregar acerca o aleja del 0."
         ),
         "fb_b05_e5_trap": (
-            "8 > 3 es cierto, y por eso mismo −8 < −3: cuanto más grande el número, más "
-            "a la izquierda cae. El tamaño y el orden se invierten al cruzar el 0. → "
+            "8 > 3 es cierto, y por eso mismo −8 < −3: con negativos, cuanto más grande el "
+            "tamaño, más a la izquierda cae. El tamaño y el orden se invierten al cruzar el 0. → "
             "Marca −8 y −3 en la recta."
         ),
         "fb_b05_e5_equal": (
@@ -728,7 +729,7 @@ CONTENT = {
             "−11 + 4 y compara los dos resultados."
         ),
         "fb_b05_e6_bigger": (
-            "Ese es justo el error del nodo: con negativos, el número más grande es el "
+            "Ese es justo el error de la lección: con negativos, el número más grande es el "
             "peor. −7 está más a la izquierda que 0. → Di cuál de los dos resultados "
             "queda más cerca del 0."
         ),
@@ -738,8 +739,8 @@ CONTENT = {
         ),
     },
     "closing": (
-        "El signo no acompaña al número: es el número. Ya cerraste la resta. En el "
-        "siguiente nodo la división te va a dejar sin casa otra vez."
+        "El signo no acompaña al número: es el número. Ya cerraste la resta. En la "
+        "siguiente lección la división te va a dejar sin casa otra vez."
     ),
     "validation_status": "F1_B05_11bloques",
 }

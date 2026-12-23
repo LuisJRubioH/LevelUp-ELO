@@ -24,7 +24,7 @@ CONTENT = {
     "intro": (
         "Ya sabes clasificar. Ahora vas a juzgar afirmaciones: decidir si una frase sobre "
         "conjuntos es verdadera o falsa, y —esto es lo nuevo— demostrarlo. Vas a descubrir "
-        "que para tumbar una afirmación basta UN ejemplo, y que la trampa más común de "
+        "que para tumbar una afirmación basta UN ejemplo que falle, y que la trampa más común de "
         "todas es leer una frase al revés."
     ),
     # --- Bloque 2 · Mini-diagnóstico (siembra ELO, no puntúa) ----------------
@@ -105,7 +105,7 @@ CONTENT = {
                 {"id": "c", "text": "No se puede decidir sin conocer a toda la gente"},
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber por qué "
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber por qué "
                 "ese giro de frase es el error más frecuente en todo este nivel."
             ),
         },
@@ -151,7 +151,7 @@ CONTENT = {
     "definition_title": "Afirmación, recíproco y contraejemplo",
     "definition_katex": r"\text{«todo }A\text{ es }B\text{»}\ \equiv\ A\subset B\qquad\not\equiv\qquad B\subset A",
     "definition": (
-        "La frase del nodo: para tumbar una afirmación universal basta un contraejemplo. "
+        "La frase de la lección: para tumbar una afirmación universal basta un contraejemplo. "
         "Para sostenerla no basta ningún número de ejemplos."
     ),
     "definition_symbols": [
@@ -218,7 +218,7 @@ CONTENT = {
             "latex": r"\mathbb{N}\subset\mathbb{Q}\ ?",
             "image_slot": False,
             "steps": [
-                "Busco un contraejemplo: un natural que no sea racional. Pruebo 7, 0, 100…",
+                "Busco un contraejemplo: un natural que no sea racional. Pruebo 7; 0; 100…",
                 "No encuentro ninguno, pero eso no demuestra nada: podrían faltarme casos.",
                 "Cambio de estrategia: en vez de ejemplos, uso la definición.",
                 "Un racional es a/b con a, b enteros y b ≠ 0. Cualquier natural n se escribe n/1.",
@@ -255,7 +255,7 @@ CONTENT = {
                     },
                     {
                         "wrong": "Si una es verdadera, la otra también",
-                        "right": "1/2 es racional y no es entero: la recíproca es falsa",
+                        "right": "1/2 es racional y no es entero: el recíproco es falso",
                     },
                 ],
             },
@@ -301,7 +301,7 @@ CONTENT = {
                     "«Todo entero es natural» y «todo irracional es real». Juzga las dos."
                 ),
                 "given_steps": [
-                    r"\text{Contraejemplo para la primera}:\ -3",
+                    r"\text{Contraejemplo para la primera:}\ -3",
                 ],
                 "blanks": [
                     {
@@ -334,7 +334,7 @@ CONTENT = {
     # --- Bloque 7 · Comparación de métodos (siempre DESPUÉS del puente) ------
     "method_comparison": {
         "title": "Dos formas de juzgar una afirmación",
-        "intro": r"¿Es verdadera «todo racional es real»? Las dos soluciones son correctas.",
+        "intro": r"¿Es verdadera «todo racional es real»? Mira los dos caminos.",
         "methods": [
             {
                 "label": "Método 1 · Buscar contraejemplo",
@@ -360,7 +360,7 @@ CONTENT = {
             "durante una hora y no encuentras ninguno, ¿ya probaste la afirmación?"
         ),
         "insight": (
-            "No. Ese es el punto asimétrico de todo el nodo: un contraejemplo tumba, pero "
+            "No. Ese es el punto asimétrico de toda la lección: un contraejemplo tumba, pero "
             "mil ejemplos no sostienen. Para afirmar «todo A es B» hay que argumentar "
             "desde la definición, como en el ejemplo 2. Buscar contraejemplos sirve para "
             "sospechar, no para concluir."
@@ -465,7 +465,7 @@ CONTENT = {
                     "text": "Tres ejemplos no prueban una afirmación universal; √2 la tumba",
                 },
                 {"id": "wrong_roots", "text": "Calculó mal alguna de las tres raíces"},
-                {"id": "reciprocal", "text": "Confundió la afirmación con su recíproca"},
+                {"id": "reciprocal", "text": "Confundió la afirmación con su recíproco"},
                 {"id": "none", "text": "Ningún error: los tres casos lo confirman"},
             ],
             "expected": "examples",
@@ -597,8 +597,8 @@ CONTENT = {
                 "symbol": r"\mathbb{N}\subset\mathbb{Z}",
                 "name": "Todo natural es entero",
                 "closed": "yes",
-                "latex": r"n=n",
-                "note": "Verdadera. Prueba: la cadena de inclusión.",
+                "latex": r"\mathbb{Z}=\{\ldots;\ -2;\ -1;\ 0;\ 1;\ 2;\ \ldots\}",
+                "note": "Verdadera. Prueba: ℤ reúne los naturales y sus opuestos.",
             },
             {
                 "symbol": r"\mathbb{Z}\subset\mathbb{Q}",
@@ -631,7 +631,7 @@ CONTENT = {
         ],
         "outro": (
             "Mira las filas 2 y 3: son la misma frase dada vuelta, y tienen veredictos "
-            "opuestos. Ese par es el resumen del nodo entero."
+            "opuestos. Ese par es el resumen de la lección entera."
         ),
     },
     "abstraction_question": {
@@ -680,8 +680,8 @@ CONTENT = {
                 "no comparten nada. Van 3."
             ),
             "comprobar": (
-                "Reviso los dos pares: en cada uno una es verdadera y su recíproca es "
-                "falsa. ✓ Coherente con el nodo: dar vuelta la frase no conserva el "
+                "Reviso los dos pares: en cada uno la original es verdadera y su recíproco es "
+                "falso. ✓ Coherente con la lección: dar vuelta la frase no conserva el "
                 "veredicto."
             ),
         },
@@ -770,8 +770,8 @@ CONTENT = {
             "la recta."
         ),
         "fb_b12_e2_reciprocal": (
-            "Esa es la trampa del nodo: no es la misma frase, es su recíproca, y hay que "
-            "juzgarla aparte. → Busca un real que no sea natural."
+            "Esa es la trampa de la lección: no es la misma frase, es su recíproco, y hay que "
+            "juzgarlo aparte. → Busca un real que no sea natural."
         ),
         "fb_b12_e2_cannot": (
             "Sí se puede: basta un contraejemplo. → Nombra un número real que no sirva "
@@ -790,7 +790,7 @@ CONTENT = {
             "contraejemplo tiene que FALLAR la conclusión. → Busca uno negativo."
         ),
         "fb_b12_e4_roots": (
-            "Las tres están bien: √4 = 2, √16 = 4, √100 = 10. El error es de razonamiento, "
+            "Las tres están bien: √4 = 2; √16 = 4; √100 = 10. El error es de razonamiento, "
             "no de cálculo. → Di si tres casos alcanzan para afirmar «todos»."
         ),
         "fb_b12_e4_reciprocal": (
@@ -802,7 +802,7 @@ CONTENT = {
             "ejemplos prueba una afirmación universal. → Nombra el contraejemplo."
         ),
         "fb_b12_e5_trap": (
-            "Ese es justo el error del nodo: cambiar el orden crea una afirmación nueva. "
+            "Ese es justo el error de la lección: cambiar el orden crea una afirmación nueva. "
             "5 es real y NO es irracional. → Escribe el contraejemplo del recíproco."
         ),
         "fb_b12_e5_first": (
@@ -830,7 +830,8 @@ CONTENT = {
     },
     "closing": (
         "El cantero del fondo nunca dijo nada, y con existir bastaba. Un contraejemplo "
-        "tumba; ningún número de ejemplos sostiene. Con eso cierras el nivel."
+        "tumba; ningún número de ejemplos sostiene. Con eso llegas al diagnóstico de cierre "
+        "del nivel."
     ),
     "validation_status": "F1_B12_11bloques",
 }

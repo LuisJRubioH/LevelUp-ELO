@@ -145,7 +145,7 @@ CONTENT = {
                 "label": "Con números",
                 "context": r"$\dfrac{2/3}{3/2}$",
                 "fraction": r"\dfrac{2}{3}\cdot\dfrac{2}{3}=\dfrac{2\cdot 2}{3\cdot 3}=\dfrac{4}{9}",
-                "division": r"\text{tachando arriba del todo con abajo del todo: }1",
+                "division": r"\text{tachando arriba del todo con abajo del todo}\ \Rightarrow\ 1",
                 "note": (
                     "2/3 es menos que 3/2, así que cabe menos de una vez: 1 no puede ser. Al "
                     "bajar a un tramo, los dos 2 quedan arriba y los dos 3 abajo."
@@ -153,9 +153,9 @@ CONTENT = {
             },
             {
                 "label": "Con letras",
-                "context": r"$\dfrac{(x-1)/(x+3)}{(x+3)/(x-1)}$",
+                "context": r"$\dfrac{\;\dfrac{x-1}{x+3}\;}{\;\dfrac{x+3}{x-1}\;}$",
                 "fraction": r"\dfrac{x-1}{x+3}\cdot\dfrac{x-1}{x+3}=\dfrac{(x-1)^{2}}{(x+3)^{2}}",
-                "division": r"x=0:\ \dfrac{1}{9}",
+                "division": r"x=0\ \Rightarrow\ \dfrac{1}{9}",
                 "note": (
                     "El (x − 1) de arriba del todo y el de abajo del todo no se anulan: se "
                     "juntan arriba. Con x = 0 sale 1/9, igual que la cuenta tallada."
@@ -248,7 +248,7 @@ CONTENT = {
             ],
             "solution": (
                 r"$\dfrac{1-\frac{1}{x}}{1-\frac{1}{x^{2}}}=\dfrac{x}{x+1}$, con "
-                r"$x\neq 0,\ x\neq\pm 1$"
+                r"$x\neq 0;\ x\neq\pm 1$"
             ),
             "self_explanation": {
                 "step_index": 2,
@@ -300,7 +300,7 @@ CONTENT = {
             ],
             "solution": (
                 "La cuenta vale (x − 1)²/(x + 3)², con x ≠ 1 y x ≠ −3. Arriba del todo y "
-                "abajo del todo se suman en el mismo lado; no se anulan."
+                "abajo del todo se juntan en el mismo lado y se multiplican; no se anulan."
             ),
         },
     ],
@@ -597,7 +597,7 @@ CONTENT = {
             "feedback_by_option": {"ok1": "correct", "ok2": "correct"},
             "misconception_by_option": {
                 "no1": "simplifica_fraccion_compleja_por_pisos_cruzados",
-                "no2": "invierte_la_primera_fraccion",
+                "no2": "invierte_las_dos_fracciones",
             },
             "hints": {
                 "n1": "Dividir es multiplicar por el recíproco del tramo de abajo.",
@@ -625,7 +625,7 @@ CONTENT = {
             {
                 "name": "Extremos tachados entre sí",
                 "symbol": r"1",
-                "latex": r"\dfrac{(x-1)/(x+3)}{(x+3)/(x-1)}=1",
+                "latex": r"\dfrac{\;\dfrac{x-1}{x+3}\;}{\;\dfrac{x+3}{x-1}\;}=1",
                 "closed": "no",
                 "note": "Los dos (x − 1) son extremos: terminan juntos arriba. Vale (x − 1)²/(x + 3)².",
             },
@@ -674,7 +674,7 @@ CONTENT = {
     "abstraction_question": {
         "prompt": "Las tres simplificaciones de abajo son correctas. ¿Qué hicieron igual?",
         "thumbnails": [
-            r"\dfrac{(x-1)/(x+3)}{(x+3)/(x-1)}=\dfrac{(x-1)^{2}}{(x+3)^{2}}",
+            r"\dfrac{\;\dfrac{x-1}{x+3}\;}{\;\dfrac{x+3}{x-1}\;}=\dfrac{(x-1)^{2}}{(x+3)^{2}}",
             r"\dfrac{1-\frac{1}{x}}{1-\frac{1}{x^{2}}}=\dfrac{x}{x+1}",
             r"\dfrac{x/y^{2}}{x^{3}/y}=\dfrac{1}{x^{2}y}",
         ],

@@ -23,7 +23,7 @@ CONTENT = {
     "finish_label": "Volver al mapa",
     "title": "Cuando la recta se queda corta",
     "intro": (
-        "Este nodo es un desvío, no un peldaño: los complejos no están en la recta. "
+        "Esta lección es un desvío, no un peldaño: los complejos no están en la recta. "
         "Aquí vas a ver qué pasa cuando una operación perfectamente razonable no tiene "
         "respuesta en ℝ, y cómo la solución no fue subir un escalón sino salirse de la "
         "línea y usar todo el plano."
@@ -81,8 +81,8 @@ CONTENT = {
         "eyebrow": "KatIA · El desvío",
         "title": "La ciudad de Hipodamo",
         "body": (
-            "Hipodamo de Mileto hizo algo que nadie había hecho: en vez de dejar que la "
-            "ciudad creciera enredada, la trazó en cuadrícula. Para decir dónde queda una "
+            "Hipodamo de Mileto se hizo famoso por una idea nueva para su tiempo: en vez de "
+            "dejar que la ciudad creciera enredada, la trazó en cuadrícula. Para decir dónde queda una "
             "casa ya no bastaba con «la tercera de la calle»: hacían falta dos números, "
             "uno a lo ancho y otro a lo largo.\n\n"
             "KatIA se queda pensando en eso mientras revisa una cuenta que no le sale. "
@@ -105,8 +105,8 @@ CONTENT = {
                 {"id": "c", "text": "Existe en la recta, solo que no lo hemos encontrado"},
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber que la "
-                "misma jugada ya la hiciste cuatro veces antes en esta escalera."
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber que la "
+                "misma jugada ya la hiciste tres veces antes en esta escalera."
             ),
         },
     },
@@ -151,8 +151,8 @@ CONTENT = {
     "definition_title": "Los números complejos",
     "definition_katex": r"\mathbb{C}=\{a+bi\ :\ a,b\in\mathbb{R}\}\quad\text{con}\quad i^2=-1",
     "definition": (
-        "La frase del nodo: «imaginario» es un mal nombre histórico. i no es menos real "
-        "que −3 o que √2 — los tres se inventaron para resolver algo que no cabía."
+        "La frase de la lección: «imaginario» es un mal nombre histórico. i no es menos "
+        "legítimo que −3 o que √2 — los tres se inventaron para resolver algo que no cabía."
     ),
     "definition_symbols": [
         {
@@ -336,7 +336,7 @@ CONTENT = {
         "methods": [
             {
                 "label": "Método 1 · Separar signo y tamaño",
-                "steps": [r"-16=16\times(-1)", r"\sqrt{16}=4,\ \sqrt{-1}=i", r"\sqrt{-16}=4i"],
+                "steps": [r"-16=16\times(-1)", r"\sqrt{16}=4;\ \sqrt{-1}=i", r"\sqrt{-16}=4i"],
                 "note": "Siempre funciona con raíces de negativos.",
             },
             {
@@ -409,7 +409,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Tres de los cuatro los puedes ubicar en la recta.",
-                "n2": "√7 ≈ 2,64 está entre 2 y 3; −12 y 8/3 también tienen su punto.",
+                "n2": "√7 ≈ 2,65 está entre 2 y 3; −12 y 8/3 también tienen su punto.",
                 "n3": "5i no está en la recta: su parte imaginaria no es 0.",
             },
         },
@@ -436,7 +436,7 @@ CONTENT = {
             },
             "misconception_by_option": {
                 "sign": "cuadrado_conserva_signo",
-                "no_root": "irracional_no_existe",
+                "no_root": "raiz_negativo_no_existe",
                 "none": "cuadrado_conserva_signo",
             },
             "hints": {
@@ -579,17 +579,17 @@ CONTENT = {
                 "name": "Complejos",
                 "closed": "yes",
                 "latex": r"\sqrt{-1}=i\in\mathbb{C}",
-                "note": "Aquí toda raíz tiene respuesta. Y aquí se acaba la escalera.",
+                "note": "Aquí toda raíz tiene respuesta. Y aquí se acaba el camino.",
             },
         ],
         "outro": (
             "ℂ es el final del camino para este tipo de pregunta: cualquier ecuación "
             "polinómica que escribas tiene todas sus soluciones aquí. No hay un ℂ' "
-            "esperando después. La escalera terminó."
+            "esperando después. El recorrido terminó."
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué estructura comparten las cinco ampliaciones de la escalera?",
+        "prompt": "¿Qué estructura comparten las cuatro ampliaciones de la escalera?",
         "thumbnails": [r"3-5", r"3\div4", r"\sqrt{2}", r"\sqrt{-1}"],
         "options": [
             {
@@ -705,7 +705,10 @@ CONTENT = {
     },
     "feedback": {
         "correct": "Correcto. Sigue.",
-        "default": "Separa las dos partes: la real va sola y la imaginaria es el número que acompaña a $i$. Recuerda que $i^2=-1$.",
+        "default": (
+            "Separa las dos partes: la real va sola y la imaginaria es el número que "
+            "acompaña a i. Recuerda que i² = −1."
+        ),
         "fb_b09_e3_irrational": (
             "√7 es irracional pero SÍ es real: cae entre 2 y 3 en la recta (eso fue en los reales). "
             "→ Busca el que no se puede ubicar en la recta."
@@ -740,8 +743,9 @@ CONTENT = {
             "arriba del 0. → Vuelve a la definición y di cuánto da su cuadrado."
         ),
         "fb_b09_e6_bigger": (
-            "El tamaño no es el criterio: −1000 es más «grande» que 2 y aun así ℤ no nació "
-            "por eso. → Di qué OPERACIÓN falló en cada peldaño."
+            "El tamaño no es el criterio: ℤ trajo el −1000, que es MENOR que cualquier "
+            "natural, y ℚ trajo el 1/2, que es menor que 1. → Di qué OPERACIÓN falló en "
+            "cada peldaño."
         ),
         "fb_b09_e6_replace": (
             "Ninguno reemplaza al anterior: lo contiene. Los naturales siguen ahí dentro "
@@ -762,8 +766,8 @@ CONTENT = {
     },
     "closing": (
         "«Imaginario» fue un insulto que le pusieron a estos números cuando aparecieron, "
-        "y se les quedó pegado. No son menos reales que −3: los dos se inventaron para "
-        "que una operación tuviera respuesta. Con esto la escalera está completa."
+        "y se les quedó pegado. No son menos legítimos que −3: los dos se inventaron "
+        "para que una operación tuviera respuesta. Con esto el camino está completo."
     ),
     "validation_status": "F1_B09_11bloques",
 }

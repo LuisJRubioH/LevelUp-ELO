@@ -40,8 +40,8 @@ CONTENT = {
                 "tipo": "diagnostico",
                 "prompt": "¿Cuál de estos dos números es menor?",
                 "options": [
-                    {"id": "neg3", "text": r"-3", "latex": r"-3"},
-                    {"id": "neg_half", "text": r"-1/2", "latex": r"-\dfrac{1}{2}"},
+                    {"id": "neg3", "text": "−3", "latex": r"-3"},
+                    {"id": "neg_half", "text": "−1/2", "latex": r"-\dfrac{1}{2}"},
                     {"id": "equal", "text": "Son iguales"},
                 ],
                 "expected": "neg3",
@@ -117,7 +117,7 @@ CONTENT = {
                 },
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber cuál de las tres "
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber cuál de las tres "
                 "escribe el número exacto y por qué las otras dos se quedan cortas."
             ),
         },
@@ -155,7 +155,7 @@ CONTENT = {
     "definition_title": "Los números racionales",
     "definition_katex": r"\mathbb{Q}=\left\{\dfrac{a}{b}\ :\ a,b\in\mathbb{Z},\ b\neq 0\right\}",
     "definition": (
-        "La frase del nodo: a/b ES a÷b. No «se parece a», no «se puede convertir en». Es."
+        "La frase de la lección: a/b ES a÷b. No «se parece a», no «se puede convertir en». Es."
     ),
     "definition_symbols": [
         {
@@ -220,7 +220,7 @@ CONTENT = {
                 "5÷9: pongo 5,000… y divido, porque la barra es dividir.",
                 "0,5 y resto 5. 0,55 y resto 5. 0,555 y resto 5: el resto se repite, nunca va a terminar.",
                 "Escribo 0,5 con barra encima: la barra marca lo que se repite para siempre.",
-                "5/9 = 0,5̄. Las dos escrituras son exactas; la fracción es la más corta.",
+                r"5/9 = $0{,}\overline{5}$. Las dos escrituras son exactas; la fracción es la más corta.",
             ],
             "solution": r"$\dfrac{5}{9}=0{,}\overline{5}$",
         },
@@ -249,8 +249,8 @@ CONTENT = {
                         "right": "El bloque 571428 se repite para siempre",
                     },
                     {
-                        "wrong": "3,57142 es menor que 25/7",
-                        "right": "La única escritura corta y exacta es 25/7",
+                        "wrong": "3,57142 es igual a 25/7",
+                        "right": "3,57142 se queda un poco corto; la única escritura corta y exacta es 25/7",
                     },
                 ],
             },
@@ -280,7 +280,7 @@ CONTENT = {
                 "statement": "Traen 32 medidas de agua de la fuente y hay que llenar 5 tinajas iguales.",
                 "given_steps": [
                     r"\dfrac{32}{5}=32\div5",
-                    r"5\times6=30,\ \text{sobran }2",
+                    r"5\times6=30;\ \text{sobran }2",
                     r"2\div5=0{,}4",
                 ],
                 "blanks": [
@@ -310,8 +310,7 @@ CONTENT = {
                 "presentation": "avanzado",
                 "statement": (
                     "Solo el planteamiento: la sombra del gnomon mide 12 dedos y hay que "
-                    "partirla en 7 tramos iguales. Da el resultado y decide qué escritura "
-                    "cabría en una marca de 6 caracteres."
+                    "partirla en 7 tramos iguales. ¿Cuántos dedos enteros mide cada tramo?"
                 ),
                 "given_steps": [],
                 "blanks": [
@@ -342,17 +341,17 @@ CONTENT = {
                 "label": r"Método 2 · Amplificar a denominador $10^n$",
                 "steps": [
                     r"\dfrac{7}{8}=\dfrac{7\times125}{8\times125}",
-                    r"=\dfrac{875}{1000}",
+                    r"=\dfrac{875}{1\,000}",
                     r"\dfrac{7}{8}=0{,}875",
                 ],
-                "note": "Solo si el denominador se puede llevar a 10, 100, 1000…",
+                "note": "Solo si el denominador se puede llevar a 10; 100; 1 000…",
             },
         ],
         "question": "¿Cuál conviene aquí y por qué? Y la de verdad: ¿qué pasa si intentas el método 2 con 5/9?",
         "insight": (
-            "El segundo método falla con 5/9, y ese fracaso es el contenido: solo los "
-            "denominadores que se factorizan en 2 y 5 llegan a una potencia de 10; los demás "
-            "son periódicos. Lo vas a volver a ver en Factorización prima (Nivel 4)."
+            "El segundo método falla con 5/9, y ese fracaso es el contenido: con la fracción "
+            "simplificada, solo los denominadores que se factorizan en 2 y 5 llegan a una "
+            "potencia de 10; los demás son periódicos. Lo vas a volver a ver en Factorización prima (Nivel 4)."
         ),
     },
     # --- Bloque 8 · Práctica independiente -----------------------------------
@@ -361,7 +360,7 @@ CONTENT = {
             "id": "E1",
             "kind": "numeric",
             "tipo": "estandar",
-            "prompt": "Se reparten 3 medidas de vino en 4 copas iguales. ¿Cuánto lleva cada copa?",
+            "prompt": "Se reparten 3 medidas de leche en 4 cuencos iguales. ¿Cuánto lleva cada cuenco?",
             "expr": r"\dfrac{3}{4}",
             "answer": "0,75",
             "hints": {
@@ -387,11 +386,11 @@ CONTENT = {
             "id": "E3",
             "kind": "single_select",
             "tipo": "estandar",
-            "prompt": "Ordena de mayor a menor: 8/6, 2/3, 4/6, 1/2. ¿Cuál es el orden correcto?",
+            "prompt": "Ordena de mayor a menor: 8/6; 2/3; 4/6; 1/2. ¿Cuál es el orden correcto?",
             "options": [
                 {
                     "id": "ok",
-                    "text": "8/6 · 2/3 = 4/6 · 1/2",
+                    "text": "8/6; 2/3 = 4/6; 1/2",
                     "latex": r"\dfrac{8}{6}>\dfrac{2}{3}=\dfrac{4}{6}>\dfrac{1}{2}",
                 },
                 {
@@ -402,7 +401,7 @@ CONTENT = {
                 {
                     "id": "split_equiv",
                     "text": "2/3 y 4/6 en puestos distintos",
-                    "latex": r"\dfrac{8}{6}>\dfrac{4}{6}>\dfrac{2}{3}>\dfrac{1}{2}",
+                    "latex": r"\dfrac{8}{6}>\dfrac{2}{3}>\dfrac{4}{6}>\dfrac{1}{2}",
                 },
                 {
                     "id": "by_numerator",
@@ -425,7 +424,7 @@ CONTENT = {
             "hints": {
                 "n1": "Si no puedes compararlas de un vistazo, ¿en qué otra forma sabes escribirlas?",
                 "n2": "Convierte todas a decimal.",
-                "n3": "8÷6 = 1,3̄; sigue con las demás.",
+                "n3": r"8÷6 = $1{,}\overline{3}$; sigue con las demás.",
             },
         },
         {
@@ -434,7 +433,10 @@ CONTENT = {
             "tipo": "detecta_error",
             "prompt": "Teano revisa la tablilla de otro discípulo y lee «69/5 = 12,25». ¿Dónde está el error?",
             "options": [
-                {"id": "division", "text": "Dividió mal: 5×12=60 y le sobran 9, no 1"},
+                {
+                    "id": "division",
+                    "text": "Dividió mal: 5 cabe 13 veces en 69 (5×13=65, sobran 4), así que da 13,8",
+                },
                 {"id": "truncated", "text": "Cortó el decimal antes de tiempo"},
                 {"id": "inverted", "text": "Puso la fracción al revés"},
                 {"id": "none", "text": "Ningún error, está bien"},
@@ -464,7 +466,10 @@ CONTENT = {
             "confidence": "fija",
             "prompt": r"¿Es verdadera o falsa? $\dfrac{10}{3}=3{,}333$",
             "options": [
-                {"id": "false_cut", "text": "Falsa: 3,333 está cortado, el exacto es 3,3̄"},
+                {
+                    "id": "false_cut",
+                    "text": r"Falsa: 3,333 está cortado, el exacto es $3{,}\overline{3}$",
+                },
                 {"id": "true_same", "text": "Verdadera, es lo mismo"},
                 {"id": "false_nodecimal", "text": "Falsa: 10/3 no tiene decimal"},
                 {"id": "false_03", "text": "Falsa: da 0,3"},
@@ -484,7 +489,7 @@ CONTENT = {
             "hints": {
                 "n1": "Multiplica el decimal por 3. ¿Vuelve a darte 10?",
                 "n2": "Un decimal que se corta siempre queda por debajo del valor real.",
-                "n3": "10÷3 = 3,3333… sin final; se escribe 3,3̄.",
+                "n3": r"10÷3 = 3,3333… sin final; se escribe $3{,}\overline{3}$.",
             },
         },
         {
@@ -496,7 +501,7 @@ CONTENT = {
                 "dos decimales y marca 0,44. ¿La losa le va a quedar bien?"
             ),
             "options": [
-                {"id": "short", "text": "No: 4/9 = 0,4̄; queda un poco corta"},
+                {"id": "short", "text": r"No: 4/9 = $0{,}\overline{4}$; queda un poco corta"},
                 {"id": "exact", "text": "Sí, 0,44 es exactamente 4/9"},
                 {"id": "long", "text": "No: queda un poco larga"},
                 {"id": "unknown", "text": "No se puede saber sin más datos"},
@@ -516,7 +521,7 @@ CONTENT = {
             "hints": {
                 "n1": "¿0,44 y 0,4444… son el mismo número?",
                 "n2": "Divide 4÷9 y mira si se detiene.",
-                "n3": "0,44 < 0,4̄: falta material.",
+                "n3": r"0,44 < $0{,}\overline{4}$: falta material.",
             },
         },
         {
@@ -543,9 +548,12 @@ CONTENT = {
                 "one_ninth": "denominador_no_2_ni_5",
             },
             "hints": {
-                "n1": "Prueba a llevar cada denominador a 10, 100 o 1000.",
-                "n2": "8 × 125 = 1000. ¿Y el 7?",
-                "n3": "Solo terminan las que se factorizan con 2 y 5 (lo verás en Factorización prima).",
+                "n1": "Prueba a llevar cada denominador a 10, 100 o 1 000.",
+                "n2": "8 × 125 = 1 000. ¿Y el 7?",
+                "n3": (
+                    "Ya simplificada, solo terminan las fracciones cuyo denominador se "
+                    "factoriza con 2 y 5 (lo verás en Factorización prima)."
+                ),
             },
         },
     ],
@@ -578,12 +586,13 @@ CONTENT = {
             },
         ],
         "outro": (
-            "Igual que ℤ nació de una resta que no cabía (lo viste en los enteros). El siguiente peldaño (los irracionales) va a "
-            "nacer de algo que NINGUNA fracción puede escribir."
+            "ℚ nació de una división que no cabía, igual que ℤ nació de una resta (lo viste "
+            "en los enteros). El siguiente peldaño (los irracionales) va a nacer de algo que "
+            "NINGUNA fracción puede escribir."
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué estructura comparten los tres problemas de este nodo?",
+        "prompt": "¿Qué estructura comparten los tres problemas de esta lección?",
         "thumbnails": [r"\dfrac{15}{6}", r"\dfrac{5}{9}", r"\dfrac{25}{7}"],
         "options": [
             {"id": "division", "text": "Los tres son una división de enteros", "correct": True},
@@ -600,15 +609,15 @@ CONTENT = {
         "id": "CIERRE",
         "statement": (
             "La regla graduada del taller solo admite 4 decimales y la losa debe medir "
-            "7/6 de codo. ¿Qué número marcas en la regla?"
+            "7/6 de codo. ¿Qué número marcas en la regla, redondeado a 4 decimales?"
         ),
         "polya": {
-            "comprender": "Me dan 7/6 de codo y un límite de 4 decimales. Me piden el número a marcar y el error.",
-            "planear": "Convierto 7/6 a decimal dividiendo. Luego corto en 4 decimales. Luego resto para ver qué perdí.",
-            "ejecutar": "7÷6 = 1,1666… = 1,16̄ → marco 1,1667 (redondeado) → el error es menor que 0,0001 de codo.",
+            "comprender": "Me dan 7/6 de codo y un límite de 4 decimales. Me piden el número a marcar, y yo reviso cuánto me alejé.",
+            "planear": "Convierto 7/6 a decimal dividiendo. Luego redondeo a 4 decimales. Luego resto para ver qué perdí.",
+            "ejecutar": r"7÷6 = 1,1666… = $1{,}1\overline{6}$ → marco 1,1667 (redondeado) → el error es menor que 0,0001 de codo.",
             "comprobar": "1,1667 × 6 = 7,0002 ≈ 7. Y lo digo en voz alta: aproximadamente, no igual.",
         },
-        "prompt": "¿Qué número marcas en la regla?",
+        "prompt": "¿Qué número marcas en la regla, redondeado a 4 decimales?",
         "answer": "1,1667",
         "hints": {
             "n1": "Primero convierte la fracción a decimal.",
@@ -634,8 +643,8 @@ CONTENT = {
                 "tipo": "diagnostico",
                 "prompt": "¿Cuál es menor?",
                 "options": [
-                    {"id": "neg2", "text": "-2", "latex": r"-2"},
-                    {"id": "neg_quarter", "text": "-1/4", "latex": r"-\dfrac{1}{4}"},
+                    {"id": "neg2", "text": "−2", "latex": r"-2"},
+                    {"id": "neg_quarter", "text": "−1/4", "latex": r"-\dfrac{1}{4}"},
                     {"id": "equal", "text": "Son iguales"},
                 ],
                 "expected": "neg2",
@@ -689,8 +698,9 @@ CONTENT = {
         "correct": "Correcto. Sigue.",
         "default": "Escribe la división como fracción y comprueba al revés: el resultado por el divisor debe devolverte el dividendo.",
         "fb_b06_e3_half": (
-            "1/2 y 1/5: divide las dos y compáralas en la recta. Un denominador más grande "
-            "reparte en más partes, así que cada parte es MÁS PEQUEÑA. → Escribe los dos decimales."
+            "Mirar solo el denominador engaña: 2/3 tiene partes más pequeñas que 1/2, pero "
+            r"toma dos de ellas. 1/2 = 0,5; 2/3 = $0{,}\overline{6}$ y 8/6 = $1{,}\overline{3}$. "
+            "→ Escribe los cuatro decimales y ordénalos."
         ),
         "fb_b06_e3_equiv": (
             "2/3 y 4/6 caen en el mismo punto de la recta: son el mismo número escrito de dos "
@@ -701,8 +711,7 @@ CONTENT = {
             "división misma. → Haz 69÷5 y entrega el cociente correcto."
         ),
         "fb_b06_e4_inverted": (
-            "La fracción está bien puesta: 69 cucharadas entre 5 moldes. El error está en el "
-            "cociente. → Haz 69÷5."
+            "La fracción está bien puesta: 69 entre 5. El error está en el cociente. → Haz 69÷5."
         ),
         "fb_b06_e4_none": (
             "Compruébalo al revés: 12,25 × 5. ¿Da 69? → Responde ese producto antes de seguir."
@@ -735,8 +744,8 @@ CONTENT = {
         ),
     },
     "closing": (
-        "Un decimal cortado es una foto del número. La fracción es el número. En el siguiente "
-        "nodo vas a conocer algo que ninguna fracción puede escribir."
+        "Un decimal cortado es una foto del número. La fracción es el número. En la siguiente "
+        "lección vas a conocer algo que ninguna fracción puede escribir."
     ),
     "validation_status": "F1_B06_11bloques_pilot",
 }

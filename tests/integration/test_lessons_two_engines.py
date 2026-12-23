@@ -267,7 +267,9 @@ def test_summary_is_strong_when_every_node_is_done_without_misconceptions(repo, 
 def test_summary_sends_a_misconception_to_the_node_that_teaches_it(repo, client):
     user = _path_student(repo)
     node_id = "PREALG-N1-B05-ENTEROS-DEUDA"
-    repo.save_lesson_interaction(user, COURSE, node_id, "Q", "x", False, N1_FOCAL[node_id])
+    repo.save_lesson_interaction(
+        user, COURSE, node_id, f"{node_id}-E1", "x", False, N1_FOCAL[node_id]
+    )
 
     summary = _summary(client, headers_for(repo, user))
 
@@ -278,7 +280,7 @@ def test_summary_sends_a_misconception_to_the_node_that_teaches_it(repo, client)
 def test_summary_lists_at_most_four_nodes_in_route_order(repo, client):
     user = _path_student(repo)
     for node_id, tag in reversed(list(N1_FOCAL.items())):
-        repo.save_lesson_interaction(user, COURSE, node_id, "Q", "x", False, tag)
+        repo.save_lesson_interaction(user, COURSE, node_id, f"{node_id}-E1", "x", False, tag)
 
     summary = _summary(client, headers_for(repo, user))
 

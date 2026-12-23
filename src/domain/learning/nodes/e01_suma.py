@@ -34,7 +34,7 @@ CONTENT = {
                 "id": "D1",
                 "kind": "numeric",
                 "tipo": "diagnostico",
-                "prompt": "Hay 14 medidas de trigo en el granero y entran 9 más. ¿Cuántas quedan?",
+                "prompt": "Hay 14 medidas de trigo en el granero y entran 9 más. ¿Cuántas hay ahora?",
                 "answer": "23",
             },
             {
@@ -45,7 +45,7 @@ CONTENT = {
                 "options": [
                     {"id": "three", "text": "3", "latex": r"3"},
                     {"id": "eleven", "text": "11", "latex": r"11"},
-                    {"id": "minus_eleven", "text": "-11", "latex": r"-11"},
+                    {"id": "minus_eleven", "text": "−11", "latex": r"-11"},
                     {"id": "cannot", "text": "No se puede sumar un negativo"},
                 ],
                 "expected": "three",
@@ -97,7 +97,7 @@ CONTENT = {
                 {"id": "c", "text": "Depende del signo de lo que sumes"},
             ],
             "response": (
-                "Veámoslo. Guarda tu respuesta: al final del nodo vas a poder decir por qué "
+                "Veámoslo. Guarda tu respuesta: al final de la lección vas a poder decir por qué "
                 "una sola de las tres funciona para todos los casos."
             ),
         },
@@ -144,7 +144,7 @@ CONTENT = {
         {"symbol": r"c", "reads": "suma o total", "means": "el resultado de juntarlas"},
         {
             "symbol": r"-b",
-            "reads": "sumando negativo",
+            "reads": "el opuesto de b",
             "means": "algo que apunta al lado contrario (viene de los enteros)",
         },
         {
@@ -182,7 +182,7 @@ CONTENT = {
             "title": "Cuando la carreta no viene llena",
             "statement": (
                 "En el granero hay 3/4 de medida de cebada y llega otro 1/2 de medida. "
-                "¿Cuánta cebada queda?"
+                "¿Cuánta cebada hay ahora?"
             ),
             "latex": r"\dfrac{3}{4}+\dfrac{1}{2}",
             "image_slot": False,
@@ -299,7 +299,7 @@ CONTENT = {
         "insight": (
             "El método 2 solo es legal porque la suma es conmutativa y asociativa: puedes "
             "reordenar y reagrupar sin cambiar el resultado. Eso es exactamente lo que se "
-            "formaliza en el Nivel 3 (Conmutativa y Asociativa). Con la resta ese permiso desaparece — lo ves en el nodo siguiente."
+            "formaliza en el Nivel 3 (Conmutativa y Asociativa). Con la resta ese permiso desaparece: lo ves en la lección siguiente."
         ),
     },
     # --- Bloque 8 · Práctica ---------------------------------------------------
@@ -347,11 +347,11 @@ CONTENT = {
             "id": "E4",
             "kind": "single_select",
             "tipo": "detecta_error",
-            "prompt": "Un aprendiz escribe «-12 + 5 = -17». ¿Dónde está el error?",
+            "prompt": r"Un aprendiz escribe «$-12+5=-17$». ¿Dónde está el error?",
             "options": [
                 {
                     "id": "same_side",
-                    "text": "Los sumó como si apuntaran al mismo lado; se cancelan y da -7",
+                    "text": r"Los sumó como si apuntaran al mismo lado; se cancelan y da $-7$",
                 },
                 {"id": "sign", "text": "El resultado debía ser 17 positivo"},
                 {"id": "order", "text": "Cambió el orden de los sumandos"},
@@ -366,7 +366,7 @@ CONTENT = {
             },
             "misconception_by_option": {
                 "sign": "ignora_el_signo_al_sumar",
-                "order": "resta_es_conmutativa",
+                "order": "cree_que_el_orden_cambia_la_suma",
                 "none": "habito_valida_sin_verificar",
             },
             "hints": {
@@ -506,7 +506,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"120+(-145)", r"\dfrac{3}{4}+\dfrac{1}{2}", r"60+(-18)"],
         "options": [
             {
@@ -530,9 +530,9 @@ CONTENT = {
     "closing_item": {
         "id": "CIERRE",
         "statement": (
-            "El granero cierra el año con este registro: −40 medidas heredadas del año "
-            "anterior, entran 96, sale un pedido de 33 y entra media carreta de 8 medidas. "
-            "¿Con cuántas medidas cierra?"
+            "El granero cierra el año con este registro: una deuda de 40 medidas heredada "
+            "del año anterior (−40), entran 96, sale un pedido de 33 y entra una carreta a "
+            "medio llenar con 8 medidas. ¿Con cuántas medidas cierra?"
         ),
         "polya": {
             "comprender": "Me dan cuatro movimientos con signo y me piden el saldo final del granero.",
@@ -564,7 +564,7 @@ CONTENT = {
                 "id": "PD1",
                 "kind": "numeric",
                 "tipo": "diagnostico",
-                "prompt": "Hay 26 medidas en el granero y entran 17. ¿Cuántas quedan?",
+                "prompt": "Hay 26 medidas en el granero y entran 17. ¿Cuántas hay ahora?",
                 "answer": "43",
             },
             {
@@ -573,7 +573,7 @@ CONTENT = {
                 "tipo": "diagnostico",
                 "prompt": r"¿Cuánto vale $9+(-13)$?",
                 "options": [
-                    {"id": "minus_four", "text": "-4", "latex": r"-4"},
+                    {"id": "minus_four", "text": "−4", "latex": r"-4"},
                     {"id": "four", "text": "4", "latex": r"4"},
                     {"id": "twenty_two", "text": "22", "latex": r"22"},
                 ],
@@ -643,7 +643,7 @@ CONTENT = {
     },
     "closing": (
         "Sumar es juntar, y el signo decide hacia dónde. La suma nunca te sacó de un "
-        "conjunto; en el nodo siguiente la resta sí lo va a hacer, y de ahí nacieron los enteros."
+        "conjunto; en la lección siguiente la resta sí lo va a hacer, y de ahí nacieron los enteros."
     ),
     "validation_status": "F2_E01_11bloques",
 }

@@ -31,7 +31,7 @@ CARDS = [
         "symbol": r"a^{2}-b^{2}",
         "node_id": "ALG-N3-G01-FACTOR-COMUN",
         "destination": "El almacén de la caravana · Salim",
-        "teaser": "Cinco formas de averiguar de qué molde salió algo que llega cerrado.",
+        "teaser": "Cinco salas para averiguar de qué molde salió algo que llega cerrado.",
     },
 ]
 
@@ -42,17 +42,16 @@ CONTENT = {
     "welcome_text": (
         "Kemet quedó atrás. KatIA siguió la ruta de la caravana hasta Bagdad y entró "
         "en una casa donde se traduce, se copia y se calcula todo el día. En Kemet "
-        "aprendiste a multiplicar término a término y funcionaba siempre. Aquí vas a "
-        "ver que hay productos que aparecen tantas veces que no se calculan: se "
-        "reconocen."
+        "aprendiste a repartir un factor por dentro de un paréntesis, término a "
+        "término, y funcionaba siempre. Aquí vas a ver que hay productos que aparecen "
+        "tantas veces que no se calculan: se reconocen."
     ),
     "scene_text": (
         "El patio tiene dos puertas enfrentadas. Por la de la izquierda entran láminas "
         "en blanco y salen estampadas: es el taller de Rayhana. Por la de la derecha "
         "entran fardos cerrados que hay que abrir para saber de qué estaban hechos: es "
         "el almacén de Salim. Es el mismo trabajo cruzando el patio en dos sentidos, y "
-        "quien solo aprende uno se queda a medias — no se reconoce una huella que "
-        "nunca se ha visto estampar."
+        "quien solo aprende uno se queda a medias."
     ),
     "image": "/leccion/06-alg-n2-troqueles/s00-hub-patio-katia.webp",
     "cards_hint": "Abre las dos puertas del patio",

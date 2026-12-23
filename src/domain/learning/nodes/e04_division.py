@@ -45,7 +45,7 @@ CONTENT = {
                 "options": [
                     {"id": "twentyfour", "text": "24", "latex": r"24"},
                     {"id": "six", "text": "6", "latex": r"6"},
-                    {"id": "twelve_half", "text": "12,5", "latex": r"12{,}5"},
+                    {"id": "twelve_half", "text": "11,5", "latex": r"11{,}5"},
                 ],
                 "expected": "twentyfour",
                 "misconception_by_option": {
@@ -76,7 +76,7 @@ CONTENT = {
     # --- Bloque 3 · Apertura de KatIA + intento genuino -----------------------
     "katia": {
         "eyebrow": "KatIA · Dentro del Comedor Comunal",
-        "title": "La noche que faltaba comida y sobraba",
+        "title": "La noche en que llegaron más comensales",
         "body": (
             "El cuarto edificio es el Comedor Comunal: un salón con mesas corridas, un "
             "caldero grande al fondo y una regla de la casa que nadie discute — todo se "
@@ -162,7 +162,7 @@ CONTENT = {
         {
             "symbol": r"0<b<1",
             "reads": "divisor entre cero y uno",
-            "means": "el cociente queda POR ENCIMA del dividendo",
+            "means": "si el dividendo es positivo, el cociente queda POR ENCIMA de él",
         },
     ],
     # --- Bloque 5 · Ejemplos resueltos ----------------------------------------
@@ -232,8 +232,8 @@ CONTENT = {
                         "right": "Dividir entre un número entre 0 y 1 da un resultado mayor",
                     },
                     {
-                        "wrong": "De 20 hogazas salen 10 medias raciones",
-                        "right": "De 20 hogazas salen 40 medias raciones",
+                        "wrong": "De 20 hogazas salen 10 raciones de media hogaza",
+                        "right": "De 20 hogazas salen 40 raciones de media hogaza",
                     },
                 ],
             },
@@ -241,7 +241,7 @@ CONTENT = {
             "steps": [
                 "Comprueba con la definición: si 20 ÷ 1/2 fuera 10, entonces 10 × 1/2 debería dar 20.",
                 "10 × 1/2 = 5, no 20. La igualdad no se sostiene.",
-                "De una sola hogaza salen 2 medias raciones. De 20 salen 40, y sí alcanza para 30 comensales.",
+                "De una sola hogaza salen 2 raciones de media hogaza. De 20 salen 40, y sí alcanza para 30 comensales.",
             ],
             "solution": (
                 "«Dividir achica» vale mientras repartas entre 2, entre 3, entre 10. Cuando "
@@ -260,7 +260,7 @@ CONTENT = {
                 "statement": "Quedan 32 raciones de sopa y hay 5 mesas iguales.",
                 "given_steps": [
                     r"32\div 5",
-                    r"5\times 6=30,\ \text{sobran }2",
+                    r"5\times 6=30;\ \text{sobran }2",
                     r"2\div 5=0{,}4",
                 ],
                 "blanks": [
@@ -324,9 +324,9 @@ CONTENT = {
         ],
         "question": "¿Cuál te convence más de que el resultado es 6? ¿Y qué pasa con el método 2 si las raciones fueran de 1/7?",
         "insight": (
-            "El método 2 solo es cómodo cuando los dos denominadores se dejan llevar a uno "
-            "común pequeño; con 1/7 el conteo se vuelve impracticable y el método 1 sigue "
-            "igual de barato. Y hay algo que ninguno de los dos arregla: cambiar el orden. "
+            "El método 2 es cómodo cuando las piezas encajan justas; con raciones de 1/7 hay "
+            "que pasar a catorceavos y el conteo ya no da entero (63 ÷ 2 = 31,5), mientras el "
+            "método 1 sigue igual de directo. Y hay algo que ninguno de los dos arregla: cambiar el orden. "
             "9/2 ÷ 3/4 y 3/4 ÷ 9/2 dan cosas distintas, porque la división no es conmutativa: eso se formaliza en el Nivel 3."
         ),
     },
@@ -534,7 +534,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"27\div 6", r"12\div\tfrac{1}{2}", r"20\div\tfrac{1}{2}"],
         "options": [
             {
@@ -606,7 +606,7 @@ CONTENT = {
                 "options": [
                     {"id": "fifty", "text": "50", "latex": r"50"},
                     {"id": "two", "text": "2", "latex": r"2"},
-                    {"id": "ten_fifth", "text": "10,2", "latex": r"10{,}2"},
+                    {"id": "ten_fifth", "text": "9,8", "latex": r"9{,}8"},
                 ],
                 "expected": "fifty",
                 "misconception_by_option": {

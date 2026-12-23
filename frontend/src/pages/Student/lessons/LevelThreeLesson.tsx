@@ -182,7 +182,7 @@ function LevelThreeHub({ lesson, courseId, onBack, onFinish, finishing }: Props)
                 >
                   <HubDestinationArt id={machine.id}>
                     <span>{machine.symbol}</span>
-                    <b>{machine.id}</b>
+                    <b>{index + 1}</b>
                   </HubDestinationArt>
                 </button>
                 <div className="n3-machine-copy">

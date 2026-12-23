@@ -200,9 +200,9 @@ CONTENT = {
         },
         {
             "eyebrow": "Ejemplo 2 · El molde ampliado",
-            "title": "Cuando el factor no salta a la vista",
+            "title": "Comprobar con los productos cruzados",
             "statement": (
-                "Un molde mide 3 por 5 dedos. El maestro dice que el relieve del muro, de "
+                "Un molde mide 3 por 5 palmos. El maestro dice que el relieve del muro, de "
                 "9 por 15 palmos, conserva la proporción. ¿Tiene razón?"
             ),
             "latex": r"\dfrac{3}{5}\ \text{vs}\ \dfrac{9}{15}",
@@ -530,7 +530,7 @@ CONTENT = {
                 "name": "Sumar la misma cantidad",
                 "closed": "no",
                 "latex": r"2:6\ \to\ 4:8",
-                "note": "De 1/3 a 1/2. Es la trampa de este nodo: afecta más a la cantidad pequeña.",
+                "note": "De 1/3 a 1/2. Es la trampa de esta lección: afecta más a la cantidad pequeña.",
             },
             {
                 "symbol": r"\times k\ \text{a una sola}",
@@ -544,13 +544,17 @@ CONTENT = {
                 "name": "Dar la vuelta a la razón",
                 "closed": "partial",
                 "latex": r"2:6\ \to\ 6:2",
-                "note": "El cociente cambia (1/3 pasa a 3), pero la relación se conserva leída al revés. Vale si se invierten las DOS.",
+                "note": (
+                    "El cociente cambia (1/3 pasa a 3), pero la relación se conserva leída "
+                    "al revés. En una proporción vale si se invierten las DOS razones: "
+                    "2/6 = 4/12 y también 6/2 = 12/4."
+                ),
             },
             {
                 "symbol": r"+k\ \text{proporcional}",
                 "name": "Sumar en proporción",
                 "closed": "yes",
-                "latex": r"2:6\ \to\ 2+2:6+6",
+                "latex": r"2:6\ \to\ (2+2):(6+6)=4:12",
                 "note": "Aquí sumar sí vale, porque sumar a cada una su propio tamaño es multiplicar por 2 disfrazado.",
             },
         ],
@@ -562,7 +566,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres casos trabajados en esta lección?",
         "thumbnails": [r"2:3\ \to\ 4:6", r"3\cdot 15=5\cdot 9", r"3:5\ \to\ 5:7?"],
         "options": [
             {
@@ -572,7 +576,10 @@ CONTENT = {
             },
             {
                 "id": "both",
-                "text": "En los tres la operación tiene que afectar a las DOS cantidades igual",
+                "text": (
+                    "En los tres, la forma se conserva solo si las DOS cantidades se "
+                    "multiplican por el mismo factor"
+                ),
                 "correct": True,
             },
             {"id": "grow", "text": "En los tres las dos cantidades crecen", "correct": False},
@@ -675,15 +682,15 @@ CONTENT = {
             "distintas y son la misma razón. → Compara los cocientes."
         ),
         "fb_a04_e3_factor": (
-            "El factor no tiene por qué ser entero, y aquí además lo es: mira 4 → 6 como "
-            "1,5. → Prueba con el producto cruzado."
+            "El factor no tiene por qué ser entero: de 4 a 6 es 1,5, y de 6 a 9 también "
+            "es 1,5. → Prueba con el producto cruzado."
         ),
         "fb_a04_e3_cannot": (
             "Sí se puede decidir sin simplificar: multiplica en cruz. → 4 · 9 frente a 6 · 6."
         ),
         "fb_a04_e4_order": (
-            "El orden está bien: ancho primero en las dos. → Calcula el factor de cada parte "
-            "por separado."
+            "El orden está bien: la misma cantidad va primero en las dos. → Calcula el "
+            "factor de cada parte por separado."
         ),
         "fb_a04_e4_size": (
             "Ampliar mucho no es un error: 2 : 5 se puede llevar a 200 : 500. → El problema "

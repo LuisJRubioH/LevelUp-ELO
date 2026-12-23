@@ -243,7 +243,7 @@ CONTENT = {
                 "Multiplico los dos miembros por (x − 1)(x − 4): 6(x − 4) = 3(x − 1).",
                 "6x − 24 = 3x − 3, así que 3x = 21 y x = 7.",
                 "Comparo con las restricciones: 7 no es 1 ni 4. El candidato sobrevive.",
-                "Compruebo en la original: 6/6 = 1 y 3/3 = 1 ✓.",
+                r"Compruebo en la original: $\dfrac{6}{6}=1$ y $\dfrac{3}{3}=1$ ✓.",
             ],
             "solution": r"$x=7$, con $x\neq 1$ y $x\neq 4$.",
         },
@@ -281,7 +281,8 @@ CONTENT = {
             ),
             "steps": [
                 "Restricción que faltó escribir al principio: x ≠ 3.",
-                "Con x = 3, 2x/(x − 3) es 6/0 y 6/(x − 3) también. No existen.",
+                r"Con x = 3, $\dfrac{2x}{x-3}$ es $\dfrac{6}{0}$ y $\dfrac{6}{x-3}$ también. "
+                "No existen.",
                 "El único candidato era 3, y se descarta.",
                 "Regla para no volver a caer: las restricciones se escriben ANTES de multiplicar, y el candidato se compara con ellas al final.",
             ],
@@ -308,7 +309,7 @@ CONTENT = {
                 "statement": r"Resuelve $\dfrac{8}{x+2}=2$.",
                 "given_steps": [r"8=2(x+2)"],
                 "blanks": [
-                    {"id": "P2-b1", "label": r"\text{restricción: }x\neq", "answer": "-2"},
+                    {"id": "P2-b1", "label": r"\text{restricción }x\neq", "answer": "-2"},
                     {"id": "P2-b2", "label": r"x=", "answer": "2"},
                 ],
             },
@@ -511,7 +512,7 @@ CONTENT = {
             },
             "hints": {
                 "n1": "Piensa en la cuenta del encargado: x + 3 = 6 se cumple con 3.",
-                "n2": "¿Existe 6/(x − 3) cuando x = 3?",
+                "n2": r"¿Existe $\dfrac{6}{x-3}$ cuando x = 3?",
                 "n3": "Con un denominador numérico no pasa; con uno que tiene x, puede pasar.",
             },
         },
@@ -566,14 +567,14 @@ CONTENT = {
                 "symbol": r"x=10",
                 "latex": r"\dfrac{x}{2}+\dfrac{x}{3}+10=x\ \Rightarrow\ 3x+2x+10=6x",
                 "closed": "no",
-                "note": "El 10 no se multiplicó por 6. Con x = 10, 5 + 10/3 + 10 no da 10.",
+                "note": r"El 10 no se multiplicó por 6. Con x = 10, $5+\dfrac{10}{3}+10$ no da 10.",
             },
             {
                 "name": "Candidato fuera de la lista",
                 "symbol": r"x=7",
                 "latex": r"\dfrac{6}{x-1}=\dfrac{3}{x-4}",
                 "closed": "yes",
-                "note": "Restricciones 1 y 4. El 7 no es ninguna: 6/6 = 3/3.",
+                "note": r"Restricciones 1 y 4. El 7 no es ninguna: $\dfrac{6}{6}=\dfrac{3}{3}$.",
             },
             {
                 "name": "Candidato en la lista",
@@ -596,8 +597,8 @@ CONTENT = {
                 "closed": "partial",
                 "note": (
                     "x² = 4 da 2 y −2. El 2 anula el denominador y se descarta; el −2 no anula "
-                    "nada y sí es solución: 4/(−4) = 4/(−4). Descartar no es borrar todo: es "
-                    "revisar candidato por candidato."
+                    r"nada y sí es solución: $\dfrac{4}{-4}=\dfrac{4}{-4}$. Descartar no es "
+                    "borrar todo: es revisar candidato por candidato."
                 ),
             },
         ],
@@ -641,7 +642,7 @@ CONTENT = {
             "restantes oca. ¿Cuántos surcos tiene el andén?"
         ),
         "polya": {
-            "comprender": "Las tres partes suman el andén entero: x/2 + x/5 + 9 = x.",
+            "comprender": r"Las tres partes suman el andén entero: $\dfrac{x}{2}+\dfrac{x}{5}+9=x$.",
             "planear": "Denominadores numéricos, sin restricciones. Multiplicar TODO por MCM(2, 5) = 10.",
             "ejecutar": "5x + 2x + 90 = 10x, así que 90 = 3x y x = 30.",
             "comprobar": "15 + 6 + 9 = 30 ✓.",
@@ -747,8 +748,8 @@ CONTENT = {
             "x − 4 como los demás. El problema está al final."
         ),
         "fb_q04_e5_sign": (
-            "Con x = −4 la original da 1/2 por un lado y 3/2 por el otro. El valor prohibido "
-            "no se arregla cambiándole el signo."
+            r"Con x = −4 la original da $\dfrac{1}{2}$ por un lado y $\dfrac{3}{2}$ por el "
+            "otro. El valor prohibido no se arregla cambiándole el signo."
         ),
         "fb_q04_e6_trap": (
             "En la cuenta del encargado, x = 3 cumple x + 3 = 6 y deja en 0 los denominadores "
@@ -759,8 +760,9 @@ CONTENT = {
             "denominadores."
         ),
         "fb_q04_e6_always": (
-            "No siempre: en x/2 + x/3 = 5 multiplicar por 6 no cambia nada y la solución es 6. "
-            "El riesgo aparece solo cuando se multiplica por algo que puede valer 0."
+            r"No siempre: en $\dfrac{x}{2}+\dfrac{x}{3}=5$ multiplicar por 6 no cambia la "
+            "solución, que es 6 antes y después. El riesgo aparece solo cuando se multiplica "
+            "por algo que puede valer 0."
         ),
     },
     "closing": (

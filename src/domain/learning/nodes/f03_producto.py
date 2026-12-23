@@ -186,7 +186,7 @@ CONTENT = {
                 "«Tres cuartos DE dos tercios» es un producto: no se juntan, se toma dentro.",
                 "Multiplico arriba con arriba: 2 · 3 = 6.",
                 "Multiplico abajo con abajo: 3 · 4 = 12.",
-                "Queda 6/12, que se simplifica a 1/2.",
+                r"Queda $\dfrac{6}{12}$, que se simplifica a $\dfrac{1}{2}$.",
                 "Media parva. Menos que dos tercios y menos que tres cuartos, como tenía que ser.",
             ],
             "solution": r"$\dfrac{2}{3}\cdot\dfrac{3}{4}=\dfrac{1}{2}$",
@@ -196,19 +196,19 @@ CONTENT = {
             },
         },
         {
-            "eyebrow": "Ejemplo 2 · Gavillas por espiga",
+            "eyebrow": "Ejemplo 2 · Grano por jornada",
             "title": "Cuando la letra se cancela sola",
             "statement": (
-                "Cada haz da 3/x de medida de grano, y en la era se trillan x/5 haces por "
+                r"Cada haz da $\dfrac{3}{x}$ de medida de grano, y en la era se trillan $\dfrac{x}{5}$ haces por "
                 "jornada. ¿Cuánto grano sale por jornada?"
             ),
             "latex": r"\dfrac{3}{x}\cdot\dfrac{x}{5}",
             "image_slot": False,
             "steps": [
                 "Multiplico arriba: 3 · x = 3x. Y abajo: x · 5 = 5x.",
-                "Queda 3x/5x.",
+                r"Queda $\dfrac{3x}{5x}$.",
                 "Arriba y abajo todo son factores, así que la x se puede tachar.",
-                "Queda 3/5 de medida por jornada, sin ninguna x.",
+                r"Queda $\dfrac{3}{5}$ de medida por jornada, sin ninguna x.",
                 "Tiene sentido: cuantos más haces, menos grano por haz — los dos efectos se compensan.",
             ],
             "solution": r"$\dfrac{3}{x}\cdot\dfrac{x}{5}=\dfrac{3}{5}$",
@@ -218,7 +218,7 @@ CONTENT = {
             "title": "El escriba que buscó doceavos",
             "statement": (
                 "Vuelve el registro de la apertura: dos tercios de la parva, y tres cuartos "
-                "de eso. El escriba pasó las dos a doceavos, las sumó y anotó 17/12."
+                r"de eso. El escriba pasó las dos a doceavos, las sumó y anotó $\dfrac{17}{12}$."
             ),
             "latex": r"\dfrac{2}{3}\cdot\dfrac{3}{4}",
             "trap": True,
@@ -246,15 +246,15 @@ CONTENT = {
             },
             "explain_prompt": (
                 "Explica por qué un resultado mayor que 1 delata el error sin necesidad de "
-                "rehacer la cuenta, y di qué operación sí habría dado 17/12."
+                r"rehacer la cuenta, y di qué operación sí habría dado $\dfrac{17}{12}$."
             ),
             "steps": [
                 "Tomo una parte de algo que ya era una parte: no puede salir más de lo que había.",
-                "17/12 es más que la parva entera, así que la cuenta no era esa.",
+                r"$\dfrac{17}{12}$ es más que la parva entera, así que la cuenta no era esa.",
                 "Regla para no volver a caer: antes de operar, pregunta si es «y» (suma) o «de» (producto).",
             ],
             "solution": (
-                "2/3 · 3/4 = 1/2. La suma habría dado 17/12, pero nadie pidió juntar las "
+                r"$\dfrac{2}{3}\cdot\dfrac{3}{4}=\dfrac{1}{2}$. La suma habría dado $\dfrac{17}{12}$, pero nadie pidió juntar las "
                 "dos partes: la segunda estaba dentro de la primera."
             ),
         },
@@ -285,7 +285,7 @@ CONTENT = {
                 "missing": "statement_only",
                 "presentation": "avanzado",
                 "statement": (
-                    r"Solo el planteamiento: $\dfrac{2}{5}$ de una parva de $\,30\,$ medidas, "
+                    r"Solo el planteamiento: $\dfrac{2}{5}$ de una parva de $30$ medidas, "
                     "y de eso la mitad va a la troje. ¿Cuántas medidas llegan?"
                 ),
                 "given_steps": [],
@@ -311,7 +311,7 @@ CONTENT = {
                     r"\dfrac{200}{180}",
                     r"\dfrac{10}{9}",
                 ],
-                "note": "Siempre funciona, pero hay que simplificar 200/180 sin equivocarse.",
+                "note": r"Siempre funciona, pero hay que simplificar $\dfrac{200}{180}$ sin equivocarse.",
             },
             {
                 "label": "Método 2 · Simplificar en cruz antes",
@@ -360,7 +360,7 @@ CONTENT = {
             "hints": {
                 "n1": "Arriba con arriba y abajo con abajo.",
                 "n2": "3 · 2 = 6 y 4 · 7 = 28.",
-                "n3": "6/28 se simplifica entre 2.",
+                "n3": r"$\dfrac{6}{28}$ se simplifica entre 2.",
             },
         },
         {
@@ -390,8 +390,8 @@ CONTENT = {
             "answer": "18",
             "hints": {
                 "n1": "«De» significa por: multiplica las dos fracciones.",
-                "n2": "2/3 · 3/5 = 6/15 = 2/5.",
-                "n3": "2/5 de 45 son …",
+                "n2": r"$\dfrac{2}{3}\cdot\dfrac{3}{5}=\dfrac{6}{15}=\dfrac{2}{5}$.",
+                "n3": r"$\dfrac{2}{5}$ de 45 son …",
             },
         },
         {
@@ -423,7 +423,7 @@ CONTENT = {
             "hints": {
                 "n1": "La mitad de un tercio no puede ser casi la era entera.",
                 "n2": "Tomar una parte de una parte da menos, no más.",
-                "n3": "5/6 es lo que sale de SUMARLAS.",
+                "n3": r"$\dfrac{5}{6}$ es lo que sale de SUMARLAS.",
             },
         },
         {
@@ -463,8 +463,8 @@ CONTENT = {
                 "false_never": "sobregeneraliza_producto_de_fracciones_algebraicas",
             },
             "hints": {
-                "n1": "Prueba con 1/2 · 1/3 de dos maneras.",
-                "n2": "Multiplicando da 1/6; igualando y sumando da 5/6.",
+                "n1": r"Prueba con $\dfrac{1}{2}\cdot\dfrac{1}{3}$ de dos maneras.",
+                "n2": r"Multiplicando da $\dfrac{1}{6}$; igualando y sumando da $\dfrac{5}{6}$.",
                 "n3": "Solo una de las dos es el producto.",
             },
         },
@@ -500,8 +500,8 @@ CONTENT = {
             "trap_options": ["c", "d"],
             "hints": {
                 "n1": "Comprueba cada una multiplicando arriba y abajo.",
-                "n2": "Un entero se escribe con 1 debajo, no debajo.",
-                "n3": "29/21 es lo que sale de sumar, no de multiplicar.",
+                "n2": r"Un entero se escribe con un 1 debajo: $6=\dfrac{6}{1}$, así que el 6 va arriba, no abajo.",
+                "n3": r"$\dfrac{29}{21}$ es lo que sale de sumar, no de multiplicar.",
             },
         },
         {
@@ -509,14 +509,14 @@ CONTENT = {
             "kind": "numeric",
             "tipo": "transferencia",
             "prompt": (
-                "En la era se trillan h haces por jornada y cada haz da 8/h medidas de "
-                "grano. Tres cuartos de lo que sale va a la troje. Con h = 5, ¿cuántas "
+                r"En la era se trillan h haces por jornada y cada haz da $\dfrac{8}{h}$ medidas de "
+                "grano. Tres cuartos de lo que sale van a la troje. Con h = 5, ¿cuántas "
                 "medidas llegan a la troje?"
             ),
             "expr": r"\dfrac{3}{4}\cdot h\cdot\dfrac{8}{h}",
             "answer": "6",
             "hints": {
-                "n1": "Multiplica los haces por lo que da cada uno: h · 8/h.",
+                "n1": r"Multiplica los haces por lo que da cada uno: $h\cdot\dfrac{8}{h}$.",
                 "n2": "La h se cancela: salen 8 medidas, valga lo que valga h.",
                 "n3": "Tres cuartos de 8 son …",
             },
@@ -557,7 +557,7 @@ CONTENT = {
                 "name": "Fracción por entero",
                 "closed": "partial",
                 "latex": r"\dfrac{2}{3}\cdot\dfrac{6}{1}=4",
-                "note": "La regla es la misma, pero primero hay que ver el entero como 6/1. Sin ese paso, el 6 se coloca mal.",
+                "note": r"La regla es la misma, pero primero hay que ver el entero como $\dfrac{6}{1}$. Sin ese paso, el 6 se coloca mal.",
             },
             {
                 "symbol": r"\dfrac{2}{3}+\dfrac{1}{5}",
@@ -571,7 +571,7 @@ CONTENT = {
                 "name": "Una división",
                 "closed": "no",
                 "latex": r"\dfrac{2}{3}\cdot\dfrac{5}{1}",
-                "note": "Tampoco se multiplica directo: primero hay que dar la vuelta a una de las dos. Eso es el silo.",
+                "note": "Tampoco se multiplica directo: primero hay que dar la vuelta a la segunda. Eso es el silo.",
             },
         ],
         "outro": (
@@ -582,7 +582,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres registros de la era trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres registros de la era trabajados en esta lección?",
         "thumbnails": [
             r"\dfrac{2}{3}\cdot\dfrac{3}{4}",
             r"\dfrac{3}{x}\cdot\dfrac{x}{5}",
@@ -620,16 +620,16 @@ CONTENT = {
         ),
         "polya": {
             "comprender": "Son dos partes encadenadas: una parte del total y después una parte de esa parte.",
-            "planear": "«De» es por: multiplico 3/4 por 4/5 y aplico el resultado a las 60 medidas.",
-            "ejecutar": "3/4 · 4/5 = 12/20 = 3/5. Y 3/5 de 60 son 36 medidas.",
-            "comprobar": "Por pasos: 4/5 de 60 son 48, y 3/4 de 48 son 36 ✓. Si hubiera sumado las fracciones habría salido 31/20 del total, más de una parva.",
+            "planear": r"«De» es por: multiplico $\dfrac{3}{4}$ por $\dfrac{4}{5}$ y aplico el resultado a las 60 medidas.",
+            "ejecutar": r"$\dfrac{3}{4}\cdot\dfrac{4}{5}=\dfrac{12}{20}=\dfrac{3}{5}$. Y $\dfrac{3}{5}$ de 60 son 36 medidas.",
+            "comprobar": r"Por pasos: $\dfrac{4}{5}$ de 60 son 48, y $\dfrac{3}{4}$ de 48 son 36 ✓. Si hubiera sumado las fracciones habría salido $\dfrac{31}{20}$ del total, más de una parva.",
         },
         "prompt": "¿Cuántas medidas llegan a la troje?",
         "answer": "36",
         "hints": {
             "n1": "Multiplica las dos fracciones antes de tocar el 60.",
-            "n2": "3/4 · 4/5 = 3/5.",
-            "n3": "3/5 de 60 son …",
+            "n2": r"$\dfrac{3}{4}\cdot\dfrac{4}{5}=\dfrac{3}{5}$.",
+            "n3": r"$\dfrac{3}{5}$ de 60 son …",
         },
     },
     # --- Bloque 10 · Post-diagnóstico -----------------------------------------
@@ -709,16 +709,16 @@ CONTENT = {
             "El denominador común estaba bien elegido; el problema es que no hacía falta. "
             "→ La operación era un producto."
         ),
-        "fb_f03_e4_simp": "1/6 ya está simplificado. → Lo que falló fue la operación, no el último paso.",
+        "fb_f03_e4_simp": r"$\dfrac{1}{6}$ ya está simplificado. → Lo que falló fue la operación, no el último paso.",
         "fb_f03_e4_none": (
-            "La mitad de un tercio es menos que un tercio. → 5/6 es casi la era entera."
+            r"La mitad de un tercio es menos que un tercio. → $\dfrac{5}{6}$ es casi la era entera."
         ),
         "fb_f03_e5_trap": (
             "El denominador común es el primer paso de la SUMA. → Multiplicando se opera "
             "directo, arriba con arriba."
         ),
         "fb_f03_e5_diff": (
-            "Da igual si son iguales o distintos: multiplicando nunca hace falta. → 1/3 · 1/3 = 1/9."
+            r"Da igual si son iguales o distintos: multiplicando nunca hace falta. → $\dfrac{1}{3}\cdot\dfrac{1}{3}=\dfrac{1}{9}$."
         ),
         "fb_f03_e5_never": (
             "Te pasaste al otro extremo: para sumar sí es imprescindible. → Lo que sobra es "

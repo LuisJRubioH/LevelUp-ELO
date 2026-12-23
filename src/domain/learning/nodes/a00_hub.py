@@ -103,6 +103,11 @@ CONTENT = {
                     {"id": "both", "text": "Los dos sirven igual"},
                 ],
                 "expected": "rule",
+                "feedback_by_option": {
+                    "rule": "correct",
+                    "total": "fb_hub_ice2_total",
+                    "both": "fb_hub_ice2_both",
+                },
             },
             {
                 "id": "ICE3",
@@ -134,6 +139,10 @@ CONTENT = {
         "fb_hub_ice2_total": (
             "«Veintiún panes» solo vale el día que vinieron siete trabajadores. → ¿Cuál de "
             "los dos sigue sirviendo mañana?"
+        ),
+        "fb_hub_ice2_both": (
+            "Mañana pueden venir cinco trabajadores, y entonces «veintiún panes» ya no sirve. "
+            "→ ¿Cuál de los dos vale sin saber cuántos llegan?"
         ),
     },
     "validation_status": "F5_A00_hub",

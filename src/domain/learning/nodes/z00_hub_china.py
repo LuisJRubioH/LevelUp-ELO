@@ -116,6 +116,11 @@ CONTENT = {
                     {"id": "same", "text": "Son iguales: los dos suben 4 palmos"},
                 ],
                 "expected": "second",
+                "feedback_by_option": {
+                    "second": "correct",
+                    "first": "fb_hub_ice2_first",
+                    "same": "fb_hub_ice2_same",
+                },
             },
             {
                 "id": "ICE3",
@@ -132,6 +137,11 @@ CONTENT = {
                     {"id": "sum", "text": "15: el 7 y el 8 juntos"},
                 ],
                 "expected": "seven",
+                "feedback_by_option": {
+                    "seven": "correct",
+                    "one": "fb_hub_ice3_one",
+                    "sum": "fb_hub_ice3_sum",
+                },
             },
         ],
     },
@@ -158,7 +168,7 @@ CONTENT = {
             "pone una moneda más, ¿cuánto crece lo que junta el grupo entero?"
         ),
         "fb_hub_ice3_sum": (
-            "Sumar los dos precios no cuenta personas. → De faltar 4 a sobrar 3 hay un salto "
+            "Sumar los dos aportes no cuenta personas. → De faltar 4 a sobrar 3 hay un salto "
             "de 7 monedas: ¿cuántas personas hacen falta para que una moneda por cabeza dé "
             "ese salto?"
         ),

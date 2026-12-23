@@ -134,7 +134,7 @@ CONTENT = {
                 "label": "Sumar 1 en el medio y a la derecha",
                 "context": r"$2<p-1\le 8$",
                 "fraction": r"2<p\le 9",
-                "division": r"p=2{,}5:\ 2<2{,}5\le 9\ \checkmark",
+                "division": r"p=2{,}5\qquad 2<2{,}5\le 9\ \checkmark",
                 "note": (
                     "El despeje acepta el 2,5. Pero en la regla original, 2,5 − 1 = 1,5 y "
                     "2 < 1,5 es falso. El despeje dejó pasar un sitio que la regla prohibía."
@@ -144,7 +144,7 @@ CONTENT = {
                 "label": "Sumar 1 en las tres partes",
                 "context": r"$2<p-1\le 8$",
                 "fraction": r"3<p\le 9",
-                "division": r"p=2{,}5:\ 3<2{,}5\ \text{falso}",
+                "division": r"p=2{,}5\qquad 3<2{,}5\ \text{falso}",
                 "note": (
                     "Rechaza el 2,5, igual que la regla original. Y el 9 sigue dentro: "
                     "9 − 1 = 8 y 8 ≤ 8. Los dos bordes se movieron juntos."
@@ -182,9 +182,12 @@ CONTENT = {
             "means": "lo que se resta en el medio se resta en los dos bordes",
         },
         {
-            "symbol": r"-a\ge -x>-b",
-            "reads": "menos a mayor o igual que menos equis, mayor que menos b",
-            "means": "al dividir las tres partes entre un negativo, cambian los dos sentidos",
+            "symbol": r"a\le x<b\iff -a\ge -x>-b",
+            "reads": (
+                "a menor o igual que equis, menor que b, equivale a menos a mayor o igual que "
+                "menos equis, mayor que menos b"
+            ),
+            "means": "al multiplicar las tres partes por −1, cambian los dos sentidos",
         },
         {
             "symbol": r"\cap",
@@ -204,7 +207,7 @@ CONTENT = {
             "title": "Los dos bordes se mueven juntos",
             "statement": (
                 "Bajo la quilla deben quedar más de 2 m y no más de 8 m, y la embarcación se "
-                "hunde 1 m. Con p la profundidad que marca la plomada: $2<p-1\\le 8$."
+                "hunde 1 m. Con $p$ la profundidad que marca la plomada: $2<p-1\\le 8$."
             ),
             "latex": r"2<p-1\le 8",
             "image_slot": False,
@@ -398,7 +401,7 @@ CONTENT = {
             "hints": {
                 "n1": "Suma 3 en las tres partes y después divide las tres entre 2.",
                 "n2": "Queda 2 < x ≤ 6.",
-                "n3": "El 2 no cuenta y el 6 sí: 3, 4, 5 y 6.",
+                "n3": "El 2 no cuenta y el 6 sí: 3; 4; 5 y 6.",
             },
         },
         {
@@ -632,13 +635,13 @@ CONTENT = {
         "id": "C1",
         "statement": (
             "La regla del piloto no cambia: bajo la quilla, más de 2 m y no más de 8 m. Pero "
-            "hoy la embarcación va más cargada y se hunde 3 m. ¿Cuántas profundidades ENTERAS, "
-            "en metros, permiten cruzar?"
+            "hoy cruza un barco mercante grande, de los que vienen a buscar especias, que cala "
+            "3 m. ¿Cuántas profundidades ENTERAS, en metros, permiten cruzar?"
         ),
         "polya": {
             "comprender": "Bajo la quilla quedan p − 3 metros, y eso tiene que estar entre 2 (sin incluir) y 8 (incluido).",
             "planear": "Plantear 2 < p − 3 ≤ 8, sumar 3 en las tres partes y contar los enteros.",
-            "ejecutar": "5 < p ≤ 11. Los enteros son 6, 7, 8, 9, 10 y 11.",
+            "ejecutar": "5 < p ≤ 11. Los enteros son 6; 7; 8; 9; 10 y 11.",
             "comprobar": "p = 5 deja 2 m, que no es más de 2 ✗; p = 11 deja 8 m ✓. Son 6.",
         },
         "prompt": "¿Cuántas profundidades enteras permiten cruzar?",

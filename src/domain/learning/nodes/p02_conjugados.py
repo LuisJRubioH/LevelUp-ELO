@@ -131,7 +131,7 @@ CONTENT = {
         ],
         "resolution": (
             "Dos binomios son conjugados cuando tienen los mismos dos términos y solo se "
-            "diferencian en el signo del segundo. Su producto no tiene término del medio, y "
+            "diferencian en el signo de uno de ellos. Su producto no tiene término del medio, y "
             "el resultado es una resta: el cuadrado del primero menos el cuadrado del segundo."
         ),
     },
@@ -139,9 +139,9 @@ CONTENT = {
     "definition_katex": r"(a+b)(a-b) = a^{2} - b^{2}",
     "definition": (
         "Suma por diferencia da diferencia de cuadrados. Solo dos términos, no tres: los "
-        "productos cruzados son opuestos y se anulan. Y el signo del resultado es SIEMPRE "
-        "una resta, aunque los dos binomios lleven un más delante — porque el que resta es "
-        "el segundo cuadrado, no el binomio."
+        "productos cruzados son opuestos y se anulan. Y el resultado es SIEMPRE una resta: "
+        "se resta el cuadrado del término que cambia de signo, esté en el paréntesis que "
+        "esté."
     ),
     "definition_symbols": [
         {
@@ -370,10 +370,11 @@ CONTENT = {
             "kind": "text_exact",
             "tipo": "estandar",
             "prompt": (
-                r"Multiplica $(x+6)(x-6)$. Usa $\wedge$ para el exponente, así: x^2-36. "
-                "No dejes espacios."
+                r"Multiplica $(x+6)(x-6)$. Usa $\wedge$ para el exponente, así: 5y^2-7. "
+                "Escribe primero el término con x², y no dejes espacios."
             ),
             "answer": "x^2-36",
+            "accepted": ["-36+x^2"],
             "hints": {
                 "n1": "Las tiras del medio se anulan: quedan dos términos.",
                 "n2": "El cuadrado del primero es x².",
@@ -516,7 +517,7 @@ CONTENT = {
         "eyebrow": "¿Se anula el término del medio?",
         "title": "Cuándo el cuño deja dos piezas y cuándo tres",
         "intro": (
-            "Todo el nodo cabe en una pregunta: ¿los dos productos cruzados son opuestos? "
+            "Toda la lección cabe en una pregunta: ¿los dos productos cruzados son opuestos? "
             "Si lo son, se van. Si no, se quedan."
         ),
         "rows": [
@@ -610,11 +611,11 @@ CONTENT = {
         ),
         "polya": {
             "comprender": "Son conjugados, con xⁿ de primer término y 1 de segundo.",
-            "planear": "Aplico el troquel, x^{2n} − 1, y luego sustituyo.",
+            "planear": r"Aplico el troquel, $x^{2n}-1$, y luego sustituyo.",
             "ejecutar": "Con n = 3 queda x⁶ − 1; con x = 2, 64 − 1 = 63.",
             "comprobar": "Directo, (8 + 1)(8 − 1) = 9 · 7 = 63 ✓.",
         },
-        "prompt": "¿Cuántos dedos de greca ocupa?",
+        "prompt": "¿Cuántos dedos cuadrados de greca ocupa?",
         "answer": "63",
         "hints": {
             "n1": "Con n = 3 y x = 2, ¿cuánto vale xⁿ?",
@@ -683,7 +684,7 @@ CONTENT = {
             "y queda una resta."
         ),
         "fb_p02_e1_sum": (
-            "Ese más es el error del nodo. El segundo cuadrado sale de multiplicar +b por "
+            "Ese más es el error de esta lección. El segundo cuadrado sale de multiplicar +b por "
             "−b, y eso da −b². Con a = 10 y b = 3: 91, no 109."
         ),
         "fb_p02_e1_middle": (

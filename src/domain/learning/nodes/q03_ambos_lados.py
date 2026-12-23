@@ -35,7 +35,7 @@ CONTENT = {
     "house": "El puente colgante",
     "guide": "Kusi",
     "finish_label": "Subir a las terrazas de cultivo",
-    "title": "Todo lo que cruza el igual cambia de signo, también la x",
+    "title": "Todo término que cruza el igual cambia de signo, también el de la x",
     "intro": (
         "En el depósito la x estaba sola en un lado y los números en el otro. Sobre el río "
         "eso ya no pasa: hay incógnita en las dos orillas, y antes de despejar hay que "
@@ -100,8 +100,9 @@ CONTENT = {
             "orilla trenza su mitad con rollos de soga que miden todos lo mismo, y al final "
             "las dos mitades tienen que medir igual o el puente queda torcido.\n\n"
             "Kusi le explica a KatIA el problema de esta mañana:\n\n"
-            "«La orilla izquierda tiene 5 rollos y le cortaron 3 metros. La derecha tiene 2 "
-            "rollos y 9 metros sueltos. En letras: $5x-3=2x+9$.»\n\n"
+            "«La orilla izquierda tiene 5 rollos y le cortaron 3 brazas, lo que miden unos "
+            "brazos abiertos. La derecha tiene 2 rollos y 9 brazas sueltas. En letras: "
+            "$5x-3=2x+9$.»\n\n"
             "«El trenzador de la izquierda juntó los rollos: 5x + 2x = 9 + 3, siete rollos "
             "que miden 12. Cortaron la soga según su cuenta, y las dos mitades no se "
             "encontraron en el medio del río.»"
@@ -114,7 +115,10 @@ CONTENT = {
             "format": "acotado",
             "prompt": "Escoge lo que más se acerque a lo que crees. Cualquiera vale.",
             "options": [
-                {"id": "cambia", "text": "Sí cambia: todo lo que cruza el igual cambia de signo"},
+                {
+                    "id": "cambia",
+                    "text": "Sí cambia: todo término que cruza el igual cambia de signo",
+                },
                 {"id": "letra", "text": "No cambia: las x son semejantes y se juntan como estén"},
                 {"id": "lado", "text": "Depende de hacia qué orilla se lleve"},
             ],
@@ -137,20 +141,21 @@ CONTENT = {
                 "label": "Restando 2x a las dos orillas",
                 "context": r"$5x-3=2x+9$",
                 "fraction": r"5x-2x-3=2x-2x+9\ \Rightarrow\ 3x-3=9",
-                "division": r"3x=12,\ x=4:\quad 17=17\ \checkmark",
+                "division": r"3x=12\ \Rightarrow\ x=4\qquad 17=17\ \checkmark",
                 "note": (
                     "Cada orilla perdió dos rollos. En la derecha desaparecen; en la "
-                    "izquierda quedan tres. El puente cuadra: 17 metros a cada lado."
+                    "izquierda quedan tres. El puente cuadra: 17 brazas a cada lado."
                 ),
             },
             {
                 "label": "Juntando los rollos como estaban",
                 "context": r"$5x-3=2x+9$",
                 "fraction": r"5x+2x=9+3\ \Rightarrow\ 7x=12",
-                "division": r"x=\dfrac{12}{7}:\quad \dfrac{39}{7}\neq\dfrac{87}{7}",
+                "division": r"x=\dfrac{12}{7}\qquad \dfrac{39}{7}\neq\dfrac{87}{7}",
                 "note": (
                     "El 3 cruzó bien, cambiando de signo. Los dos rollos cruzaron sin "
-                    "cambiarlo: a la izquierda se le sumaron, a la derecha nadie se los quitó."
+                    "cambiarlo: a la izquierda se le sumaron y a la derecha se le quitaron, así "
+                    "que cada orilla recibió una operación distinta."
                 ),
             },
         ],
@@ -213,7 +218,7 @@ CONTENT = {
                 "Resto 2x a las dos orillas: 5x − 2x − 3 = 9, es decir, 3x − 3 = 9.",
                 "Sumo 3 a las dos orillas: 3x = 12.",
                 "Divido entre 3: x = 4.",
-                "Compruebo en cada orilla: 5 · 4 − 3 = 17 y 2 · 4 + 9 = 17 ✓. Cada rollo mide 4 metros.",
+                "Compruebo en cada orilla: 5 · 4 − 3 = 17 y 2 · 4 + 9 = 17 ✓. Cada rollo mide 4 brazas.",
             ],
             "solution": r"$5x-3=2x+9\ \Rightarrow\ 3x=12\ \Rightarrow\ x=4$",
             "self_explanation": {
@@ -281,8 +286,8 @@ CONTENT = {
                 "Regla para no volver a caer: antes de juntar semejantes, pregúntate de qué orilla viene cada término.",
             ],
             "solution": (
-                "x = 4. Las x se reúnen con la misma regla que los números: cruzar es cambiar "
-                "de signo."
+                "x = 4. Las x se reúnen con la misma regla que los números: todo término que "
+                "cruza el igual cambia de signo."
             ),
         },
     ],
@@ -431,7 +436,7 @@ CONTENT = {
             },
             "misconception_by_option": {
                 "first": "el_menos_solo_afecta_al_primero",
-                "all": "habito_error_de_calculo_no_de_metodo",
+                "all": "el_menos_solo_afecta_al_primero",
             },
             "hints": {
                 "n1": "El menos de delante cambia el signo de los dos términos de dentro.",
@@ -606,8 +611,9 @@ CONTENT = {
             },
         ],
         "outro": (
-            "La regla en una línea: **cruzar es cambiar de signo, para números y para letras.** "
-            "Los semejantes se juntan después, y la comprobación se hace en las dos orillas."
+            "La regla en una línea: **todo término que cruza el igual cambia de signo, sea "
+            "número o letra.** Los semejantes se juntan después, y la comprobación se hace en "
+            "las dos orillas."
         ),
     },
     "abstraction_question": {
@@ -641,9 +647,9 @@ CONTENT = {
     "closing_item": {
         "id": "C1",
         "statement": (
-            "En la orilla izquierda hay 3 rollos de soga y 14 metros sueltos; en la derecha, "
-            "5 rollos iguales a esos y 2 metros sueltos. Para que el puente quede parejo, las "
-            "dos mitades tienen que medir lo mismo. ¿Cuántos metros mide cada rollo?"
+            "En la orilla izquierda hay 3 rollos de soga y 14 brazas sueltas; en la derecha, "
+            "5 rollos iguales a esos y 2 brazas sueltas. Para que el puente quede parejo, las "
+            "dos mitades tienen que medir lo mismo. ¿Cuántas brazas mide cada rollo?"
         ),
         "polya": {
             "comprender": "Las dos orillas miden lo mismo: 3x + 14 = 5x + 2.",
@@ -651,7 +657,7 @@ CONTENT = {
             "ejecutar": "14 − 2 = 5x − 3x, así que 12 = 2x y x = 6.",
             "comprobar": "3 · 6 + 14 = 32 y 5 · 6 + 2 = 32 ✓.",
         },
-        "prompt": "¿Cuántos metros mide cada rollo?",
+        "prompt": "¿Cuántas brazas mide cada rollo?",
         "answer": "6",
         "hints": {
             "n1": "Escribe las dos mitades y pon el signo igual entre ellas.",
@@ -749,8 +755,8 @@ CONTENT = {
             "−(2x − 3) = −2x + 3."
         ),
         "fb_q03_e4_all": (
-            "El 7 está fuera del paréntesis y no cambia. Lo que cambia es lo de dentro: "
-            "7 − 2x + 3."
+            "El menos cambió el signo del −3, pero no el del 2x. Les toca a los dos términos "
+            "de dentro: −(2x − 3) = −2x + 3, y queda 10 − 2x."
         ),
         "fb_q03_e5_paren": (
             "Ese paso está bien: el trenzador sí multiplicó el 3 por los dos términos, "
@@ -761,8 +767,8 @@ CONTENT = {
             "otro término."
         ),
         "fb_q03_e5_none": (
-            "Sustituye x = 2/5: la izquierda da −54/5 y la derecha −26/5. Las orillas no "
-            "coinciden."
+            r"Sustituye $x=\dfrac{2}{5}$: la izquierda da $-\dfrac{54}{5}$ y la derecha "
+            r"$-\dfrac{26}{5}$. Las orillas no coinciden."
         ),
         "fb_q03_e6_trap": (
             "Con x + 6 = 3x + 2, juntar x + 3x da x = −1, y con −1 las orillas dan 5 y −1. "

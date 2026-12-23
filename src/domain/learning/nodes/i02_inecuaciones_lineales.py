@@ -101,8 +101,8 @@ CONTENT = {
             "Entonces armó 7 cascos, porque 7 es mayor que 6, y la reserva quedó en 4 clavijas.»"
         ),
         "question": (
-            "Si el 6 de la cuenta del aprendiz es correcto, ¿por qué armar 7 cascos vació la "
-            "reserva?"
+            "Si el 6 de la cuenta del aprendiz es correcto, ¿por qué con 7 cascos la reserva "
+            "quedó por debajo de 12?"
         ),
         "attempt": {
             "format": "acotado",
@@ -204,7 +204,7 @@ CONTENT = {
             "title": "Tablas buenas de cada tronco",
             "statement": (
                 "Cada tronco da 3 tablas. De todo el lote se rajan 7 tablas al secarse, y el "
-                "carpintero necesita más de 11 buenas. Con x troncos: $3x-7>11$."
+                "carpintero necesita más de 11 buenas. Con $x$ troncos: $3x-7>11$."
             ),
             "latex": r"3x-7>11",
             "image_slot": False,
@@ -213,7 +213,8 @@ CONTENT = {
                 "Divido los dos lados entre 3, que es positivo: x > 6. El sentido se conserva.",
                 "Compruebo un valor de dentro: con x = 7, 21 − 7 = 14 y 14 > 11. ✓",
                 "Compruebo el borde: con x = 6, 18 − 7 = 11 y 11 > 11 es falso. El 6 no cuenta.",
-                "La solución es x > 6, el intervalo (6, +∞).",
+                "La solución es x > 6, el intervalo (6, +∞). Como los troncos se cuentan "
+                "enteros, hacen falta al menos 7.",
             ],
             "solution": r"$x>6$, es decir, $x\in(6,\,+\infty)$",
         },
@@ -315,10 +316,11 @@ CONTENT = {
                 "presentation": "avanzado",
                 "statement": (
                     r"Solo el planteamiento: $2(x-3)-5x\ge 9$. Quita el paréntesis, agrupa y "
-                    "decide si en algún paso cambia el sentido."
+                    "decide si en algún paso cambia el sentido. ¿Cuál es el MAYOR entero que "
+                    "cumple?"
                 ),
                 "given_steps": [],
-                "blanks": [{"id": "P3-b1", "label": r"x\le", "answer": "-5"}],
+                "blanks": [{"id": "P3-b1", "label": r"\text{mayor entero}=", "answer": "-5"}],
             },
         ],
     },
@@ -548,7 +550,7 @@ CONTENT = {
         "eyebrow": "¿Se invierte el sentido?",
         "title": "Cada paso del astillero, con su veredicto",
         "intro": (
-            "En todas las filas aparece al menos un negativo. La pregunta es si el paso, el "
+            "En casi todas las filas aparece algún negativo. La pregunta es si el paso, el "
             "que se hace a los dos lados, le da la vuelta a la desigualdad."
         ),
         "rows": [

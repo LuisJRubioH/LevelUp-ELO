@@ -36,8 +36,8 @@ CONTENT = {
     "intro": (
         "Los tres troqueles anteriores pedían que los paréntesis fueran iguales o espejo. "
         "Aquí solo comparten el primer término, y los dos cruzados ya no se cancelan ni se "
-        "duplican: se suman. Ese es el troquel más general de la sala — y los otros tres "
-        "van a salir de él."
+        "duplican: se suman. Ese es el troquel más general de la sala — y dos de los "
+        "anteriores van a salir de él."
     ),
     # --- Bloque 2 · Mini-diagnóstico -----------------------------------------
     "diagnostic": {
@@ -81,8 +81,8 @@ CONTENT = {
         "eyebrow": "KatIA · En la bandeja de parejas",
         "title": "La bandeja que se llenó de más",
         "body": (
-            "Sobre la última mesa hay bandejas de casillas. Cada bandeja se llena con dos "
-            "fichas por casilla, y las fichas vienen en juegos que comparten una medida.\n\n"
+            "Sobre la última mesa hay bandejas de casillas. Cada bandeja se llena con una "
+            "ficha por casilla, y las bandejas vienen en juegos que comparten una medida.\n\n"
             "Rayhana saca un registro del cajón:\n\n"
             "«Un juego medía 12 por 13. Doce es diez y dos; trece es diez y tres. El "
             "aprendiz vio los dieces y los números sueltos y anotó: cien más seis, ciento "
@@ -148,8 +148,9 @@ CONTENT = {
     "definition": (
         "Cuando dos binomios comparten el primer término, el resultado tiene tres términos: "
         "el cuadrado del común, la SUMA de los no comunes multiplicada por el común, y el "
-        "PRODUCTO de los no comunes. Los signos entran en la suma y en el producto: si un no "
-        "común es negativo, resta en el medio y cambia el signo del último."
+        "PRODUCTO de los no comunes. Los signos entran en la suma y en el producto: cada no "
+        "común va con su signo. Si uno solo es negativo, el último sale negativo, y el medio "
+        "puede salir positivo, negativo o cero según cuál pese más."
     ),
     "definition_symbols": [
         {
@@ -236,7 +237,7 @@ CONTENT = {
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
             "error_latex": r"(x+3)(x+4)=x^{2}+12",
             "error_note": (
-                "Multiplicó los extremos y los no comunes, y se saltó los dos cruzados. "
+                "Multiplicó la x por la x y el 3 por el 4, y se saltó los dos cruzados. "
                 "Otra vez el término del medio."
             ),
             "correct_version": {
@@ -378,10 +379,17 @@ CONTENT = {
             "kind": "text_exact",
             "tipo": "estandar",
             "prompt": (
-                r"Multiplica $(x+1)(x+2)$. Usa $\wedge$ para el exponente, así: x^2+3x+2. "
-                "No dejes espacios."
+                r"Multiplica $(x+1)(x+2)$. Usa $\wedge$ para el exponente, así: 4y^2-y+9. "
+                "Escribe primero el término con x², y no dejes espacios."
             ),
             "answer": "x^2+3x+2",
+            "accepted": [
+                "x^2+2+3x",
+                "3x+x^2+2",
+                "3x+2+x^2",
+                "2+x^2+3x",
+                "2+3x+x^2",
+            ],
             "hints": {
                 "n1": "El primer término es x².",
                 "n2": "El del medio lleva la suma: 1 + 2.",
@@ -438,7 +446,7 @@ CONTENT = {
             "misconception_by_option": {
                 "last": "ignora_los_signos_en_el_producto",
                 "first": "suma_los_terminos_comunes",
-                "none": "intercambia_suma_y_producto",
+                "none": "ignora_los_signos_en_la_suma",
             },
             "hints": {
                 "n1": "El último está bien: (−11) · 10 = −110.",
@@ -523,10 +531,10 @@ CONTENT = {
     # --- Bloque 9 · Cierre -----------------------------------------------------
     "closure": {
         "eyebrow": "¿Qué manda en el término del medio?",
-        "title": "Los cuatro troqueles eran uno",
+        "title": "Dos troqueles eran este mismo",
         "intro": (
-            "Este es el troquel general de la sala. Los otros tres se obtienen eligiendo qué "
-            "son los dos no comunes."
+            "Este es el troquel general de la sala. La matriz cuadrada y el cuño de la cenefa "
+            "se obtienen eligiendo qué son los dos no comunes."
         ),
         "rows": [
             {
@@ -548,7 +556,7 @@ CONTENT = {
                 "symbol": r"(x-2)(x-3)",
                 "latex": r"x^{2}-5x+6",
                 "closed": "yes",
-                "note": "Medio negativo, último positivo. Dos negativos multiplicados suman.",
+                "note": "Medio negativo, último positivo: dos negativos multiplicados dan positivo.",
             },
             {
                 "name": "Los dos iguales",
@@ -583,7 +591,7 @@ CONTENT = {
         ],
         "outro": (
             "La regla en una línea: **el medio lleva la suma de los no comunes; el último, "
-            "su producto.** Y los tres troqueles anteriores de la sala son casos particulares "
+            "su producto.** Y dos troqueles anteriores de la sala son casos particulares "
             "de este: cuando los no comunes son iguales sale el cuadrado, y cuando son "
             "opuestos sale la diferencia de cuadrados."
         ),
@@ -700,7 +708,7 @@ CONTENT = {
             "el último su PRODUCTO."
         ),
         "fb_p04_e1_nomid": (
-            "Ese es el error del nodo. Con x = 10, a = 2 y b = 3 tu respuesta da 106 y la "
+            "Ese es el error de esta lección. Con x = 10, a = 2 y b = 3 tu respuesta da 106 y la "
             "bandeja lleva 156: faltan las 50 del término del medio."
         ),
         "fb_p04_e1_swap": (
@@ -734,9 +742,9 @@ CONTENT = {
     },
     "closing": (
         "Con esto la sala de los troqueles queda cerrada. Tienes cuatro estampas, y acabas de "
-        "ver que en realidad son una sola con distintos ajustes: cuando los dos no comunes "
-        "son iguales sale el cuadrado, cuando son opuestos sale la diferencia de cuadrados, y "
-        "cuando el molde sube un piso salen cuatro capas. En el almacén de la caravana te "
+        "ver que dos son esta misma con distintos ajustes: cuando los dos no comunes son "
+        "iguales sale el cuadrado y cuando son opuestos sale la diferencia de cuadrados. El "
+        "molde de tres capas es el cuadrado con una vuelta más. En el almacén de la caravana te "
         "espera el trabajo contrario: llegan fardos ya estampados y hay que averiguar con qué "
         "troquel se hicieron."
     ),

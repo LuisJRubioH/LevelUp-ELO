@@ -55,7 +55,7 @@ CONTENT = {
                 "expected": "one",
                 "misconception_by_option": {
                     "zero": "cancelar_completo_da_cero",
-                    "seven": "confunde_division_con_resta",
+                    "seven": "no_divide_los_coeficientes",
                 },
             },
             {
@@ -138,7 +138,8 @@ CONTENT = {
     "definition": (
         "Para DIVIDIR dos monomios se dividen los coeficientes y, en cada letra, se RESTAN "
         "los exponentes. Si el exponente de arriba es mayor, la letra queda arriba; si es "
-        "menor, queda abajo; si son iguales, la letra desaparece y en su lugar hay un 1. "
+        "menor, queda abajo; si son iguales, la letra desaparece y en su lugar hay un 1 "
+        "(siempre que la letra no valga 0, porque entre 0 no se reparte). "
         "Los coeficientes tienen su propia cuenta: aunque las letras se vayan, el número "
         "que resulte de dividirlos se queda."
     ),
@@ -176,7 +177,7 @@ CONTENT = {
             "title": "Dos cuentas separadas",
             "statement": (
                 "Suben 12c⁴ cántaros y se reparten entre 3c² aguadores, donde c es el "
-                "número de cuerdas de acarreo. ¿Cuántos cántaros toca a cada uno?"
+                "número de turnos de agua del día. ¿Cuántos cántaros le tocan a cada uno?"
             ),
             "latex": r"\dfrac{12c^{4}}{3c^{2}}",
             "image_slot": False,
@@ -197,8 +198,8 @@ CONTENT = {
             "eyebrow": "Ejemplo 2 · Cuando las letras se van y el número no",
             "title": "Lo que sobrevive a la cancelación",
             "statement": (
-                "Otra jornada: suben 15a³ cántaros y hay 5a³ aguadores. ¿Cuántos toca a "
-                "cada uno?"
+                "Otra jornada: suben 15a³ cántaros y hay 5a³ aguadores. ¿Cuántos le tocan "
+                "a cada uno?"
             ),
             "latex": r"\dfrac{15a^{3}}{5a^{3}}",
             "image_slot": False,
@@ -238,7 +239,7 @@ CONTENT = {
                     },
                     {
                         "wrong": "Ración por aguador: 0 cántaros",
-                        "right": "Ración por aguador: 1 cántaro, que es justo lo que había",
+                        "right": "Ración por aguador: 1 cántaro, porque hay tantos cántaros como aguadores",
                     },
                 ],
             },
@@ -265,9 +266,9 @@ CONTENT = {
                 "id": "P1",
                 "missing": "last",
                 "statement": r"Divide $\dfrac{20c^{5}}{4c^{2}}$.",
-                "given_steps": [r"20\div 4=5", r"5-2=3"],
+                "given_steps": [r"20\div 4=5"],
                 "blanks": [
-                    {"id": "P1-b1", "label": r"\text{exponente del resultado}=", "answer": "3"}
+                    {"id": "P1-b1", "label": r"\text{exponente de }c:\ 5-2=", "answer": "3"}
                 ],
             },
             {
@@ -362,8 +363,8 @@ CONTENT = {
             "kind": "text_exact",
             "tipo": "estandar",
             "prompt": (
-                r"Divide $\dfrac{20c^{6}}{5c^{2}}$ y escribe el resultado. Usa $\wedge$ "
-                "para el exponente, así: 4c^4. No dejes espacios."
+                r"Divide $\dfrac{20c^{6}}{5c^{2}}$ y escribe el resultado. Para el exponente "
+                "usa el signo ^, así: 7x^3."
             ),
             "answer": "4c^4",
             "hints": {
@@ -378,7 +379,7 @@ CONTENT = {
             "tipo": "estandar",
             "prompt": (
                 r"Suben $18c^{4}$ cántaros y hay $6c^{2}$ aguadores. Con $c=2$, ¿cuántos "
-                "cántaros toca a cada aguador?"
+                "cántaros le tocan a cada aguador?"
             ),
             "expr": r"\dfrac{18c^{4}}{6c^{2}}=3c^{2},\quad c=2",
             "answer": "12",
@@ -494,7 +495,7 @@ CONTENT = {
             "tipo": "transferencia",
             "prompt": (
                 r"El censo dice que subieron $30a^{4}$ cántaros y que hay $10a^{4}$ "
-                r"aguadores. Con $a=5$, ¿cuántos cántaros toca a cada aguador?"
+                r"aguadores. Con $a=5$, ¿cuántos cántaros le tocan a cada aguador?"
             ),
             "expr": r"\dfrac{30a^{4}}{10a^{4}},\quad a=5",
             "answer": "3",
@@ -565,7 +566,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres repartos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres repartos trabajados en esta lección?",
         "thumbnails": [
             r"\dfrac{12c^{4}}{3c^{2}}",
             r"\dfrac{15a^{3}}{5a^{3}}",
@@ -598,16 +599,16 @@ CONTENT = {
         "id": "CIERRE",
         "statement": (
             "Censo de cierre de la jornada: subieron 24a⁵ cántaros y bajaron a repartirlos "
-            "entre 8a⁵ aguadores, con a el número de aguadas del día. Hoy hubo 4 aguadas. "
+            "entre 8a⁵ aguadores, con a el número de aguadas del día. Hoy hubo 2 aguadas. "
             "¿Cuántos cántaros le tocan a cada aguador?"
         ),
         "polya": {
             "comprender": "Es un reparto: cántaros entre aguadores. Arriba y abajo llevan la misma letra con el mismo exponente.",
             "planear": "Divido coeficientes (24 ÷ 8) y resto exponentes (5 − 5). Después miro qué queda.",
             "ejecutar": "24 ÷ 8 = 3, y 5 − 5 = 0, así que a⁰ = 1. Queda 3 · 1 = 3.",
-            "comprobar": "Con a = 4: arriba 24 · 1024 y abajo 8 · 1024; la potencia se va y quedan 24 ÷ 8 = 3 ✓. El resultado no depende de a.",
+            "comprobar": "Con a = 2: arriba 24 · 32 = 768 y abajo 8 · 32 = 256; 768 ÷ 256 = 3 ✓. El resultado no depende de a.",
         },
-        "prompt": "¿Cuántos cántaros toca a cada aguador?",
+        "prompt": "¿Cuántos cántaros le tocan a cada aguador?",
         "answer": "3",
         "hints": {
             "n1": "Las letras son idénticas arriba y abajo.",
@@ -647,7 +648,7 @@ CONTENT = {
                 "expected": "one",
                 "misconception_by_option": {
                     "zero": "cancelar_completo_da_cero",
-                    "nine": "confunde_division_con_resta",
+                    "nine": "no_divide_los_coeficientes",
                 },
             },
             {

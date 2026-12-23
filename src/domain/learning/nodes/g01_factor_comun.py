@@ -90,9 +90,10 @@ CONTENT = {
             "pesa, se abre y se anota en el albarán: de cuántos bultos iguales está hecho "
             "cada fardo.\n\n"
             "Salim empuja hacia KatIA un albarán tachado:\n\n"
-            "«Entró un fardo de 6 arrobas de comino y 9 de comino molido. El mozo vio que "
-            "los dos números se partían entre 3 y anotó: tres partes, una de 2 y otra de 3.»\n\n"
-            "«Pero los dos bultos también compartían el molido. El fardo aún se podía partir "
+            "«Entró un fardo de 6 arrobas de comino en grano y 9 de comino molido. El mozo vio "
+            "que los dos números se partían entre 3 y anotó: 3 veces lo mismo, 2 de grano y 3 "
+            "de molido.»\n\n"
+            "«Pero los dos bultos también compartían el comino. El fardo aún se podía partir "
             "otra vez, y el albarán salió firmado a medias. Tuvimos que desatarlo todo y "
             "volver a empezar.»"
         ),
@@ -284,7 +285,7 @@ CONTENT = {
                 "blanks": [
                     {
                         "id": "P1-b1",
-                        "label": r"8x^{3}\div 4x^{2}\ \text{, coeficiente}=",
+                        "label": r"\text{coeficiente de }8x^{3}\div 4x^{2}=",
                         "answer": "2",
                     }
                 ],
@@ -295,8 +296,7 @@ CONTENT = {
                 "statement": r"Factoriza $2ax+2ay+3bx+3by$ agrupando.",
                 "given_steps": [r"2a(x+y)+3b(x+y)"],
                 "blanks": [
-                    {"id": "P2-b1", "label": r"\text{términos del binomio común}=", "answer": "2"},
-                    {"id": "P2-b2", "label": r"\text{factores del resultado}=", "answer": "2"},
+                    {"id": "P2-b1", "label": r"(x+y)(2a+\square\, b),\ \square=", "answer": "3"},
                 ],
             },
             {
@@ -342,7 +342,7 @@ CONTENT = {
         "insight": (
             "El segundo. Multiplicar de vuelta solo comprueba que la igualdad es cierta, y "
             "una factorización incompleta también es cierta: 2x²(6x + 4) da exactamente el "
-            "mismo fardo. Por eso la comprobación de este nodo no es multiplicar, es "
+            "mismo fardo. Por eso la comprobación de esta lección no es multiplicar, es "
             "MIRAR DENTRO: si lo que queda en el paréntesis todavía comparte un número o una "
             "letra, el trabajo sigue abierto."
         ),
@@ -462,7 +462,7 @@ CONTENT = {
             "misconception_by_option": {
                 "yes": "factor_comun_incompleto",
                 "wrong": "multiplica_en_vez_de_factorizar",
-                "other": "divide_mal_al_sacar_el_factor",
+                "other": "no_verifica_la_condicion_de_comun",
             },
             "hints": {
                 "n1": "La agrupación tiene dos pasos, y este es solo el primero.",
@@ -504,7 +504,7 @@ CONTENT = {
             "misconception_by_option": {
                 "true": "factor_comun_incompleto",
                 "true_mono": "factor_comun_incompleto",
-                "false_never": "multiplica_en_vez_de_factorizar",
+                "false_never": "desprecia_la_comprobacion",
             },
             "hints": {
                 "n1": "Prueba con 2x²(6x + 4): multiplica y mira qué sale.",
@@ -574,7 +574,7 @@ CONTENT = {
             {
                 "name": "Agrupación a medio hacer",
                 "symbol": r"b(3a-2c)+4d(3a-2c)",
-                "latex": r"(3a-2c)(b+4d)",
+                "latex": r"b(3a-2c)+4d(3a-2c)=(3a-2c)(b+4d)",
                 "closed": "no",
                 "note": (
                     "Los dos sumandos dejaron el mismo binomio y ese binomio todavía no se "
@@ -591,7 +591,7 @@ CONTENT = {
             {
                 "name": "Se esperaba agrupar y no salía",
                 "symbol": r"2x(x+3+4x^{2}-5x^{3})",
-                "latex": r"2x^{2}+6x+8x^{3}-10x^{4}",
+                "latex": r"2x^{2}+6x+8x^{3}-10x^{4}=2x(x+3+4x^{2}-5x^{3})",
                 "closed": "partial",
                 "note": (
                     "Por agrupación NO se puede: ninguna pareja deja el mismo binomio. Por "
@@ -726,7 +726,7 @@ CONTENT = {
         ),
         "fb_g01_e1_half": (
             "Es cierto, pero no está terminado: dentro quedan 2x² y 3x, y los dos llevan una "
-            "x. Ese es el error del nodo."
+            "x. Ese es el error de esta lección."
         ),
         "fb_g01_e1_letter": (
             "Sacaste la letra y dejaste el número: dentro quedan 6 y 9, que comparten un 3."

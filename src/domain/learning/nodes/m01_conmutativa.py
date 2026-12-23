@@ -85,8 +85,8 @@ CONTENT = {
             "el bastidor hay una palanca que intercambia las bocas: lo que iba por la "
             "izquierda pasa a la derecha y al revés.\n\n"
             "El operario lleva años tirando de esa palanca cuando se equivoca al cargar. "
-            "«Da igual el lado», dice. Hoy la prensa está configurada para dividir, tiró de "
-            "la palanca por costumbre, y salió una pieza que no encaja en ningún molde."
+            "«Da igual el lado», dice. Hoy la prensa está configurada para dividir; el operario "
+            "tiró de la palanca por costumbre y salió una pieza que no encaja en ningún molde."
         ),
         "question": "¿En qué operaciones se puede tirar de la palanca sin que cambie la pieza que sale?",
         "image": "/leccion/03-prealg-n3-fabrica/m01-conmutativa-katia-v4.webp",
@@ -139,8 +139,8 @@ CONTENT = {
     "definition_katex": r"a+b=b+a\qquad a\times b=b\times a",
     "definition": (
         "Una operación es conmutativa si intercambiar sus dos números no cambia el "
-        "resultado. La suma y la multiplicación lo son; la resta, la división y la "
-        "potenciación no."
+        "resultado. La suma y la multiplicación lo son; la resta, la división, la "
+        "potenciación y la radicación no."
     ),
     "definition_symbols": [
         {
@@ -161,7 +161,7 @@ CONTENT = {
         {
             "symbol": r"a\div b\neq b\div a",
             "reads": "la división no conmuta",
-            "means": "salvo cuando a = b y ninguno es 0",
+            "means": "salvo cuando a y b son iguales u opuestos, y ninguno es 0",
         },
         {
             "symbol": r"a^{b}\neq b^{a}",
@@ -183,7 +183,11 @@ CONTENT = {
             "steps": [
                 "Sumando: 25 + 4 = 29 y 4 + 25 = 29. Los dos órdenes coinciden.",
                 "Multiplicando: 25 × 4 = 100 y 4 × 25 = 100. También coinciden.",
-                "Coincidir no significa que dé igual para TRABAJAR: 4 × 25 se calcula de cabeza mucho más rápido.",
+                (
+                    "Coincidir no significa que dé igual para TRABAJAR: si llega una tercera "
+                    "placa, como en 25 × 7 × 4, juntar primero 25 × 4 = 100 deja 100 × 7 = 700 "
+                    "de cabeza."
+                ),
                 "La conmutativa no cambia el resultado; cambia lo cómodo que es llegar a él.",
                 "Por eso el operario puede tirar de la palanca cuando la prensa suma o multiplica: solo gana comodidad.",
             ],
@@ -287,11 +291,11 @@ CONTENT = {
                 "presentation": "avanzado",
                 "statement": (
                     "Solo el planteamiento: la prensa está configurada para elevar. Cargan "
-                    "placas de 2 y 4. Calcula el resultado en el orden 2 elevado a 4."
+                    "placas de 2 y 5. Calcula el resultado en el orden 2 elevado a 5."
                 ),
                 "given_steps": [],
                 "blanks": [
-                    {"id": "P3-b1", "label": r"2^{4}=", "answer": "16"},
+                    {"id": "P3-b1", "label": r"2^{5}=", "answer": "32"},
                 ],
             },
         ],
@@ -303,12 +307,12 @@ CONTENT = {
         "methods": [
             {
                 "label": "Método 1 · En el orden escrito",
-                "steps": [r"4\times 17=68", r"68\times 25=1700"],
+                "steps": [r"4\times 17=68", r"68\times 25=1\,700"],
                 "note": "Fiel al enunciado, pero 68 × 25 no sale de cabeza.",
             },
             {
                 "label": "Método 2 · Reordenar primero",
-                "steps": [r"4\times 25=100", r"100\times 17=1700"],
+                "steps": [r"4\times 25=100", r"100\times 17=1\,700"],
                 "note": "Usa la conmutativa para juntar los factores cómodos.",
             },
         ],
@@ -417,7 +421,10 @@ CONTENT = {
             "confidence": "fija",
             "prompt": r"¿Es verdadera o falsa? «Para cualesquiera $a$ y $b$: $a\div b=b\div a$.»",
             "options": [
-                {"id": "false_unless", "text": "Falsa: solo coinciden si a = b y ninguno es 0"},
+                {
+                    "id": "false_unless",
+                    "text": "Falsa: solo coinciden si a y b son iguales u opuestos, y ninguno es 0",
+                },
                 {"id": "true", "text": "Verdadera: el orden nunca importa"},
                 {"id": "false_never", "text": "Falsa: nunca pueden coincidir"},
                 {"id": "true_positive", "text": "Verdadera si los dos son positivos"},
@@ -458,7 +465,7 @@ CONTENT = {
             "kind": "single_select",
             "tipo": "transferencia",
             "prompt": (
-                "El operario quiere reordenar «40 − 8 × 5» poniendo el 5 delante del 8. "
+                "El operario quiere reordenar «45 − 8 × 5» poniendo el 5 delante del 8. "
                 "¿Puede hacerlo?"
             ),
             "options": [
@@ -571,8 +578,8 @@ CONTENT = {
         "polya": {
             "comprender": "Me dan tres factores y me piden el producto, calculable de cabeza.",
             "planear": "La multiplicación conmuta, así que reordeno para juntar los factores que den un número redondo.",
-            "ejecutar": "50 × 2 = 100 → 100 × 17 = 1700.",
-            "comprobar": "En el orden original: 50 × 17 = 850, y 850 × 2 = 1700. Coincide.",
+            "ejecutar": "50 × 2 = 100 → 100 × 17 = 1 700.",
+            "comprobar": "En el orden original: 50 × 17 = 850, y 850 × 2 = 1 700. Coincide.",
         },
         "prompt": "¿Cuánto sale?",
         "answer": "1700",
@@ -673,7 +680,7 @@ CONTENT = {
             "2 ÷ 8 y compáralos."
         ),
         "fb_m01_e5_never": (
-            "Casi: fallan casi siempre, pero hay un caso donde coinciden. → Prueba con a = b = 4."
+            "Casi: fallan casi siempre, pero hay casos donde coinciden. → Prueba con a = b = 4."
         ),
         "fb_m01_e5_positive": (
             "8 y 2 son los dos positivos y aun así falla. → Calcula las dos divisiones."
@@ -683,7 +690,8 @@ CONTENT = {
             "una operación concreta. → Mira qué operación conecta al 8 con el 5."
         ),
         "fb_m01_e7_all": (
-            "Mover el 40 al final sí cambiaría el resultado. No todo se puede mover. "
+            "Mover el 45 al final sí cambiaría el resultado: 45 − 40 = 5, pero 40 − 45 = −5. "
+            "No todo se puede mover. "
             "→ Di exactamente qué dos números se pueden intercambiar aquí y por qué."
         ),
         "fb_m01_e7_paren": (

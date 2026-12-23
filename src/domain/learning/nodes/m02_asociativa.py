@@ -76,8 +76,8 @@ CONTENT = {
             "lingotes no entran de uno en uno: entran por TANDAS. El fundidor decide qué "
             "lingotes van juntos en cada tanda y en qué orden se funden las tandas.\n\n"
             "Con lingotes iguales daba igual cómo los agrupara, así que el fundidor dejó de "
-            "pensarlo. Hoy le llegaron tres piezas donde una hay que RETIRAR del crisol, no "
-            "añadirla. Agrupó como siempre, y la colada salió con un peso que no era el "
+            "pensarlo. Hoy le llegaron tres piezas, y dos de ellas había que RETIRARLAS del "
+            "crisol, no añadirlas. Agrupó como siempre, y la colada salió con un peso que no era el "
             "encargado."
         ),
         "question": "¿Cambiar qué va junto con qué puede cambiar el resultado?",
@@ -131,8 +131,8 @@ CONTENT = {
     "definition_katex": r"(a+b)+c=a+(b+c)\qquad (a\times b)\times c=a\times(b\times c)",
     "definition": (
         "Una operación es asociativa si cambiar la agrupación de tres números no cambia el "
-        "resultado. La suma y la multiplicación lo son; la resta, la división y la "
-        "potenciación no."
+        "resultado. La suma y la multiplicación lo son; la resta, la división, la "
+        "potenciación y la radicación no."
     ),
     "definition_symbols": [
         {
@@ -167,22 +167,22 @@ CONTENT = {
             "eyebrow": "Ejemplo 1 · Suma y multiplicación",
             "title": "La tanda que se puede rearmar",
             "statement": (
-                "El horno debe fundir lingotes de 2, 5 y 19, sumando sus pesos. ¿Conviene "
+                "El horno debe fundir lingotes de 6, 19 y 1, sumando sus pesos. ¿Conviene "
                 "alguna agrupación concreta?"
             ),
-            "latex": r"(2+5)+19=2+(5+19)",
+            "latex": r"(6+19)+1=6+(19+1)",
             "image_slot": False,
             "steps": [
-                "Primera agrupación: (2 + 5) + 19 = 7 + 19 = 26.",
-                "Segunda agrupación: 2 + (5 + 19) = 2 + 24 = 26.",
+                "Primera agrupación: (6 + 19) + 1 = 25 + 1 = 26.",
+                "Segunda agrupación: 6 + (19 + 1) = 6 + 20 = 26.",
                 "Coinciden, así que el fundidor puede armar las tandas como le convenga.",
-                "Y le conviene: si hubiera un 8 y un 2, agruparlos primero da 10 y el resto sale solo.",
+                "Y le conviene: 19 + 1 da 20, y 6 + 20 sale de cabeza.",
                 "La asociativa no cambia el resultado; cambia cuánto trabajo cuesta llegar a él.",
             ],
-            "solution": r"$(2+5)+19=2+(5+19)=26$",
+            "solution": r"$(6+19)+1=6+(19+1)=26$",
             "self_explanation": {
                 "step_index": 3,
-                "prompt": "En el paso 4 se agrupa buscando un 10. ¿Por qué eso es legal aquí y no lo sería en una resta?",
+                "prompt": "En el paso 4 se agrupa buscando un número redondo. ¿Por qué eso es legal aquí y no lo sería en una resta?",
             },
         },
         {
@@ -207,35 +207,35 @@ CONTENT = {
             "eyebrow": "Trampa común",
             "title": "El fundidor que movió el paréntesis",
             "statement": (
-                "El fundidor anota: «Encargo de 30, retirar 7 y retirar 13. Agrupo los dos "
-                "retiros: 30 − (7 − 13) = 30 − (−6) = 36». Y funde 36."
+                "El fundidor anota: «Encargo de 40, retirar 9 y retirar 11. Agrupo los dos "
+                "retiros: 40 − (9 − 11) = 40 − (−2) = 42». Y funde 42."
             ),
-            "latex": r"30-7-13=30-(7-13)",
+            "latex": r"40-9-11=40-(9-11)",
             "trap": True,
             "image_slot": True,
             "image": "/leccion/03-prealg-n3-fabrica/m02-trampa-parentesis.webp",
             "confidence_prompt": "¿Qué tan seguro estás de dónde falla?",
-            "error_latex": r"30-(7\;\underline{-}\;13)",
-            "error_note": "Al meter el 13 dentro del paréntesis le cambió el signo sin darse cuenta: dejó de retirarse y pasó a sumarse.",
+            "error_latex": r"40-(9\;\underline{-}\;11)",
+            "error_note": "Al meter el 11 dentro del paréntesis le cambió el signo sin darse cuenta: dejó de retirarse y pasó a sumarse.",
             "correct_version": {
-                "wrong_latex": r"30-7-13=36",
-                "right_latex": r"30-7-13=30-(7+13)=10",
+                "wrong_latex": r"40-9-11=42",
+                "right_latex": r"40-9-11=40-(9+11)=20",
                 "rows": [
                     {
                         "wrong": "Los retiros se agrupan tal cual dentro del paréntesis",
                         "right": "Al agrupar bajo un menos, los retiros se SUMAN entre sí",
                     },
                     {
-                        "wrong": "Retirar 7 y luego 13 deja más de lo que había",
-                        "right": "Retirar dos veces siempre deja menos: 10, no 36",
+                        "wrong": "Retirar 9 y luego 11 deja más de lo que había",
+                        "right": "Retirar dos veces siempre deja menos: 20, no 42",
                     },
                 ],
             },
-            "explain_prompt": "¿Por qué 36 es imposible sin hacer ninguna cuenta? Escribe la agrupación correcta.",
+            "explain_prompt": "¿Por qué 42 es imposible sin hacer ninguna cuenta? Escribe la agrupación correcta.",
             "steps": [
-                "Sin calcular: se parte de 30 y se retira dos veces. El resultado TIENE que ser menor que 30.",
-                "36 es mayor que 30, así que está mal antes de revisar la aritmética.",
-                "La agrupación correcta es 30 − (7 + 13) = 30 − 20 = 10: bajo un signo menos, los dos retiros se suman.",
+                "Sin calcular: se parte de 40 y se retira dos veces. El resultado TIENE que ser menor que 40.",
+                "42 es mayor que 40, así que está mal antes de revisar la aritmética.",
+                "La agrupación correcta es 40 − (9 + 11) = 40 − 20 = 20: bajo un signo menos, los dos retiros se suman.",
             ],
             "solution": (
                 "Antes de mover un paréntesis en una resta, reescribe todo como sumas con "
@@ -419,8 +419,8 @@ CONTENT = {
             "id": "E6",
             "kind": "numeric",
             "tipo": "transferencia",
-            "prompt": ("Agrupa para calcular de cabeza: 4 × 23 × 25. ¿Cuánto da?"),
-            "expr": r"(4\times 25)\times 23",
+            "prompt": ("Agrupa para calcular de cabeza: 23 × 4 × 25. ¿Cuánto da?"),
+            "expr": r"23\times(4\times 25)",
             "answer": "2300",
             "hints": {
                 "n1": "La multiplicación sí asocia: agrupa lo que te convenga.",
@@ -503,8 +503,8 @@ CONTENT = {
                 "symbol": r"\sqrt[n]{a}",
                 "name": "Radicación",
                 "closed": "no",
-                "latex": r"\sqrt{\sqrt{256}}=\sqrt[4]{256}=4",
-                "note": "Tampoco asocia: el orden en que se anidan las raíces decide el índice final, así que cambiar el agrupamiento cambia el resultado.",
+                "latex": r"\sqrt{\sqrt[4]{256}}=2\neq 16=\sqrt[\sqrt{4}]{256}",
+                "note": "Tampoco asocia: sacar la raíz cuarta y luego la cuadrada da 2, pero usar como índice la raíz cuadrada de 4 da 16.",
             },
         ],
         "outro": (
@@ -514,8 +514,8 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres casos trabajados en este nodo?",
-        "thumbnails": [r"(2+5)+19", r"30-7-13", r"30-(7-13)"],
+        "prompt": "¿Qué comparten los tres casos trabajados en esta estación?",
+        "thumbnails": [r"(6+19)+1", r"30-7-13", r"40-(9-11)"],
         "options": [
             {
                 "id": "grouping",
@@ -656,8 +656,9 @@ CONTENT = {
     },
     "closing": (
         "Los paréntesis construyen la cuenta. Suma y producto dejan reagrupar; resta y "
-        "división no, salvo que reescribas todo como sumas con signo. En la Cinta "
-        "Repartidora se mezclan dos operaciones distintas a la vez."
+        "división no, salvo que reescribas la resta como suma con signo y la división "
+        "como producto por el inverso. En la Cinta Repartidora se mezclan dos "
+        "operaciones distintas a la vez."
     ),
     "validation_status": "F3_M02_11bloques",
 }

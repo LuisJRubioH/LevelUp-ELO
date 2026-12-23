@@ -193,7 +193,7 @@ CONTENT = {
             "eyebrow": "Ejemplo 2 · El brocal del pozo",
             "title": "Una constante escrita con letra",
             "statement": (
-                "El brocal del pozo del patio es circular. Su contorno se calcula con 2·π·r, "
+                "El brocal del pozo del patio es circular. Su contorno se calcula con 2πr, "
                 "donde r es el radio. ¿Qué cambia aquí y qué no?"
             ),
             "latex": r"2\pi r",
@@ -244,7 +244,7 @@ CONTENT = {
             ),
             "steps": [
                 "Mido dos veces el mismo pozo: r vale lo mismo las dos veces y el contorno también.",
-                "Mido otro pozo más ancho: cambia r, y solo r. π sigue valiendo 3,1416.",
+                "Mido otro pozo más ancho: cambia r, y solo r. π sigue valiendo unos 3,1416.",
                 "Regla para no volver a caer: no cuentes letras, pregunta «¿esto puede tomar otro valor?».",
             ],
             "solution": (
@@ -283,7 +283,7 @@ CONTENT = {
                     "trozos de 2 palmos. ¿Cuántos palmos quedan si t = 4?"
                 ),
                 "given_steps": [],
-                "blanks": [{"id": "P3-b1", "label": r"12-2t=", "answer": "4"}],
+                "blanks": [{"id": "P3-b1", "label": r"\text{palmos que quedan}=", "answer": "4"}],
             },
         ],
     },
@@ -304,18 +304,21 @@ CONTENT = {
             {
                 "label": "Método 2 · Probar dos casos",
                 "steps": [
-                    r"t=3:\ g\cdot 3",
-                    r"t=8:\ g\cdot 8",
+                    r"t=3:\ \text{pesan }15\Rightarrow g=15\div 3=5",
+                    r"t=8:\ \text{pesan }40\Rightarrow g=40\div 8=5",
                     r"g\ \text{vale igual en los dos}\Rightarrow\text{constante}",
                 ],
-                "note": "Más lento, pero funciona aunque el enunciado no lo diga con claridad.",
+                "note": (
+                    "Más lento, pero funciona aunque el enunciado no lo diga, si tienes dos "
+                    "casos medidos."
+                ),
             },
         ],
-        "question": "¿Cuál usarías si el registro solo trae la fórmula, sin explicación?",
+        "question": "¿Cuál usarías si el registro solo trae la fórmula y dos pesadas, sin explicación?",
         "insight": (
-            "El segundo. Cuando falta el enunciado, la única prueba fiable es mover una "
-            "cantidad y mirar cuáles se mueven con ella: las que no se inmutan son las "
-            "constantes, estén escritas como estén."
+            "El segundo. Cuando falta el enunciado, la prueba es mirar casos reales: si al "
+            "cambiar t el valor de g sale igual, g es constante, esté escrita como esté. "
+            "Con la fórmula sola no se puede saber: hace falta el enunciado o los datos."
         ),
     },
     # --- Bloque 8 · Práctica ---------------------------------------------------
@@ -462,7 +465,7 @@ CONTENT = {
             "hints": {
                 "n1": "Para tumbar un «todo» basta UN contraejemplo.",
                 "n2": "Piensa en una letra que siempre valga lo mismo.",
-                "n3": "π vale 3,1416 hoy, mañana y en cualquier círculo.",
+                "n3": "π vale unos 3,1416 hoy, mañana y en cualquier círculo.",
             },
         },
         {
@@ -490,15 +493,16 @@ CONTENT = {
             "kind": "numeric",
             "tipo": "transferencia",
             "prompt": (
-                "Una cuerda patrón mide 12 palmos. De ella se cortan t trozos de 2 palmos "
-                "para marcar linderos. Si se cortan 5 trozos, ¿cuántos palmos quedan?"
+                "Un jarro patrón contiene 20 medidas de agua. Para lavar los sellos se sacan "
+                "t cazos de 3 medidas. Si se sacan 4 cazos, ¿cuántas medidas quedan en el "
+                "jarro?"
             ),
-            "expr": r"12-2t,\quad t=5",
-            "answer": "2",
+            "expr": r"20-3t,\quad t=4",
+            "answer": "8",
             "hints": {
-                "n1": "El 12 y el 2 no cambian; lo que cambia es t.",
-                "n2": "Lo cortado es 2 · 5 = 10.",
-                "n3": "12 − 10 = …",
+                "n1": "El 20 y el 3 no cambian; lo que cambia es t.",
+                "n2": "Lo que se saca es 3 · 4 = 12.",
+                "n3": "20 − 12 = …",
             },
         },
     ],
@@ -561,7 +565,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres registros trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres registros trabajados en esta lección?",
         "thumbnails": [r"7v+2", r"2\pi r", r"12-2t"],
         "options": [
             {
@@ -571,7 +575,10 @@ CONTENT = {
             },
             {
                 "id": "not_shape",
-                "text": "En los tres el aspecto del símbolo no basta para clasificarlo",
+                "text": (
+                    "En los tres, para clasificar cada símbolo hay que preguntar si su valor "
+                    "puede cambiar, no mirar si es letra o cifra"
+                ),
                 "correct": True,
             },
             {
@@ -590,7 +597,7 @@ CONTENT = {
         "id": "CIERRE",
         "statement": (
             "Última anotación del estante: por cada sello de arcilla que se repone se gastan "
-            "3 medidas de barro, y en cada hornada se pierden 4 medidas fijas por rotura. "
+            "3 medidas de barro, y cada día se pierden además 4 medidas fijas al amasarlo. "
             "Hoy se reponen 11 sellos. ¿Cuántas medidas de barro hay que sacar?"
         ),
         "polya": {
@@ -684,7 +691,8 @@ CONTENT = {
             "dos áreas distintas?"
         ),
         "fb_l02_e3_unknown": (
-            "Una incógnita se despeja porque no se sabe; π se sabe. → Su valor es 3,1416 y pico."
+            "Una incógnita se despeja porque no se sabe; π se sabe. → Su valor es siempre el "
+            "mismo, unos 3,1416."
         ),
         "fb_l02_e3_area": (
             "El área es A, no π. → π es el factor fijo que aparece en todo círculo."

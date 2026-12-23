@@ -120,7 +120,7 @@ CONTENT = {
         "cases": [
             {
                 "label": "Sí se simplifica",
-                "context": "Una franja de 6 parcelas se reparte entre 3 familias",
+                "context": "Una franja de 6x medidas se reparte entre 3 familias",
                 "fraction": r"\dfrac{6x}{3}=2x",
                 "division": r"\dfrac{3\cdot 2x}{3}",
                 "note": "El 3 multiplica a todo el numerador: se puede sacar y cancelar con el de abajo.",
@@ -181,8 +181,8 @@ CONTENT = {
             "eyebrow": "Ejemplo 1 · Longitud por equipo",
             "title": "Cuando el divisor multiplica a todo",
             "statement": (
-                "Un canal de 8r codos de largo se abre entre 4 equipos, que hacen tramos "
-                "iguales. ¿Cuánto abre cada equipo?"
+                "Un lindero de 8r codos de largo se marca entre 4 equipos, que hacen tramos "
+                "iguales. ¿Cuánto marca cada equipo?"
             ),
             "latex": r"\dfrac{8r}{4}",
             "image_slot": False,
@@ -200,10 +200,10 @@ CONTENT = {
             },
         },
         {
-            "eyebrow": "Ejemplo 2 · Medidas para los canales",
+            "eyebrow": "Ejemplo 2 · Cuerdas para los linderos",
             "title": "Un factor que es un paréntesis entero",
             "statement": (
-                "Se necesitan 6(c + 2) cuerdas anudadas para marcar los canales, y se "
+                "Se necesitan 6(c + 2) cuerdas anudadas para marcar los linderos, y se "
                 "reparten entre 3 jornadas iguales. ¿Cuántas por jornada?"
             ),
             "latex": r"\dfrac{6(c+2)}{3}",
@@ -213,7 +213,10 @@ CONTENT = {
                 "Simplifico solo la parte numérica: 6 ÷ 3 = 2.",
                 "El paréntesis se queda entero: 2(c + 2). No se toca lo de dentro.",
                 "Compruebo con c = 4: arriba 6 · 6 = 36, entre 3 son 12; y 2 · 6 = 12 ✓.",
-                "Ojo con la tentación: NO se puede cancelar el 3 con el 2 de dentro del paréntesis.",
+                (
+                    "Ojo con la tentación: el 3 de abajo se usa una sola vez, con el 6. "
+                    "Lo de dentro del paréntesis no se divide."
+                ),
             ],
             "solution": r"$\dfrac{6(c+2)}{3}=2(c+2)$",
         },
@@ -252,13 +255,17 @@ CONTENT = {
                 "Explica por qué no se puede tachar y comprueba el error tomando x = 2."
             ),
             "steps": [
-                "Sustituyo x = 2 en el original: (2 + 4) ÷ 2 = 6 ÷ 2 = 3.",
+                r"Sustituyo x = 2 en el original: $\dfrac{2+4}{2}=\dfrac{6}{2}=3$.",
                 "El aprendiz dice que siempre da 4. Con 2 familias da 3, no 4: un contraejemplo basta.",
-                "La forma correcta se obtiene repartiendo la barra sobre cada sumando: x/x + 4/x = 1 + 4/x, y eso solo vale si x ≠ 0.",
+                (
+                    r"La forma correcta se obtiene repartiendo la barra sobre cada sumando: "
+                    r"$\dfrac{x}{x}+\dfrac{4}{x}=1+\dfrac{4}{x}$, y eso solo vale si x ≠ 0."
+                ),
             ],
             "solution": (
                 "Regla para no volver a caer: antes de tachar, pregúntate si eso que vas a "
-                "tachar multiplica al numerador ENTERO. Si hay un + o un − por medio, no."
+                "tachar multiplica al numerador ENTERO. Si hay un + o un − por medio, solo vale "
+                "si divide a CADA sumando."
             ),
         },
     ],
@@ -331,8 +338,8 @@ CONTENT = {
         "question": "¿Cuál muestra mejor por qué la simplificación es legítima?",
         "insight": (
             "El segundo. Al desarrollar se ve que el 4 divide a CADA término del numerador "
-            "—12x y 12— y por eso puede salir. En cambio en (x+4)/x la x no divide al 4, y "
-            "ese es exactamente el motivo de que ahí no se pueda tachar nada."
+            "—12x y 12— y por eso puede salir. En cambio en $\\dfrac{x+4}{x}$ la x no "
+            "divide al 4, y ese es exactamente el motivo de que ahí no se pueda tachar nada."
         ),
     },
     # --- Bloque 8 · Práctica ---------------------------------------------------
@@ -400,15 +407,15 @@ CONTENT = {
             "kind": "text_exact",
             "tipo": "estandar",
             "prompt": (
-                "El reparto de una franja se escribe 8n ÷ 4, donde n es el número de "
-                "parcelas por familia. Escribe la fracción ya simplificada."
+                "Una franja de 14n medidas se reparte entre 7 familias por igual, donde n "
+                "es el número de parcelas de la franja. Escribe la fracción ya simplificada."
             ),
-            "expr": r"\dfrac{8n}{4}",
+            "expr": r"\dfrac{14n}{7}",
             "answer": "2n",
             "hints": {
                 "n1": "Busca el factor que multiplica a todo el numerador.",
-                "n2": "8n = 4 · 2n.",
-                "n3": "Al cancelar el 4 queda el coeficiente 2 con su letra.",
+                "n2": "14n = 7 · 2n.",
+                "n3": "Al cancelar el 7 queda el coeficiente 2 con su letra.",
             },
         },
         {
@@ -468,12 +475,12 @@ CONTENT = {
             "misconception_by_option": {
                 "true": "cancelacion_en_suma",
                 "true_not0": "cancelacion_en_suma",
-                "false_five": "cancelacion_en_suma",
+                "false_five": "reparte_solo_al_primer_termino",
             },
             "hints": {
                 "n1": "Para tumbar un «para cualquier x» basta UN valor.",
                 "n2": "Prueba con x = 2.",
-                "n3": "(2 + 4) ÷ 2 = 3, y 3 no es 4.",
+                "n3": r"$\dfrac{2+4}{2}=3$, y 3 no es 4.",
             },
         },
         {
@@ -501,9 +508,9 @@ CONTENT = {
             "kind": "numeric",
             "tipo": "transferencia",
             "prompt": (
-                "El agua de un canal se reparte por turnos: 20w medidas entre 5 turnos "
-                "iguales, donde w es la anchura de la compuerta. Si w = 3, ¿cuántas "
-                "medidas corresponden a cada turno?"
+                "La cosecha de una franja se reparte entre 5 familias por igual: son 20w "
+                "medidas, donde w es el número de parcelas de la franja. Si w = 3, "
+                "¿cuántas medidas corresponden a cada familia?"
             ),
             "expr": r"\dfrac{20w}{5},\quad w=3",
             "answer": "12",
@@ -535,7 +542,7 @@ CONTENT = {
                 "name": "La x está sumada",
                 "closed": "no",
                 "latex": r"\ne 4",
-                "note": "Con x = 2 da 3, no 4. Es la trampa de este nodo.",
+                "note": "Con x = 2 da 3, no 4. Es la trampa de esta lección.",
             },
             {
                 "symbol": r"\dfrac{6(c+2)}{3}",
@@ -567,13 +574,13 @@ CONTENT = {
             },
         ],
         "outro": (
-            "Dos filas conviven a propósito: (x+4)/x no se simplifica y aun así se puede "
-            "reescribir. «No se puede tachar» nunca significa «no se puede hacer nada» — "
+            "Dos filas conviven a propósito: $\\dfrac{x+4}{x}$ no se simplifica y aun así "
+            "se puede reescribir. «No se puede tachar» nunca significa «no se puede hacer nada» — "
             "significa que la operación que ibas a hacer no era la correcta."
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres repartos trabajados en este nodo?",
+        "prompt": "¿Qué comparten los tres repartos trabajados en esta lección?",
         "thumbnails": [r"\dfrac{8r}{4}", r"\dfrac{6(c+2)}{3}", r"\dfrac{x+4}{x}"],
         "options": [
             {
@@ -602,8 +609,8 @@ CONTENT = {
         "id": "CIERRE",
         "statement": (
             "Último reparto antes de la próxima crecida: una franja de 18f medidas se "
-            "divide entre 6 familias por igual, donde f es el número de fanegas que "
-            "produjo cada parcela el año pasado. Si f = 5, ¿cuántas medidas recibe cada "
+            "divide entre 6 familias por igual, donde f es el número de sacos de grano "
+            "que produjo cada parcela el año pasado. Si f = 5, ¿cuántas medidas recibe cada "
             "familia?"
         ),
         "polya": {
@@ -688,7 +695,7 @@ CONTENT = {
         "default": "Antes de tachar, comprueba si eso multiplica al numerador entero.",
         "fb_a03_e1_drop": (
             "La letra no se va al simplificar: el 5 solo se lleva parte del coeficiente. "
-            "→ 15p ÷ 5 son 3 qué."
+            "→ 15p ÷ 5 son 3, ¿3 qué?"
         ),
         "fb_a03_e1_sub": "Ahí restaste en vez de dividir. → 15 ÷ 5, no 15 − 5.",
         "fb_a03_e1_inv": (

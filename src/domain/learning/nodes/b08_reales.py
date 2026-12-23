@@ -101,9 +101,9 @@ CONTENT = {
             "con tinta TODOS los puntos que haya entre las dos.\n\n"
             "El aprendiz marca la mitad. Luego los tercios. Luego los cuartos, los "
             "quintos, los milésimos. Trabaja hasta que se le acaba la tinta y el muro "
-            "es una mancha negra. Entonces el agrimensor apoya la diagonal de una "
-            "baldosa sobre la cuerda, hace una marca — y esa marca cae en un punto que "
-            "el aprendiz no había tocado."
+            "es una mancha negra. Entonces el agrimensor apoya sobre la cuerda, desde el "
+            "0, la mitad de la diagonal de una baldosa, hace una marca — y esa marca cae "
+            "en un punto que el aprendiz no había tocado."
         ),
         "question": (
             "Si el aprendiz hubiera tenido tinta infinita y hubiera marcado TODAS las "
@@ -120,7 +120,7 @@ CONTENT = {
                 {"id": "c", "text": "Quedan huecos, pero muy pocos"},
             ],
             "response": (
-                "Veámoslo. Guarda esa respuesta: al final del nodo vas a saber que la "
+                "Veámoslo. Guarda esa respuesta: al final de la lección vas a saber que la "
                 "recta necesita a los DOS conjuntos, y ninguno sobra."
             ),
         },
@@ -137,7 +137,7 @@ CONTENT = {
             {
                 "label": "Caso que ya sabías",
                 "context": "El aprendiz marca todas las fracciones entre 0 y 1",
-                "fraction": r"\dfrac{1}{2},\ \dfrac{1}{3},\ \dfrac{2}{3},\ \dfrac{1}{4},\ \ldots",
+                "fraction": r"\dfrac{1}{2};\ \dfrac{1}{3};\ \dfrac{2}{3};\ \dfrac{1}{4};\ \ldots",
                 "division": r"\text{infinitas marcas}",
                 "note": (
                     "Entre dos marcas cualesquiera siempre puede meter otra: basta el "
@@ -146,7 +146,7 @@ CONTENT = {
             },
             {
                 "label": "Caso que rompe la expectativa",
-                "context": "El agrimensor apoya la diagonal de la baldosa",
+                "context": "El agrimensor apoya media diagonal de la baldosa, desde el 0",
                 "fraction": r"\dfrac{\sqrt{2}}{2}",
                 "division": r"\approx0{,}7071\ldots",
                 "note": (
@@ -166,7 +166,7 @@ CONTENT = {
     "definition_title": "Los números reales",
     "definition_katex": r"\mathbb{R}=\mathbb{Q}\cup\mathbb{I}\quad\text{con}\quad\mathbb{Q}\cap\mathbb{I}=\varnothing",
     "definition": (
-        "La frase del nodo: los reales son los números de la recta. Cada punto tiene "
+        "La frase de la lección: los reales son los números de la recta. Cada punto tiene "
         "nombre, cada nombre tiene punto, y entre dos cualesquiera siempre hay otro."
     ),
     "definition_symbols": [
@@ -259,7 +259,7 @@ CONTENT = {
                 "cada número tiene un vecino inmediato. En los reales eso no existe."
             ),
             "correct_version": {
-                "wrong_latex": r"\text{entre }2{,}5\text{ y }2{,}6:\ \text{nada}",
+                "wrong_latex": r"\text{entre }2{,}5\text{ y }2{,}6\text{: nada}",
                 "right_latex": r"2{,}5<2{,}55<2{,}555<\ldots<2{,}6",
                 "rows": [
                     {
@@ -329,9 +329,9 @@ CONTENT = {
                 "missing": "statement_only",
                 "presentation": "avanzado",
                 "statement": (
-                    "Solo el planteamiento: la clepsidra se vacía en 4 horas y hay que "
-                    "marcar el punto medio del vaciado, luego el punto medio de la primera "
-                    "mitad, y así 3 veces. ¿En qué hora cae la tercera marca?"
+                    "Solo el planteamiento: la clepsidra tarda 4 horas en vaciarse. Hay que "
+                    "marcar la mitad de ese tiempo, luego la mitad de la primera mitad, y "
+                    "así 3 veces. ¿En qué hora cae la tercera marca?"
                 ),
                 "given_steps": [],
                 "blanks": [
@@ -355,7 +355,7 @@ CONTENT = {
             },
             {
                 "label": "Método 2 · Agregar una cifra decimal",
-                "steps": [r"0{,}7=0{,}70", r"0{,}8=0{,}80", r"0{,}71,\ 0{,}72,\ \ldots"],
+                "steps": [r"0{,}7=0{,}70", r"0{,}8=0{,}80", r"0{,}71;\ 0{,}72;\ \ldots"],
                 "note": "Rápido de ver, pero solo da algunos de los infinitos que hay.",
             },
         ],
@@ -376,7 +376,7 @@ CONTENT = {
             "id": "E1",
             "kind": "numeric",
             "tipo": "estandar",
-            "prompt": "Da un número que esté entre 3,1 y 3,2, usando la receta del promedio.",
+            "prompt": "¿Qué número queda justo en medio de 3,1 y 3,2? Usa la receta del promedio.",
             "expr": r"\dfrac{3{,}1+3{,}2}{2}",
             "answer": "3,15",
             "hints": {
@@ -465,7 +465,7 @@ CONTENT = {
             "hints": {
                 "n1": "Revisa las dos afirmaciones por separado.",
                 "n2": "√9 = 3, y 3 = 3/1 es racional (eso lo viste en los irracionales).",
-                "n3": "Y ℝ = ℚ ∪ 𝕀: los irracionales son la mitad de la recta, no unos intrusos.",
+                "n3": "Y ℝ = ℚ ∪ 𝕀: los irracionales son parte de la recta, no unos intrusos.",
             },
         },
         {
@@ -616,7 +616,7 @@ CONTENT = {
         ),
     },
     "abstraction_question": {
-        "prompt": "¿Qué comparten los tres momentos clave de este nodo?",
+        "prompt": "¿Qué comparten los tres momentos clave de esta lección?",
         "thumbnails": [
             r"\dfrac{0{,}3+0{,}4}{2}",
             r"1<\sqrt{2}<2",
@@ -631,7 +631,7 @@ CONTENT = {
             },
             {
                 "id": "complete",
-                "text": "Los tres apuntan a que la recta queda completa sin huecos",
+                "text": "Juntos muestran cómo es la recta: apretada y sin huecos",
                 "correct": True,
             },
             {"id": "roots", "text": "Los tres necesitan raíces cuadradas", "correct": False},
@@ -704,7 +704,7 @@ CONTENT = {
                 "id": "PD2",
                 "kind": "numeric",
                 "tipo": "diagnostico",
-                "prompt": "Da un número entre 1,6 y 1,7 (usa el promedio).",
+                "prompt": "¿Qué número queda justo en medio de 1,6 y 1,7?",
                 "answer": "1,65",
             },
             {
@@ -759,7 +759,7 @@ CONTENT = {
             "de qué conjunto es."
         ),
         "fb_b08_e5_one": (
-            "Entre 0,9 y 1 hay infinitos: 0,95, 0,99, 0,999… → Escribe uno de ellos."
+            "Entre 0,9 y 1 hay infinitos: 0,95; 0,99; 0,999… → Escribe uno de ellos."
         ),
         "fb_b08_e5_trap": (
             "0,905 está entre 0,9 y 0,91, así que 0,91 no es el siguiente. Y con 0,905 "
@@ -771,8 +771,8 @@ CONTENT = {
             "0,9 y tu candidato."
         ),
         "fb_b08_e6_agree": (
-            "Ese es el error de fondo del nodo: el instrumento no crea el número. Una "
-            "manzana de 13 g pesa 13 g aunque la balanza marque 10. → Di si el peso "
+            "Ese es el error de fondo de la lección: el instrumento no crea el número. Un "
+            "higo de 13 g pesa 13 g aunque la balanza marque 10. → Di si el peso "
             "depende de la balanza."
         ),
         "fb_b08_e6_finer": (

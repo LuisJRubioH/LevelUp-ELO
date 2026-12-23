@@ -115,7 +115,7 @@ CONTENT = {
             "options": [
                 {
                     "id": "margen",
-                    "text": "Solo si también coinciden en los valores donde no existen",
+                    "text": "Solo si además dejan de existir en los mismos valores",
                 },
                 {"id": "casi", "text": "Sí: si coinciden casi siempre, son la misma"},
                 {"id": "corta", "text": "Sí, y la más corta es la buena"},
@@ -268,7 +268,7 @@ CONTENT = {
             ),
             "correct_version": {
                 "wrong_latex": r"\dfrac{x+2}{x},\quad x\neq 0",
-                "right_latex": r"\dfrac{x+2}{x},\quad x\neq 0,\ x\neq 2",
+                "right_latex": r"\dfrac{x+2}{x},\quad x\neq 0;\ x\neq 2",
                 "rows": [
                     {
                         "wrong": "Las restricciones se leen en el resultado",
@@ -287,7 +287,7 @@ CONTENT = {
             "steps": [
                 "En el original: (4 − 4)/(4 − 4) = 0/0. Ahí el glifo no tiene valor.",
                 "En la copia: (2 + 2)/2 = 2. La copia da un número donde el original no daba nada.",
-                "Abro el original: (x + 2)(x − 2) / x(x − 2). El denominador se anula en 0 y en 2.",
+                "Abro el original: (x + 2)(x − 2) / [x(x − 2)]. El denominador se anula en 0 y en 2.",
                 "Regla para no volver a caer: las notas se escriben con el original abierto, ANTES de mojar el pincel para tachar.",
             ],
             "solution": (
@@ -375,7 +375,7 @@ CONTENT = {
                 "steps": [
                     r"x^{2}-2x=x(x-2)",
                     r"x=0\ \text{o}\ x-2=0",
-                    r"x\neq 0,\ x\neq 2",
+                    r"x\neq 0;\ x\neq 2",
                 ],
                 "note": "Encuentra todas, también las del factor que después se tacha.",
             },
@@ -494,7 +494,10 @@ CONTENT = {
                     "id": "missing",
                     "text": r"Falta $x\neq 2$: el factor $(x-2)$ estaba en el denominador original",
                 },
-                {"id": "fine", "text": "Está completa: x ≠ −2 es la única que se ve en la copia"},
+                {
+                    "id": "fine",
+                    "text": r"Está completa: $x\neq -2$ es la única que se ve en la copia",
+                },
                 {"id": "wrong", "text": r"Tachó mal: la copia debía ser $\dfrac{3}{x-2}$"},
                 {"id": "zero", "text": r"Falta $x\neq 0$"},
             ],
@@ -654,7 +657,7 @@ CONTENT = {
         ),
         "thumbnails": [
             r"\dfrac{x^{2}+5x+6}{x^{2}-9}=\dfrac{x+2}{x-3},\ x\neq\pm 3",
-            r"\dfrac{x^{2}-4}{x^{2}-2x}=\dfrac{x+2}{x},\ x\neq 0,\ x\neq 2",
+            r"\dfrac{x^{2}-4}{x^{2}-2x}=\dfrac{x+2}{x},\ x\neq 0;\ x\neq 2",
             r"\dfrac{m^{2}-9}{3-m}=-(m+3),\ m\neq 3",
         ],
         "options": [
@@ -827,7 +830,7 @@ CONTENT = {
     "closing": (
         "Ya sabes abrir un glifo, tachar lo común y dejar el margen completo. En la plaza de "
         "al lado hay dos cuentas que avanzan a ritmos distintos y que tarde o temprano "
-        "vuelven a coincidir. Para saber cuándo hace falta algo que ya conoces de Esparta, "
+        "vuelven a coincidir. Para saber cuándo, hace falta algo que ya conoces de Esparta, "
         "ahora con polinomios."
     ),
     "validation_status": "F5_D01_11bloques",

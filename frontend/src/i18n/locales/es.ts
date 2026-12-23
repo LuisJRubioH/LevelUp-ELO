@@ -1116,7 +1116,7 @@ const es = {
         title: "Todo número tiene un lugar.",
         lead: "Aprenderás a reconocer las familias de números y a entender por qué necesitamos cada una.",
         leadAdvanced: "Reconoce la ruta de los conjuntos numéricos y comienza el recorrido.",
-        body: "El recorrido comienza en el ágora, la plaza donde los ciudadanos cuentan, miden y reparten. El mapa avanza desde los números naturales hasta los reales. Cada nodo presenta una necesidad nueva y te permite pedir más apoyo cuando lo necesites.",
+        body: "El recorrido comienza en el ágora, la plaza donde los ciudadanos cuentan, miden y reparten. El mapa avanza desde los números naturales hasta los reales, con un desvío opcional hacia los complejos. Cada lección presenta una necesidad nueva y te permite pedir más apoyo cuando lo necesites.",
         katiaAlt: "KatIA presenta el recorrido de conjuntos numéricos en el ágora",
         katiaMessage: "Yo te acompañaré por el ágora. Aquí puedes explorar, equivocarte y volver a intentarlo sin perder ELO.",
         objectivesLabel: "Tu recorrido",
@@ -1158,19 +1158,19 @@ const es = {
             eyebrow: "Adelanto",
             title: "KatIA paga de su bolsillo",
             aria: "Cero menos tres dracmas, resultado desconocido",
-            body: "Antes de que lleguen los demás, KatIA compra pan extra con 3 dracmas propias. Todavía nadie le ha pagado nada.",
+            body: "Antes de que lleguen los demás, KatIA compra pan extra con 3 dracmas propias. La caja de la merienda estaba en 0 y nadie le ha pagado nada: ¿en cuánto queda la caja?",
           },
           bread: {
             eyebrow: "Repartir",
             title: "Un mismo pan para cuatro",
             aria: "Uno dividido entre cuatro, resultado desconocido",
-            body: "Cuatro cachorros quieren recibir exactamente la misma porción de un solo pan.",
+            body: "Cuatro gatitos quieren recibir exactamente la misma porción de un solo pan.",
           },
           debt: {
             eyebrow: "Pendiente",
             title: "Una cuenta por saldar",
-            aria: "Cinco menos dos dracmas, resultado desconocido",
-            body: "Un vecino debía 5 dracmas para la merienda y ya pagó 2. La tablilla todavía marca lo que falta.",
+            aria: "Menos cinco más dos dracmas, resultado desconocido",
+            body: "Un vecino debía 5 dracmas para la merienda y ya pagó 2. En la tablilla, su saldo empezó en 5 por debajo de cero. ¿Dónde queda ahora?",
           },
         },
         q01: {
@@ -1181,14 +1181,14 @@ const es = {
           prompt: "¿Cuál momento te parece más difícil de resolver solo contando?",
           options: {
             advance: "El adelanto que hace KatIA de su bolsillo",
-            bread: "Repartir 1 pan entre 4 cachorros",
+            bread: "Repartir 1 pan entre 4 gatitos",
             debt: "Deber y luego abonar",
           },
         },
         feedback: {
-          counting_is_not_enough: "Contar no basta para bajar de cero, repartir una unidad o representar lo que todavía se debe.",
+          counting_is_not_enough: "Contar no basta para bajar de cero, repartir una unidad o anotar un saldo que está por debajo de cero.",
           need_new_numbers: "Exacto. Cada momento abre la puerta a una familia nueva de números.",
-          advance_needs_integers: "El bolsillo de KatIA puede quedar por debajo de cero: necesitaremos números enteros.",
+          advance_needs_integers: "La caja de la merienda puede quedar por debajo de cero: necesitaremos números enteros.",
           sharing_needs_fractions: "Un reparto exacto puede producir partes de una unidad: necesitaremos fracciones.",
           debt_needs_integers: "Una deuda representa una cantidad por debajo de cero: necesitaremos números enteros.",
         },
@@ -1203,7 +1203,7 @@ const es = {
           review: "Revisa el pan: repartirlo en cuartos exactos requiere racionales. El adelanto y la deuda pueden representarse con enteros.",
         },
         footerLabel: "Tu intuición ya está trabajando",
-        footerBody: "En el siguiente nodo construiremos la escalera de familias numéricas.",
+        footerBody: "En la siguiente lección construiremos la escalera de familias numéricas.",
         finish: "Guardar y continuar",
       },
       b03: {
@@ -1239,7 +1239,7 @@ const es = {
       b13: {
         mapTitle: "Diagnóstico del nivel",
         kicker: "Cierre · Diagnóstico",
-        title: "Tu recorrido del nivel.",
+        title: "Tu recorrido del nivel",
         status: {
           strong: {
             label: "Buen dominio general",
@@ -1247,7 +1247,7 @@ const es = {
           },
           review: {
             label: "Vale la pena reforzar",
-            body: "Terminaste el nivel y corregiste varios conceptos en el camino. Conviene repasar algunos antes de seguir.",
+            body: "Terminaste el recorrido y en el camino aparecieron algunos errores o pasos pendientes. Conviene repasar lo sugerido antes de seguir.",
           },
           attention: {
             label: "Conceptos en construcción",
@@ -1255,7 +1255,7 @@ const es = {
           },
         },
         progressAria: "Resumen de progreso del nivel",
-        nodesCompleted: "nodos completados",
+        nodesCompleted: "lecciones completadas",
         review: {
           title: "Ruta de repaso sugerida",
           none: "No hay conceptos pendientes de repaso. ¡Bien hecho!",
