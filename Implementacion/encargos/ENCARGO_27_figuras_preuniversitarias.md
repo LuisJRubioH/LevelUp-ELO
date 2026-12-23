@@ -25,8 +25,9 @@ Cada lote es un archivo `Implementacion/encargos/encargo27/loteN.json` con:
 - `items`: las preguntas, **ya escritas y validadas**: cópialas tal cual, sin cambiar ni una letra;
 - `figures`: una figura por archivo, con su tipo (`kind`) y sus datos.
 
-Hoy existe el **lote 1** (14 preguntas, 7 figuras). El planeador agregará los siguientes en esta
-misma carpeta y te pasará la frase. Haz solo los lotes que existan. El script del planeador que
+Hoy existen el **lote 1** (14 preguntas de estadística, 7 figuras) y el **lote 2** (11 preguntas de
+geometría, 9 figuras de un tipo nuevo, `plano`: ver la Parte A2). El planeador agregará los siguientes
+en esta misma carpeta y te pasará la frase. Haz solo los lotes que existan, en orden. El script del planeador que
 escribió y comprobó cada lote está al lado (`loteN_planeador.py`): es para revisar, no lo corras ni
 lo cambies.
 
@@ -67,6 +68,52 @@ Pruebas en `tests/unit/scripts/test_figuras_saber11.py`: que cada tipo dibuja un
 pequeño, que dibujar dos veces da los mismos bytes, que un tipo desconocido falla y que `--check`
 detecta un PNG cambiado.
 
+## Parte A2 · El plano (en el lote 2)
+
+Agrega al mismo `scripts/figuras_saber11.py` dos tipos más. Son para figuras de geometría: el
+planeador ya calculó todas las coordenadas, así que el script solo dibuja lo que dice la lista, sin
+hacer geometría por su cuenta.
+
+- `plano`: una figura con `xlim` y `ylim` (los límites del dibujo, en unidades de la figura),
+  `primitives` (lo que se dibuja, **en el orden de la lista**: lo que va después queda encima) y,
+  opcionales, `caption` y `axes`.
+  - La misma escala en x y en y (un círculo se ve redondo). Ancho de **1200 px**; el alto sale de la
+    proporción entre `ylim` y `xlim`, más el espacio del `caption` si lo hay. Sin ejes ni marco,
+    salvo que venga `axes`.
+  - `caption`: texto en negrita, centrado debajo del dibujo (como «Figura» en los cuadernillos).
+  - `axes` (`step`, `grid`, `x_label`, `y_label`): plano cartesiano. Con `grid`, una rejilla gris
+    clara cada `step`, **debajo** de todo. Los ejes x e y con flecha en el extremo positivo, los
+    números de cada `step` (sin el 0, con el signo menos tipográfico «−») y las etiquetas
+    `x_label` al final del eje x y `y_label` al final del eje y, **encima** de las primitivas.
+- `plano_panels`: varias `plano` en una cuadrícula de `columns` columnas, cada una con su `label`
+  encima en negrita (por ejemplo «Gráfica 1»), sus propios `xlim`, `ylim` y `primitives`, y la
+  misma escala en todas. Ancho total de 1200 px.
+
+Primitivas (las coordenadas son pares `[x, y]`; los ángulos, en grados, contra el reloj desde el eje
+x positivo; los rellenos son `none`, `gris` = `#a6a6a6`, `claro` = `#d9d9d9` o `blanco` = `#ffffff`,
+todos con borde negro; `dashed: true` hace el trazo de rayas):
+
+| `type` | Datos | Qué dibuja |
+|---|---|---|
+| `polygon` | `points`, `fill`, `dashed` | un polígono cerrado |
+| `circle` | `center`, `r`, `fill`, `dashed` | un círculo |
+| `sector` | `center`, `r`, `from`, `to`, `fill` | un sector circular (con sus dos radios) |
+| `arc` | `center`, `r`, `from`, `to` | un arco suelto, para marcar un ángulo (trazo un poco más fino) |
+| `ellipse` | `center`, `width`, `height`, `from` y `to` opcionales (0 y 360 si faltan), `dashed` | una elipse o un arco de elipse, sin relleno (la boca de un cilindro) |
+| `segment` | `from`, `to`, `dashed` | un segmento |
+| `point` | `at` | un punto negro relleno, siempre encima de las líneas |
+| `text` | `at`, `text`, `ha`, `va` (como en matplotlib; `center` si faltan), `bold`, `italic`, `size` (14 si falta), `box` | un texto; lo que va entre `$…$` es *mathtext* de matplotlib; `\n` parte líneas; con `box`, un recuadro blanco de borde negro |
+| `dimension` | `from`, `to`, `offset`, `text` | una cota: la línea de `from` a `to` corrida en `offset`, con una rayita perpendicular en cada extremo y `text` en el medio, sobre un fondo blanco que corta la línea |
+
+Líneas negras de unos 1,6 pt (las cotas y los arcos, más finas), texto en DejaVu Sans como en el
+lote 1. Una primitiva desconocida termina con error y dice cuál. Agrega a
+`tests/unit/scripts/test_figuras_saber11.py` un ejemplo pequeño de `plano`, uno con `axes`, uno de
+`plano_panels` y la prueba de que una primitiva desconocida falla.
+
+Mira cada figura antes del commit: los textos no deben montarse unos sobre otros ni salirse del
+dibujo. Si pasa, no cambies las coordenadas del lote: ajusta el tamaño del texto o el margen en el
+script y dilo en el commit.
+
 ## Parte B · Las preguntas, en cada lote
 
 1. Dibuja las figuras del lote con el script.
@@ -98,7 +145,7 @@ el commit.
 cada lote:
 
 ```bash
-python -I Implementacion/encargos/check_encargo_27.py --lote 1
+python -I Implementacion/encargos/check_encargo_27.py --lote N   # N es el número del lote
 ```
 
 Pon su última línea (la del `OK`) y el resumen de las pruebas (`N passed`) en el mensaje del commit.
