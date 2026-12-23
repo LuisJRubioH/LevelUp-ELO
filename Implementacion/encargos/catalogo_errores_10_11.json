@@ -2406,6 +2406,11 @@
     ],
     "comparar distribuciones": [
      {
+      "etiqueta": "compara_solo_promedios",
+      "error": "Comparar dos grupos solo por el promedio.",
+      "ejemplo": "El 10B es mejor porque su media es más alta"
+     },
+     {
       "etiqueta": "compara_valores_sin_escala",
       "error": "Comparar valores sin mirar la escala.",
       "ejemplo": "Saqué $80$ en Física y $70$ en Química: me fue mejor en Física"
