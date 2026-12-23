@@ -9533,5 +9533,162 @@
             "Contenido genérico"
         ],
         "image_url": "items/assets/saber11/geometria_12_09.webp"
+    },
+    {
+        "id": "S11-ae632f99d4",
+        "content": "En la figura, $F$ y $E$ están sobre el segmento $AC$, $BF\\cong ED$, $AE\\cong CF$ y $\\angle 1\\cong\\angle 2$. ¿Qué se puede afirmar con certeza?",
+        "difficulty": 1150,
+        "topic": "Geometría",
+        "subtopic": "congruencia y semejanza",
+        "options": [
+            "$\\angle 3\\cong\\angle 4$",
+            "$\\angle 1\\cong\\angle 5$",
+            "$\\angle 4\\cong\\angle 2$",
+            "$\\angle 3\\cong\\angle 5$"
+        ],
+        "correct_option": "$\\angle 3\\cong\\angle 4$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_01.webp"
+    },
+    {
+        "id": "S11-8bdc52721e",
+        "content": "Si en un hexágono regular se trazan las tres diagonales que pasan por su centro, ¿cuántos triángulos equiláteros quedan formados?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "6",
+            "3",
+            "4",
+            "12"
+        ],
+        "correct_option": "6",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-cd4943e41a",
+        "content": "¿Cuánto mide cada uno de los ángulos internos de un octágono regular?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "135°",
+            "120°",
+            "108°",
+            "145°"
+        ],
+        "correct_option": "135°",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-11a37777a2",
+        "content": "Un octaedro regular se puede armar pegando, por sus bases, dos pirámides iguales. ¿Qué forma tiene la base de cada pirámide y qué forma tienen sus caras laterales?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "polígonos y pirámides",
+        "options": [
+            "Base cuadrada y caras de triángulos equiláteros",
+            "Base triangular y caras de triángulos isósceles",
+            "Base cuadrada y caras de triángulos rectángulos",
+            "Base triangular y caras de triángulos rectángulos"
+        ],
+        "correct_option": "Base cuadrada y caras de triángulos equiláteros",
+        "tags": [
+            "Interpretación y representación",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ]
+    },
+    {
+        "id": "S11-dde9b65deb",
+        "content": "El triángulo $ABC$ de la figura es equilátero, $A=(-2,0)$, $B$ está sobre el eje $x$ y $C$ sobre el eje $y$. ¿Cuáles son las coordenadas de $C$?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "subtopic": "coordenadas cartesianas",
+        "options": [
+            "$(0,\\,2\\sqrt{3})$",
+            "$(0,\\,2)$",
+            "$(0,\\,\\sqrt{3})$",
+            "$(2\\sqrt{3},\\,0)$"
+        ],
+        "correct_option": "$(0,\\,2\\sqrt{3})$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_02.webp"
+    },
+    {
+        "id": "S11-fd4ed8da7c",
+        "content": "Un cono de volumen $C$, un cilindro de volumen $D$ y una esfera de volumen $E$ tienen el mismo radio $r$, y la altura del cono y la del cilindro es igual al diámetro de la esfera, como en la figura. ¿Qué igualdad es correcta?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "subtopic": "sólidos y sus medidas",
+        "options": [
+            "$C+E=D$",
+            "$C+D=E$",
+            "$2C=D$",
+            "$D=2E$"
+        ],
+        "correct_option": "$C+E=D$",
+        "tags": [
+            "Argumentación",
+            "Contexto matemático",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_03.webp"
+    },
+    {
+        "id": "S11-91bdc8f4c0",
+        "content": "Los puntos $P$, $Q$, $R$ y $S$ de la figura se trasladan 3 unidades a la izquierda y 2 unidades hacia abajo. ¿Cuáles son las coordenadas de los puntos nuevos, en el mismo orden?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(-2,\\,0)$; $(0,\\,2)$; $(2,\\,-1)$; $(-1,\\,-3)$",
+            "$(4,\\,0)$; $(6,\\,2)$; $(8,\\,-1)$; $(5,\\,-3)$",
+            "$(-1,\\,-1)$; $(1,\\,1)$; $(3,\\,-2)$; $(0,\\,-4)$",
+            "$(-2,\\,4)$; $(0,\\,6)$; $(2,\\,3)$; $(-1,\\,1)$"
+        ],
+        "correct_option": "$(-2,\\,0)$; $(0,\\,2)$; $(2,\\,-1)$; $(-1,\\,-3)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_04.webp"
+    },
+    {
+        "id": "S11-960f83c3bc",
+        "content": "El cuadrado de la figura se refleja respecto a la recta $y=1$ y después se traslada 2 unidades a la izquierda. ¿Cuál de estos puntos es un vértice de la figura obtenida?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "subtopic": "transformaciones en el plano",
+        "options": [
+            "$(0,\\,-5)$",
+            "$(2,\\,-5)$",
+            "$(-1,\\,4)$",
+            "$(4,\\,-1)$"
+        ],
+        "correct_option": "$(0,\\,-5)$",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "image_url": "items/assets/saber11/geometria_13_05.webp"
     }
 ]
