@@ -1,0 +1,104 @@
+# Encargo 27 — Figuras y código de las preguntas preuniversitarias de Saber 11 (por lotes)
+
+Para: el agente constructor, **en Codex**. Este encargo es sobre todo **código**: dibujar figuras
+matemáticas exactas con un script, cargar las preguntas al banco de Saber 11 y probarlo. Planeador:
+Claude, para la dueña. Entrega: rama propia `codex/encargo27-figuras`, **un commit por lote**, push
+después de cada commit, nunca a `main`, sin pull request: el planeador revisa y abre el PR para Luis.
+
+**Después de cada commit, haz `git push -u origin codex/encargo27-figuras` y comprueba que la rama
+aparezca en GitHub** (`git ls-remote origin codex/encargo27-figuras` debe mostrar una línea).
+
+## Para qué
+
+El PR #316 llevó al banco de Saber 11 las preguntas preuniversitarias que se podían escribir solo con
+texto. Quedaron fuera unas cien porque necesitan una tabla, un diagrama o una gráfica. El planeador
+las adapta (datos y redacción cambiados, cada respuesta comprobada) y deja aquí, por lotes, el texto
+de cada pregunta y la **especificación exacta** de su figura. Tú escribes el código que dibuja esas
+figuras, las cargas al banco y lo pruebas. Pedido por la dueña el 2026-12-22 («dale una tarea más
+larga, con código si hace falta»).
+
+## Los lotes
+
+Cada lote es un archivo `Implementacion/encargos/encargo27/loteN.json` con:
+
+- `archivo_banco`: el archivo de `items/source/saber11/` donde van sus preguntas;
+- `items`: las preguntas, **ya escritas y validadas**: cópialas tal cual, sin cambiar ni una letra;
+- `figures`: una figura por archivo, con su tipo (`kind`) y sus datos.
+
+Hoy existe el **lote 1** (14 preguntas, 7 figuras). El planeador agregará los siguientes en esta
+misma carpeta y te pasará la frase. Haz solo los lotes que existan. El script del planeador que
+escribió y comprobó cada lote está al lado (`loteN_planeador.py`): es para revisar, no lo corras ni
+lo cambies.
+
+## Parte A · El dibujante (solo en el lote 1)
+
+Escribe `scripts/figuras_saber11.py`:
+
+```bash
+python scripts/figuras_saber11.py Implementacion/encargos/encargo27/lote1.json          # dibuja
+python scripts/figuras_saber11.py Implementacion/encargos/encargo27/lote1.json --check  # comprueba
+```
+
+- Dibuja cada figura del lote en `items/source/saber11/img/<file>` con **matplotlib** (ya está en
+  `requirements.txt`; backend `Agg`). No agregues dependencias.
+- `--check` dibuja en una carpeta temporal y termina con error si algún PNG no es idéntico byte a
+  byte al que está en `img/`. Para eso el dibujo debe ser determinista: guarda con
+  `metadata={"Software": None}` y sin fechas.
+- Tipos que debe saber dibujar (los datos de cada uno están en el JSON):
+  - `table`: tabla con encabezado en negrita y bordes finos; `bold_first_column` pone en negrita la
+    primera columna; `title` va debajo, a la derecha, en negrita (como «Tabla» en los cuadernillos).
+  - `bar_panels`: varias gráficas de barras pequeñas en una cuadrícula de 2 columnas, cada una con su
+    `label` encima en negrita, los mismos ejes (`x_label`, `y_label`, de 0 a `y_max` con marcas
+    enteras) y las `categories` en el eje x. Un valor 0 no dibuja barra.
+  - `boxplot`: un solo diagrama de caja vertical con los cinco valores dados (`low`, `q1`, `q2`,
+    `q3`, `high`) **tal como vienen** (en el lote 1 uno es un error a propósito: no lo corrijas), eje
+    y de 0 a `y_max` con marcas enteras y rejilla suave, y cada etiqueta de `labels` a la derecha de
+    su línea, en cursiva.
+  - `venn3`: tres círculos que se cortan, dentro de un rectángulo, con el nombre de cada conjunto
+    (`sets`) fuera de su círculo y el número de cada región (`regions`: `a`, `b`, `c` solo en uno;
+    `ab`, `ac`, `bc` en dos; `abc` en los tres) dentro de su región.
+  - `venn3_and_bar_panels`: el `venn3` arriba y los `bar_panels` debajo, en una sola imagen.
+- Estilo para todas: fondo blanco, líneas negras, barras gris oscuro (`#4d4d4d`), texto en la fuente
+  DejaVu Sans de matplotlib, nada de colores. Ancho entre 1000 y 1600 px, legible a 360 px de ancho
+  (texto de al menos 12 pt a 100 dpi). Sin el enunciado ni las opciones dentro de la figura.
+- Un tipo desconocido termina con error y dice cuál.
+
+Pruebas en `tests/unit/scripts/test_figuras_saber11.py`: que cada tipo dibuja un PNG con un ejemplo
+pequeño, que dibujar dos veces da los mismos bytes, que un tipo desconocido falla y que `--check`
+detecta un PNG cambiado.
+
+## Parte B · Las preguntas, en cada lote
+
+1. Dibuja las figuras del lote con el script.
+2. Agrega las `items` del lote al final de su `archivo_banco` (si no existe, créalo como
+   `{"items": [...]}`), copiadas tal cual.
+3. Regenera y comprueba, desde la raíz:
+
+   ```bash
+   python scripts/build_saber11_bank.py
+   python scripts/update_id_manifest.py
+   python scripts/build_saber11_bank.py --check
+   python scripts/figuras_saber11.py Implementacion/encargos/encargo27/loteN.json --check
+   ADMIN_PASSWORD=testadmin123 python -m pytest tests -q -p no:cacheprovider
+   python scripts/check_traceability.py
+   ```
+
+   Deben pasar todas. Si una prueba cuenta las preguntas del banco de Saber 11 o de un tema, cámbiale
+   solo ese número y dilo en el commit. Si `check_traceability.py` pide algo por el script nuevo, haz
+   lo que pide sin tocar las especificaciones de otros. Cualquier otro fallo: no lo tapes, explícalo
+   en el commit.
+
+**No** cambies el texto de ninguna pregunta, ni otras preguntas del banco, ni `frontend/`. Si una
+figura no se puede dibujar como dice su especificación, dibújala lo más cerca posible y explícalo en
+el commit.
+
+## Verificador
+
+`Implementacion/encargos/check_encargo_27.py`. **No lo edites.** Córrelo desde la raíz al terminar
+cada lote:
+
+```bash
+python -I Implementacion/encargos/check_encargo_27.py --lote 1
+```
+
+Pon su última línea (la del `OK`) y el resumen de las pruebas (`N passed`) en el mensaje del commit.
