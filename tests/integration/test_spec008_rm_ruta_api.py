@@ -221,9 +221,8 @@ def test_spec008_ve_four_right_in_a_row_complete_a_step(repo, client, routed_cou
     course_id, items = routed_course
     student = make_student(repo)
     enroll(repo, student, course_id)
-    assert client.post(
-        f"/api/student/lecciones/{course_id}/C11.R0/leida", headers=headers_for(repo, student)
-    ).status_code == 204
+    lesson = f"/api/student/lecciones/{course_id}/C11.R0/leida"
+    assert client.post(lesson, headers=headers_for(repo, student)).status_code == 204
     sistemas = items[_REALES][5:]
 
     for n in range(5):
@@ -245,9 +244,8 @@ def test_spec008_ve_a_step_does_not_serve_its_last_answers_again(repo, client, r
     course_id, items = routed_course
     student = make_student(repo)
     enroll(repo, student, course_id)
-    assert client.post(
-        f"/api/student/lecciones/{course_id}/C11.R0/leida", headers=headers_for(repo, student)
-    ).status_code == 204
+    lesson = f"/api/student/lecciones/{course_id}/C11.R0/leida"
+    assert client.post(lesson, headers=headers_for(repo, student)).status_code == 204
     for item_id in items[_REALES][5:] * 3:  # «sistemas numéricos» done: «intervalos» opens
         answer(repo, student, item_id, correct=True)
     intervalos = items[_REALES][:5]
