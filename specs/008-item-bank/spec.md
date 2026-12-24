@@ -157,6 +157,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **VE** | Short steps of the 10.° and 11.° route stop holding a student back (owner, 2026-12-23, choosing «Las dos» for the steps with 7 questions or fewer, before using Oulad in class on 2027-01-18): a subtopic step is also completed with 4 right answers in any 5 consecutive valid answers to it, whatever the share of all of them, and practice of a step whose items the student has all seen serves none of its last answers to it, up to three; the bank's new questions for these steps come in a later delivery | closed |
 | **VP** | The bank's new questions for the short steps of the 10.° and 11.° route (owner, 2026-12-23: «Las dos», then «aprobadas las preguntas» after reviewing them): 96 new questions written by the planner, 4 for each of the 24 steps that held 7 or fewer — 64 of Trigonometría, 32 of Precálculo y cálculo — one per demand where the step allows it, every numeric key checked by computation; they enter through FR-077 and FR-072 with no change to a generator, and the olympiads and Geometría Semillero copy them as they copy the rest; every subtopic step of both courses now holds at least 8 live questions | closed |
 | **PD** | The teacher sees the 10.° and 11.° route (owner, 2026-12-23: «Sí, prepáralo», after the first-day guides found the teacher's console shows no step of the route for Trigonometría or Precálculo y cálculo): the student's panel lists their steps by unit with each one's state and right answers, and how many are done; a group's panel shows where the group is — how many students are on each step and did it — and each student's steps done and current step, those behind first; the sheet of a step states both ways it is completed (FR-128, FR-094) | closed |
+| **CX** | Extras of Precálculo y cálculo that other schools' 11.° teach and the map left thin (owner, 2026-12-23: «Escríbelas» to the coverage review that found the map covers the school's four periods and the MEN DBA of 11.°, then «Todo aprobado» after reviewing them): 26 new questions written by the planner — 10 on one-sided and trigonometric limits, 5 on implicit differentiation, 5 on higher-order derivatives, 6 on spherical coordinates — on the map's closed lists, every key checked by computation; and four cards (C11.L3, D3, D4, F6) that explain them; no new subtopic and no change to a generator | closed |
 
 ## Clarifications
 
@@ -1590,6 +1591,13 @@ map, answer items of one step, open a unit's banner.
   completed: 4 right in any 5 consecutive valid answers (FR-128) and 5 valid answers with at least
   70 % right, in each language of the screen.
 
+**Calculus extras of 11.° (CX)**
+
+- **FR-134** [CHANGE]: `precalculo_calculo` shall hold, live and with a demand tag, the 26 questions
+  of `items/source/mapa_10_11/nuevos/calculo_extras_01.json`; and the cards C11.L3, C11.D3, C11.D4
+  and C11.F6 shall explain one-sided and trigonometric limits, higher-order derivatives, implicit
+  differentiation and the conversion from spherical to Cartesian coordinates.
+
 ### Key Entities
 
 - **Bank item**: one entry of `items/bank/**.json`; its course is its file name.
@@ -1716,6 +1724,21 @@ first lesson and completed the next step; read the student's route and the group
 3. **US29-AS3** — **Given** a step's sheet on the student's map, **When** the student reads how
    the step is completed, **Then** it names 4 right in 5 answers in a row and 5 answers with 70 %
    right, the numbers the server uses.
+### User Story 30 - What other schools' Cálculo of 11.° teaches (Priority: P2) — CX
+
+**Why this priority**: the coverage review of 2026-12-23 found the map covers the school's own
+malla and the MEN DBA of 11.°, but one-sided and trigonometric limits, implicit and higher-order
+derivatives and spherical coordinates had few or no questions; the owner asked for them before her
+classes start on 2027-01-18.
+
+**Independent Test**: find each of the 26 approved questions in the committed bank and the four
+cards' new paragraphs.
+
+**Acceptance Scenarios**:
+
+1. **US30-AS1** — **Given** the committed bank and cards, **When** the 26 approved questions and
+   the four cards are read, **Then** every question is live with its subtopic and a demand tag, and
+   each card explains its new topic.
 
 ## New Decisions and Contradictions
 
@@ -1731,6 +1754,7 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 | VE1 | Steps with few questions | Owner, 2026-12-23, chose «Las dos» among a new completion rule, more questions or both: first the rule (FR-128) and the rotation (FR-129), so no student is held by a step during the first weeks of class; then about 100 new questions for the steps with 7 or fewer, for her review, in a later delivery. The cumulative 70 % rule stays, so no step done before is undone. |
 | VP1 | The short steps' new questions | Owner, 2026-12-23: reviewed the 96 questions in a sheet with one decision per question and answered «aprobadas las preguntas»; all 96 enter as written. One statement, «¿Cuál de estos números es irracional?», repeated a Semillero question word for word (FR-101), so it reads «De estos cuatro números, solo uno es irracional. ¿Cuál es?» with the same options and key. |
 | PD1 | The teacher's view of the route | Owner, 2026-12-23: «Sí, prepáralo», to the planner's question whether to prepare for Luis a view of the steps each student is on, with the rule's new text. The view reuses the student's own computation of the route and the sections go in the panels she already opens; no new screen, no schema change. |
+| CX1 | Calculus extras of 11.° | Owner, 2026-12-23: chose «Escríbelas» over adding integrals or waiting, reviewed the 26 questions and four card changes in a sheet and answered «Todo aprobado»; all enter as written. They go into existing subtopics (implicit differentiation into «regla de la cadena», higher-order derivatives into «reglas de derivación», the acceleration question into «movimiento y razón de cambio», spherical coordinates into «coordenadas polares»), so the map's closed lists do not change. |
 
 ## Out of Scope *(mandatory)*
 
@@ -1922,6 +1946,8 @@ closes their delivery.
 | US29-AS1 | PD | `tests/integration/test_spec008_pd_teacher_route.py::test_spec008_pd_the_teacher_reads_a_students_steps`<br>`frontend/e2e/spec008-pd-teacher-route.spec.ts › el panel del estudiante muestra sus pasos del mapa de 10.° y 11.° (spec 008 FR-131)` |
 | US29-AS2 | PD | `tests/integration/test_spec008_pd_teacher_route.py::test_spec008_pd_the_teacher_reads_a_groups_steps` |
 | US29-AS3 | PD | `tests/unit/test_spec008_pd_rule_text.py::test_spec008_pd_the_step_sheet_states_both_rules` |
+| FR-134 | CX | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_cx_calculus_extras_are_in_the_bank_and_the_cards` |
+| US30-AS1 | CX | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_cx_calculus_extras_are_in_the_bank_and_the_cards` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |

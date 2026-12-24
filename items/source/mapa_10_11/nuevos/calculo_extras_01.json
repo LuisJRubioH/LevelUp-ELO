@@ -1,0 +1,602 @@
+{
+  "items": [
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "Para $f(x)=\\begin{cases} x^2+1 & \\text{si } x<2\\\\ 2x-1 & \\text{si } x\\ge 2\\end{cases}$, ¿cuánto vale $\\displaystyle\\lim_{x\\to2^-}f(x)$?",
+      "options": [
+        "$5$",
+        "$3$",
+        "$4$",
+        "No existe, porque la función tiene un salto en $x=2$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "$3$": "usa_la_rama_de_la_derecha",
+        "$4$": "promedia_las_dos_ramas",
+        "No existe, porque la función tiene un salto en $x=2$": "confunde_limite_lateral_con_bilateral"
+      },
+      "solucion": "Por la izquierda ($x<2$) se usa $x^2+1$: al acercarse $x$ a $2$, $x^2+1$ se acerca a $5$. El salto hace que no exista el límite bilateral, pero el lateral sí existe.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "Para $h(x)=\\begin{cases} x^2 & \\text{si } x<1\\\\ 5 & \\text{si } x=1\\\\ 2x-1 & \\text{si } x>1\\end{cases}$, Pedro dice: «como $h(1)=5$, el límite de $h$ cuando $x\\to1$ vale $5$». ¿Qué se puede afirmar?",
+      "options": [
+        "Pedro se equivoca: los dos límites laterales valen $1$, así que $\\displaystyle\\lim_{x\\to1}h(x)=1$, aunque $h(1)=5$",
+        "Pedro tiene razón: el límite es el valor de la función en el punto",
+        "El límite no existe, porque $h(1)$ no coincide con los laterales",
+        "El límite vale $3$, el promedio de $1$ y $5$"
+      ],
+      "correct_option": "Pedro se equivoca: los dos límites laterales valen $1$, así que $\\displaystyle\\lim_{x\\to1}h(x)=1$, aunque $h(1)=5$",
+      "difficulty": 900,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Pedro tiene razón: el límite es el valor de la función en el punto": "usa_el_valor_en_el_punto",
+        "El límite no existe, porque $h(1)$ no coincide con los laterales": "cree_que_el_limite_depende_del_valor_en_el_punto",
+        "El límite vale $3$, el promedio de $1$ y $5$": "promedia_limite_y_valor"
+      },
+      "solucion": "Por la izquierda $x^2\\to1$; por la derecha $2x-1\\to1$. Los laterales coinciden, el límite es $1$. El valor $h(1)=5$ no cuenta: el límite mira los valores cercanos, no el del punto.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "La función parte entera, $\\lfloor x\\rfloor$, da el mayor entero menor o igual que $x$ (por ejemplo, $\\lfloor 2{,}7\\rfloor=2$). ¿Cuánto vale $\\displaystyle\\lim_{x\\to3^-}\\lfloor x\\rfloor$?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$2{,}9$",
+        "No existe"
+      ],
+      "correct_option": "$2$",
+      "difficulty": 850,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$3$": "sustituye_directamente",
+        "$2{,}9$": "da_un_valor_cercano_de_x",
+        "No existe": "confunde_limite_lateral_con_bilateral"
+      },
+      "solucion": "Para $x$ un poco menor que $3$ (como $2{,}9$ o $2{,}999$), $\\lfloor x\\rfloor=2$. Por la izquierda el límite es $2$; por la derecha sería $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "Un parqueadero cobra $\\$3000$ por cada hora o fracción: $C(t)=3000\\,\\lceil t\\rceil$, con $t$ en horas ($\\lceil t\\rceil$ es el menor entero mayor o igual que $t$). ¿Cuánto valen $\\displaystyle\\lim_{t\\to2^-}C(t)$ y $\\displaystyle\\lim_{t\\to2^+}C(t)$?",
+      "options": [
+        "$\\$6000$ y $\\$9000$",
+        "$\\$6000$ y $\\$6000$",
+        "$\\$9000$ y $\\$9000$",
+        "$\\$6000$ y $\\$7500$"
+      ],
+      "correct_option": "$\\$6000$ y $\\$9000$",
+      "difficulty": 950,
+      "demanda": "modelacion",
+      "distractores": {
+        "$\\$6000$ y $\\$6000$": "usa_el_valor_en_el_punto_para_los_dos_lados",
+        "$\\$9000$ y $\\$9000$": "cree_que_toda_fraccion_sube_la_tarifa",
+        "$\\$6000$ y $\\$7500$": "interpola_entre_tarifas"
+      },
+      "solucion": "Un poco antes de $2$ horas se paga por $2$ horas: $\\$6000$. Un poco después de $2$ horas ya empieza la tercera: $\\$9000$. Los laterales son distintos, así que el cobro salta en $t=2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "Para $f(x)=\\begin{cases} kx+1 & \\text{si } x<2\\\\ x^2-k & \\text{si } x\\ge 2\\end{cases}$, ¿para qué valor de $k$ existe $\\displaystyle\\lim_{x\\to2}f(x)$?",
+      "options": [
+        "$k=1$",
+        "$k=3$",
+        "$k=-1$",
+        "Para ningún valor de $k$"
+      ],
+      "correct_option": "$k=1$",
+      "difficulty": 1050,
+      "demanda": "rutina",
+      "distractores": {
+        "$k=3$": "error_de_signo_al_despejar",
+        "$k=-1$": "iguala_mal_las_ramas",
+        "Para ningún valor de $k$": "cree_que_una_funcion_a_trozos_siempre_salta"
+      },
+      "solucion": "Izquierda: $2k+1$. Derecha: $4-k$. El límite existe si son iguales: $2k+1=4-k$, $3k=3$, $k=1$. Entonces el límite vale $3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "Sabiendo que $\\displaystyle\\lim_{u\\to0}\\frac{\\sin u}{u}=1$, ¿cuánto vale $\\displaystyle\\lim_{x\\to0}\\frac{\\sin(5x)}{2x}$?",
+      "options": [
+        "$\\dfrac52$",
+        "$1$",
+        "$5$",
+        "$\\dfrac25$"
+      ],
+      "correct_option": "$\\dfrac52$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$1$": "aplica_sen_u_sobre_u_sin_ajustar",
+        "$5$": "olvida_el_denominador",
+        "$\\dfrac25$": "invierte_la_fraccion"
+      },
+      "solucion": "$\\dfrac{\\sin(5x)}{2x}=\\dfrac52\\cdot\\dfrac{\\sin(5x)}{5x}$. Con $u=5x\\to0$, el segundo factor tiende a $1$: el límite es $\\dfrac52$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "¿Cuánto vale $\\displaystyle\\lim_{x\\to0}\\frac{\\sin(4x)}{\\sin(6x)}$?",
+      "options": [
+        "$\\dfrac23$",
+        "$1$",
+        "$\\dfrac32$",
+        "No existe, porque da $\\frac00$"
+      ],
+      "correct_option": "$\\dfrac23$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$1$": "cree_que_cociente_de_senos_da_1",
+        "$\\dfrac32$": "invierte_la_fraccion",
+        "No existe, porque da $\\frac00$": "lim_cero_sobre_cero_no_existe"
+      },
+      "solucion": "Multiplica y divide: $\\dfrac{\\sin(4x)}{4x}\\cdot\\dfrac{6x}{\\sin(6x)}\\cdot\\dfrac{4x}{6x}$. Los dos primeros factores tienden a $1$ y el último vale $\\dfrac46=\\dfrac23$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "Ana quiere comprobar con una tabla que $\\displaystyle\\lim_{x\\to0}\\frac{\\sin x}{x}=1$. Con $x=0{,}1$, $0{,}01$ y $0{,}001$ su calculadora le da valores cercanos a $0{,}01745$, y concluye que el límite vale $0{,}01745$. ¿Qué se puede afirmar?",
+      "options": [
+        "Su calculadora está en grados; el límite $\\dfrac{\\sin x}{x}\\to1$ vale con $x$ en radianes",
+        "Ana tiene razón: el límite vale $0{,}01745$",
+        "El límite no existe, porque $\\sin 0=0$",
+        "El límite vale $0$, porque $\\sin x$ se hace $0$"
+      ],
+      "correct_option": "Su calculadora está en grados; el límite $\\dfrac{\\sin x}{x}\\to1$ vale con $x$ en radianes",
+      "difficulty": 1000,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Ana tiene razón: el límite vale $0{,}01745$": "confia_en_la_tabla_sin_revisar_unidades",
+        "El límite no existe, porque $\\sin 0=0$": "lim_cero_sobre_cero_no_existe",
+        "El límite vale $0$, porque $\\sin x$ se hace $0$": "mira_solo_el_numerador"
+      },
+      "solucion": "En grados, $\\sin(0{,}1^\\circ)=\\sin(0{,}001745\\ \\text{rad})\\approx0{,}001745$, y al dividir entre $0{,}1$ da $0{,}01745\\approx\\dfrac{\\pi}{180}$. El resultado $1$ exige medir $x$ en radianes.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "¿Cuánto vale $\\displaystyle\\lim_{x\\to0}\\frac{1-\\cos x}{x}$?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$\\dfrac12$",
+        "No existe, porque da $\\frac00$"
+      ],
+      "correct_option": "$0$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$1$": "copia_el_limite_de_sen_x_sobre_x",
+        "$\\dfrac12$": "confunde_con_1_menos_cos_sobre_x_cuadrado",
+        "No existe, porque da $\\frac00$": "lim_cero_sobre_cero_no_existe"
+      },
+      "solucion": "Multiplica por $1+\\cos x$: $\\dfrac{1-\\cos^2x}{x(1+\\cos x)}=\\dfrac{\\sin x}{x}\\cdot\\dfrac{\\sin x}{1+\\cos x}$. El primer factor tiende a $1$ y el segundo a $\\dfrac{0}{2}=0$: el límite es $0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N3",
+      "topic": "Límites y continuidad",
+      "subtopic": "cálculo de límites",
+      "content": "Un polígono regular de $n$ lados inscrito en un círculo de radio $1$ tiene área $A_n=\\dfrac n2\\sin\\!\\left(\\dfrac{2\\pi}{n}\\right)$. ¿A qué valor se acerca $A_n$ cuando $n$ crece sin límite?",
+      "options": [
+        "$\\pi$",
+        "$1$",
+        "$2\\pi$",
+        "Crece sin límite, porque $n$ crece"
+      ],
+      "correct_option": "$\\pi$",
+      "difficulty": 1150,
+      "demanda": "modelacion",
+      "distractores": {
+        "$1$": "copia_el_limite_de_sen_x_sobre_x",
+        "$2\\pi$": "toma_el_perimetro_del_circulo",
+        "Crece sin límite, porque $n$ crece": "mira_solo_un_factor"
+      },
+      "solucion": "Con $u=\\dfrac{2\\pi}{n}\\to0$: $A_n=\\pi\\cdot\\dfrac{\\sin u}{u}\\to\\pi\\cdot1=\\pi$. Tiene sentido: el polígono llena el círculo, cuya área es $\\pi\\cdot1^2$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "regla de la cadena",
+      "content": "Derivando implícitamente $x^2+y^2=25$, ¿cuánto vale $\\dfrac{dy}{dx}$?",
+      "options": [
+        "$-\\dfrac{x}{y}$",
+        "$\\dfrac{x}{y}$",
+        "$-\\dfrac{y}{x}$",
+        "$-x$"
+      ],
+      "correct_option": "$-\\dfrac{x}{y}$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\dfrac{x}{y}$": "error_de_signo_al_despejar",
+        "$-\\dfrac{y}{x}$": "invierte_la_fraccion",
+        "$-x$": "deriva_y_cuadrado_como_1"
+      },
+      "solucion": "Derivando cada lado respecto a $x$: $2x+2y\\,\\dfrac{dy}{dx}=0$ (la derivada de $y^2$ lleva $y'$ por la regla de la cadena). Despejando, $\\dfrac{dy}{dx}=-\\dfrac{x}{y}$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "regla de la cadena",
+      "content": "¿Cuál es la pendiente de la recta tangente a la curva $x^2+xy+y^2=7$ en el punto $(1,\\ 2)$?",
+      "options": [
+        "$-\\dfrac45$",
+        "$-1$",
+        "$\\dfrac45$",
+        "$-\\dfrac54$"
+      ],
+      "correct_option": "$-\\dfrac45$",
+      "difficulty": 1050,
+      "demanda": "rutina",
+      "distractores": {
+        "$-1$": "olvida_la_regla_del_producto_en_xy",
+        "$\\dfrac45$": "error_de_signo_al_despejar",
+        "$-\\dfrac54$": "invierte_la_fraccion"
+      },
+      "solucion": "$2x+\\big(y+x\\,y'\\big)+2y\\,y'=0$, así que $y'=-\\dfrac{2x+y}{x+2y}$. En $(1,2)$: $y'=-\\dfrac{2+2}{1+4}=-\\dfrac45$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "regla de la cadena",
+      "content": "Si $e^{y}=x$ (con $x>0$), derivando implícitamente se obtiene:",
+      "options": [
+        "$y'=\\dfrac1x$",
+        "$y'=e^{y}$",
+        "$y'=x$",
+        "$y'=e^{-x}$"
+      ],
+      "correct_option": "$y'=\\dfrac1x$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$y'=e^{y}$": "deriva_solo_el_lado_izquierdo",
+        "$y'=x$": "olvida_despejar",
+        "$y'=e^{-x}$": "confunde_e_elevado_y_con_e_elevado_x"
+      },
+      "solucion": "$e^{y}\\,y'=1$, luego $y'=\\dfrac{1}{e^{y}}=\\dfrac1x$. Como $e^y=x$ equivale a $y=\\ln x$, esto explica por qué $(\\ln x)'=\\dfrac1x$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "regla de la cadena",
+      "content": "Pedro deriva implícitamente $y^3+x=2$ y escribe $3y^2+1=0$. ¿Qué se puede afirmar?",
+      "options": [
+        "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+        "Está bien: de $3y^2+1=0$ se despeja $y'$",
+        "El error es que la derivada de $2$ es $2$",
+        "El error es que $x$ debía derivarse como $0$"
+      ],
+      "correct_option": "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+      "difficulty": 1100,
+      "demanda": "argumentacion",
+      "distractores": {
+        "Está bien: de $3y^2+1=0$ se despeja $y'$": "trata_y_como_constante",
+        "El error es que la derivada de $2$ es $2$": "deriva_mal_la_constante",
+        "El error es que $x$ debía derivarse como $0$": "trata_x_como_constante"
+      },
+      "solucion": "$y$ depende de $x$, así que $(y^3)'=3y^2\\,y'$ por la regla de la cadena. La derivada de $x$ es $1$ y la de $2$ es $0$: $3y^2y'+1=0$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "regla de la cadena",
+      "content": "En la hipérbola $x^2-y^2=1$ se cumple $y'=\\dfrac{x}{y}$. ¿En qué puntos de la curva la recta tangente es vertical?",
+      "options": [
+        "En $(1,\\ 0)$ y $(-1,\\ 0)$",
+        "En $(0,\\ 1)$ y $(0,\\ -1)$",
+        "En ninguno, porque $y'$ siempre existe",
+        "En $(1,\\ 1)$"
+      ],
+      "correct_option": "En $(1,\\ 0)$ y $(-1,\\ 0)$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "En $(0,\\ 1)$ y $(0,\\ -1)$": "confunde_tangente_vertical_con_horizontal",
+        "En ninguno, porque $y'$ siempre existe": "no_ve_que_el_denominador_se_anula",
+        "En $(1,\\ 1)$": "no_verifica_que_el_punto_este_en_la_curva"
+      },
+      "solucion": "La tangente es vertical cuando la pendiente no existe: denominador $y=0$ con $x\\neq0$. En la curva, $y=0$ da $x^2=1$: $(1,0)$ y $(-1,0)$. Los puntos $(0,\\pm1)$ ni siquiera están en la hipérbola.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "reglas de derivación",
+      "content": "Si $f(x)=x^3-4x^2+5$, ¿cuál es $f''(x)$?",
+      "options": [
+        "$6x-8$",
+        "$3x^2-8x$",
+        "$6x$",
+        "$6x-8+5$"
+      ],
+      "correct_option": "$6x-8$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$3x^2-8x$": "se_queda_en_la_primera_derivada",
+        "$6x$": "olvida_el_termino_lineal",
+        "$6x-8+5$": "conserva_la_constante"
+      },
+      "solucion": "$f'(x)=3x^2-8x$ y, derivando otra vez, $f''(x)=6x-8$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "reglas de derivación",
+      "content": "Si $f(x)=\\sin x$, ¿cuál es $f'''(x)$?",
+      "options": [
+        "$-\\cos x$",
+        "$\\cos x$",
+        "$-\\sin x$",
+        "$\\sin x$"
+      ],
+      "correct_option": "$-\\cos x$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\cos x$": "olvida_un_cambio_de_signo",
+        "$-\\sin x$": "se_queda_en_la_segunda_derivada",
+        "$\\sin x$": "cree_que_vuelve_al_inicio_en_tres_pasos"
+      },
+      "solucion": "$f'=\\cos x$, $f''=-\\sin x$, $f'''=-\\cos x$. Se vuelve a $\\sin x$ en la cuarta derivada.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "reglas de derivación",
+      "content": "Si $f(x)=e^{2x}$, ¿cuál es $f^{(5)}(x)$, la quinta derivada?",
+      "options": [
+        "$32\\,e^{2x}$",
+        "$10\\,e^{2x}$",
+        "$2\\,e^{2x}$",
+        "$e^{2x}$"
+      ],
+      "correct_option": "$32\\,e^{2x}$",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "$10\\,e^{2x}$": "suma_en_vez_de_multiplicar",
+        "$2\\,e^{2x}$": "deriva_una_sola_vez",
+        "$e^{2x}$": "cree_que_la_exponencial_no_cambia"
+      },
+      "solucion": "Cada derivada multiplica por $2$ (regla de la cadena): $f^{(n)}(x)=2^n e^{2x}$. Con $n=5$: $2^5=32$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "La derivada",
+      "subtopic": "reglas de derivación",
+      "content": "Lucía dice: «si $f$ es un polinomio de grado $4$, entonces $f^{(5)}(x)=0$ para todo $x$». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+        "No: la quinta derivada es una constante distinta de $0$",
+        "Solo es cierto si el coeficiente de $x^4$ es $1$",
+        "No: las derivadas de un polinomio nunca dan $0$"
+      ],
+      "correct_option": "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+      "difficulty": 1150,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No: la quinta derivada es una constante distinta de $0$": "cuenta_mal_los_pasos",
+        "Solo es cierto si el coeficiente de $x^4$ es $1$": "cree_que_depende_del_coeficiente",
+        "No: las derivadas de un polinomio nunca dan $0$": "olvida_que_la_derivada_de_una_constante_es_0"
+      },
+      "solucion": "Si $f(x)=ax^4+\\dots$, $f^{(4)}(x)=24a$, una constante, y $f^{(5)}(x)=0$, sea cual sea $a$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N4",
+      "topic": "Aplicaciones de la derivada",
+      "subtopic": "movimiento y razón de cambio",
+      "content": "Un objeto se mueve en línea recta con posición $s(t)=t^3-6t^2+9t$ (metros, $t$ en segundos). ¿Cuál es su aceleración en $t=1$ s?",
+      "options": [
+        "$-6\\ \\text{m/s}^2$",
+        "$0\\ \\text{m/s}^2$",
+        "$4\\ \\text{m}$",
+        "$6\\ \\text{m/s}^2$"
+      ],
+      "correct_option": "$-6\\ \\text{m/s}^2$",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "$0\\ \\text{m/s}^2$": "da_la_velocidad_en_vez_de_la_aceleracion",
+        "$4\\ \\text{m}$": "da_la_posicion",
+        "$6\\ \\text{m/s}^2$": "error_de_signo"
+      },
+      "solucion": "Velocidad: $v=s'=3t^2-12t+9$. Aceleración: $a=s''=6t-12$. En $t=1$: $a=-6\\ \\text{m/s}^2$. (En ese instante la velocidad es $0$: el objeto se detiene y empieza a regresar.)",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "Usa esféricas $(\\rho,\\theta,\\varphi)$: $x=\\rho\\sin\\varphi\\cos\\theta$, $y=\\rho\\sin\\varphi\\sin\\theta$, $z=\\rho\\cos\\varphi$. ¿Cuáles son las coordenadas cartesianas del punto $(\\rho,\\theta,\\varphi)=\\left(6,\\ \\tfrac{\\pi}{2},\\ \\tfrac{\\pi}{3}\\right)$?",
+      "options": [
+        "$(0,\\ 3\\sqrt3,\\ 3)$",
+        "$(3\\sqrt3,\\ 0,\\ 3)$",
+        "$(0,\\ 3,\\ 3\\sqrt3)$",
+        "$(0,\\ 6,\\ 3)$"
+      ],
+      "correct_option": "$(0,\\ 3\\sqrt3,\\ 3)$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$(3\\sqrt3,\\ 0,\\ 3)$": "cambia_seno_y_coseno_de_theta",
+        "$(0,\\ 3,\\ 3\\sqrt3)$": "cambia_seno_y_coseno_de_phi",
+        "$(0,\\ 6,\\ 3)$": "olvida_el_factor_sen_phi"
+      },
+      "solucion": "$\\sin\\tfrac\\pi3=\\tfrac{\\sqrt3}{2}$, $\\cos\\tfrac\\pi3=\\tfrac12$, $\\cos\\tfrac\\pi2=0$, $\\sin\\tfrac\\pi2=1$. Entonces $x=6\\cdot\\tfrac{\\sqrt3}2\\cdot0=0$, $y=6\\cdot\\tfrac{\\sqrt3}{2}\\cdot1=3\\sqrt3$, $z=6\\cdot\\tfrac12=3$.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "En esféricas, $\\rho\\ge0$ es la distancia al origen y $\\varphi$, entre $0$ y $\\pi$, el ángulo medido desde el eje $z$ positivo. ¿Cuáles son $\\rho$ y $\\varphi$ del punto $(0,\\ 0,\\ -5)$?",
+      "options": [
+        "$\\rho=5$, $\\varphi=\\pi$",
+        "$\\rho=-5$, $\\varphi=0$",
+        "$\\rho=5$, $\\varphi=0$",
+        "$\\rho=5$, $\\varphi=\\tfrac{\\pi}{2}$"
+      ],
+      "correct_option": "$\\rho=5$, $\\varphi=\\pi$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\rho=-5$, $\\varphi=0$": "usa_una_distancia_negativa",
+        "$\\rho=5$, $\\varphi=0$": "no_mira_hacia_donde_apunta_el_punto",
+        "$\\rho=5$, $\\varphi=\\tfrac{\\pi}{2}$": "confunde_eje_z_con_plano_xy"
+      },
+      "solucion": "La distancia al origen es $5$. El punto está sobre el eje $z$ negativo, justo al lado opuesto del eje $z$ positivo: $\\varphi=\\pi$ (comprobación: $z=5\\cos\\pi=-5$).",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "En coordenadas esféricas, ¿qué conjunto de puntos describe la ecuación $\\rho=3$?",
+      "options": [
+        "Una esfera de radio $3$ con centro en el origen",
+        "Una circunferencia de radio $3$ en el plano $xy$",
+        "El plano $z=3$",
+        "Un cono con vértice en el origen"
+      ],
+      "correct_option": "Una esfera de radio $3$ con centro en el origen",
+      "difficulty": 1000,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Una circunferencia de radio $3$ en el plano $xy$": "confunde_esfericas_con_polares",
+        "El plano $z=3$": "confunde_rho_con_z",
+        "Un cono con vértice en el origen": "confunde_rho_con_phi"
+      },
+      "solucion": "$\\rho=3$ pide todos los puntos del espacio a distancia $3$ del origen, en cualquier dirección: eso es una esfera. En el plano, $r=3$ sería una circunferencia.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "En esféricas, $\\varphi$ es el ángulo medido desde el eje $z$ positivo. ¿Qué superficie describe $\\varphi=\\tfrac{\\pi}{4}$?",
+      "options": [
+        "Un cono con vértice en el origen que se abre hacia arriba alrededor del eje $z$",
+        "Un plano que pasa por el origen",
+        "La recta $y=x$",
+        "Una esfera de radio $\\tfrac{\\pi}{4}$"
+      ],
+      "correct_option": "Un cono con vértice en el origen que se abre hacia arriba alrededor del eje $z$",
+      "difficulty": 1150,
+      "demanda": "interpretacion",
+      "distractores": {
+        "Un plano que pasa por el origen": "cree_que_un_angulo_fijo_da_un_plano",
+        "La recta $y=x$": "confunde_phi_con_theta_en_el_plano",
+        "Una esfera de radio $\\tfrac{\\pi}{4}$": "confunde_phi_con_rho"
+      },
+      "solucion": "Todos los puntos que forman $45^\\circ$ con el eje $z$ positivo, a cualquier distancia y en cualquier dirección $\\theta$, barren un cono. (Con $\\varphi=\\tfrac\\pi2$ sí se obtiene un plano: el $xy$.)",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "Una estación en el suelo, en el origen, ve un dron a $100$ m de distancia. La línea hacia el dron forma $60^\\circ$ con la vertical ($\\varphi=60^\\circ$) y $\\theta=45^\\circ$. ¿A qué altura está el dron?",
+      "options": [
+        "$50$ m",
+        "$86{,}6$ m",
+        "$100$ m",
+        "$70{,}7$ m"
+      ],
+      "correct_option": "$50$ m",
+      "difficulty": 1100,
+      "demanda": "modelacion",
+      "distractores": {
+        "$86{,}6$ m": "usa_seno_en_vez_de_coseno",
+        "$100$ m": "toma_la_distancia_como_altura",
+        "$70{,}7$ m": "usa_el_angulo_theta"
+      },
+      "solucion": "La altura es $z=\\rho\\cos\\varphi=100\\cos60^\\circ=50$ m. El ángulo $\\theta$ solo dice hacia qué lado del horizonte está el dron, no cambia la altura.",
+      "fuente": "propia"
+    },
+    {
+      "grade": 11,
+      "nivel": "N2",
+      "topic": "Funciones",
+      "subtopic": "coordenadas polares",
+      "content": "Sofía dice: «el punto esférico $\\rho=2$, $\\theta=\\tfrac\\pi4$, $\\varphi=\\tfrac\\pi2$ es el mismo punto polar $(r,\\theta)=\\left(2,\\tfrac\\pi4\\right)$ del plano $xy$, con $z=0$». ¿Qué se puede afirmar?",
+      "options": [
+        "Tiene razón: con $\\varphi=\\tfrac\\pi2$, $z=\\rho\\cos\\varphi=0$ y la distancia al eje $z$ es $\\rho\\sin\\varphi=2$",
+        "No: con $\\varphi=\\tfrac\\pi2$ el punto está sobre el eje $z$",
+        "No: en esféricas $\\rho$ siempre es mayor que $r$, así que $r$ no puede ser $2$",
+        "Solo sería cierto si $\\theta=\\tfrac\\pi2$"
+      ],
+      "correct_option": "Tiene razón: con $\\varphi=\\tfrac\\pi2$, $z=\\rho\\cos\\varphi=0$ y la distancia al eje $z$ es $\\rho\\sin\\varphi=2$",
+      "difficulty": 1200,
+      "demanda": "argumentacion",
+      "distractores": {
+        "No: con $\\varphi=\\tfrac\\pi2$ el punto está sobre el eje $z$": "confunde_eje_z_con_plano_xy",
+        "No: en esféricas $\\rho$ siempre es mayor que $r$, así que $r$ no puede ser $2$": "cree_que_rho_siempre_supera_a_r",
+        "Solo sería cierto si $\\theta=\\tfrac\\pi2$": "confunde_theta_con_phi"
+      },
+      "solucion": "Con $\\varphi=\\tfrac\\pi2$ el punto está en el plano $xy$ ($z=0$) y su distancia al eje $z$ es $r=\\rho\\sin\\varphi=2$. El ángulo $\\theta=\\tfrac\\pi4$ es el mismo en los dos sistemas.",
+      "fuente": "propia"
+    }
+  ]
+}
