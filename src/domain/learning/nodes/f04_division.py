@@ -204,7 +204,7 @@ CONTENT = {
                 "Ahora es un producto, así que puedo simplificar antes de multiplicar.",
                 r"La x de abajo se empareja con una de las dos x de arriba: queda $\dfrac{3x}{6}$.",
                 r"3 y 6 se dividen entre 3: queda $\dfrac{x}{2}$.",
-                r"Compruebo con x = 4: $\dfrac{3}{4}\div\dfrac{6}{16}=\dfrac{3}{4}\cdot\dfrac{16}{6}=2$, y $\dfrac{4}{2}=2$ ✓.",
+                r"Compruebo con x = 4: $\begin{aligned}\dfrac{3}{4}\div\dfrac{6}{16}&=\dfrac{3}{4}\cdot\dfrac{16}{6}\\&=2,\end{aligned}$ y $\dfrac{4}{2}=2$ ✓.",
             ],
             "solution": r"$\dfrac{3}{x}\div\dfrac{6}{x^{2}}=\dfrac{x}{2}$",
         },

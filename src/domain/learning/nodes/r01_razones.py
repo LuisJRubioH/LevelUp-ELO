@@ -214,7 +214,7 @@ CONTENT = {
                 "Como los dos productos coinciden, las razones son iguales: sí es una proporción.",
                 "El maestro tiene razón. El relieve es el molde a escala 3.",
             ],
-            "solution": r"Sí: $3\cdot 15=5\cdot 9=45$",
+            "solution": r"Sí: $\begin{aligned}3\cdot 15&=5\cdot 9\\&=45\end{aligned}$",
         },
         {
             "eyebrow": "Trampa común",

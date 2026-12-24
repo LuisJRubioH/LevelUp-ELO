@@ -190,7 +190,7 @@ CONTENT = {
                 "El lado es 5 palmos. Compruebo: 5 × 5 = 25, y 25 es lo que sumé.",
                 "El cantero había cortado 7. Con 7 la losa habría cubierto 49 palmos²: casi el doble de la piedra necesaria, con 24 palmos² de desperdicio.",
             ],
-            "solution": r"$\sqrt{9+16}=\sqrt{25}=5$",
+            "solution": r"$\begin{aligned}\sqrt{9+16}&=\sqrt{25}\\&=5\end{aligned}$",
             "self_explanation": {
                 "step_index": 0,
                 "prompt": "En el paso 1 se suma DENTRO de la raíz antes de sacarla. ¿Por qué no se puede sacar la raíz de cada número por separado?",
@@ -375,7 +375,7 @@ CONTENT = {
             "id": "E4",
             "kind": "single_select",
             "tipo": "detecta_error",
-            "prompt": r"El cantero anota «$\sqrt{16+9}=4+3=7$». ¿Dónde está el error?",
+            "prompt": r"El cantero anota: $\begin{aligned}\sqrt{16+9}&=4+3\\&=7\end{aligned}$ ¿Dónde está el error?",
             "options": [
                 {
                     "id": "split_sum",

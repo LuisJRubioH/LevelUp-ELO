@@ -193,7 +193,7 @@ CONTENT = {
                 "3 + 2 = 5, entonces 5/4.",
                 "5/4 = 1,25 medidas: la suma cierra dentro de los racionales.",
             ],
-            "solution": r"$\dfrac{3}{4}+\dfrac{1}{2}=\dfrac{5}{4}=1{,}25$",
+            "solution": r"$\begin{aligned}\dfrac{3}{4}+\dfrac{1}{2}&=\dfrac{5}{4}\\&=1{,}25\end{aligned}$",
         },
         {
             "eyebrow": "Trampa común",

@@ -212,7 +212,7 @@ CONTENT = {
                 "No he terminado: 4 y 6 tienen un factor común, el 2.",
                 r"Simplifico dividiendo arriba y abajo entre 2: $\dfrac{2c}{3}$.",
                 (
-                    r"Compruebo con c = 1: $\dfrac{5}{6}-\dfrac{1}{6}=\dfrac{4}{6}=\dfrac{2}{3}$, "
+                    r"Compruebo con c = 1: $\begin{aligned}\dfrac{5}{6}-\dfrac{1}{6}&=\dfrac{4}{6}\\&=\dfrac{2}{3},\end{aligned}$ "
                     r"y $\dfrac{2\cdot 1}{3}=\dfrac{2}{3}$ ✓."
                 ),
             ],

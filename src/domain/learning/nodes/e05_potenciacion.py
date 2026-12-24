@@ -209,7 +209,7 @@ CONTENT = {
                 "1/8 = 0,125: un octavo de esqueje. No es un esqueje real, pero sí un número.",
                 "El exponente negativo no da un número negativo: da el inverso. Y ese inverso ya no es entero.",
             ],
-            "solution": r"$2^{-3}=\dfrac{1}{8}=0{,}125$",
+            "solution": r"$\begin{aligned}2^{-3}&=\dfrac{1}{8}\\&=0{,}125\end{aligned}$",
         },
         {
             "eyebrow": "Trampa común",

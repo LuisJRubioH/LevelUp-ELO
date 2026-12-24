@@ -179,7 +179,7 @@ CONTENT = {
                 "Y le conviene: 19 + 1 da 20, y 6 + 20 sale de cabeza.",
                 "La asociativa no cambia el resultado; cambia cuánto trabajo cuesta llegar a él.",
             ],
-            "solution": r"$(6+19)+1=6+(19+1)=26$",
+            "solution": r"$\begin{aligned}(6+19)+1&=6+(19+1)\\&=26\end{aligned}$",
             "self_explanation": {
                 "step_index": 3,
                 "prompt": "En el paso 4 se agrupa buscando un número redondo. ¿Por qué eso es legal aquí y no lo sería en una resta?",
@@ -357,7 +357,7 @@ CONTENT = {
             "id": "E4",
             "kind": "single_select",
             "tipo": "detecta_error",
-            "prompt": r"Un fundidor anota «$60-15-5=60-(15-5)=50$». ¿Dónde está el error?",
+            "prompt": r"Un fundidor anota: $\begin{aligned}60-15-5&=60-(15-5)\\&=50\end{aligned}$ ¿Dónde está el error?",
             "options": [
                 {
                     "id": "sign",

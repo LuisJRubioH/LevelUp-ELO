@@ -176,7 +176,7 @@ CONTENT = {
                 "Del 3: uno pide uno y el otro pide dos → 3².",
                 "MCM = 2² × 3² = 36. Se cogen todos los primos con el exponente MAYOR. (El producto habría dado 216, seis veces más tarde.)",
             ],
-            "solution": r"$\text{MCM}(12,18)=2^{2}\times 3^{2}=36$",
+            "solution": r"$\begin{aligned}\text{MCM}(12,18)&=2^{2}\times 3^{2}\\&=36\end{aligned}$",
             "self_explanation": {
                 "step_index": 2,
                 "prompt": "En el paso 3 se coge el exponente mayor, y en el MCD de Atenas se cogía el menor. ¿Por qué al revés?",

@@ -255,7 +255,7 @@ CONTENT = {
                 "Explica por qué no se puede tachar y comprueba el error tomando x = 2."
             ),
             "steps": [
-                r"Sustituyo x = 2 en el original: $\dfrac{2+4}{2}=\dfrac{6}{2}=3$.",
+                r"Sustituyo x = 2 en el original: $\begin{aligned}\dfrac{2+4}{2}&=\dfrac{6}{2}\\&=3.\end{aligned}$",
                 "El aprendiz dice que siempre da 4. Con 2 familias da 3, no 4: un contraejemplo basta.",
                 (
                     r"La forma correcta se obtiene repartiendo la barra sobre cada sumando: "
