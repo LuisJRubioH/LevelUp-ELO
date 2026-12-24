@@ -364,6 +364,34 @@ una institución hace entrar a todos a la vez, conviene escalonar la entrada o s
 
 ---
 
+### Ensayo de una clase de 40 (2026-12-24)
+
+Copia local con PostgreSQL 16, un proceso uvicorn con los flags de `render.yaml`, Redis para los
+límites y el proceso encerrado en un cgroup de 512 MB. 40 estudiantes importados a un grupo de
+Trigonometría entran en 2 minutos y practican pasos de la ruta (lección T10.A0, luego
+`next-question` → pensar 10–30 s → `answer` → `stats` y `map` en paralelo, como la práctica desde
+PR 334); la docente tiene el panel abierto (`dashboard` y `groups/{id}/route` cada minuto). Cada
+pregunta cuesta 4 peticiones y unas 35 transacciones (map 3, next-question 9, answer 12, stats
+11); el panel, 20 y 24.
+
+| Escenario | p50 por petición | p95 | Panel docente | Preguntas por estudiante en 20 min |
+|---|---|---|---|---|
+| 0.1 CPU, base local | 3–4 s | 12–14 s | 25–60 s (un timeout) | ~29 |
+| 0.5 CPU, base local | 0,02–0,04 s | ≤ 0,1 s | 0,5–1,5 s | ~51 |
+| 0.5 CPU, base a 2 ms (10 min) | 0,1 s | ≤ 0,3 s | 1–2 s | — |
+| 0.5 CPU, base a 30 ms (10 min) | 1,2–1,9 s | 5–8 s | 10–42 s | — |
+
+Con 0.1 CPU nada falla pero la CPU está saturada todo el tiempo (98 % de los periodos con
+throttle); la memoria no pasó de 250 MB. Con 0.5 CPU sobra CPU, y lo que decide es la distancia
+a la base: a 30 ms de ida y vuelta cada pregunta suma ~100 viajes. Render y Supabase deben estar
+en la misma región; los `[TIMING]` del log de producción dicen cuánto tarda una consulta simple.
+Subir el pool a 15 (solo en la copia) empeoró el caso de 30 ms con la base ociosa; no está
+explicado (quizá el `FOR UPDATE` sobre `items` de la sección anterior, con 40 estudiantes en los
+mismos pasos) y no conviene tocar `maxconn` sin medirlo contra Supabase.
+
+El mismo ensayo encontró que el socket de notificaciones se cerraba a los ~50 s con 1011
+(spec 004 FR-100, entrega LC).
+
 ## Límites conocidos
 
 Lo que **no** está resuelto, a propósito y con el criterio para cerrarlo.

@@ -131,17 +131,33 @@ async def websocket_notifications(websocket: WebSocket, room: str):
     # Spec 004 FR-027: a password change or a reset closes this socket at once.
     connections.register(user_id, websocket)
 
+    async def _heartbeat() -> None:
+        # Mantener conexión viva con ping cada 30s
+        try:
+            while True:
+                await asyncio.sleep(30)
+                await websocket.send_json({"type": "ping"})
+        except Exception:  # noqa: BLE001 — the socket closed; the reader below ends it
+            pass
+
+    heartbeat = None
     try:
         await websocket.send_json({"type": "connected", "room": room})
-        # Mantener conexión viva con ping cada 30s
+        heartbeat = asyncio.create_task(_heartbeat())
+        # Read and drop what the client sends (its {"type": "pong"} answers). A socket that is
+        # never read also stops reading the protocol's pong frames, and uvicorn's keepalive
+        # (--ws-ping-interval 10 --ws-ping-timeout 10) then closes it with 1011 after ~50 s.
         while True:
-            await asyncio.sleep(30)
-            await websocket.send_json({"type": "ping"})
+            message = await websocket.receive()
+            if message["type"] == "websocket.disconnect":
+                raise WebSocketDisconnect(message.get("code", 1000))
     except WebSocketDisconnect:
         logger.info("WS desconectado: user=%s sala=%s", user_id, room)
     except Exception as exc:
         logger.warning("WS error sala=%s: %s", room, exc)
     finally:
+        if heartbeat is not None:
+            heartbeat.cancel()
         connections.unregister(user_id, websocket)
         async with _lock:
             _rooms[room].discard(websocket)

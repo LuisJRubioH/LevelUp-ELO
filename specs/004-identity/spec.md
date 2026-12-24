@@ -73,6 +73,7 @@ request that completes a delivery marks it `closed` and fills all its rows.
 | Delivery | Content | Order rule | State |
 |---|---|---|---|
 | **UC** | The sign-in screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it says what goes in the user field, the phone's keyboard does not alter it, spaces around the user name are ignored, and no Google or Microsoft button is shown while there is no such sign-in | None: screen and request validation only | closed |
+| **LC** | The notification socket stays open through a class (the team's teacher, 2026-12-24: «Preparar PR», after the 40-student load rehearsal): the server reads what the client sends, so the protocol's keepalive is answered and a client that leaves is seen at once | None: one handler | closed |
 | **E1** | Public registration closed by default (one server setting, refused on the server, reflected by the screen); login limits per normalised account and global | Needed for the switch (LuisJRubioH/LevelUp-ELO#3). Built on LuisJRubioH/LevelUp-ELO#33, whose login-by-address limit it replaces. | closed |
 | **E2** | Display name everywhere classmates and teachers look; password change; security version that revokes tokens, renewals and persistent connections; admin password reset; teachers created by the admin | Before any real student is created (decision 5). Teachers created by the admin need its forced password change (N3). | closed |
 | **E3** | Students created one by one by the admin: own username, temporary password changed at first access, display name, existing group, optional last day (N13, N15); the expiry of any account that has a last day of access, also on open sessions and PvP, while an account without one never expires; the admin changes, extends or reactivates | Not merged before E2 is in production. | closed |
@@ -326,6 +327,16 @@ username that is an identification linked to another.
   account), recorded in the account audit with the teacher as actor. A teacher's or admin's account
   is never reset by a teacher.
 
+### Session 2026-12-24 (40-student load rehearsal — delivery LC)
+
+- A rehearsal of a 40-student class on a local copy (one process, 0.1 and 0.5 CPU, 512 MB) found
+  every notification socket closed with 1011 «keepalive ping timeout» about 50 s after opening,
+  also without load: the browser answers the server's `{"type": "ping"}` with
+  `{"type": "pong"}`, the handler never read its socket, and an unread message stops the reading of
+  the protocol's pong frames, so uvicorn's keepalive (`--ws-ping-interval 10 --ws-ping-timeout 10`)
+  closes it. Each student reconnected about every 50 s, and an event sent meanwhile was lost.
+- The team's teacher approved the fix (2026-12-24: «Preparar PR»).
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Nobody creates an account by themselves unless the server allows it (Priority: P1) — E1
@@ -546,6 +557,13 @@ Delivery UC — the sign-in screen before class:
   the user name. The password is taken as typed.
 - **FR-099** [CHANGE]: The sign-in screen shall offer no Google or Microsoft button while the
   platform has no such sign-in.
+
+Delivery LC — the notification socket through a class:
+
+- **FR-100** [CHANGE]: Once a notification socket is signed in, the server shall read and drop every
+  message the client sends (its answers to the ping included), so the protocol's keepalive is
+  answered and the socket stays open; a client's close shall end the handler and take the socket
+  out of its room at once, not at the next ping.
 
 **E1 — public registration (US1)**
 
@@ -798,6 +816,7 @@ scenario. Reuse adequate existing tests; create or strengthen tests where covera
 |---|---|---|
 | FR-098 | UC | `tests/integration/test_spec004_uc_login.py::test_spec004_uc_spaces_around_the_user_name_are_not_part_of_it`<br>`tests/integration/test_spec004_uc_login.py::test_spec004_uc_the_password_is_sent_as_typed`<br>`frontend/e2e/class-screens.spec.ts › dice qué va en el usuario, no lo corrige el teclado y quita los espacios (FR-098)` |
 | FR-099 | UC | `frontend/e2e/class-screens.spec.ts › no muestra botones de Google ni Microsoft, que aún no existen (FR-099)` |
+| FR-100 | LC | `tests/api/test_spec004_lc_live_notices.py::test_spec004_lc_the_server_reads_the_answers_and_sees_the_client_leave`<br>`tests/api/test_spec004_lc_live_notices.py::test_spec004_lc_the_socket_keeps_delivering_after_the_client_answers` |
 | US1-AS1 | E1 | `tests/integration/test_spec004_e1_registration.py::test_spec004_public_registration_is_closed_by_default` |
 | US1-AS2 | E1 | `frontend/e2e/auth.spec.ts › con el registro público cerrado, login no ofrece crear cuenta (spec 004 US1-AS2, FR-003)` |
 | US1-AS3 | E1 | `tests/integration/test_spec004_e1_registration.py::test_spec004_registration_opens_only_through_its_setting`<br>`frontend/e2e/auth.spec.ts › con el registro público abierto, el formulario está accesible desde login (spec 004 US1-AS3)` |
