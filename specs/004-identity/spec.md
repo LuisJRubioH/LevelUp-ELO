@@ -77,6 +77,7 @@ request that completes a delivery marks it `closed` and fills all its rows.
 | **E3** | Students created one by one by the admin: own username, temporary password changed at first access, display name, existing group, optional last day (N13, N15); the expiry of any account that has a last day of access, also on open sessions and PvP, while an account without one never expires; the admin changes, extends or reactivates | Not merged before E2 is in production. | closed |
 | **E5** | Session renewal without third-party cookies (block 8): same-origin proxy, cookie scope, CSRF, no caching, revocation and expiry respected; Safari verified | After E2 (revocation). E3's tests include renewal of an expired account. | in progress |
 | **E6** | Rate-limit store continuity (constitution 1.1.0): temporary memory fallback, timeouts, controlled recovery, no new allowance, health state | After LuisJRubioH/LevelUp-ELO#63; replaces the code of LuisJRubioH/LevelUp-ELO#59. Same file as E1: one after the other. | closed |
+| **TR** | A teacher resets the password of one of their own students (class rehearsal, 2026-12-23): a temporary password shown once, changed at sign-in, every session ended, recorded with the teacher as actor | — | closed |
 
 The initial import of a Google Forms export, once delivery E4 here, is spec 009 (owner,
 2026-10-14); the other deliveries keep their names.
@@ -313,6 +314,17 @@ username that is an identification linked to another.
 
 **Waiting on the owner**: nothing in this spec. The columns of the Google Form wait in spec 009.
 
+### Session 2026-12-23 (class rehearsal — delivery TR)
+
+- The team's teacher will use Oulad in class from 2027-01-18 with groups of 30–40. Only the admin
+  resets a password (FR-029, E2), so a student who forgets theirs in class waits for the admin.
+  She approved letting the teacher do it for their own students (2026-12-23: «Aprobar la lista»).
+- The same operation as the admin's (FR-029) — temporary password shown once, must be changed at
+  sign-in, the security version advances so every session ends — limited to the teacher's set of
+  the teacher console, spec 006 (main group or enrolment through one of their groups, active, not a test
+  account), recorded in the account audit with the teacher as actor. A teacher's or admin's account
+  is never reset by a teacher.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Nobody creates an account by themselves unless the server allows it (Priority: P1) — E1
@@ -492,6 +504,17 @@ The initial import's user story is spec 009's; the stories keep their numbers.
    **Then** it refuses to start, as today.
 5. **US10-AS5** — **Given** an outage of many requests, **When** the logs are read, **Then** they
    hold one entry for entering and one for leaving the degraded mode.
+
+### User Story 11 - In class, I give my student a new password (Priority: P1) — TR
+
+**Acceptance Scenarios**:
+
+1. **US11-AS1** — **Given** a student of the teacher's group who forgot their password, **When**
+   the teacher resets it from the student's panel, **Then** the teacher sees a temporary password
+   once, it signs the student in and must be changed, every earlier session ends, and the reset is
+   recorded with the teacher as actor, never the password.
+2. **US11-AS2** — **Given** a student of another teacher, or a teacher's account, **When** the
+   teacher asks to reset it, **Then** the answer is 404 and the password is unchanged.
 
 ### Edge Cases
 
@@ -674,6 +697,12 @@ The initial import's requirements are spec 009's; the numbers they left are not 
   refuse the limited request.
 - **FR-096** [AS-IS]: Where the API runs in production, the system shall refuse to start without the
   shared store's configuration (`api/config.py:93`).
+- **FR-097** [CHANGE]: When an active, approved teacher resets the password of a student of their set
+  (the teacher console's, spec 006), the system shall do what FR-029 does for the admin — a random temporary
+  password shown once, a change required at sign-in, the security version advanced and every
+  session closed — and record it in the account audit with the teacher as actor, never the
+  password; for any other account the answer shall be 404 and nothing shall change. The student's
+  panel of the teacher console shall offer it after a confirmation.
 
 ### Key Entities
 
@@ -804,6 +833,8 @@ scenario. Reuse adequate existing tests; create or strengthen tests where covera
 | US10-AS3 | E6 | `tests/api/test_spec004_e6_limit_store.py::test_spec004_without_store_or_fallback_limited_requests_are_refused` |
 | US10-AS4 | E6 | `tests/api/test_production_config.py::test_insecure_production_configuration_is_rejected` |
 | US10-AS5 | E6 | `tests/api/test_spec004_e6_limit_store.py::test_spec004_entering_and_leaving_are_logged_once_each` |
+| US11-AS1 | TR | `tests/integration/test_spec004_tr_teacher_reset.py::test_spec004_tr_a_teacher_resets_their_students_password`<br>`frontend/e2e/spec004-tr-teacher-reset.spec.ts › la docente restablece la contraseña de su estudiante (US11-AS1, FR-097)` |
+| US11-AS2 | TR | `tests/integration/test_spec004_tr_teacher_reset.py::test_spec004_tr_only_the_teachers_own_students` |
 | FR-001 | E1 | `tests/integration/test_spec004_e1_registration.py::test_spec004_public_registration_is_closed_by_default` |
 | FR-002 | E1 | `tests/integration/test_spec004_e1_registration.py::test_spec004_registration_opens_only_through_its_setting` |
 | FR-003 | E1 | `tests/api/test_spec004_e1_login_limits.py::test_spec004_registration_state_is_public`<br>`frontend/e2e/auth.spec.ts › con el registro público cerrado, login no ofrece crear cuenta (spec 004 US1-AS2, FR-003)`<br>`frontend/e2e/auth.spec.ts › con el registro público abierto, el formulario está accesible desde login (spec 004 US1-AS3)` |
@@ -854,3 +885,4 @@ scenario. Reuse adequate existing tests; create or strengthen tests where covera
 | FR-094 | E6 | `tests/api/test_spec004_e6_limit_store.py::test_spec004_health_reports_the_limits_state`<br>`tests/api/test_spec004_e6_limit_store.py::test_spec004_api_limits_and_health_during_an_outage`<br>`tests/api/test_health.py::test_health_returns_503_without_exposing_database_error` |
 | FR-095 | E6 | `tests/api/test_spec004_e6_limit_store.py::test_spec004_without_store_or_fallback_limited_requests_are_refused` |
 | FR-096 | E6 | `tests/api/test_production_config.py::test_insecure_production_configuration_is_rejected` |
+| FR-097 | TR | `tests/integration/test_spec004_tr_teacher_reset.py::test_spec004_tr_a_teacher_resets_their_students_password`<br>`tests/integration/test_spec004_tr_teacher_reset.py::test_spec004_tr_only_the_teachers_own_students`<br>`frontend/e2e/spec004-tr-teacher-reset.spec.ts › la docente restablece la contraseña de su estudiante (US11-AS1, FR-097)` |

@@ -429,6 +429,18 @@ export const teacherApi = {
 
   revokeInvitation: (invitation_id: number) =>
     api.delete<void>(`/api/teacher/invitations/${invitation_id}`),
+  /** Spec 001 FR-028x: the students of another of the teacher's groups join this one too. */
+  addMembersFromGroup: (group_id: number, source_group_id: number) =>
+    api.post<{ added: number; already: number; skipped: number }>(
+      `/api/teacher/groups/${group_id}/members/from/${source_group_id}`,
+      {},
+    ),
+  /** Spec 004 FR-097: a temporary password for one of the teacher's students, shown once. */
+  resetStudentPassword: (student_id: number) =>
+    api.post<{ user_id: number; temporary_password: string }>(
+      `/api/teacher/student/${student_id}/reset-password`,
+      {},
+    ),
 
   procedures: () => api.get<PendingProcedure[]>("/api/teacher/procedures"),
 

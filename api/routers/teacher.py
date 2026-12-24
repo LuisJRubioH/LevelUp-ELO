@@ -82,7 +82,10 @@ from src.domain.exams.open_answers import (
 from src.domain.exams.attempts import rules_or_default
 from src.domain.exams.draw import valid_draw
 from src.domain.exams.results import template_results
+from src.domain.entities import LEVEL_SEMILLERO, valid_semillero_grade
 from src.domain.invitations import format_token
+from src.infrastructure.security.hashing_service import generate_temporary_password
+from api.websocket.connections import close_user_sync
 from src.domain.learning.prealgebra import lesson_course, path_record
 from src.domain.procedures import ReviewRoundSuperseded
 from api.config import settings
@@ -234,6 +237,39 @@ def create_invitations(
     if tokens is None:
         raise HTTPException(status_code=404, detail="Grupo no encontrado.")
     return CreatedInvitationsResponse(tokens=[format_token(t) for t in tokens], ttl_days=ttl_days)
+
+
+@router.post("/groups/{group_id}/members/from/{source_group_id}")
+def add_members_from_group(group_id: int, source_group_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 001 FR-028x: the students of one of the teacher's groups (main group or enrolment
+    through it) join another of the teacher's groups — enrolled in its course with it, as a
+    redeemed invitation enrols them — and keep the first. A semillero student without a grade is
+    skipped, as an invitation refuses them. 404 when either group is not this teacher's or the
+    target has no course."""
+    own = {g["group_id"]: g for g in repo.get_groups_by_teacher(user["user_id"])}
+    target = own.get(group_id)
+    if source_group_id not in own or not target or not target.get("course_id"):
+        raise HTTPException(status_code=404, detail="Grupo no encontrado.")
+    if source_group_id == group_id:
+        raise HTTPException(status_code=400, detail="Elige otro grupo.")
+    members = sorted(
+        {
+            link["user_id"]
+            for link in repo.get_teacher_student_links(user["user_id"])
+            if link["group_id"] == source_group_id
+        }
+    )
+    counts = {"added": 0, "already": 0, "skipped": 0}
+    for student_id in members:
+        level = (repo.get_education_level(student_id) or "").lower()
+        if level == LEVEL_SEMILLERO and not valid_semillero_grade(repo.get_grade(student_id)):
+            counts["skipped"] += 1
+            continue
+        result = repo.enroll_in_teacher_group(user["user_id"], student_id, group_id)
+        if result == "invalid":
+            raise HTTPException(status_code=404, detail="Grupo no encontrado.")
+        counts["added" if result == "ok" else "already"] += 1
+    return counts
 
 
 @router.get("/groups/{group_id}/invitations", response_model=InvitationsResponse)
@@ -458,6 +494,20 @@ def student_path(student_id: int, course_id: str, user: CurrentUser, repo: RepoD
             repo.get_lesson_outcomes(student_id, store),
         ),
     }
+
+
+@router.post("/student/{student_id}/reset-password")
+def reset_student_password(student_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 004 FR-097: a temporary password, shown once to the teacher, that the student changes at
+    sign-in; every session of the student ends; recorded with the teacher as actor, never the
+    password. Only for the teacher's own students (404 otherwise, revealing nothing)."""
+    _require_teacher_student(repo, student_id, user)
+    temporary = generate_temporary_password()
+    ok, _ = repo.teacher_reset_student_password(user["user_id"], student_id, temporary)
+    if not ok:
+        raise HTTPException(status_code=404, detail="Estudiante no encontrado.")
+    close_user_sync(student_id)
+    return {"user_id": student_id, "temporary_password": temporary}
 
 
 @router.get("/student/{student_id}/elo-history")

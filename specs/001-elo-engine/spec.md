@@ -73,6 +73,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **PM** | A procedure whose exercise is not in the bank records what was applied (0), not the computed delta (FR-024m, owner 2026-10-19) | closed |
 | **TCH** | No enrolment without a teacher: the catalogue enrols only in a course the teacher of the student's group reviews, recorded with that group (FR-028v, FR-028w, owner 2026-10-21) | closed |
 | **DXE** | Diagnostic evidence: a topic with fewer than two diagnostic questions is shown as «Pocos datos», not as a strength or a gap (FR-020d, assumption 2026-12-11 for owner review) | closed |
+| **GA** | A teacher's group from another of their groups (class rehearsal, 2026-12-23): the teacher adds the students of one of their groups to another of their groups — the same class in a second subject — enrolled in its course with it, as an invitation enrols, without invitations | closed |
 
 ## Clarifications
 
@@ -386,6 +387,19 @@ course's topics, so most topics get one or two. One answer says little about a t
   answer moves it by at most 34 from 1000, which practice corrects quickly. Only the label changes.
 - Q: What about results stored before? → A: the label is read again from each topic's correct and
   total answers whenever the result is shown, so an old 0/1 «Brecha» is shown as «Pocos datos».
+
+### Session 2026-12-23 (class rehearsal — delivery GA)
+
+- The team's teacher will use Oulad in class from 2027-01-18 with the same class in two subjects
+  (Trigonometría, Precálculo y cálculo). A rehearsal on a local copy found the two ways into a
+  second group: the admin's import (spec 009) moves the student's main group to the new one, so
+  the class would leave the first subject's group; single-use invitations (FR-028p) need one code
+  per student, copied one by one. She approved adding a third way (2026-12-23: «Aprobar la lista»).
+- The teacher picks one of their own groups as the source and one of their groups with a course as
+  the target; every student the source lists (main group or enrolment through it, as the teacher
+  console lists them, spec 006) is enrolled as a redeemed invitation enrols (`_enrol`), so they stay in the first group
+  through its enrolment. A semillero student without a grade is skipped, as an invitation refuses
+  them; a student already enrolled with the target is counted, not changed.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -796,6 +810,23 @@ in the teacher's queue.
    invitation tab.
 
 ---
+
+### User Story 12 - My class joins my second subject's group at once (Priority: P1) — delivery GA
+
+**Why this priority**: a teacher with the same 35 students in two subjects otherwise hands out 35
+codes, or has the admin move the class out of the first group.
+
+**Independent Test**: on both engines, a teacher with two groups adds the first group's students
+to the second; another teacher's group is refused.
+
+**Acceptance Scenarios**:
+
+1. **US12-AS1** — **Given** a teacher's group with students and another of their groups with a
+   course, **When** the teacher adds the first group's students to the second, **Then** each is
+   enrolled in the second group's course with it and stays in the first; doing it again changes
+   nothing and says they are already members.
+2. **US12-AS2** — **Given** a group of another teacher as source or target, or a target without a
+   course, **When** the teacher asks, **Then** the answer is 404 and no one is enrolled.
 
 ### Edge Cases
 
@@ -1231,6 +1262,14 @@ is the net amount its gradings actually applied to the rating.
   shall be shown with the server's message. *(Today: every catalogue course offers «Matricularme»,
   and a refused enrolment shows nothing.)*
 
+- **FR-028x** [CHANGE]: When a teacher asks to add the students of one of their groups to another
+  of their groups that has a course, the system shall enrol each active, non-test student the
+  first group lists (main group or enrolment through it) in the second group's course with that
+  group, as a redeemed invitation enrols (FR-028q), skipping a semillero student without a grade
+  and counting a student already enrolled with that group; it shall answer the counts added,
+  already members and skipped. A group not of that teacher, as source or target, or a target
+  without a course shall be 404 and enrol no one. The group's panel shall offer it beside the
+  invitations.
 - **FR-029** [CHANGE]: The system shall store every rating change — practice answer, diagnostic,
   procedure — under the **course and topic of the item involved**, identified by the course's
   stable identifier and the topic within it. There is one stored rating per student, course and
@@ -1515,6 +1554,8 @@ match the scenarios' text.
 | US11-AS1 | TCH | `tests/integration/test_spec001_enrolment_teacher.py::test_spec001_a_group_without_a_course_enrols_with_its_teacher` |
 | US11-AS2 | TCH | `tests/integration/test_spec001_enrolment_teacher.py::test_spec001_enrolment_without_the_groups_teacher_is_refused`<br>`tests/integration/test_spec001_enrolment_teacher.py::test_spec001_the_groups_own_course_enrols_from_the_catalogue` |
 | US11-AS3 | TCH | `frontend/e2e/spec001-enrolment-teacher.spec.ts › Matricularme solo donde el docente del grupo revisa el curso; si no, la invitación (US11-AS3, FR-028w)` |
+| US12-AS1 | GA | `tests/integration/test_spec001_ga_group_from_group.py::test_spec001_ga_the_students_of_a_group_join_another_and_keep_the_first`<br>`frontend/e2e/spec001-ga-group-from-group.spec.ts › la docente agrega los estudiantes de otro de sus grupos (US12-AS1, FR-028x)` |
+| US12-AS2 | GA | `tests/integration/test_spec001_ga_group_from_group.py::test_spec001_ga_only_the_teachers_own_groups` |
 | FR-001 | S1 | `tests/unit/domain/test_elo_model.py::TestExpectedScore::test_400_point_advantage_gives_approx_91_percent`<br>`tests/unit/domain/test_spec001_engine_pins.py::test_spec001_fr001_both_engine_paths_use_the_same_expected_success` |
 | FR-002 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/domain/test_spec001_domain.py::test_spec001_rating_delta` |
 | FR-003 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_rd_floor_30_holds_and_scales_the_change`<br>`tests/unit/domain/test_spec001_domain.py::test_spec001_next_rd_has_a_floor_of_30` |
@@ -1585,6 +1626,7 @@ match the scenarios' text.
 | FR-028u | INV | `tests/integration/test_spec001_invitations.py::test_spec001_the_old_reusable_code_no_longer_enrols`<br>`tests/integration/test_spec001_invitations.py::test_spec001_invitations_are_an_additive_migration`<br>`tests/api/test_teacher.py::TestGroups::test_groups_carry_no_reusable_code` |
 | FR-028v | TCH | `tests/unit/domain/test_spec001_catalogue.py::test_spec001_catalogue_enrolment_needs_the_groups_teacher`<br>`tests/integration/test_spec001_enrolment_teacher.py::test_spec001_a_group_without_a_course_enrols_with_its_teacher`<br>`tests/integration/test_spec001_enrolment_teacher.py::test_spec001_enrolment_without_the_groups_teacher_is_refused`<br>`tests/integration/test_spec001_enrolment_teacher.py::test_spec001_the_groups_own_course_enrols_from_the_catalogue`<br>`tests/integration/test_spec001_enrolment_teacher.py::test_spec001_a_course_already_enrolled_keeps_its_group`<br>`tests/integration/test_enrol_joins_no_group.py::test_catalogue_enrolment_ignores_a_group_id` |
 | FR-028w | TCH | `tests/integration/test_spec001_enrolment_teacher.py::test_spec001_the_course_list_says_which_courses_enrol`<br>`frontend/e2e/spec001-enrolment-teacher.spec.ts › Matricularme solo donde el docente del grupo revisa el curso; si no, la invitación (US11-AS3, FR-028w)`<br>`frontend/e2e/spec001-enrolment-teacher.spec.ts › Una matrícula rechazada muestra el mensaje del servidor (FR-028w)` |
+| FR-028x | GA | `tests/integration/test_spec001_ga_group_from_group.py::test_spec001_ga_the_students_of_a_group_join_another_and_keep_the_first`<br>`tests/integration/test_spec001_ga_group_from_group.py::test_spec001_ga_only_the_teachers_own_groups`<br>`frontend/e2e/spec001-ga-group-from-group.spec.ts › la docente agrega los estudiantes de otro de sus grupos (US12-AS1, FR-028x)` |
 | FR-029 | S1 | `tests/integration/test_spec001_course_topic_store.py::test_spec001_answer_writes_only_the_items_course_topic`<br>`tests/unit/interface/test_spec001_v1_compat.py::test_spec001_v1_answer_lands_on_the_items_course_and_topic`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_diagnostic_writes_course_topic_baselines`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_procedure_grade_bumps_the_items_course_topic_once` |
 | FR-029a | S1 | `tests/unit/application/test_spec001_service.py::test_spec001_selection_rating_is_topic_or_course`<br>`tests/unit/application/test_spec001_service.py::test_spec001_unrated_course_selects_at_1000_and_ignores_the_diagnostic_average`<br>`tests/unit/application/test_spec001_rating_read_service.py::test_spec001_course_rating_of`<br>`tests/unit/application/test_spec001_service.py::test_spec001_pvp_shows_pending_never_the_1000_fallback`<br>`tests/api/test_spec001_api.py::test_spec001_course_map_shows_unrated_topics_as_pending` |
 | FR-029b | S1 | `tests/integration/test_spec001_course_topic_store.py::test_spec001_pvp_delta_reaches_every_rated_topic_once`<br>`tests/integration/test_spec001_concurrent_rating_writers.py::test_spec001_a_pvp_result_applied_during_an_answer_keeps_its_delta` |
