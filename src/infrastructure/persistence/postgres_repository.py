@@ -4023,6 +4023,88 @@ class PostgresRepository:
         finally:
             self.put_connection(conn)
 
+    def teacher_reset_student_password(self, teacher_id, student_id, temporary_password):
+        """Spec 004 FR-097: an active, approved teacher gives one of their own students — main
+        group or enrolment through one of the teacher's groups, active, not a test account — a
+        temporary password that must be changed; every earlier session ends and the operation is
+        recorded with the teacher as actor, without the password. Returns (ok, message)."""
+        password_hash = self.hashing.hash_password(temporary_password)
+        conn = self.get_connection()
+        try:
+            cursor = conn.cursor(cursor_factory=RealDictCursor)
+            cursor.execute(
+                "SELECT 1 FROM users WHERE id = %s AND role = 'teacher' AND active = 1"
+                " AND approved = 1",
+                (teacher_id,),
+            )
+            if not cursor.fetchone():
+                conn.rollback()
+                return False, "Solo un docente aprobado puede restablecer el acceso."
+            cursor.execute(
+                "SELECT 1 FROM users u WHERE u.id = %s AND u.role = 'student' AND u.active = 1"
+                " AND COALESCE(u.is_test_user, 0) = 0 AND ("
+                " u.group_id IN (SELECT id FROM groups WHERE teacher_id = %s) OR EXISTS ("
+                " SELECT 1 FROM enrollments e JOIN groups g ON g.id = e.group_id"
+                " WHERE e.user_id = u.id AND g.teacher_id = %s)) FOR UPDATE",
+                (student_id, teacher_id, teacher_id),
+            )
+            if not cursor.fetchone():
+                conn.rollback()
+                return False, "El estudiante no existe o no es de tus grupos."
+            cursor.execute(
+                "UPDATE users SET password_hash = %s, must_change_password = 1,"
+                " security_version = COALESCE(security_version, 0) + 1 WHERE id = %s",
+                (password_hash, student_id),
+            )
+            cursor.execute(
+                "INSERT INTO audit_account_events (actor_id, user_id, action)"
+                " VALUES (%s, %s, 'password_reset')",
+                (teacher_id, student_id),
+            )
+            conn.commit()
+            return True, "Contraseña restablecida."
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
+    def enroll_in_teacher_group(self, teacher_id, user_id, group_id):
+        """Spec 001 FR-028x: enrol a student in the course of one of the teacher's groups, with
+        that group, as a redeemed invitation does (`_enrol`), with no invitation. Returns "ok",
+        "already_member" (enrolled in that course with that group) or "invalid" (not an active,
+        approved teacher's group, or a group without a course)."""
+        conn = self.get_connection()
+        try:
+            cursor = conn.cursor(cursor_factory=RealDictCursor)
+            cursor.execute(
+                "SELECT g.course_id AS course_id FROM groups g JOIN users t ON t.id = g.teacher_id"
+                " WHERE g.id = %s AND g.teacher_id = %s AND t.role = 'teacher'"
+                " AND t.active = 1 AND t.approved = 1",
+                (group_id, teacher_id),
+            )
+            row = cursor.fetchone()
+            course_id = row["course_id"] if row else None
+            if not course_id:
+                conn.rollback()
+                return "invalid"
+            cursor.execute(
+                "SELECT 1 FROM enrollments WHERE user_id = %s AND course_id = %s"
+                " AND group_id = %s",
+                (user_id, course_id, group_id),
+            )
+            if cursor.fetchone():
+                conn.rollback()
+                return "already_member"
+            self._enrol(cursor, user_id, course_id, group_id)
+            conn.commit()
+            return "ok"
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
     def create_teacher_account(
         self, admin_id, username, temporary_password, email=None, observer_institution=None
     ):

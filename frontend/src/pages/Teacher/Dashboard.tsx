@@ -15,7 +15,7 @@ import { useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { SubtopicReport } from "../../components/Study/SubtopicReport";
 import { LeagueReport } from "../../components/Study/LeagueReport";
-import { useQuery } from "@tanstack/react-query";
+import { useMutation, useQuery } from "@tanstack/react-query";
 import { RankPill } from "../../components/ELO/RankBadge";
 import {
   teacherApi,
@@ -769,8 +769,49 @@ function StudentDrawer({
               : "Progreso dentro de lo esperado."}
           </p>
         </div>
+
+        <StudentPasswordSection studentId={student.user_id} name={student.name} />
       </aside>
     </>
+  );
+}
+
+/** Spec 004 FR-097: the teacher gives one of their students a temporary password, shown once
+ * here; the student changes it when they sign in, and every open session of theirs ends. */
+function StudentPasswordSection({ studentId, name }: { studentId: number; name: string }) {
+  const [temporary, setTemporary] = useState("");
+  const [error, setError] = useState("");
+  const reset = useMutation({
+    mutationFn: () => teacherApi.resetStudentPassword(studentId),
+    onSuccess: (r) => {
+      setError("");
+      setTemporary(r.temporary_password);
+    },
+    onError: (err: Error) => setError(err.message || "No se pudo restablecer la contraseña."),
+  });
+  const ask = () => {
+    if (window.confirm(`¿Restablecer la contraseña de ${name}? Se cerrarán sus sesiones abiertas.`)) {
+      reset.mutate();
+    }
+  };
+  return (
+    <div className="sd-section">
+      <h4>
+        Contraseña
+        <button className="sd-ai-btn" onClick={ask} disabled={reset.isPending}>
+          {reset.isPending ? "Restableciendo…" : "Restablecer"}
+        </button>
+      </h4>
+      {error && <p style={{ color: "#f87171", fontSize: 13, marginBottom: 10 }}>{error}</p>}
+      {temporary ? (
+        <p className="sd-ai-hint" role="status">
+          Contraseña temporal: <b className="sd-temp-pass">{temporary}</b>. Dásela a {name}: la cambiará al
+          entrar. No se vuelve a mostrar.
+        </p>
+      ) : (
+        <p className="sd-ai-hint">Si {name} olvidó su contraseña, genera una temporal para que entre.</p>
+      )}
+    </div>
   );
 }
 

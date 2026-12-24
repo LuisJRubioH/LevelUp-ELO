@@ -331,11 +331,13 @@ function GroupDrawer({
   g,
   color,
   st,
+  others,
   onClose,
 }: {
   g: Group;
   color: string;
   st: GroupStats;
+  others: Group[];
   onClose: () => void;
 }) {
   return (
@@ -386,6 +388,8 @@ function GroupDrawer({
         </div>
 
         <InvitationsPanel groupId={g.group_id} />
+
+        {g.course_id && others.length > 0 && <AddFromGroupPanel groupId={g.group_id} others={others} />}
 
         {g.course_id && <GroupRouteSection groupId={g.group_id} />}
 
@@ -551,6 +555,69 @@ function CreateGroupModal({
   );
 }
 
+/** Spec 001 FR-028x: the students of another of the teacher's groups join this group too — the
+ * same class in a second subject — without codes, and keep the first group. */
+function AddFromGroupPanel({ groupId, others }: { groupId: number; others: Group[] }) {
+  const qc = useQueryClient();
+  const [source, setSource] = useState<number | "">("");
+  const [done, setDone] = useState("");
+  const [error, setError] = useState("");
+  const add = useMutation({
+    mutationFn: (from: number) => teacherApi.addMembersFromGroup(groupId, from),
+    onSuccess: (r) => {
+      setError("");
+      const parts = [`Se agregaron ${r.added} ${r.added === 1 ? "estudiante" : "estudiantes"}`];
+      if (r.already) parts.push(`${r.already} ya estaban`);
+      if (r.skipped) parts.push(`${r.skipped} sin grado registrado no se agregaron`);
+      setDone(parts.join(", ") + ".");
+      qc.invalidateQueries({ queryKey: ["teacher-groups"] });
+      qc.invalidateQueries({ queryKey: ["teacher-dashboard"] });
+      qc.invalidateQueries({ queryKey: ["teacher-group-route", groupId] });
+    },
+    onError: (err: Error) => {
+      setDone("");
+      setError(err.message || "No se pudieron agregar los estudiantes.");
+    },
+  });
+  return (
+    <section className="gd-section gd-inv" aria-label="Agregar estudiantes de otro grupo">
+      <div className="gd-sechead">
+        <h4>Agregar estudiantes de otro grupo</h4>
+      </div>
+      <p className="inv-hint">
+        Para la misma clase en otra materia: entran a este grupo sin códigos y siguen en el suyo.
+      </p>
+      <div className="inv-make">
+        <select
+          aria-label="Grupo de origen"
+          value={source}
+          onChange={(e) => setSource(e.target.value ? Number(e.target.value) : "")}
+        >
+          <option value="">Elige un grupo…</option>
+          {others.map((o) => (
+            <option key={o.group_id} value={o.group_id}>
+              {o.name}
+            </option>
+          ))}
+        </select>
+        <button
+          className="btn-pri"
+          disabled={source === "" || add.isPending}
+          onClick={() => source !== "" && add.mutate(source)}
+        >
+          {add.isPending ? "Agregando…" : "Agregar"}
+        </button>
+      </div>
+      {done && <p className="inv-hint" role="status">{done}</p>}
+      {error && (
+        <p className="inv-err" role="alert">
+          {error}
+        </p>
+      )}
+    </section>
+  );
+}
+
 /* ── root ────────────────────────────────────────────────────────────────── */
 export function TeacherGroups() {
   const qc = useQueryClient();
@@ -697,6 +764,7 @@ export function TeacherGroups() {
           g={openGroup}
           color={colorFor(openIndex)}
           st={statsOf(openGroup)}
+          others={groups.filter((x) => x.group_id !== openGroup.group_id)}
           onClose={() => setOpenId(null)}
         />
       )}
