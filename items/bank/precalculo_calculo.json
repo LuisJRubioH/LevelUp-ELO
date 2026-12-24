@@ -2918,6 +2918,222 @@
         ]
     },
     {
+        "id": "PC11-7edb9b5ad6",
+        "content": "¿Cuál es la factorización de $x^2 - 9$?",
+        "difficulty": 850,
+        "topic": "Entrada: álgebra",
+        "subtopic": "factorización",
+        "options": [
+            "$(x - 3)^2$",
+            "$(x - 9)(x + 1)$",
+            "$(x - 3)(x + 3)$",
+            "$x(x - 9)$"
+        ],
+        "correct_option": "$(x - 3)(x + 3)$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-3cd2299015",
+        "content": "Para $x \\neq 2$, ¿a qué es igual $\\frac{x^2 - 4}{x - 2}$?",
+        "difficulty": 950,
+        "topic": "Entrada: álgebra",
+        "subtopic": "simplificar una fracción algebraica",
+        "options": [
+            "$x + 2$",
+            "$x + 4$",
+            "$x - 2$",
+            "$x^2 + 2$"
+        ],
+        "correct_option": "$x + 2$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-26f68756b3",
+        "content": "¿Cuáles son las soluciones de ${x^2 - 5x + 6 = 0}$?",
+        "difficulty": 1000,
+        "topic": "Entrada: álgebra",
+        "subtopic": "ecuación cuadrática",
+        "options": [
+            "${x = 1}$ y ${x = 6}$",
+            "${x = -2}$ y ${x = -3}$",
+            "${x = -1}$ y ${x = 6}$",
+            "${x = 2}$ y ${x = 3}$"
+        ],
+        "correct_option": "${x = 2}$ y ${x = 3}$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-30ff9a9522",
+        "content": "Para $x \\neq 0$, ¿a qué es igual $\\frac{x^5 \\cdot x^{-2}}{x^2}$?",
+        "difficulty": 950,
+        "topic": "Entrada: potencias y raíces",
+        "subtopic": "leyes de los exponentes",
+        "options": [
+            "$x^9$",
+            "$x$",
+            "$x^{-5}$",
+            "$x^5$"
+        ],
+        "correct_option": "$x$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-0bc1cec043",
+        "content": "¿Cuánto vale $2^{-3}$?",
+        "difficulty": 850,
+        "topic": "Entrada: potencias y raíces",
+        "subtopic": "exponente negativo",
+        "options": [
+            "$-6$",
+            "$\\frac{1}{8}$",
+            "$-8$",
+            "$\\frac{1}{6}$"
+        ],
+        "correct_option": "$\\frac{1}{8}$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-fce8402397",
+        "content": "¿Cuánto vale $8^{\\frac{2}{3}}$?",
+        "difficulty": 1050,
+        "topic": "Entrada: potencias y raíces",
+        "subtopic": "exponente fraccionario",
+        "options": [
+            "$16$",
+            "$2$",
+            "$\\frac{16}{3}$",
+            "$4$"
+        ],
+        "correct_option": "$4$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-90f66df0df",
+        "content": "¿Cuál es la ecuación de la recta con pendiente $2$ que pasa por el punto $(1, 5)$?",
+        "difficulty": 950,
+        "topic": "Entrada: funciones y rectas",
+        "subtopic": "ecuación de la recta",
+        "options": [
+            "${y = 2x - 3}$",
+            "${y = 5x + 2}$",
+            "${y = 2x + 5}$",
+            "${y = 2x + 3}$"
+        ],
+        "correct_option": "${y = 2x + 3}$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-5b24a7170d",
+        "content": "Si ${f(x) = x^2 + 1}$, ¿a qué es igual $f(a + 1)$?",
+        "difficulty": 1050,
+        "topic": "Entrada: funciones y rectas",
+        "subtopic": "evaluar con una expresión",
+        "options": [
+            "$a^2 + 2a + 2$",
+            "$a^2 + 2a + 1$",
+            "$a^2 + 2$",
+            "$a^2 + a + 2$"
+        ],
+        "correct_option": "$a^2 + 2a + 2$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-691d70dd10",
+        "content": "¿Cuál es la pendiente de una recta perpendicular a ${y = 3x - 1}$?",
+        "difficulty": 1000,
+        "topic": "Entrada: funciones y rectas",
+        "subtopic": "rectas perpendiculares",
+        "options": [
+            "$-\\frac{1}{3}$",
+            "$\\frac{1}{3}$",
+            "$3$",
+            "$-3$"
+        ],
+        "correct_option": "$-\\frac{1}{3}$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-e6fad5bbd2",
+        "content": "En un triángulo rectángulo, la hipotenusa mide $10$ y el cateto opuesto al ángulo $\\theta$ mide $6$. ¿Cuánto vale $\\operatorname{sen}\\theta$?",
+        "difficulty": 900,
+        "topic": "Entrada: trigonometría",
+        "subtopic": "razones trigonométricas",
+        "options": [
+            "$\\frac{3}{4}$",
+            "$\\frac{5}{3}$",
+            "$\\frac{3}{5}$",
+            "$\\frac{4}{5}$"
+        ],
+        "correct_option": "$\\frac{3}{5}$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-fc3e52564e",
+        "content": "¿Cuánto vale $\\operatorname{sen} 30^\\circ$?",
+        "difficulty": 850,
+        "topic": "Entrada: trigonometría",
+        "subtopic": "valores notables",
+        "options": [
+            "$1$",
+            "$\\frac{\\sqrt{3}}{2}$",
+            "$\\frac{\\sqrt{2}}{2}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{1}{2}$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
+        "id": "PC11-f7b5417675",
+        "content": "¿A cuántos radianes equivale un ángulo de $60^\\circ$?",
+        "difficulty": 950,
+        "topic": "Entrada: trigonometría",
+        "subtopic": "grados y radianes",
+        "options": [
+            "$\\frac{2\\pi}{3}$",
+            "$\\frac{3}{\\pi}$",
+            "$\\frac{\\pi}{3}$",
+            "$\\frac{\\pi}{6}$"
+        ],
+        "correct_option": "$\\frac{\\pi}{3}$",
+        "tags": [
+            "Rutina"
+        ],
+        "reserved": true
+    },
+    {
         "id": "PC11-b4ea0b6110",
         "content": "Resuelve $2^{x+3}=\\tfrac{1}{8}$.",
         "difficulty": 800,

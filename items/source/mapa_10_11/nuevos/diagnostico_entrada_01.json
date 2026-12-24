@@ -1,0 +1,556 @@
+{
+  "items": [
+    {
+      "grade": 10,
+      "topic": "Entrada: álgebra y fracciones",
+      "subtopic": "ecuación lineal",
+      "content": "Si ${3x - 7 = 11}$, ¿cuánto vale $x$?",
+      "options": [
+        "$-6$",
+        "$18$",
+        "$\\frac{4}{3}$",
+        "$6$"
+      ],
+      "correct_option": "$6$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{4}{3}$": "resta_7_en_vez_de_sumarlo",
+        "$18$": "no_divide_entre_3",
+        "$-6$": "error_de_signo"
+      },
+      "solucion": "Se suma 7 a los dos lados: ${3x = 18}$; se divide entre 3: ${x = 6}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: álgebra y fracciones",
+      "subtopic": "despejar en una fórmula",
+      "content": "En la fórmula ${k = \\frac{a}{c}}$, con $c \\neq 0$, ¿qué expresión da el valor de $a$?",
+      "options": [
+        "${a = k + c}$",
+        "${a = \\frac{k}{c}}$",
+        "${a = k \\cdot c}$",
+        "${a = \\frac{c}{k}}$"
+      ],
+      "correct_option": "${a = k \\cdot c}$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "${a = \\frac{k}{c}}$": "divide_en_vez_de_multiplicar",
+        "${a = \\frac{c}{k}}$": "invierte_la_razon",
+        "${a = k + c}$": "pasa_a_sumar_lo_que_divide"
+      },
+      "solucion": "Se multiplican los dos lados por $c$: ${k \\cdot c = a}$. Es el mismo paso que se usa con ${\\operatorname{sen}\\theta = \\frac{a}{c}}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: álgebra y fracciones",
+      "subtopic": "suma de fracciones",
+      "content": "¿Cuánto es $\\frac{2}{3} + \\frac{1}{4}$?",
+      "options": [
+        "$\\frac{2}{12}$",
+        "$\\frac{3}{12}$",
+        "$\\frac{11}{12}$",
+        "$\\frac{3}{7}$"
+      ],
+      "correct_option": "$\\frac{11}{12}$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{3}{7}$": "suma_numeradores_y_denominadores",
+        "$\\frac{3}{12}$": "suma_solo_numeradores",
+        "$\\frac{2}{12}$": "multiplica_en_vez_de_sumar"
+      },
+      "solucion": "Con denominador común 12: ${\\frac{8}{12} + \\frac{3}{12} = \\frac{11}{12}}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: proporcionalidad y semejanza",
+      "subtopic": "regla de tres",
+      "content": "Con $3$ tazas de harina salen $12$ galletas. ¿Cuántas tazas se necesitan para $20$ galletas, con la misma receta?",
+      "options": [
+        "$7{,}2$",
+        "$80$",
+        "$5$",
+        "$11$"
+      ],
+      "correct_option": "$5$",
+      "difficulty": 850,
+      "demanda": "modelacion",
+      "distractores": {
+        "$11$": "razonamiento_aditivo",
+        "$80$": "regla_de_tres_invertida",
+        "$7{,}2$": "relacion_inversa"
+      },
+      "solucion": "Cada taza da $4$ galletas, así que $20$ galletas piden ${20 \\div 4 = 5}$ tazas.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: proporcionalidad y semejanza",
+      "subtopic": "razón entre lados",
+      "content": "Los catetos de un triángulo rectángulo miden $6$ cm y $8$ cm. ¿Cuál es la razón entre el cateto menor y el cateto mayor?",
+      "options": [
+        "$2$",
+        "$\\frac{3}{4}$",
+        "$\\frac{4}{3}$",
+        "$\\frac{3}{7}$"
+      ],
+      "correct_option": "$\\frac{3}{4}$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{4}{3}$": "invierte_la_razon",
+        "$\\frac{3}{7}$": "divide_entre_la_suma",
+        "$2$": "resta_en_vez_de_dividir"
+      },
+      "solucion": "La razón es ${\\frac{6}{8} = \\frac{3}{4}}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: proporcionalidad y semejanza",
+      "subtopic": "triángulos semejantes",
+      "content": "A la misma hora, un poste de $2$ m proyecta una sombra de $3$ m y un árbol proyecta una sombra de $12$ m. ¿Cuánto mide el árbol?",
+      "options": [
+        "$24$ m",
+        "$8$ m",
+        "$11$ m",
+        "$18$ m"
+      ],
+      "correct_option": "$8$ m",
+      "difficulty": 1000,
+      "demanda": "modelacion",
+      "distractores": {
+        "$18$ m": "proporcion_invertida",
+        "$11$ m": "razonamiento_aditivo",
+        "$24$ m": "multiplica_sin_dividir"
+      },
+      "solucion": "Los triángulos son semejantes: ${\\frac{h}{12} = \\frac{2}{3}}$, así que ${h = 8}$ m.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: ángulos y triángulos",
+      "subtopic": "suma de ángulos de un triángulo",
+      "content": "En un triángulo, dos ángulos miden $35^\\circ$ y $90^\\circ$. ¿Cuánto mide el tercero?",
+      "options": [
+        "$145^\\circ$",
+        "$55^\\circ$",
+        "$125^\\circ$",
+        "$235^\\circ$"
+      ],
+      "correct_option": "$55^\\circ$",
+      "difficulty": 800,
+      "demanda": "rutina",
+      "distractores": {
+        "$125^\\circ$": "suma_los_dados",
+        "$145^\\circ$": "resta_solo_un_angulo",
+        "$235^\\circ$": "usa_360_grados"
+      },
+      "solucion": "Los ángulos de un triángulo suman $180^\\circ$: ${180 - 35 - 90 = 55}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: ángulos y triángulos",
+      "subtopic": "teorema de Pitágoras",
+      "content": "Los catetos de un triángulo rectángulo miden $5$ cm y $12$ cm. ¿Cuánto mide la hipotenusa?",
+      "options": [
+        "$169$ cm",
+        "$13$ cm",
+        "$\\sqrt{119}$ cm",
+        "$17$ cm"
+      ],
+      "correct_option": "$13$ cm",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$17$ cm": "suma_los_catetos",
+        "$169$ cm": "no_saca_la_raiz",
+        "$\\sqrt{119}$ cm": "resta_los_cuadrados"
+      },
+      "solucion": "$\\begin{aligned}c^2 &= 5^2 + 12^2 \\\\ &= 169\\end{aligned}$, así que ${c = 13}$ cm.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: ángulos y triángulos",
+      "subtopic": "longitud de la circunferencia",
+      "content": "¿Cuánto mide el contorno (la longitud) de una circunferencia de radio $3$ cm?",
+      "options": [
+        "$3\\pi$ cm",
+        "$6\\pi$ cm",
+        "$6$ cm",
+        "$9\\pi$ cm"
+      ],
+      "correct_option": "$6\\pi$ cm",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$9\\pi$ cm": "usa_la_formula_del_area",
+        "$3\\pi$ cm": "usa_el_radio_como_diametro",
+        "$6$ cm": "olvida_pi"
+      },
+      "solucion": "$\\begin{aligned}L &= 2\\pi r \\\\ &= 2\\pi \\cdot 3 \\\\ &= 6\\pi\\end{aligned}$ cm. Esta idea es la base de los radianes.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: plano cartesiano y funciones",
+      "subtopic": "cuadrantes",
+      "content": "¿En qué cuadrante del plano cartesiano está el punto $(-3, 5)$?",
+      "options": [
+        "En el tercero",
+        "En el cuarto",
+        "En el segundo",
+        "En el primero"
+      ],
+      "correct_option": "En el segundo",
+      "difficulty": 750,
+      "demanda": "rutina",
+      "distractores": {
+        "En el primero": "ignora_el_signo",
+        "En el tercero": "confunde_los_signos_de_y",
+        "En el cuarto": "intercambia_x_e_y"
+      },
+      "solucion": "$x$ negativa y $y$ positiva: arriba a la izquierda, el segundo cuadrante.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: plano cartesiano y funciones",
+      "subtopic": "pendiente de una recta",
+      "content": "¿Cuál es la pendiente de la recta que pasa por $(1, 2)$ y $(3, 8)$?",
+      "options": [
+        "$\\frac{1}{3}$",
+        "$6$",
+        "$3$",
+        "$5$"
+      ],
+      "correct_option": "$3$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{1}{3}$": "invierte_la_pendiente",
+        "$6$": "no_divide_por_el_cambio_en_x",
+        "$5$": "suma_en_vez_de_restar"
+      },
+      "solucion": "$\\begin{aligned}m &= \\frac{8 - 2}{3 - 1} \\\\ &= \\frac{6}{2} \\\\ &= 3\\end{aligned}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 10,
+      "topic": "Entrada: plano cartesiano y funciones",
+      "subtopic": "evaluar una función",
+      "content": "Si ${f(x) = 2x^2 - 1}$, ¿cuánto vale $f(-3)$?",
+      "options": [
+        "$-19$",
+        "$35$",
+        "$-13$",
+        "$17$"
+      ],
+      "correct_option": "$17$",
+      "difficulty": 1000,
+      "demanda": "rutina",
+      "distractores": {
+        "$-19$": "eleva_al_cuadrado_sin_el_signo",
+        "$35$": "eleva_al_cuadrado_todo_el_producto",
+        "$-13$": "multiplica_por_2_en_vez_de_elevar"
+      },
+      "solucion": "$\\begin{aligned}f(-3) &= 2(-3)^2 - 1 \\\\ &= 2 \\cdot 9 - 1 \\\\ &= 17\\end{aligned}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: álgebra",
+      "subtopic": "factorización",
+      "content": "¿Cuál es la factorización de $x^2 - 9$?",
+      "options": [
+        "$(x - 3)^2$",
+        "$(x - 9)(x + 1)$",
+        "$(x - 3)(x + 3)$",
+        "$x(x - 9)$"
+      ],
+      "correct_option": "$(x - 3)(x + 3)$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$(x - 3)^2$": "confunde_diferencia_de_cuadrados_con_cuadrado",
+        "$(x - 9)(x + 1)$": "busca_factores_sin_comprobar",
+        "$x(x - 9)$": "saca_x_como_factor_comun"
+      },
+      "solucion": "Es una diferencia de cuadrados: ${x^2 - 3^2 = (x - 3)(x + 3)}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: álgebra",
+      "subtopic": "simplificar una fracción algebraica",
+      "content": "Para $x \\neq 2$, ¿a qué es igual $\\frac{x^2 - 4}{x - 2}$?",
+      "options": [
+        "$x + 2$",
+        "$x + 4$",
+        "$x - 2$",
+        "$x^2 + 2$"
+      ],
+      "correct_option": "$x + 2$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$x - 2$": "error_de_signo_al_factorizar",
+        "$x^2 + 2$": "cancela_terminos_sueltos",
+        "$x + 4$": "divide_termino_a_termino"
+      },
+      "solucion": "${x^2 - 4 = (x - 2)(x + 2)}$; al cancelar $x - 2$ queda $x + 2$. Este paso aparece en los límites.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: álgebra",
+      "subtopic": "ecuación cuadrática",
+      "content": "¿Cuáles son las soluciones de ${x^2 - 5x + 6 = 0}$?",
+      "options": [
+        "${x = 1}$ y ${x = 6}$",
+        "${x = -2}$ y ${x = -3}$",
+        "${x = -1}$ y ${x = 6}$",
+        "${x = 2}$ y ${x = 3}$"
+      ],
+      "correct_option": "${x = 2}$ y ${x = 3}$",
+      "difficulty": 1000,
+      "demanda": "rutina",
+      "distractores": {
+        "${x = -2}$ y ${x = -3}$": "error_de_signo_en_las_raices",
+        "${x = 1}$ y ${x = 6}$": "busca_producto_sin_suma",
+        "${x = -1}$ y ${x = 6}$": "resuelve_x2_menos_5x_menos_6"
+      },
+      "solucion": "${x^2 - 5x + 6 = (x - 2)(x - 3)}$, que vale $0$ en ${x = 2}$ y en ${x = 3}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: potencias y raíces",
+      "subtopic": "leyes de los exponentes",
+      "content": "Para $x \\neq 0$, ¿a qué es igual $\\frac{x^5 \\cdot x^{-2}}{x^2}$?",
+      "options": [
+        "$x^9$",
+        "$x$",
+        "$x^{-5}$",
+        "$x^5$"
+      ],
+      "correct_option": "$x$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$x^5$": "error_de_signo_en_el_exponente",
+        "$x^9$": "suma_todos_los_exponentes",
+        "$x^{-5}$": "multiplica_exponentes"
+      },
+      "solucion": "$\\begin{aligned}x^{5 - 2 - 2} &= x^1 \\\\ &= x\\end{aligned}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: potencias y raíces",
+      "subtopic": "exponente negativo",
+      "content": "¿Cuánto vale $2^{-3}$?",
+      "options": [
+        "$-6$",
+        "$\\frac{1}{8}$",
+        "$-8$",
+        "$\\frac{1}{6}$"
+      ],
+      "correct_option": "$\\frac{1}{8}$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$-8$": "exponente_negativo_da_resultado_negativo",
+        "$-6$": "multiplica_base_por_exponente",
+        "$\\frac{1}{6}$": "multiplica_y_luego_invierte"
+      },
+      "solucion": "$\\begin{aligned}2^{-3} &= \\frac{1}{2^3} \\\\ &= \\frac{1}{8}\\end{aligned}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: potencias y raíces",
+      "subtopic": "exponente fraccionario",
+      "content": "¿Cuánto vale $8^{\\frac{2}{3}}$?",
+      "options": [
+        "$16$",
+        "$2$",
+        "$\\frac{16}{3}$",
+        "$4$"
+      ],
+      "correct_option": "$4$",
+      "difficulty": 1050,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{16}{3}$": "multiplica_base_por_exponente",
+        "$2$": "solo_saca_la_raiz",
+        "$16$": "multiplica_por_el_numerador"
+      },
+      "solucion": "$\\begin{aligned}8^{\\frac{2}{3}} &= (\\sqrt[3]{8})^2 \\\\ &= 2^2 \\\\ &= 4\\end{aligned}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: funciones y rectas",
+      "subtopic": "ecuación de la recta",
+      "content": "¿Cuál es la ecuación de la recta con pendiente $2$ que pasa por el punto $(1, 5)$?",
+      "options": [
+        "${y = 2x - 3}$",
+        "${y = 5x + 2}$",
+        "${y = 2x + 5}$",
+        "${y = 2x + 3}$"
+      ],
+      "correct_option": "${y = 2x + 3}$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "${y = 2x + 5}$": "usa_la_y_del_punto_como_corte",
+        "${y = 5x + 2}$": "intercambia_pendiente_y_corte",
+        "${y = 2x - 3}$": "error_de_signo_al_despejar_b"
+      },
+      "solucion": "${y = 2x + b}$ y ${5 = 2 \\cdot 1 + b}$, así que ${b = 3}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: funciones y rectas",
+      "subtopic": "evaluar con una expresión",
+      "content": "Si ${f(x) = x^2 + 1}$, ¿a qué es igual $f(a + 1)$?",
+      "options": [
+        "$a^2 + 2a + 2$",
+        "$a^2 + 2a + 1$",
+        "$a^2 + 2$",
+        "$a^2 + a + 2$"
+      ],
+      "correct_option": "$a^2 + 2a + 2$",
+      "difficulty": 1050,
+      "demanda": "rutina",
+      "distractores": {
+        "$a^2 + 2$": "eleva_termino_a_termino",
+        "$a^2 + 2a + 1$": "olvida_el_mas_1_de_la_funcion",
+        "$a^2 + a + 2$": "error_en_el_doble_producto"
+      },
+      "solucion": "$\\begin{aligned}f(a + 1) &= (a + 1)^2 + 1 \\\\ &= a^2 + 2a + 1 + 1 \\\\ &= a^2 + 2a + 2\\end{aligned}$. Así se arma $f(x + h)$ en la derivada.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: funciones y rectas",
+      "subtopic": "rectas perpendiculares",
+      "content": "¿Cuál es la pendiente de una recta perpendicular a ${y = 3x - 1}$?",
+      "options": [
+        "$-\\frac{1}{3}$",
+        "$\\frac{1}{3}$",
+        "$3$",
+        "$-3$"
+      ],
+      "correct_option": "$-\\frac{1}{3}$",
+      "difficulty": 1000,
+      "demanda": "rutina",
+      "distractores": {
+        "$3$": "confunde_perpendicular_con_paralela",
+        "$-3$": "solo_cambia_el_signo",
+        "$\\frac{1}{3}$": "solo_invierte"
+      },
+      "solucion": "Las pendientes de dos rectas perpendiculares cumplen ${m_1 \\cdot m_2 = -1}$: ${m = -\\frac{1}{3}}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: trigonometría",
+      "subtopic": "razones trigonométricas",
+      "content": "En un triángulo rectángulo, la hipotenusa mide $10$ y el cateto opuesto al ángulo $\\theta$ mide $6$. ¿Cuánto vale $\\operatorname{sen}\\theta$?",
+      "options": [
+        "$\\frac{3}{4}$",
+        "$\\frac{5}{3}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{4}{5}$"
+      ],
+      "correct_option": "$\\frac{3}{5}$",
+      "difficulty": 900,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{4}{5}$": "confunde_seno_con_coseno",
+        "$\\frac{3}{4}$": "confunde_seno_con_tangente",
+        "$\\frac{5}{3}$": "invierte_la_razon"
+      },
+      "solucion": "$\\begin{aligned}\\operatorname{sen}\\theta &= \\frac{\\text{opuesto}}{\\text{hipotenusa}} \\\\ &= \\frac{6}{10} \\\\ &= \\frac{3}{5}\\end{aligned}$.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: trigonometría",
+      "subtopic": "valores notables",
+      "content": "¿Cuánto vale $\\operatorname{sen} 30^\\circ$?",
+      "options": [
+        "$1$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$\\frac{\\sqrt{2}}{2}$",
+        "$\\frac{1}{2}$"
+      ],
+      "correct_option": "$\\frac{1}{2}$",
+      "difficulty": 850,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{\\sqrt{3}}{2}$": "confunde_con_cos_30",
+        "$\\frac{\\sqrt{2}}{2}$": "confunde_con_45_grados",
+        "$1$": "confunde_con_sen_90"
+      },
+      "solucion": "En el triángulo de $30^\\circ$–$60^\\circ$–$90^\\circ$, el cateto opuesto a $30^\\circ$ es la mitad de la hipotenusa.",
+      "fuente": "propia",
+      "reserved": true
+    },
+    {
+      "grade": 11,
+      "topic": "Entrada: trigonometría",
+      "subtopic": "grados y radianes",
+      "content": "¿A cuántos radianes equivale un ángulo de $60^\\circ$?",
+      "options": [
+        "$\\frac{2\\pi}{3}$",
+        "$\\frac{3}{\\pi}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{\\pi}{6}$"
+      ],
+      "correct_option": "$\\frac{\\pi}{3}$",
+      "difficulty": 950,
+      "demanda": "rutina",
+      "distractores": {
+        "$\\frac{\\pi}{6}$": "confunde_60_con_30",
+        "$\\frac{2\\pi}{3}$": "confunde_60_con_120",
+        "$\\frac{3}{\\pi}$": "invierte_el_factor"
+      },
+      "solucion": "${60 \\cdot \\frac{\\pi}{180} = \\frac{\\pi}{3}}$.",
+      "fuente": "propia",
+      "reserved": true
+    }
+  ]
+}
