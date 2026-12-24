@@ -274,7 +274,12 @@ def validate_maps_10_11(json_files: list) -> None:
         if json_file.stem not in MAPS:
             continue
         for item in validate_file(json_file):
-            problem = map_problem(item.get("topic"), item.get("subtopic"), json_file.stem)
+            problem = map_problem(
+                item.get("topic"),
+                item.get("subtopic"),
+                json_file.stem,
+                item.get("reserved") is True,  # spec 008 DE: entry topics, reserved only
+            )
             if problem:
                 errors.append(
                     f"[{json_file.name}] '{item.get('id')}': {problem} (spec 008 FR-070, "

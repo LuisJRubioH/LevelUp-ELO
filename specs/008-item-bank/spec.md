@@ -161,6 +161,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **VP** | The bank's new questions for the short steps of the 10.° and 11.° route (owner, 2026-12-23: «Las dos», then «aprobadas las preguntas» after reviewing them): 96 new questions written by the planner, 4 for each of the 24 steps that held 7 or fewer — 64 of Trigonometría, 32 of Precálculo y cálculo — one per demand where the step allows it, every numeric key checked by computation; they enter through FR-077 and FR-072 with no change to a generator, and the olympiads and Geometría Semillero copy them as they copy the rest; every subtopic step of both courses now holds at least 8 live questions | closed |
 | **PD** | The teacher sees the 10.° and 11.° route (owner, 2026-12-23: «Sí, prepáralo», after the first-day guides found the teacher's console shows no step of the route for Trigonometría or Precálculo y cálculo): the student's panel lists their steps by unit with each one's state and right answers, and how many are done; a group's panel shows where the group is — how many students are on each step and did it — and each student's steps done and current step, those behind first; the sheet of a step states both ways it is completed (FR-128, FR-094) | closed |
 | **CX** | Extras of Precálculo y cálculo that other schools' 11.° teach and the map left thin (owner, 2026-12-23: «Escríbelas» to the coverage review that found the map covers the school's four periods and the MEN DBA of 11.°, then «Todo aprobado» after reviewing them): 26 new questions written by the planner — 10 on one-sided and trigonometric limits, 5 on implicit differentiation, 5 on higher-order derivatives, 6 on spherical coordinates — on the map's closed lists, every key checked by computation; and four cards (C11.L3, D3, D4, F6) that explain them; no new subtopic and no change to a generator | closed |
+| **DE** | The entry diagnostic of 10.° and 11.° (owner, 2026-12-24: «Las 3», then «Apruebo todas» after reviewing the 24 questions in a sheet, with «cuidado con cortar los =» and «alinear … con respecto al =»): what a student brings from the grade before, 12 questions per course in four «Entrada» areas, three each, every key checked by computation; they are items reserved for a teacher's template (FR-035), so the teacher gives them through «Exámenes» as a practice test, one copy per group, and reads each group's results by question, area and student; the course's map, route, practice and ratings do not change | closed |
 
 ## Clarifications
 
@@ -1620,6 +1621,23 @@ Delivery UC — the screens before class:
   and C11.F6 shall explain one-sided and trigonometric limits, higher-order derivatives, implicit
   differentiation and the conversion from spherical to Cartesian coordinates.
 
+**Entry diagnostic of 10.° and 11.° (DE)**
+
+- **FR-139** [CHANGE]: Each of `trigonometria` and `precalculo_calculo` shall have four entry
+  topics, named «Entrada: …», each with a closed list of subtopics (`ENTRY_TOPICS` in
+  `src/domain/bank/mapa_10_11.py`). An item reserved for templates (FR-035) may carry an entry topic
+  and one of its subtopics; any other item may not (an exception to FR-070 and FR-073, for reserved
+  items only).
+- **FR-140** [CHANGE]: A new question of encargo 03's template may carry `"reserved": true`, and its
+  bank item shall keep the mark; any other value of `reserved` is refused.
+- **FR-141** [CHANGE]: `trigonometria` and `precalculo_calculo` shall each hold, live, reserved and
+  with a demand tag, the 12 questions of their grade in
+  `items/source/mapa_10_11/nuevos/diagnostico_entrada_01.json`, three in each entry topic; no
+  olympiad or Semillero bank copies them.
+- **FR-142** [CHANGE]: In the diagnostic's text, a formula with one = shall be one group, so the
+  screen never breaks its line at the =; a chain of two or more = shall be written one step per
+  line, aligned on the =.
+
 ### Key Entities
 
 - **Bank item**: one entry of `items/bank/**.json`; its course is its file name.
@@ -1762,6 +1780,22 @@ cards' new paragraphs.
    the four cards are read, **Then** every question is live with its subtopic and a demand tag, and
    each card explains its new topic.
 
+### User Story 31 - What each group brings on the first day (Priority: P2) — DE
+
+**Why this priority**: the owner starts teaching Trigonometría (10.°) and Cálculo (11.°) with Oulad
+on 2027-01-18 and wants to see on the first day what each group of 30 to 40 students brings from
+the grade before. The course's own diagnostic (spec 001) draws 10 questions from the whole course to
+set a starting rating; it does not ask about the grade before.
+
+**Independent Test**: find the 24 approved questions in the committed banks, reserved and in their
+entry topics, and none in the olympiad or Semillero banks.
+
+**Acceptance Scenarios**:
+
+1. **US31-AS1** — **Given** the committed banks, **When** the teacher builds a template from the
+   catalogue's entry topics of her course, **Then** the 12 approved questions are there, reserved,
+   three per area, and no practice, map or olympiad serves them.
+
 ## New Decisions and Contradictions
 
 Decided by the owner on 2026-10-20 (second round); see § Clarifications.
@@ -1777,6 +1811,7 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 | VP1 | The short steps' new questions | Owner, 2026-12-23: reviewed the 96 questions in a sheet with one decision per question and answered «aprobadas las preguntas»; all 96 enter as written. One statement, «¿Cuál de estos números es irracional?», repeated a Semillero question word for word (FR-101), so it reads «De estos cuatro números, solo uno es irracional. ¿Cuál es?» with the same options and key. |
 | PD1 | The teacher's view of the route | Owner, 2026-12-23: «Sí, prepáralo», to the planner's question whether to prepare for Luis a view of the steps each student is on, with the rule's new text. The view reuses the student's own computation of the route and the sections go in the panels she already opens; no new screen, no schema change. |
 | CX1 | Calculus extras of 11.° | Owner, 2026-12-23: chose «Escríbelas» over adding integrals or waiting, reviewed the 26 questions and four card changes in a sheet and answered «Todo aprobado»; all enter as written. They go into existing subtopics (implicit differentiation into «regla de la cadena», higher-order derivatives into «reglas de derivación», the acceleration question into «movimiento y razón de cambio», spherical coordinates into «coordenadas polares»), so the map's closed lists do not change. |
+| DE1 | The entry diagnostic | Owner, 2026-12-24: «Las 3» to the planner's offer of a first-day diagnostic, then «Apruebo todas» after reviewing 24 questions in a sheet with one decision per question. She added «cuidado con cortar los =» and asked that chains of = be aligned on the = (FR-142). The planner's proposal, which she reviewed in the same sheet: the questions are reserved items in each course under «Entrada» topics, given through «Exámenes» as a practice test, one copy per group (a template's results gather every student of its author who took it); the only code change lets reserved items carry those topics. |
 
 ## Out of Scope *(mandatory)*
 
@@ -1974,6 +2009,11 @@ closes their delivery.
 | US29-AS3 | PD | `tests/unit/test_spec008_pd_rule_text.py::test_spec008_pd_the_step_sheet_states_both_rules` |
 | FR-134 | CX | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_cx_calculus_extras_are_in_the_bank_and_the_cards` |
 | US30-AS1 | CX | `tests/unit/scripts/test_spec008_pc_bank.py::test_spec008_cx_calculus_extras_are_in_the_bank_and_the_cards` |
+| FR-139 | DE | `tests/unit/scripts/test_spec008_de_diagnostico.py::test_spec008_de_entry_topics_are_for_reserved_items_only` |
+| FR-140 | DE | `tests/unit/scripts/test_spec008_de_diagnostico.py::test_spec008_de_a_new_question_may_be_reserved` |
+| FR-141 | DE | `tests/unit/scripts/test_spec008_de_diagnostico.py::test_spec008_de_the_approved_diagnostic_is_in_both_banks` |
+| FR-142 | DE | `tests/unit/scripts/test_spec008_de_diagnostico.py::test_spec008_de_equations_are_kept_whole_and_chains_aligned` |
+| US31-AS1 | DE | `tests/unit/scripts/test_spec008_de_diagnostico.py::test_spec008_de_the_approved_diagnostic_is_in_both_banks` |
 | US23-AS3 | ES | `tests/unit/domain/test_spec008_es_ruta.py::test_spec008_es_every_statistics_step_is_shown_with_the_real_bank` |
 | FR-098 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_question_off_the_lists_or_the_template_is_refused` |
 | FR-099 | SM | `tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_hand_items_first_then_the_new_questions`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_a_published_question_never_leaves_the_bank`<br>`tests/unit/scripts/test_spec008_sm_bank.py::test_spec008_sm_the_committed_banks_are_the_generators_output` |

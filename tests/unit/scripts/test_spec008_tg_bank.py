@@ -187,7 +187,9 @@ def test_spec008_tg_encargo_03_fills_the_two_empty_topics():
     questions of 2026-12-23 (delivery VP) 4 oblique triangles and 32 conics."""
     bank = json.loads(script.BANK.read_text(encoding="utf-8"))
     for item in bank:
-        assert map_problem(item["topic"], item.get("subtopic")) is None, item["id"]
+        reserved = item.get("reserved") is True  # spec 008 DE: entry topics
+        problem = map_problem(item["topic"], item.get("subtopic"), reserved=reserved)
+        assert problem is None, item["id"]
     live = [i for i in bank if not i.get("retired")]
     count = {t: sum(1 for i in live if i["topic"] == t) for t in TRIGONOMETRIA_TOPICS}
     assert count["Triángulos oblicuángulos"] == 31
@@ -202,7 +204,7 @@ def test_spec008_tg_the_olympiads_copy_the_new_questions():
     new = [
         i["id"]
         for i in json.loads(script.BANK.read_text(encoding="utf-8"))
-        if i["id"].startswith("TG10-")
+        if i["id"].startswith("TG10-") and not i.get("reserved")  # DE: reserved, not copied
     ]
     # encargo 03 (60), the first cycle of the content map (RC, 15), encargo 06 (46), 08 (28) and
     # calidad_conicas_01 (8), the 31 adapted preuniversity questions (2026-12-22) and the 64 of

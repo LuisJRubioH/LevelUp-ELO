@@ -169,7 +169,9 @@ def test_spec008_rg_the_repair_splits_the_three_courses_into_six_topics():
 
 def test_spec008_rg_every_item_of_the_course_is_on_the_map():
     for item in _load("items/bank/trigonometria.json"):
-        assert map_problem(item["topic"], item.get("subtopic")) is None, item["id"]
+        reserved = item.get("reserved") is True  # spec 008 DE: entry topics
+        problem = map_problem(item["topic"], item.get("subtopic"), reserved=reserved)
+        assert problem is None, item["id"]
     assert map_problem("Trigonometría", "razones trigonométricas")
     assert map_problem("Triángulo rectángulo", "ley del seno")
     assert COURSES["trigonometria"] == ("Colegio", "Trigonometría y Geometría Analítica")

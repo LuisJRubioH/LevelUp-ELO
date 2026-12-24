@@ -283,7 +283,9 @@ def test_spec008_pc_every_item_of_the_course_is_on_the_map():
     the five items a rating needs (FR-043)."""
     bank = json.loads(script.BANK.read_text(encoding="utf-8"))
     for item in bank:
-        assert map_problem(item["topic"], item.get("subtopic"), COURSE_ID) is None, item["id"]
+        reserved = item.get("reserved") is True  # spec 008 DE: entry topics
+        problem = map_problem(item["topic"], item.get("subtopic"), COURSE_ID, reserved)
+        assert problem is None, item["id"]
     for topic in PRECALCULO_TOPICS:
         assert sum(1 for i in bank if i["topic"] == topic and not i.get("retired")) >= 5, topic
     assert map_problem("Cálculo Diferencial", None, COURSE_ID)

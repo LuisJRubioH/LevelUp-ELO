@@ -160,9 +160,73 @@ MAPS: dict[str, tuple[str, dict[str, tuple[str, ...]]]] = {
 }
 
 
-def map_problem(topic: object, subtopic: object, course: str = TRIGONOMETRIA) -> str | None:
-    """None when (topic, subtopic) is on the map of `course`; otherwise what is wrong."""
+# Spec 008 DE: the entry diagnostic of 10.° and 11.° (owner, 2026-12-24). What a student brings
+# from the grade before is not on the course's map, so these topics hold only items reserved for a
+# teacher's template (FR-035): never practised, rated or on the route; a template's results read
+# them as areas. Topic → its subtopics.
+ENTRY_PREFIX = "Entrada: "
+
+ENTRY_TOPICS: dict[str, dict[str, tuple[str, ...]]] = {
+    TRIGONOMETRIA: {
+        "Entrada: álgebra y fracciones": (
+            "ecuación lineal",
+            "despejar en una fórmula",
+            "suma de fracciones",
+        ),
+        "Entrada: proporcionalidad y semejanza": (
+            "regla de tres",
+            "razón entre lados",
+            "triángulos semejantes",
+        ),
+        "Entrada: ángulos y triángulos": (
+            "suma de ángulos de un triángulo",
+            "teorema de Pitágoras",
+            "longitud de la circunferencia",
+        ),
+        "Entrada: plano cartesiano y funciones": (
+            "cuadrantes",
+            "pendiente de una recta",
+            "evaluar una función",
+        ),
+    },
+    PRECALCULO: {
+        "Entrada: álgebra": (
+            "factorización",
+            "simplificar una fracción algebraica",
+            "ecuación cuadrática",
+        ),
+        "Entrada: potencias y raíces": (
+            "leyes de los exponentes",
+            "exponente negativo",
+            "exponente fraccionario",
+        ),
+        "Entrada: funciones y rectas": (
+            "ecuación de la recta",
+            "evaluar con una expresión",
+            "rectas perpendiculares",
+        ),
+        "Entrada: trigonometría": (
+            "razones trigonométricas",
+            "valores notables",
+            "grados y radianes",
+        ),
+    },
+}
+
+
+def map_problem(
+    topic: object, subtopic: object, course: str = TRIGONOMETRIA, reserved: bool = False
+) -> str | None:
+    """None when (topic, subtopic) is on the map of `course` — or, for an item reserved for
+    templates, on the course's entry topics (spec 008 DE); otherwise what is wrong."""
     grade, topics = MAPS[course]
+    entry = ENTRY_TOPICS.get(course, {})
+    if topic in entry:
+        if not reserved:
+            return f"el tema {topic!r} es del diagnóstico de entrada: solo para ítems reservados"
+        if subtopic not in entry[topic]:
+            return f"subtema {subtopic!r} no está en la lista cerrada de «{topic}»"
+        return None
     if topic not in topics:
         return f"tema {topic!r} no está en el mapa de {grade}"
     if subtopic not in topics[topic]:

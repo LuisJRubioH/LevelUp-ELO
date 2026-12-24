@@ -56,6 +56,7 @@ NEW_FIELDS = {
     "solucion",
     "fuente",
     "duda",
+    "reserved",
     "retired",
 }
 
@@ -87,7 +88,11 @@ def new_question_problem(course: MapCourse, raw: object, images: set[str]) -> st
     for field in ("topic", "subtopic", "content", "correct_option"):
         if not isinstance(raw.get(field), str) or not raw[field].strip():
             return f"falta {field}"
-    problem = map_problem(raw["topic"].strip(), raw["subtopic"].strip(), course.course)
+    if "reserved" in raw and raw["reserved"] is not True:
+        return "reserved solo puede ser true (o no ir)"
+    problem = map_problem(
+        raw["topic"].strip(), raw["subtopic"].strip(), course.course, raw.get("reserved") is True
+    )
     if problem:
         return problem
     options = raw.get("options")
@@ -133,6 +138,9 @@ def project(course: MapCourse, raw: dict) -> dict:
         item["image_url"] = image_asset(course, raw["image"])
     if raw.get("retired") is True:
         item["retired"] = True
+    # Spec 008 DE: an entry-diagnostic question is served only through a template (FR-035).
+    if raw.get("reserved") is True:
+        item["reserved"] = True
     return item
 
 
