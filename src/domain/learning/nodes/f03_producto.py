@@ -390,7 +390,7 @@ CONTENT = {
             "answer": "18",
             "hints": {
                 "n1": "«De» significa por: multiplica las dos fracciones.",
-                "n2": r"$\dfrac{2}{3}\cdot\dfrac{3}{5}=\dfrac{6}{15}=\dfrac{2}{5}$.",
+                "n2": r"$\begin{aligned}\dfrac{2}{3}\cdot\dfrac{3}{5}&=\dfrac{6}{15}\\&=\dfrac{2}{5}.\end{aligned}$",
                 "n3": r"$\dfrac{2}{5}$ de 45 son …",
             },
         },
@@ -621,7 +621,7 @@ CONTENT = {
         "polya": {
             "comprender": "Son dos partes encadenadas: una parte del total y después una parte de esa parte.",
             "planear": r"«De» es por: multiplico $\dfrac{3}{4}$ por $\dfrac{4}{5}$ y aplico el resultado a las 60 medidas.",
-            "ejecutar": r"$\dfrac{3}{4}\cdot\dfrac{4}{5}=\dfrac{12}{20}=\dfrac{3}{5}$. Y $\dfrac{3}{5}$ de 60 son 36 medidas.",
+            "ejecutar": r"$\begin{aligned}\dfrac{3}{4}\cdot\dfrac{4}{5}&=\dfrac{12}{20}\\&=\dfrac{3}{5}.\end{aligned}$ Y $\dfrac{3}{5}$ de 60 son 36 medidas.",
             "comprobar": r"Por pasos: $\dfrac{4}{5}$ de 60 son 48, y $\dfrac{3}{4}$ de 48 son 36 ✓. Si hubiera sumado las fracciones habría salido $\dfrac{31}{20}$ del total, más de una parva.",
         },
         "prompt": "¿Cuántas medidas llegan a la troje?",

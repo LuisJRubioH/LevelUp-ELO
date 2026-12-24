@@ -176,7 +176,7 @@ CONTENT = {
                 "Compruebo con el camino directo: 7 × 34 = 238. Coinciden.",
                 "Repartir no cambió el resultado; convirtió una multiplicación difícil en dos fáciles.",
             ],
-            "solution": r"$7\times(30+4)=210+28=238$",
+            "solution": r"$\begin{aligned}7\times(30+4)&=210+28\\&=238\end{aligned}$",
             "self_explanation": {
                 "step_index": 1,
                 "prompt": "En el paso 2 el 7 entra a las DOS cajas. ¿Qué pasaría si solo entrara a la primera?",
@@ -198,7 +198,7 @@ CONTENT = {
                 "400 − 24 = 376.",
                 "Compruebo: 50 − 3 = 47, y 8 × 47 = 376. Coinciden.",
             ],
-            "solution": r"$8\times(50-3)=400-24=376$",
+            "solution": r"$\begin{aligned}8\times(50-3)&=400-24\\&=376\end{aligned}$",
         },
         {
             "eyebrow": "Trampa común",
@@ -353,7 +353,7 @@ CONTENT = {
             "id": "E4",
             "kind": "single_select",
             "tipo": "detecta_error",
-            "prompt": r"Un encargado anota «$6\times(10+4)=6\times 10+4=64$». ¿Dónde está el error?",
+            "prompt": r"Un encargado anota: $\begin{aligned}6\times(10+4)&=6\times 10+4\\&=64\end{aligned}$ ¿Dónde está el error?",
             "options": [
                 {
                     "id": "half",

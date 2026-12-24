@@ -177,7 +177,7 @@ CONTENT = {
                 "Del 3: uno tiene uno y el otro dos. Como mucho uno → 3.",
                 "MCD = 2² × 3 = 12. Se cogen los primos comunes con el exponente MENOR.",
             ],
-            "solution": r"$\text{MCD}(48,36)=2^{2}\times 3=12$",
+            "solution": r"$\begin{aligned}\text{MCD}(48,36)&=2^{2}\times 3\\&=12\end{aligned}$",
             "self_explanation": {
                 "step_index": 2,
                 "prompt": "En el paso 3 se coge el exponente menor, no el mayor. ¿Por qué coger cuatro doses rompería el reparto?",

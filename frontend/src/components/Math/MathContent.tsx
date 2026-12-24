@@ -140,6 +140,10 @@ export function MathText({ text, className = "" }: MathTextProps) {
         } else if (token.startsWith("\\(") && token.endsWith("\\)")) {
           math = token.slice(2, -2);
         }
+        // Una cadena de igualdades va un paso por renglón con los = alineados
+        // (`\begin{aligned}`): en línea quedaba encajada en el párrafo y en el celular
+        // se salía del ancho. Va como bloque propio, igual que `$$…$$`.
+        if (math !== null && /\\begin\{aligned\}/.test(math)) display = true;
 
         return math === null ? (
           // Fuera de la matemática, «\$» es el signo de pesos escrito con escape.

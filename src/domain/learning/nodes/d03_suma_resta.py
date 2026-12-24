@@ -152,7 +152,7 @@ CONTENT = {
             },
             {
                 "label": "El saldo con paréntesis",
-                "context": r"$(x+3)-(x-2)=x+3-x+2=5$",
+                "context": r"$\begin{aligned}&(x+3)-(x-2)\\&=x+3-x+2\\&=5\end{aligned}$",
                 "fraction": r"\dfrac{5}{x-1}",
                 "division": r"x=3\ \Rightarrow\ \dfrac{5}{2}",
                 "note": (
