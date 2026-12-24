@@ -287,7 +287,7 @@ const en: TranslationKeys = {
       before: "Good to have seen first",
       answers: "Answers: {{answers}} · right: {{correct}}.",
       noAnswers: "You have not practised this subtopic yet.",
-      doneRule: "Done with {{n}} answers and at least 70 % right.",
+      doneRule: "Done with 4 right in 5 answers in a row, or with {{n}} answers and at least 70 % right.",
       done: "Step done! You can keep practising it whenever you like.",
       practice: "Practise",
       readCard: "Read the card",

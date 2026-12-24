@@ -387,6 +387,8 @@ function GroupDrawer({
 
         <InvitationsPanel groupId={g.group_id} />
 
+        {g.course_id && <GroupRouteSection groupId={g.group_id} />}
+
         <div className="gd-section">
           <div className="gd-sechead">
             <h4>
@@ -716,5 +718,78 @@ export function TeacherGroups() {
         />
       )}
     </>
+  );
+}
+
+/** Spec 008 FR-132: the 10.° and 11.° route of the group — where the group is, step by step, and
+ * each student's steps done, those behind first. Hidden when the group's course has no route. */
+function GroupRouteSection({ groupId }: { groupId: number }) {
+  const q = useQuery({
+    queryKey: ["teacher-group-route", groupId],
+    queryFn: () => teacherApi.groupRoute(groupId),
+    retry: false,
+  });
+  // A group whose course has no 10.° and 11.° route is 404; anything else not shaped as a route
+  // shows nothing.
+  if (q.isError || (q.data && !(Array.isArray(q.data.students) && Array.isArray(q.data.steps)))) {
+    return null;
+  }
+  if (q.isLoading || !q.data) {
+    return (
+      <div className="gd-section">
+        <h4>Pasos del mapa</h4>
+        <p style={{ color: "var(--mute)", fontSize: 13 }}>Cargando…</p>
+      </div>
+    );
+  }
+  const { total, students, steps } = q.data;
+  const where = steps.filter((s) => s.current > 0);
+  const behind = [...students].sort((a, b) => a.done - b.done || a.name.localeCompare(b.name));
+  return (
+    <div className="gd-section">
+      <div className="gd-sechead">
+        <h4>
+          Pasos del mapa <span>· {total} pasos</span>
+        </h4>
+      </div>
+      {students.length === 0 ? (
+        <p style={{ color: "var(--mute)", fontSize: 13 }}>Aún no hay estudiantes en el grupo.</p>
+      ) : (
+        <>
+          <p style={{ color: "var(--mute)", fontSize: 12.5, margin: "0 0 8px" }}>
+            Dónde está el grupo ahora:
+          </p>
+          <div style={{ marginBottom: 16 }}>
+            {where.map((s) => (
+              <div className="gd-route-row" key={s.step_id}>
+                <b>{s.title}</b>
+                <span className="n">
+                  {s.current} {s.current === 1 ? "estudiante" : "estudiantes"}
+                </span>
+                <span className="cur">
+                  {s.unit_title} · {s.completed} ya lo completaron
+                </span>
+              </div>
+            ))}
+          </div>
+          <p style={{ color: "var(--mute)", fontSize: 12.5, margin: "0 0 8px" }}>
+            Cada estudiante, de quien lleva menos pasos a quien lleva más:
+          </p>
+          <div>
+            {behind.map((st) => (
+              <div className="gd-route-row" key={st.user_id}>
+                <b>{st.name}</b>
+                <span className="n">
+                  {st.done} de {total}
+                </span>
+                <span className="cur">
+                  {st.current ? `Va en: ${st.current}` : "Completó todos los pasos"}
+                </span>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
   );
 }

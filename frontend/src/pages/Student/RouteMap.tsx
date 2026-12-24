@@ -30,7 +30,8 @@ const LANE_SEQ = ["C", "R", "C", "L"];
 const TOP = 86;
 const GAP = 92;
 const BOTTOM = 120;
-// El paso se completa con estas respuestas (spec 008 FR-094; el servidor decide el estado).
+// El paso se completa con estas respuestas (spec 008 FR-094) o con 4 aciertos en 5 seguidas
+// (FR-128, texto por FR-133); el servidor decide el estado.
 const DONE_ANSWERS = 5;
 
 type Slot =

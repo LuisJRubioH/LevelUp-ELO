@@ -63,7 +63,10 @@ paso» (`test_the_optional_complex_detour_is_never_the_next_step`).
 completar el anterior; un paso ya completado sigue completado. Un paso de subtema se completa
 con 5 respuestas y 70 % de aciertos, o, desde el 2026-12-23 (delivery VE, FR-128), con 4 aciertos
 en 5 respuestas seguidas; y cuando el estudiante ya vio todas sus preguntas, la práctica no repite
-las de sus últimas respuestas (FR-129). El cartel de cada unidad abre su
+las de sus últimas respuestas (FR-129); la hoja del paso dice las dos maneras (delivery PD,
+FR-133). Desde el 2026-12-23 (delivery PD, FR-131, FR-132) el docente ve esos mismos pasos: en el
+panel de cada estudiante («Pasos del mapa», por unidad) y en el de cada grupo (dónde va el grupo y
+quién va más atrás). El cartel de cada unidad abre su
 escena (`UnitScene.tsx`), con el dibujo de cada paso según `sceneImages.ts`. Desde el
 2026-12-19 (delivery PU) el mapa abre con la portada del curso y cada escena con la imagen de
 KatIA de su unidad (`unitImages.ts`). Desde el 2026-12-19 (delivery HN) una unidad puede traer

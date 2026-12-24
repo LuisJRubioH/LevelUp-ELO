@@ -362,3 +362,57 @@ class StudentPathResponse(BaseModel):
     student_id: int
     course_id: str
     nodes: list[PathRecordNode]
+
+
+class TeacherRouteStep(BaseModel):
+    """Spec 008 FR-131: a step of a student's 10.° and 11.° route as the teacher reads it — no
+    objective, card or lesson, only where the student is."""
+
+    step_id: str
+    kind: str  # subtopic | lesson
+    unit: str
+    unit_title: str
+    title: str
+    answers: int = 0
+    correct: int = 0
+    state: str  # completed | current | available | blocked
+
+
+class StudentRouteResponse(BaseModel):
+    """Spec 008 FR-131: one student's route in a course with a route."""
+
+    student_id: int
+    course_id: str
+    done: int
+    total: int
+    steps: list[TeacherRouteStep]
+
+
+class GroupRouteStudent(BaseModel):
+    """Spec 008 FR-132: a student of the group — steps done and the step they are on."""
+
+    user_id: int
+    name: str
+    done: int
+    current: str | None = None  # the title of the first step not done; None when all are
+
+
+class GroupRouteStep(BaseModel):
+    """Spec 008 FR-132: a step of the course — how many of the group did it and are on it."""
+
+    step_id: str
+    unit: str
+    unit_title: str
+    title: str
+    completed: int
+    current: int
+
+
+class GroupRouteResponse(BaseModel):
+    """Spec 008 FR-132: the route of a group whose course has one."""
+
+    group_id: int
+    course_id: str
+    total: int
+    students: list[GroupRouteStudent]
+    steps: list[GroupRouteStep]
