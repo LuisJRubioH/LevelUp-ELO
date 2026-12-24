@@ -7,6 +7,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { studentApi } from "../../api/student";
 import { AnswerOptions } from "../../components/Question/AnswerOptions";
@@ -23,6 +24,8 @@ import { useSettingsStore } from "../../stores/settingsStore";
 import { ProcedureSection } from "../../components/Procedure/ProcedureSection";
 import { FichaReview } from "../../components/Ficha/FichaReview";
 import { formatDecimal } from "../../lib/formatDecimal";
+import { RouteStepBar } from "./RouteStepBar";
+import { useRouteStep } from "./routeStep";
 import "./StudentContent.css";
 
 /** Estima delta ELO antes de enviar (K=24, fórmula ELO clásica). */
@@ -35,6 +38,12 @@ export function Practice() {
   const { currentItem, lastAnswer, phase, isLoading, sessionQuestionsCount, loadNextQuestion, submitAnswer } =
     useStudentSession();
   const { apiKey } = useSettingsStore();
+  // Spec 008 FR-135: la práctica de un paso de la ruta (10.° y 11.°) sabe de qué paso viene.
+  const queryClient = useQueryClient();
+  const topic = usePracticeStore((s) => s.topic);
+  const subtopic = usePracticeStore((s) => s.subtopic);
+  const { step: routeStep } = useRouteStep(courseId, topic, subtopic);
+  const toRoute = () => navigate(`/student/course/${courseId}/map`);
 
   // Opción seleccionada por el estudiante (antes de enviar)
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
@@ -135,6 +144,10 @@ export function Practice() {
     }
   }
   useEffect(() => {
+    if (!lastAnswer || !courseId || !subtopic) return;
+    queryClient.invalidateQueries({ queryKey: ["course-map", courseId] });
+  }, [lastAnswer, courseId, subtopic, queryClient]);
+  useEffect(() => {
     if (!lastAnswer) return;
     studentApi.stats()
       .then((s) => {
@@ -160,9 +173,15 @@ export function Practice() {
     return (
       <div className="max-w-xl mx-auto py-8 px-4 text-center">
         <KatIAAvatar state="correct" message={t("practice.noMoreQuestions")} size="lg" />
-        <Button className="mt-6" variant="secondary" onClick={() => resetSession()}>
-          Cambiar curso
-        </Button>
+        {routeStep ? (
+          <Button className="mt-6" variant="secondary" onClick={toRoute}>
+            {t("courseMap.route.backToRouteButton")}
+          </Button>
+        ) : (
+          <Button className="mt-6" variant="secondary" onClick={() => resetSession()}>
+            {t("practice.changeCourseSelector")}
+          </Button>
+        )}
       </div>
     );
   }
@@ -176,10 +195,10 @@ export function Practice() {
           {t("practice.retry")}
         </Button>
         <button
-          onClick={() => resetSession()}
+          onClick={() => (routeStep ? toRoute() : resetSession())}
           className="block mx-auto text-xs text-slate-500 hover:text-slate-400"
         >
-          {t("practice.changeCourse")}
+          {routeStep ? t("courseMap.route.backToRoute") : t("practice.changeCourse")}
         </button>
       </div>
     );
@@ -213,14 +232,22 @@ export function Practice() {
 
       {/* Header: ELO global + rango */}
       <div className="flex items-center justify-between">
-        <button
-          onClick={() => resetSession()}
-          className="text-xs text-slate-500 hover:text-slate-400"
-        >
-          {t("practice.changeCourse")}
-        </button>
+        {/* Spec 008 FR-135: desde un paso de la ruta, la barra del paso lleva «Volver a la ruta»;
+            «Cambiar materia» (que cierra la sesión) queda para la práctica libre. */}
+        {routeStep ? (
+          <span />
+        ) : (
+          <button
+            onClick={() => resetSession()}
+            className="text-xs text-slate-500 hover:text-slate-400"
+          >
+            {t("practice.changeCourse")}
+          </button>
+        )}
         <RankBadge displayRating={displayRating} rankLabel={rankLabel} deltaElo={deltaElo} />
       </div>
+
+      {routeStep && courseId && <RouteStepBar courseId={courseId} />}
 
       {/* Tarjeta de pregunta */}
       <QuestionCard

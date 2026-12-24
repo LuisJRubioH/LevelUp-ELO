@@ -4,13 +4,20 @@ api/schemas/auth.py
 Pydantic schemas para autenticación y tokens JWT.
 """
 
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 
 class LoginRequest(BaseModel):
     # Username or email: as long as the longest email registration accepts (254).
     username: str = Field(..., min_length=1, max_length=254)
     password: str = Field(..., min_length=1)
+
+    @field_validator("username")
+    @classmethod
+    def _without_surrounding_spaces(cls, value: str) -> str:
+        # Spec 004 FR-098: a space before or after the user name (a phone's autofill, a pasted
+        # list) is not part of it. The password is never touched.
+        return value.strip()
 
 
 class RegisterRequest(BaseModel):

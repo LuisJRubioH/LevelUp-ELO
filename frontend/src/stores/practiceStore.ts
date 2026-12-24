@@ -3,9 +3,15 @@
  * =======================
  * Zustand store para el estado de la sesión de práctica del estudiante.
  * Mantiene la pregunta activa, historial de sesión y timers.
+ *
+ * Spec 008 FR-136: la materia, el tema y el subtema de la sesión se guardan en sessionStorage, así
+ * una recarga de la página (el celular la recarga al volver de otra app) sigue en la misma práctica
+ * y el menú conserva «Mapa». La pregunta en pantalla no se guarda: tras recargar se pide otra. Cerrar
+ * sesión o cambiar de cuenta la borra (resetSession en lib/accountCleanup).
  */
 
 import { create } from "zustand";
+import { createJSONStorage, persist } from "zustand/middleware";
 import type { AnswerPreview, Item } from "../api/student";
 
 interface PracticeState {
@@ -53,83 +59,15 @@ interface PracticeState {
   resetSession: () => void;
 }
 
-export const usePracticeStore = create<PracticeState>()((set) => ({
-  courseId: null,
-  block: null,
-  topic: null,
-  subtopic: null,
-  currentItem: null,
-  preview: null,
-  sessionCorrectIds: [],
-  sessionWrongTimestamps: {},
-  sessionQuestionsCount: 0,
-  questionStartTime: null,
-  lastAnswer: null,
-  isLoading: false,
-  phase: "loading",
-
-  startSession: (courseId, block, topic, subtopic) =>
-    set({
-      courseId,
-      block: block ?? null,
-      topic: topic ?? null,
-      subtopic: subtopic ?? null,
-      currentItem: null,
-  preview: null,
-      sessionCorrectIds: [],
-      sessionWrongTimestamps: {},
-      sessionQuestionsCount: 0,
-      questionStartTime: null,
-      lastAnswer: null,
-      phase: "loading",
-    }),
-
-  setCurrentItem: (item, preview = null) =>
-    set({
-      currentItem: item,
-      preview,
-      questionStartTime: Date.now(),
-      phase: "question",
-      lastAnswer: null,
-    }),
-
-  recordAnswer: (itemId, isCorrect, selectedOption, eloBefore, eloAfter, deltaElo, eloValid = true) =>
-    set((state) => {
-      const count = state.sessionQuestionsCount + 1;
-      const newCorrectIds = isCorrect
-        ? [...state.sessionCorrectIds, itemId]
-        : state.sessionCorrectIds;
-      const newWrongTs = isCorrect
-        ? state.sessionWrongTimestamps
-        : { ...state.sessionWrongTimestamps, [itemId]: count };
-
-      return {
-        sessionCorrectIds: newCorrectIds,
-        sessionWrongTimestamps: newWrongTs,
-        sessionQuestionsCount: count,
-        lastAnswer: {
-          isCorrect,
-          selectedOption,
-          eloBefore,
-          eloAfter,
-          deltaElo,
-          eloValid,
-        },
-        phase: "feedback",
-      };
-    }),
-
-  setLoading: (loading) => set({ isLoading: loading }),
-  setPhase: (phase) => set({ phase }),
-
-  resetSession: () =>
-    set({
+export const usePracticeStore = create<PracticeState>()(
+  persist(
+    (set) => ({
       courseId: null,
       block: null,
       topic: null,
       subtopic: null,
       currentItem: null,
-  preview: null,
+      preview: null,
       sessionCorrectIds: [],
       sessionWrongTimestamps: {},
       sessionQuestionsCount: 0,
@@ -137,5 +75,88 @@ export const usePracticeStore = create<PracticeState>()((set) => ({
       lastAnswer: null,
       isLoading: false,
       phase: "loading",
+
+      startSession: (courseId, block, topic, subtopic) =>
+        set({
+          courseId,
+          block: block ?? null,
+          topic: topic ?? null,
+          subtopic: subtopic ?? null,
+          currentItem: null,
+          preview: null,
+          sessionCorrectIds: [],
+          sessionWrongTimestamps: {},
+          sessionQuestionsCount: 0,
+          questionStartTime: null,
+          lastAnswer: null,
+          phase: "loading",
+        }),
+
+      setCurrentItem: (item, preview = null) =>
+        set({
+          currentItem: item,
+          preview,
+          questionStartTime: Date.now(),
+          phase: "question",
+          lastAnswer: null,
+        }),
+
+      recordAnswer: (itemId, isCorrect, selectedOption, eloBefore, eloAfter, deltaElo, eloValid = true) =>
+        set((state) => {
+          const count = state.sessionQuestionsCount + 1;
+          const newCorrectIds = isCorrect
+            ? [...state.sessionCorrectIds, itemId]
+            : state.sessionCorrectIds;
+          const newWrongTs = isCorrect
+            ? state.sessionWrongTimestamps
+            : { ...state.sessionWrongTimestamps, [itemId]: count };
+
+          return {
+            sessionCorrectIds: newCorrectIds,
+            sessionWrongTimestamps: newWrongTs,
+            sessionQuestionsCount: count,
+            lastAnswer: {
+              isCorrect,
+              selectedOption,
+              eloBefore,
+              eloAfter,
+              deltaElo,
+              eloValid,
+            },
+            phase: "feedback",
+          };
+        }),
+
+      setLoading: (loading) => set({ isLoading: loading }),
+      setPhase: (phase) => set({ phase }),
+
+      resetSession: () =>
+        set({
+          courseId: null,
+          block: null,
+          topic: null,
+          subtopic: null,
+          currentItem: null,
+          preview: null,
+          sessionCorrectIds: [],
+          sessionWrongTimestamps: {},
+          sessionQuestionsCount: 0,
+          questionStartTime: null,
+          lastAnswer: null,
+          isLoading: false,
+          phase: "loading",
+        }),
     }),
-}));
+    {
+      name: "levelup-practice",
+      version: 1,
+      storage: createJSONStorage(() => sessionStorage),
+      partialize: (state) => ({
+        courseId: state.courseId,
+        block: state.block,
+        topic: state.topic,
+        subtopic: state.subtopic,
+      }),
+    },
+  ),
+);

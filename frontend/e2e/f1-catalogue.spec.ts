@@ -33,6 +33,11 @@ test.describe("Catálogo por nivel y grado (F-1)", () => {
       },
     ]);
 
+    // Spec 001 FR-028y: with an enrolment the screen opens on «Mis matrículas».
+    await expect(page.getByText(NOTICE)).toBeVisible();
+    await expect(card(page, "Álgebra 6°").getByRole("button", { name: /Practicar/ })).toBeVisible();
+
+    await page.getByRole("button", { name: /Explorar/ }).click();
     await expect(page.getByText(NOTICE)).toBeVisible();
     await expect(page.locator("article")).toHaveCount(0);
 
@@ -69,6 +74,9 @@ test.describe("Catálogo por nivel y grado (F-1)", () => {
       },
     ]);
 
+    // Spec 001 FR-028y: with an enrolment the screen opens on «Mis matrículas»; the catalogue
+    // is one tap away.
+    await page.getByRole("button", { name: /Explorar/ }).click();
     await expect(card(page, "Álgebra Básica")).toBeVisible();
     await expect(card(page, "Cálculo Diferencial")).toHaveCount(0);
 

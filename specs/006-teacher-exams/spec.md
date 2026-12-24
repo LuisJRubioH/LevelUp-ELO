@@ -87,6 +87,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UC** | The console before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): the student list opens with the students flagged for «attention» first | closed |
 | **A** | As-is pins: what exams and the console already guarantee, each requirement tied to a test that exists today | closed |
 | **X1** | Exam access and attempts: enrolled students only, one graded attempt per template, pending exams shown and dropped once submitted, server-side course name, a rate limit, stale sessions cleaned, a removed item no longer blocks a submission | closed |
 | **X2** | Templates and results: private until assigned, locked once taken, assignment checks the course and commits all groups or none, results of the teacher's own students on their first attempt, per student, with the chosen option kept | closed |
@@ -955,6 +956,12 @@ and one who completed a step; read the dashboard, the group's steps and the rows
 
 ### Functional Requirements
 
+Delivery UC — the console before class:
+
+- **FR-136** [CHANGE]: The console's student list shall open ordered with the students flagged for
+  «attention» (FR-133) first, then by rating, with «Ordenar: Necesita atención» chosen; the other
+  orders stay available.
+
 **What already holds (A)**
 
 - **FR-001** [AS-IS]: When a student starts an exam, the system shall return its items and time
@@ -1496,6 +1503,7 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-136 | UC | `frontend/e2e/class-screens.spec.ts › la lista abre con quien necesita atención primero (FR-136)` |
 | US1-AS1 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
 | US1-AS2 | A | `tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_exam_submission_changes_no_rating` |
 | US1-AS3 | A | `tests/api/test_teacher_resource_access.py::test_student_routes_require_current_teacher_relationship` |

@@ -43,27 +43,6 @@ const LEVEL_MAP: Record<DesignLevel, "colegio" | "universidad" | "semillero" | "
   concursos: "concursos",
 };
 
-function GoogleIcon() {
-  return (
-    <svg viewBox="0 0 48 48" aria-hidden="true">
-      <path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.9 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.3 6.1 29.4 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.3-.4-3.5z" />
-      <path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 16 19 13 24 13c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.3 6.1 29.4 4 24 4 16.3 4 9.7 8.3 6.3 14.7z" />
-      <path fill="#4CAF50" d="M24 44c5.2 0 10-2 13.6-5.2l-6.3-5.3C29.2 35 26.7 36 24 36c-5.3 0-9.7-3.1-11.3-7.5l-6.5 5C9.6 39.6 16.2 44 24 44z" />
-      <path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.1-4 5.5l6.3 5.3C41.2 36.4 44 30.8 44 24c0-1.3-.1-2.3-.4-3.5z" />
-    </svg>
-  );
-}
-function MicrosoftIcon() {
-  return (
-    <svg viewBox="0 0 23 23" aria-hidden="true">
-      <path fill="#F25022" d="M1 1h10v10H1z" />
-      <path fill="#7FBA00" d="M12 1h10v10H12z" />
-      <path fill="#00A4EF" d="M1 12h10v10H1z" />
-      <path fill="#FFB900" d="M12 12h10v10H12z" />
-    </svg>
-  );
-}
-
 interface FieldProps {
   label: string;
   lead?: string;
@@ -75,6 +54,10 @@ interface FieldProps {
   required?: boolean;
   autoComplete?: string;
   minLength?: number;
+  /** Spec 004 FR-098: a line under the field that says what goes in it. */
+  hint?: string;
+  /** Spec 004 FR-098: a user name — the phone keyboard neither capitalises nor corrects it. */
+  plain?: boolean;
   showLabel: Bi;
   hideLabel: Bi;
   lang: Lang;
@@ -91,11 +74,14 @@ function Field({
   required,
   autoComplete,
   minLength,
+  hint,
+  plain,
   showLabel,
   hideLabel,
   lang,
 }: FieldProps) {
   const inputId = useId();
+  const hintId = useId();
   const [show, setShow] = useState(false);
   const isPw = type === "password";
   return (
@@ -115,6 +101,8 @@ function Field({
           required={required}
           autoComplete={autoComplete}
           minLength={minLength}
+          aria-describedby={hint ? hintId : undefined}
+          {...(plain ? { autoCapitalize: "none", autoCorrect: "off", spellCheck: false } : {})}
         />
         {isPw ? (
           <button type="button" className="reveal-pw" onClick={() => setShow((s) => !s)}>
@@ -122,6 +110,11 @@ function Field({
           </button>
         ) : null}
       </div>
+      {hint ? (
+        <p id={hintId} className="field-hint">
+          {hint}
+        </p>
+      ) : null}
     </div>
   );
 }
@@ -212,7 +205,9 @@ export function Login() {
     resetMsgs();
     setLoading(true);
     try {
-      const res = await finishLogin(loginUser, loginPw);
+      // Spec 004 FR-098: a space before or after the user name (autofill, a pasted list) is not
+      // part of it; the password is sent as typed.
+      const res = await finishLogin(loginUser.trim(), loginPw);
       if (res.must_change_password) {
         navigate("/cambiar-contrasena");
         return;
@@ -414,11 +409,16 @@ export function Login() {
                     <Field
                       label={t({ es: "Usuario o correo", en: "Username or email" })}
                       lead="@"
-                      placeholder={t({ es: "ada.mateus  ·  tu@correo.com", en: "ada.mateus  ·  you@email.com" })}
+                      placeholder={t({ es: "1023456789  ·  tu@correo.com", en: "1023456789  ·  you@email.com" })}
                       value={loginUser}
                       onChange={setLoginUser}
                       required
                       autoComplete="username"
+                      plain
+                      hint={t({
+                        es: "En el colegio, tu usuario y tu contraseña inicial son tu número de documento.",
+                        en: "At school, your username and first password are your ID number.",
+                      })}
                       showLabel={showPw}
                       hideLabel={hidePw}
                       lang={lang}
@@ -658,17 +658,8 @@ export function Login() {
                 <span className="arr">→</span>
               </button>
 
-              <div className="auth-or">{t({ es: "o continúa con", en: "or continue with" })}</div>
-              <div className="social-row">
-                <button type="button" className="social-btn" disabled title={t({ es: "Próximamente", en: "Coming soon" })}>
-                  <GoogleIcon />
-                  Google
-                </button>
-                <button type="button" className="social-btn" disabled title={t({ es: "Próximamente", en: "Coming soon" })}>
-                  <MicrosoftIcon />
-                  Microsoft
-                </button>
-              </div>
+              {/* Spec 004 FR-099: Google and Microsoft sign-in do not exist yet, so the screen offers
+                  no button for them (a disabled one looked like a way in that does nothing). */}
 
               {registrationOpen ? (
                 <div className="auth-switch">
