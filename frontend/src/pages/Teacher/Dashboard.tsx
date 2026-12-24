@@ -132,18 +132,22 @@ function StudentsView({
   onSelect: (s: StudentSummary) => void;
 }) {
   const [q, setQ] = useState("");
-  const [sort, setSort] = useState<"elo" | "acc" | "name">("elo");
+  // Spec 006 FR-136: the list opens with the students flagged for «attention» first (then by
+  // rating), so in class the teacher sees at once whom to help.
+  const [sort, setSort] = useState<"attn" | "elo" | "acc" | "name">("attn");
   const rows = useMemo(() => {
     let r = students.filter((s) => s.name.toLowerCase().includes(q.toLowerCase()));
     r = [...r].sort((a, b) =>
-      sort === "elo"
+      sort === "attn"
+        ? Number(attention.has(b.user_id)) - Number(attention.has(a.user_id)) || byRatingDesc(a, b)
+        : sort === "elo"
         ? byRatingDesc(a, b)
         : sort === "acc"
         ? toPct(b.accuracy) - toPct(a.accuracy)
         : a.name.localeCompare(b.name)
     );
     return r;
-  }, [students, q, sort]);
+  }, [students, q, sort, attention]);
 
   return (
     <div className="panel">
@@ -153,7 +157,8 @@ function StudentsView({
           <span style={{ color: "var(--mute)", fontWeight: 500, fontSize: 13 }}>· {rows.length}</span>
         </h3>
         <div className="ph-side">
-          <select className="sort-sel" value={sort} onChange={(e) => setSort(e.target.value as typeof sort)}>
+          <select className="sort-sel" aria-label="Ordenar estudiantes" value={sort} onChange={(e) => setSort(e.target.value as typeof sort)}>
+            <option value="attn">Ordenar: Necesita atención</option>
             <option value="elo">Ordenar: ELO</option>
             <option value="acc">Ordenar: Acierto</option>
             <option value="name">Ordenar: Nombre</option>

@@ -32,6 +32,8 @@ const NAV = [
   { path: "/student/feedback", label: "KatIA", ic: "💬", raw: true },
 ];
 const MOB = [NAV[0], NAV[1], NAV[2], NAV[3], NAV[5]];
+// Spec 008 FR-137: con una materia abierta, «Mapa» toma el lugar de la Liga en la barra de abajo.
+const MOB_WITH_MAP = [NAV[0], NAV[1], NAV[2], NAV[5]];
 
 function initials(n: string) {
   return n.slice(0, 2).toUpperCase();
@@ -157,7 +159,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
 
       {/* nav inferior (móvil) */}
       <nav className="tc-mobnav">
-        {MOB.map((n) => (
+        {(courseId ? MOB_WITH_MAP : MOB).map((n) => (
           <Link key={n.path} to={n.path} className={location.pathname === n.path ? "on" : ""}>
             <span className="ic" aria-hidden="true">
               {n.ic}
@@ -165,6 +167,16 @@ export function StudentLayout({ children }: { children: ReactNode }) {
             <span>{navLabel(n)}</span>
           </Link>
         ))}
+        {/* Spec 008 FR-137: con una materia abierta, «Mapa» va en la barra de abajo (la Liga
+            sigue en el Menú), así el celular vuelve a la ruta en un toque. */}
+        {courseId && (
+          <Link to={`/student/course/${courseId}/map`} className={onMap ? "on" : ""}>
+            <span className="ic" aria-hidden="true">
+              🗺️
+            </span>
+            <span>{t("shell.studentMap")}</span>
+          </Link>
+        )}
       </nav>
     </div>
   );

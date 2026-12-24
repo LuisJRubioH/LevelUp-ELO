@@ -72,6 +72,7 @@ request that completes a delivery marks it `closed` and fills all its rows.
 
 | Delivery | Content | Order rule | State |
 |---|---|---|---|
+| **UC** | The sign-in screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it says what goes in the user field, the phone's keyboard does not alter it, spaces around the user name are ignored, and no Google or Microsoft button is shown while there is no such sign-in | None: screen and request validation only | closed |
 | **E1** | Public registration closed by default (one server setting, refused on the server, reflected by the screen); login limits per normalised account and global | Needed for the switch (LuisJRubioH/LevelUp-ELO#3). Built on LuisJRubioH/LevelUp-ELO#33, whose login-by-address limit it replaces. | closed |
 | **E2** | Display name everywhere classmates and teachers look; password change; security version that revokes tokens, renewals and persistent connections; admin password reset; teachers created by the admin | Before any real student is created (decision 5). Teachers created by the admin need its forced password change (N3). | closed |
 | **E3** | Students created one by one by the admin: own username, temporary password changed at first access, display name, existing group, optional last day (N13, N15); the expiry of any account that has a last day of access, also on open sessions and PvP, while an account without one never expires; the admin changes, extends or reactivates | Not merged before E2 is in production. | closed |
@@ -537,6 +538,15 @@ The initial import's user story is spec 009's; the stories keep their numbers.
 
 ### Functional Requirements
 
+Delivery UC — the sign-in screen before class:
+
+- **FR-098** [CHANGE]: The sign-in screen shall say under the user field that at school the user
+  name and the first password are the student's identification number; the phone's keyboard shall
+  neither capitalise nor correct that field; and the server shall ignore spaces before and after
+  the user name. The password is taken as typed.
+- **FR-099** [CHANGE]: The sign-in screen shall offer no Google or Microsoft button while the
+  platform has no such sign-in.
+
 **E1 — public registration (US1)**
 
 - **FR-001** [CHANGE]: While public registration is disabled — its default — the system shall
@@ -786,6 +796,8 @@ scenario. Reuse adequate existing tests; create or strengthen tests where covera
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-098 | UC | `tests/integration/test_spec004_uc_login.py::test_spec004_uc_spaces_around_the_user_name_are_not_part_of_it`<br>`tests/integration/test_spec004_uc_login.py::test_spec004_uc_the_password_is_sent_as_typed`<br>`frontend/e2e/class-screens.spec.ts › dice qué va en el usuario, no lo corrige el teclado y quita los espacios (FR-098)` |
+| FR-099 | UC | `frontend/e2e/class-screens.spec.ts › no muestra botones de Google ni Microsoft, que aún no existen (FR-099)` |
 | US1-AS1 | E1 | `tests/integration/test_spec004_e1_registration.py::test_spec004_public_registration_is_closed_by_default` |
 | US1-AS2 | E1 | `frontend/e2e/auth.spec.ts › con el registro público cerrado, login no ofrece crear cuenta (spec 004 US1-AS2, FR-003)` |
 | US1-AS3 | E1 | `tests/integration/test_spec004_e1_registration.py::test_spec004_registration_opens_only_through_its_setting`<br>`frontend/e2e/auth.spec.ts › con el registro público abierto, el formulario está accesible desde login (spec 004 US1-AS3)` |

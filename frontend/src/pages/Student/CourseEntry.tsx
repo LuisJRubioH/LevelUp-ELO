@@ -8,7 +8,7 @@
  */
 
 import { useMemo, useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { Navigate, useNavigate, useParams } from "react-router-dom";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   studentApi,
@@ -277,13 +277,13 @@ function CourseHub({
             <button className="dx-choice" onClick={practice}>
               <span className="ci">🎯</span>
               <h4>Practicar</h4>
-              <p>Sala de práctica adaptativa: el motor ELO te sirve el reto perfecto, una jugada a la vez.</p>
+              <p>Preguntas de toda la materia a tu nivel, una a la vez.</p>
               <span className="cgo">Ir a practicar →</span>
             </button>
             <button className="dx-choice alt" onClick={() => navigate(`/student/course/${courseId}/map`)}>
               <span className="ci">🗺️</span>
               <h4>Mapa de contenido</h4>
-              <p>Refuerza conceptos y habilidades nodo a nodo antes de poner en movimiento tu ELO.</p>
+              <p>Recorre la materia tema por tema, con lecciones y práctica guiada.</p>
               <span className="cgo">Ir al mapa →</span>
             </button>
           </div>
@@ -303,6 +303,8 @@ export function CourseEntry() {
   const navigate = useNavigate();
   const qc = useQueryClient();
   const [redo, setRedo] = useState(false);
+  // Spec 008 FR-138: el resultado del diagnóstico se muestra una vez, al terminarlo.
+  const [justFinished, setJustFinished] = useState(false);
 
   const { data: courses } = useQuery({ queryKey: ["courses"], queryFn: () => studentApi.courses() });
   const course = useMemo(() => courses?.find((c) => c.id === courseId), [courses, courseId]);
@@ -321,7 +323,18 @@ export function CourseEntry() {
     refetchOnMount: false,
   });
 
+  // Spec 008 FR-138: en una materia con ruta (10.° y 11.°), con el diagnóstico hecho, entrar
+  // lleva directo a la ruta; la práctica libre no avanza sus pasos.
+  const diagnosticDone = !!data?.completed && !!data?.result && !redo;
+  const { data: map, isLoading: mapLoading } = useQuery({
+    queryKey: ["course-map", courseId],
+    queryFn: () => studentApi.courseMap(courseId),
+    enabled: !!courseId && !isConcours && diagnosticDone && !justFinished,
+  });
+  const hasRoute = (map?.route?.length ?? 0) > 0;
+
   const reload = () => {
+    setJustFinished(true);
     setRedo(false);
     qc.invalidateQueries({ queryKey: ["diagnostic", courseId] });
   };
@@ -348,6 +361,21 @@ export function CourseEntry() {
         <div className="dx-body">
           <div className="dx-center" style={{ textAlign: "center", color: "#f87171" }}>
             No se pudo cargar la materia.
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (diagnosticDone && !justFinished && hasRoute) {
+    return <Navigate to={`/student/course/${courseId}/map`} replace />;
+  }
+  if (diagnosticDone && !justFinished && mapLoading) {
+    return (
+      <div className="lue-dx">
+        <div className="dx-body">
+          <div className="dx-center" style={{ textAlign: "center", color: "var(--mute)" }}>
+            Cargando materia…
           </div>
         </div>
       </div>

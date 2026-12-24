@@ -420,3 +420,6 @@ html.light .lue-auth .auth-logo-dark { display: none; }
   .lue-auth .form-topbar { gap: 8px; }
   .lue-auth .auth-tabs button { padding-inline: 10px; }
 }
+
+/* Spec 004 FR-098: la línea de ayuda bajo un campo (qué va en él). */
+.lue-auth .field .field-hint { margin: 0; color: var(--mute); font-size: 12px; line-height: 1.4; }

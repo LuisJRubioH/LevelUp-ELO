@@ -79,6 +79,8 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `frontend/src/pages/Student/CourseMap.tsx`, `frontend/src/pages/Student/RouteMap.tsx` — the
   trail of the 10.° and 11.° courses, by unit, and a step's sheet (delivery RM; shared with
   spec 003)
+- `frontend/src/pages/Student/RouteStepBar.tsx`, `frontend/src/pages/Student/routeStep.ts` — the
+  route step inside the practice screen (delivery UC)
 - `frontend/src/pages/Student/UnitScene.tsx`, `frontend/src/pages/Student/sceneImages.ts`,
   `frontend/src/pages/Student/unitImages.ts` — a unit's scene, its pictures and the covers of the
   route's courses and units (deliveries EU and PU)
@@ -122,6 +124,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UC** | The screens before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): practising a route step names the step, its answers and how it is completed, leads back to the route without closing the session and, when the step is done, says so and offers the next open step; a reload keeps the practice; with a course open the phone's bottom bar carries «Mapa»; entering a route course with its diagnostic done opens the route | closed |
 | **A** | As-is pins: the validator's checks, the bank content tests, a failed sync releasing the database, duplicate ids resolved alike on both engines, a map change resyncing, the calibrator loaded once, the retired repository methods staying gone | closed |
 | **T** | Topics and subtopics (B19): the coarse topic carries the rating, the fine label becomes `subtopic` (additive `items.subtopic` column, both engines, `SCHEMA_VERSION` bump); DIAN and EPA8 regrouped once; a warning for a topic with fewer than 5 items. Lands **before** V commits the id manifest | closed |
 | **V** | Validator rules: an integer difficulty in 400–2000 (D1), no existing id changing course or topic against a committed id manifest (D4), the EPA8 bank checked against its generator in CI (D6) | closed |
@@ -1097,6 +1100,25 @@ map, answer items of one step, open a unit's banner.
 
 ### Functional Requirements
 
+Delivery UC — the screens before class:
+
+- **FR-135** [CHANGE]: While a practice session is on a subtopic step of the route (FR-094,
+  FR-095), the practice screen shall name the step and its unit, show the step's answers and right
+  answers as its sheet does, with how it is completed, and offer «Volver a la ruta», which opens
+  the route without closing the session; «Cambiar materia» is not offered there. When the step
+  becomes completed during that practice, the screen shall say «¡Paso completado!» and offer the
+  next step of the route that is neither completed nor blocked (a lesson opens its screen, a
+  subtopic starts its practice) and to keep practising the step. The state is the server's
+  (FR-117, FR-128); the screen asks the route again after each answer.
+- **FR-136** [CHANGE]: The practice session's course, topic and subtopic shall survive a reload
+  of the page in the same tab, so the practice resumes with a new question and the menu keeps
+  «Mapa»; signing out, or another account signing in, clears them with the rest of the session.
+- **FR-137** [CHANGE]: At a phone's width, while a course is open, the bottom bar shall carry
+  «Mapa», which opens that course's map, in place of «Liga», which stays in the menu.
+- **FR-138** [CHANGE]: Entering a course whose map has a route (FR-094) with its diagnostic done
+  shall open the route. The diagnostic's result, with the choice between practice and the map, is
+  shown when the diagnostic has just been taken; a course without a route keeps that screen.
+
 **What already holds (A)**
 
 - **FR-001** [AS-IS]: When CI validates the bank, the system shall fail on a missing required
@@ -1783,6 +1805,10 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-135 | UC | `frontend/e2e/class-screens.spec.ts › la práctica de un paso dice qué paso es y vuelve a la ruta sin salir de la materia (FR-135)`<br>`frontend/e2e/class-screens.spec.ts › al completar el paso avisa y ofrece el siguiente (FR-135)` |
+| FR-136 | UC | `frontend/e2e/class-screens.spec.ts › una recarga sigue en la misma práctica y conserva «Mapa» (FR-136)` |
+| FR-137 | UC | `frontend/e2e/class-screens.spec.ts › en el celular, con una materia abierta, «Mapa» va en la barra de abajo (FR-137)` |
+| FR-138 | UC | `frontend/e2e/class-screens.spec.ts › con el diagnóstico hecho, entrar a una materia con ruta abre la ruta (FR-138)`<br>`frontend/e2e/practice.spec.ts › seleccionar un curso carga la primera pregunta` |
 | US1-AS1 | A | `tests/unit/scripts/test_validate_bank.py::test_an_unescaped_backslash_in_latex_is_an_error`<br>`tests/unit/scripts/test_validate_bank.py::test_an_empty_or_non_text_topic_is_an_error`<br>`tests/unit/scripts/test_validate_bank.py::test_an_id_that_is_not_text_is_an_error`<br>`tests/unit/scripts/test_validate_bank.py::test_tags_must_be_a_list_of_text`<br>`tests/unit/scripts/test_validate_bank.py::test_an_image_that_does_not_exist_is_an_error`<br>`tests/unit/scripts/test_validate_bank.py::test_a_course_missing_from_the_course_map_is_an_error`<br>`tests/unit/scripts/test_validate_bank.py::test_a_well_formed_item_passes` |
 | US1-AS2 | A | `tests/integration/test_sqlite_bank_sync_failure.py::test_a_failed_bank_sync_releases_the_database` |
 | US1-AS3 | A | `tests/integration/test_bank_duplicate_id.py::test_a_new_duplicate_id_keeps_the_last_files_item`<br>`tests/integration/test_bank_duplicate_id.py::test_an_existing_duplicate_id_keeps_the_last_files_item` |

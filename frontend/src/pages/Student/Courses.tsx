@@ -26,9 +26,12 @@ export function Courses() {
   const { t } = useTranslation();
   const qc = useQueryClient();
   const navigate = useNavigate();
-  const [tab, setTab] = useState<"explore" | "enrolled" | "code">("explore");
+  // Spec 001 FR-028y: con matrículas, la pantalla abre en «Mis matrículas» (allí están las materias
+  // de su grupo); sin ninguna, en «Explorar». Una pestaña elegida a mano manda.
+  const [chosenTab, setTab] = useState<"explore" | "enrolled" | "code" | null>(null);
   const [inviteCode, setInviteCode] = useState("");
   const [codeMsg, setCodeMsg] = useState("");
+  const [confirmLeave, setConfirmLeave] = useState<string | null>(null);
   // Spec 001 FR-028o: a semillero student without a grade has no catalogue. No grade is ever
   // assigned here; their enrolments stay listed.
   const user = useAuthStore((s) => s.user);
@@ -75,6 +78,7 @@ export function Courses() {
   ];
 
   const enrolled = courses.filter((c) => c.enrolled);
+  const tab = chosenTab ?? (enrolled.length > 0 ? "enrolled" : "explore");
   // Explorar offers the catalogue only; an invited course lives under Mis matrículas (FR-028l).
   const catalogue = courses.filter((c) => c.in_catalogue !== false);
   const displayed: Course[] = [...(tab === "enrolled" ? enrolled : catalogue)].sort(
@@ -244,14 +248,35 @@ export function Courses() {
                             </Button>
                           )}
                         </div>
-                        <Button
-                          variant="ghost"
-                          size="sm"
-                          onClick={() => unenrollMutation.mutate(c.id)}
-                          loading={unenrollMutation.isPending}
-                        >
-                          {t("courses.unenroll")}
-                        </Button>
+                        {/* Spec 001 FR-028z: la materia de su grupo no se deja desde aquí (la
+                            quitaría del grupo del docente); otra se deja tras confirmarlo. */}
+                        {!c.group_id && confirmLeave !== c.id && (
+                          <Button variant="ghost" size="sm" onClick={() => setConfirmLeave(c.id)}>
+                            {t("courses.unenroll")}
+                          </Button>
+                        )}
+                      </div>
+                    )}
+                    {tab === "enrolled" && !c.group_id && confirmLeave === c.id && (
+                      <div className="flex flex-col gap-2" role="group" aria-label={t("courses.unenrollAsk", { course: c.name })}>
+                        <p className="text-[12px]" style={{ color: "var(--color-partial)" }}>
+                          {t("courses.unenrollAsk", { course: c.name })}
+                        </p>
+                        <div className="flex gap-2">
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() =>
+                              unenrollMutation.mutate(c.id, { onSettled: () => setConfirmLeave(null) })
+                            }
+                            loading={unenrollMutation.isPending}
+                          >
+                            {t("courses.unenrollYes")}
+                          </Button>
+                          <Button variant="ghost" size="sm" onClick={() => setConfirmLeave(null)}>
+                            {t("courses.unenrollNo")}
+                          </Button>
+                        </div>
                       </div>
                     )}
                   </div>

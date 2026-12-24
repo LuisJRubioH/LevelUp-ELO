@@ -66,6 +66,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UC** | The courses screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it opens on the student's enrolments when they have one, and leaving a course asks first and is never offered for the course of their group | closed |
 | **S1** | The rating engine as specified 2026-10-05 … 2026-10-08, with follow-ups F-1 and F-4 | closed |
 | **B5** | Block 5: the diagnostic result shows the current rating (LuisJRubioH/LevelUp-ELO#62) | closed |
 | **B7** | Block 7: procedure resubmission and regrading — one current contribution per procedure | closed |
@@ -913,6 +914,14 @@ to the second; another teacher's group is refused.
 
 ### Functional Requirements
 
+Delivery UC — the courses screen before class:
+
+- **FR-028y** [CHANGE]: The courses screen shall open on «Mis matrículas» when the student has an
+  enrolment and on «Explorar» when they have none; a tab the student chooses stays chosen.
+- **FR-028z** [CHANGE]: The courses screen shall not offer «Salir» for a course the student is
+  enrolled in through a group; for any other enrolment, «Salir» shall ask first («¿Salir de …?»,
+  «Sí, salir», «Cancelar») and leave the course only on «Sí, salir».
+
 **Answer update (US1)**
 
 - **FR-001** [AS-IS]: When a student's valid practice answer is processed, the system shall
@@ -1474,6 +1483,8 @@ match the scenarios' text.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-028y | UC | `frontend/e2e/class-screens.spec.ts › con matrículas abre en «Mis matrículas»; sin ninguna, en «Explorar» (FR-028y)`<br>`frontend/e2e/f1-catalogue.spec.ts › Un curso por invitación solo aparece en Mis matrículas (FR-028l)` |
+| FR-028z | UC | `frontend/e2e/class-screens.spec.ts › la materia del grupo no tiene «Salir»; otra lo pregunta antes (FR-028z)` |
 | US1-AS1 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_answer_moves_rating_and_item_symmetrically`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_answer_writes_only_the_items_course_topic` |
 | US1-AS2 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_answer_moves_rating_and_item_symmetrically`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_answer_writes_only_the_items_course_topic` |
 | US1-AS3 | S1 | `tests/integration/test_elo_single_source.py::test_an_invalid_attempt_does_not_move_the_rating`<br>`tests/integration/test_spec001_repository_pins.py::test_spec001_response_time_window_is_inclusive` |
