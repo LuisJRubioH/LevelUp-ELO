@@ -16,6 +16,7 @@ from src.domain.procedures import ReviewRoundSuperseded
 from src.domain.bank.catalogue import course_entry, fingerprint_view
 from src.domain.bank.recalibration import sync_difficulty
 from src.infrastructure.persistence.course_blocks import CourseBlockConstraintError
+from src.infrastructure.persistence.times import _utc_text
 from src.infrastructure.persistence.schema_version import (
     REPAIR_GROUPS,
     SCHEMA_VERSION,
@@ -5227,6 +5228,8 @@ class SQLiteRepository:
                 "total_attempts": int(r[5]),
                 "accuracy": float(r[6]),
                 "last_activity": str(r[7])[:10] if r[7] else None,
+                # Spec 006 FR-135: the time of the last answer, as UTC with its zone.
+                "last_answer_at": _utc_text(r[7]),
             }
             for r in rows
         ]

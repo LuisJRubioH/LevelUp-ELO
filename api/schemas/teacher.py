@@ -395,6 +395,7 @@ class GroupRouteStudent(BaseModel):
     name: str
     done: int
     current: str | None = None  # the title of the first step not done; None when all are
+    stuck: bool = False  # spec 006 FR-133: stuck on that step (STUCK_ANSWERS answers, not done)
 
 
 class GroupRouteStep(BaseModel):

@@ -728,6 +728,7 @@ function GroupRouteSection({ groupId }: { groupId: number }) {
     queryKey: ["teacher-group-route", groupId],
     queryFn: () => teacherApi.groupRoute(groupId),
     retry: false,
+    refetchInterval: 60_000, // spec 006 FR-135: during a class the panel follows the group
   });
   // A group whose course has no 10.° and 11.° route is 404; anything else not shaped as a route
   // shows nothing.
@@ -784,6 +785,7 @@ function GroupRouteSection({ groupId }: { groupId: number }) {
                 </span>
                 <span className="cur">
                   {st.current ? `Va en: ${st.current}` : "Completó todos los pasos"}
+                  {st.stuck ? <span className="flag"> ⚠ Trabado</span> : null}
                 </span>
               </div>
             ))}

@@ -51,6 +51,8 @@ export interface StudentSummary {
   total_attempts: number;
   accuracy: number;
   last_activity: string | null;
+  /** Spec 006 FR-135: the time of the last answer in the window, UTC with its zone. */
+  last_answer_at?: string | null;
   group_id?: number | null;
   group_name?: string | null;
   education_level?: string | null;
@@ -118,7 +120,14 @@ export interface GroupRoute {
   group_id: number;
   course_id: string;
   total: number;
-  students: { user_id: number; name: string; done: number; current: string | null }[];
+  students: {
+    user_id: number;
+    name: string;
+    done: number;
+    current: string | null;
+    /** Spec 006 FR-133: stuck on the step they are on. */
+    stuck?: boolean;
+  }[];
   steps: {
     step_id: string;
     unit: string;
@@ -143,6 +152,12 @@ export interface ConsolePlace {
   rank_label: string | null;
 }
 
+/** Spec 006 FR-133: stuck on a step of the route, no answer in the window, or low accuracy. */
+export interface AttentionReason {
+  reason: "stuck" | "inactive" | "low_accuracy";
+  step: string | null;
+}
+
 /** Spec 006 FR-041: a set's figures, computed by the server; screens render them as given. */
 export interface ConsoleFigures {
   n: number;
@@ -150,6 +165,8 @@ export interface ConsoleFigures {
   accuracy: number | null; // percent, over students with attempts in the window
   attempts: number;
   attention: number[]; // user ids
+  /** Spec 006 FR-134: why each flagged student needs attention, by user id as text. */
+  attention_reasons?: Record<string, AttentionReason>;
   ranking: ConsolePlace[]; // competition ranks, pending last
   histogram: { label: string; count: number }[];
   basis: ConsoleBasis;
