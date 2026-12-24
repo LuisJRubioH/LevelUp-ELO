@@ -220,7 +220,7 @@ CONTENT = {
                 "Divido entre 3: x = 4.",
                 "Compruebo en cada orilla: 5 · 4 − 3 = 17 y 2 · 4 + 9 = 17 ✓. Cada rollo mide 4 brazas.",
             ],
-            "solution": r"$\begin{aligned}5x-3&=2x+9\\3x&=12\\x&=4\end{aligned}$",
+            "solution": r"$\begin{aligned}5x-3&=2x+9\\3x&=12\\ x&=4\end{aligned}$",
             "self_explanation": {
                 "step_index": 1,
                 "prompt": (
@@ -245,7 +245,7 @@ CONTENT = {
                 "Sumo 1 a las dos orillas: 9 = 3x, así que x = 3.",
                 "Compruebo: 10 − (3 + 2) = 5 y 2 · 3 − 1 = 5 ✓.",
             ],
-            "solution": r"$\begin{aligned}10-(x+2)&=2x-1\\8-x&=2x-1\\x&=3\end{aligned}$",
+            "solution": r"$\begin{aligned}10-(x+2)&=2x-1\\8-x&=2x-1\\ x&=3\end{aligned}$",
         },
         {
             "eyebrow": "Trampa común",

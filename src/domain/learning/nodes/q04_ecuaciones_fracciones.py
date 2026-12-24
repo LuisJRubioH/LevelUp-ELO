@@ -220,7 +220,7 @@ CONTENT = {
                 "Compruebo en la original: 30 + 20 + 10 = 60 ✓.",
                 "El andén tiene 60 surcos.",
             ],
-            "solution": r"$\begin{aligned}\dfrac{x}{2}+\dfrac{x}{3}+10&=x\\3x+2x+60&=6x\\x&=60\end{aligned}$",
+            "solution": r"$\begin{aligned}\dfrac{x}{2}+\dfrac{x}{3}+10&=x\\3x+2x+60&=6x\\ x&=60\end{aligned}$",
             "self_explanation": {
                 "step_index": 1,
                 "prompt": (
@@ -444,7 +444,7 @@ CONTENT = {
             "tipo": "detecta_error",
             "prompt": (
                 r"El encargado resolvió $\dfrac{x}{x-4}=\dfrac{4}{x-4}+2$ así: "
-                r"$\begin{aligned}x&=4+2(x-4)\\x&=2x-4\\x&=4.\end{aligned}$ «Comprobado en "
+                r"$\begin{aligned}x&=4+2(x-4)\\ x&=2x-4\\ x&=4.\end{aligned}$ «Comprobado en "
                 r"$x=2x-4$: $4=4$.» ¿Qué falló?"
             ),
             "options": [

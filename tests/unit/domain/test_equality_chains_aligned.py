@@ -75,3 +75,15 @@ def test_equality_chains_are_aligned_one_step_per_line():
                     continue
                 run_on.append(f"{path.name}:{number}: ${math}$")
     assert not run_on, "write these with \\begin{aligned}, one step per line:\n" + "\n".join(run_on)
+
+
+def test_an_aligned_line_never_starts_with_a_letter_right_after_the_break():
+    """`\\\\x` would reach the student as `\\x`: the frontend reads a doubled backslash before a
+    letter as a JSON escape and drops one (`normalizeLatex`). Write `\\\\ x`."""
+    glued = []
+    for path in LESSON_FILES:
+        text = path.read_text(encoding="utf-8")
+        for block in re.findall(r"\\begin\{aligned\}.*?\\end\{aligned\}", text):
+            if re.search(r"\\\\[A-Za-z]", block):
+                glued.append(f"{path.name}: {block}")
+    assert not glued, "\n".join(glued)

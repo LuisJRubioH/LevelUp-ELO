@@ -219,7 +219,7 @@ CONTENT = {
                 "Compruebo en la entrada original: 3 · 5 + 5 = 20 ✓.",
                 "Cada cesto lleva 5 mazorcas.",
             ],
-            "solution": r"$\begin{aligned}3x+5&=20\\3x&=15\\x&=5\end{aligned}$",
+            "solution": r"$\begin{aligned}3x+5&=20\\3x&=15\\ x&=5\end{aligned}$",
             "self_explanation": {
                 "step_index": 1,
                 "prompt": (
@@ -244,7 +244,7 @@ CONTENT = {
                 "Si hubiera dividido entre 4 saldría x = −4, y 19 − 4 · (−4) = 35, no 3.",
                 "Compruebo: 19 − 4 · 4 = 3 ✓. Cada cesto lleva 4 mazorcas.",
             ],
-            "solution": r"$\begin{aligned}19-4x&=3\\-4x&=-16\\x&=4\end{aligned}$",
+            "solution": r"$\begin{aligned}19-4x&=3\\-4x&=-16\\ x&=4\end{aligned}$",
         },
         {
             "eyebrow": "Trampa común",
