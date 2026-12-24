@@ -201,15 +201,17 @@ def test_spec008_tg_encargo_03_fills_the_two_empty_topics():
 def test_spec008_tg_the_olympiads_copy_the_new_questions():
     """FR-078, US14-AS2: Olimpiada 10.° and 11.° copy every new 10.° question, as they copy the
     rest of the course (FR-038)."""
-    new = [
-        i["id"]
-        for i in json.loads(script.BANK.read_text(encoding="utf-8"))
-        if i["id"].startswith("TG10-") and not i.get("reserved")  # DE: reserved, not copied
-    ]
+    bank = json.loads(script.BANK.read_text(encoding="utf-8"))
+    # DE: reserved, not copied
+    new = [i for i in bank if i["id"].startswith("TG10-") and not i.get("reserved")]
+    live = [i for i in new if not i.get("retired")]
     # encargo 03 (60), the first cycle of the content map (RC, 15), encargo 06 (46), 08 (28) and
     # calidad_conicas_01 (8), the 31 adapted preuniversity questions (2026-12-22) and the 64 of
-    # the short steps (VP, 2026-12-23)
-    assert len(new) == 252
+    # the short steps (VP, 2026-12-23); the bank review of 2026-12-24 rewrote 32 of them, whose
+    # old ids stay retired (FR-011) and are still copied
+    assert len(live) == 252
+    assert len(new) == 284
+    new = [i["id"] for i in new]
     for grade in ("10", "11"):
         path = ROOT / "items" / "bank" / "semillero" / f"olimpiada_{grade}.json"
         ids = {i["id"] for i in json.loads(path.read_text(encoding="utf-8"))}

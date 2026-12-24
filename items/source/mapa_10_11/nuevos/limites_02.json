@@ -51,7 +51,7 @@
       "nivel": "N3",
       "topic": "Límites y continuidad",
       "subtopic": "error y precisión",
-      "content": "Una longitud se reporta como $12{,}4$ cm, redondeada a la décima. ¿Qué se sabe de la longitud real $\\ell$?",
+      "content": "Una longitud se reporta como $12{,}4$ cm, redondeada a la décima. ¿Cuáles son exactamente todos los valores posibles de la longitud real $\\ell$?",
       "options": [
         "$12{,}3\\le\\ell\\le12{,}5$",
         "$12{,}35\\le\\ell<12{,}45$",
@@ -212,22 +212,22 @@
       "nivel": "N3",
       "topic": "Límites y continuidad",
       "subtopic": "continuidad",
-      "content": "Sea $f(x)=ax+1$ si $x<2$ y $f(x)=x^2-a$ si $x\\ge2$. ¿Para qué valor de $a$ es $f$ continua en todo $\\mathbb{R}$?",
+      "content": "Sea $f(x)=ax-2$ si $x<2$ y $f(x)=x^2-a$ si $x\\ge2$. ¿Para qué valor de $a$ es $f$ continua en todo $\\mathbb{R}$?",
       "options": [
-        "$a=3$",
+        "$a=6$",
         "Para ningún $a$: un trozo es una recta y el otro una parábola.",
         "Para cualquier $a$: cada trozo es continuo.",
-        "$a=1$"
+        "$a=2$"
       ],
-      "correct_option": "$a=1$",
+      "correct_option": "$a=2$",
       "difficulty": 1250,
       "demanda": "argumentacion",
       "distractores": {
-        "$a=3$": "cont_despeje_con_signo_errado",
         "Para ningún $a$: un trozo es una recta y el otro una parábola.": "cont_trozos_de_distinto_tipo",
-        "Para cualquier $a$: cada trozo es continuo.": "cont_trozos_continuos_basta"
+        "Para cualquier $a$: cada trozo es continuo.": "cont_trozos_continuos_basta",
+        "$a=6$": "cont_despeje_con_signo_errado"
       },
-      "solucion": "Cada trozo es continuo; el único punto en duda es $x=2$. Por la izquierda $f$ se acerca a $2a+1$ y en $x=2$ vale $4-a$. Deben coincidir: $2a+1=4-a$, $3a=3$, $a=1$. Comprobación: los dos trozos dan $3$ en $x=2$. Con $a=3$ dan $7$ y $1$: un salto.",
+      "solucion": "Cada trozo es continuo; el único punto en duda es $x=2$. Por la izquierda $f$ se acerca a $2a-2$ y en $x=2$ vale $4-a$. Deben coincidir: $2a-2=4-a$, $3a=6$, $a=2$. Comprobación: los dos trozos dan $2$ en $x=2$. Con $a=6$ dan $10$ y $-2$: un salto.",
       "fuente": "propia"
     }
   ]

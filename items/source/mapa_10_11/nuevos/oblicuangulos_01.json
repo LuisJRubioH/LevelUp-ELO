@@ -79,7 +79,7 @@
    "options": [
     "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(80^\\circ)}$",
     "$14\\,\\dfrac{\\sin(35^\\circ)}{\\sin(65^\\circ)}$",
-    "$-14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
+    "$14\\,\\dfrac{\\sin(80^\\circ)}{\\sin(35^\\circ)}$",
     "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$"
    ],
    "correct_option": "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
@@ -88,7 +88,7 @@
    "distractores": {
     "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(80^\\circ)}$": "ley_seno_empareja_lado_con_angulo_no_opuesto",
     "$14\\,\\dfrac{\\sin(35^\\circ)}{\\sin(65^\\circ)}$": "ley_seno_invierte_la_proporcion",
-    "$-14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$": "angulos_del_triangulo_no_suman_180"
+    "$14\\,\\dfrac{\\sin(80^\\circ)}{\\sin(35^\\circ)}$": "ley_seno_empareja_lado_con_angulo_no_opuesto"
    },
    "solucion": "El ángulo $C$ es $65^\\circ$, pues la suma es $180^\\circ$, no $360^\\circ$. De $14/\\sin35^\\circ=c/\\sin65^\\circ$ se obtiene $c=14\\sin65^\\circ/\\sin35^\\circ$.",
    "fuente": "propia"
@@ -124,11 +124,11 @@
    "content": "Con $A=30^\\circ$, $a=8$ y $b=12$, una estudiante usa solo el valor principal de $\\arcsin(b\\sin A/a)$. ¿Cuál es el conjunto completo de ángulos $B$ posibles, redondeados a dos decimales, si cada lado se opone a la letra mayúscula correspondiente?",
    "options": [
     "$B\\in\\{0{,}85^\\circ\\}$",
-    "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+    "$B\\in\\{48{,}59^\\circ;\\ 131{,}41^\\circ\\}$",
     "$B\\in\\{48{,}59^\\circ\\}$",
     "$B\\in\\{19{,}47^\\circ\\}$"
    ],
-   "correct_option": "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+   "correct_option": "$B\\in\\{48{,}59^\\circ;\\ 131{,}41^\\circ\\}$",
    "difficulty": 1500,
    "demanda": "argumentacion",
    "distractores": {
@@ -148,10 +148,10 @@
    "options": [
     "$B\\in\\{28{,}82^\\circ\\}$",
     "$B\\in\\{1{,}03^\\circ\\}$",
-    "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+    "$B\\in\\{58{,}99^\\circ;\\ 121{,}01^\\circ\\}$",
     "$B\\in\\{58{,}99^\\circ\\}$"
    ],
-   "correct_option": "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+   "correct_option": "$B\\in\\{58{,}99^\\circ;\\ 121{,}01^\\circ\\}$",
    "difficulty": 1400,
    "demanda": "rutina",
    "distractores": {

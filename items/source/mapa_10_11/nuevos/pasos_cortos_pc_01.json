@@ -442,14 +442,14 @@
       "nivel": "N2",
       "topic": "Funciones",
       "subtopic": "coordenadas polares",
-      "content": "Un faro en el origen ilumina hasta $8$ km. Un barco está en $(r,\\theta)=\\left(10,\\frac{\\pi}{6}\\right)$ y otro en $\\left(6,\\frac{4\\pi}{3}\\right)$, en kilómetros. ¿Qué es correcto?",
+      "content": "Un faro en el origen ilumina hasta $8$ km. Un barco está en $(r,\\theta)=\\left(10,\\frac{\\pi}{6}\\right)$ y otro en $\\left(6,\\frac{4\\pi}{3}\\right)$, en kilómetros. ¿Qué barcos están dentro del alcance del faro?",
       "options": [
         "Solo el primero, porque su ángulo es menor",
         "Los dos, porque sus ángulos están entre $0$ y $2\\pi$",
         "Ninguno, porque el segundo está en el tercer cuadrante",
-        "Solo el segundo barco está dentro del alcance del faro"
+        "Solo el segundo, porque está a $6$ km del faro y $6\\le8$"
       ],
-      "correct_option": "Solo el segundo barco está dentro del alcance del faro",
+      "correct_option": "Solo el segundo, porque está a $6$ km del faro y $6\\le8$",
       "difficulty": 1250,
       "demanda": "modelacion",
       "distractores": {
@@ -721,8 +721,8 @@
       "content": "Si $f'(x)=x^3$, Iván dice que $f$ tiene un punto de inflexión en $x=0$, porque $f'(0)=0$. ¿Qué es correcto?",
       "options": [
         "Tiene razón: $f'(0)=0$ indica inflexión",
-        "Hay un máximo local",
-        "No pasa nada en $x=0$",
+        "Hay un máximo local: $f'$ pasa de positiva a negativa",
+        "No hay extremo: $f'$ no cambia de signo en $x=0$",
         "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva"
       ],
       "correct_option": "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva",
@@ -730,8 +730,8 @@
       "demanda": "argumentacion",
       "distractores": {
         "Tiene razón: $f'(0)=0$ indica inflexión": "confunde_extremo_e_inflexion",
-        "Hay un máximo local": "lee_el_cambio_de_signo_al_reves",
-        "No pasa nada en $x=0$": "no_estudia_el_signo"
+        "Hay un máximo local: $f'$ pasa de positiva a negativa": "lee_el_cambio_de_signo_al_reves",
+        "No hay extremo: $f'$ no cambia de signo en $x=0$": "no_estudia_el_signo"
       },
       "solucion": "$x^3<0$ para $x<0$ y $x^3>0$ para $x>0$: $f$ baja y luego sube.",
       "fuente": "propia"

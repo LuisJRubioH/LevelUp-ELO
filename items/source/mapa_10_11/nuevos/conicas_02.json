@@ -53,18 +53,18 @@
    "subtopic": "elipse",
    "content": "¿Dónde están los focos de $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$?",
    "options": [
-    "$F_{1,2}=\\left(0\\pm 4 \\sqrt{34},0\\right)$.",
-    "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
-    "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
-    "$F_{1,2}=\\left(0\\pm \\sqrt{34},0\\right)$."
+    "$F_{1,2}=\\left(\\pm 4 \\sqrt{34},0\\right)$.",
+    "$F_{1,2}=\\left(0,\\pm 4\\right)$.",
+    "$F_{1,2}=\\left(\\pm 4,0\\right)$.",
+    "$F_{1,2}=\\left(\\pm \\sqrt{34},0\\right)$."
    ],
-   "correct_option": "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
+   "correct_option": "$F_{1,2}=\\left(\\pm 4,0\\right)$.",
    "difficulty": 850,
    "demanda": "rutina",
    "distractores": {
-    "$F_{1,2}=\\left(0\\pm \\sqrt{34},0\\right)$.": "focos_con_suma_elipse",
-    "$F_{1,2}=\\left(0\\pm 4 \\sqrt{34},0\\right)$.": "semieje_es_el_denominador_elipse",
-    "$F_{1,2}=\\left(0,0\\pm 4\\right)$.": "intercambia_semiejes_elipse"
+    "$F_{1,2}=\\left(\\pm 4 \\sqrt{34},0\\right)$.": "semieje_es_el_denominador_elipse",
+    "$F_{1,2}=\\left(0,\\pm 4\\right)$.": "intercambia_semiejes_elipse",
+    "$F_{1,2}=\\left(\\pm \\sqrt{34},0\\right)$.": "focos_con_suma_elipse"
    },
    "solucion": "Los semiejes son $5$ y $3$, con eje mayor horizontal. La distancia del centro a cada foco cumple $c^2=25-9=16$, así que los focos son $(\\pm4,0)$.",
    "fuente": "propia"
@@ -76,18 +76,18 @@
    "subtopic": "elipse",
    "content": "En $\\dfrac{x^2}{16}+\\dfrac{y^2}{49}=1$, ¿qué par de focos es correcto?",
    "options": [
-    "$F_{1,2}=\\left(0,0\\pm \\sqrt{65}\\right)$.",
-    "$F_{1,2}=\\left(0,0\\pm \\sqrt{2145}\\right)$.",
-    "$F_{1,2}=\\left(0\\pm \\sqrt{33},0\\right)$.",
-    "$F_{1,2}=\\left(0,0\\pm \\sqrt{33}\\right)$."
+    "$F_{1,2}=\\left(0,\\pm \\sqrt{65}\\right)$.",
+    "$F_{1,2}=\\left(0,\\pm \\sqrt{2145}\\right)$.",
+    "$F_{1,2}=\\left(\\pm \\sqrt{33},0\\right)$.",
+    "$F_{1,2}=\\left(0,\\pm \\sqrt{33}\\right)$."
    ],
-   "correct_option": "$F_{1,2}=\\left(0,0\\pm \\sqrt{33}\\right)$.",
+   "correct_option": "$F_{1,2}=\\left(0,\\pm \\sqrt{33}\\right)$.",
    "difficulty": 1150,
    "demanda": "rutina",
    "distractores": {
-    "$F_{1,2}=\\left(0,0\\pm \\sqrt{65}\\right)$.": "focos_con_suma_elipse",
-    "$F_{1,2}=\\left(0,0\\pm \\sqrt{2145}\\right)$.": "semieje_es_el_denominador_elipse",
-    "$F_{1,2}=\\left(0\\pm \\sqrt{33},0\\right)$.": "eje_mayor_por_el_primer_termino_elipse"
+    "$F_{1,2}=\\left(0,\\pm \\sqrt{65}\\right)$.": "focos_con_suma_elipse",
+    "$F_{1,2}=\\left(0,\\pm \\sqrt{2145}\\right)$.": "semieje_es_el_denominador_elipse",
+    "$F_{1,2}=\\left(\\pm \\sqrt{33},0\\right)$.": "eje_mayor_por_el_primer_termino_elipse"
    },
    "solucion": "El denominador mayor está bajo $y^2$, por lo que el eje mayor es vertical y sus semiejes son $7$ y $4$. Como $c^2=49-16=33$, los focos son $(0,\\pm\\sqrt{33})$.",
    "fuente": "propia"
@@ -97,7 +97,7 @@
    "nivel": "N4",
    "topic": "Geometría analítica y cónicas",
    "subtopic": "elipse",
-   "content": "La elipse $(x-1)^2/16+(y+1)^2/4=1$ está dibujada en una cuadrícula donde cada unidad representa $2$ m. ¿Qué opción da, en metros, el centro y las longitudes de los semiejes horizontal y vertical, en ese orden?",
+   "content": "La elipse $\\dfrac{(x-1)^2}{16}+\\dfrac{(y+1)^2}{4}=1$ está dibujada en una cuadrícula donde cada unidad representa $2$ m. ¿Qué opción da, en metros, el centro y las longitudes de los semiejes horizontal y vertical, en ese orden?",
    "options": [
     "Centro $\\left(2,-2\\right)$; semiejes $(8,4)$.",
     "Centro $\\left(2,-2\\right)$; semiejes $(4,8)$.",
@@ -123,18 +123,18 @@
    "subtopic": "elipse",
    "content": "Una tabla de cortes para $\\dfrac{y^2}{25}+\\dfrac{x^2}{9}=1$ registra $(3,0)$, $(-3,0)$, $(0,5)$ y $(0,-5)$. ¿Dónde deben ubicarse sus focos?",
    "options": [
-    "$F_{1,2}=\\left(0,0\\pm 4 \\sqrt{34}\\right)$.",
-    "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
-    "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
-    "$F_{1,2}=\\left(0,0\\pm \\sqrt{34}\\right)$."
+    "$F_{1,2}=\\left(0,\\pm 4 \\sqrt{34}\\right)$.",
+    "$F_{1,2}=\\left(0,\\pm 4\\right)$.",
+    "$F_{1,2}=\\left(\\pm 4,0\\right)$.",
+    "$F_{1,2}=\\left(0,\\pm \\sqrt{34}\\right)$."
    ],
-   "correct_option": "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
+   "correct_option": "$F_{1,2}=\\left(0,\\pm 4\\right)$.",
    "difficulty": 1100,
    "demanda": "interpretacion",
    "distractores": {
-    "$F_{1,2}=\\left(0\\pm 4,0\\right)$.": "intercambia_semiejes_elipse",
-    "$F_{1,2}=\\left(0,0\\pm \\sqrt{34}\\right)$.": "focos_con_suma_elipse",
-    "$F_{1,2}=\\left(0,0\\pm 4 \\sqrt{34}\\right)$.": "semieje_es_el_denominador_elipse"
+    "$F_{1,2}=\\left(0,\\pm 4 \\sqrt{34}\\right)$.": "semieje_es_el_denominador_elipse",
+    "$F_{1,2}=\\left(\\pm 4,0\\right)$.": "intercambia_semiejes_elipse",
+    "$F_{1,2}=\\left(0,\\pm \\sqrt{34}\\right)$.": "focos_con_suma_elipse"
    },
    "solucion": "Los cortes muestran semieje vertical $5$ y horizontal $3$. El eje focal es vertical y $c^2=25-9=16$, por lo que los focos son $(0,\\pm4)$.",
    "fuente": "propia"

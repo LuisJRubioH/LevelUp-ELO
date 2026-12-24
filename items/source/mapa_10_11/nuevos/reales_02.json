@@ -53,18 +53,18 @@
    "subtopic": "valor absoluto",
    "content": "Un laboratorio acepta discos cuyo diámetro difiera de $200$ mm en, como máximo, $3$ mm. Si el diámetro $d$ se reporta en centímetros, ¿qué intervalo de valores se acepta?",
    "options": [
-    "$[197,203]$",
-    "$[19{,}7,20{,}3]$",
-    "$(-\\infty,19{,}7]\\cup[20{,}3,\\infty)$",
-    "$(-\\infty,-19{,}7]$"
+    "$[197;\\ 203]$",
+    "$[19{,}7;\\ 20{,}3]$",
+    "$(-\\infty;\\ 19{,}7]\\cup[20{,}3;\\ \\infty)$",
+    "$(-\\infty;\\ -19{,}7]$"
    ],
-   "correct_option": "$[19{,}7,20{,}3]$",
+   "correct_option": "$[19{,}7;\\ 20{,}3]$",
    "difficulty": 1300,
    "demanda": "modelacion",
    "distractores": {
-    "$(-\\infty,19{,}7]\\cup[20{,}3,\\infty)$": "menor_que_como_union",
-    "$(-\\infty,-19{,}7]$": "valor_absoluto_quita_signos_de_adentro",
-    "$[197,203]$": "habito_cambia_de_unidad_sin_convertir"
+    "$(-\\infty;\\ 19{,}7]\\cup[20{,}3;\\ \\infty)$": "menor_que_como_union",
+    "$(-\\infty;\\ -19{,}7]$": "valor_absoluto_quita_signos_de_adentro",
+    "$[197;\\ 203]$": "habito_cambia_de_unidad_sin_convertir"
    },
    "solucion": "En milímetros se exige $|d_{\\mathrm{mm}}-200|\\leq3$, es decir, $197\\leq d_{\\mathrm{mm}}\\leq203$. Dividir los extremos entre $10$ da el intervalo en centímetros $[19{,}7,20{,}3]$.",
    "fuente": "propia"
@@ -189,7 +189,7 @@
    "nivel": "N1",
    "topic": "Números reales y desigualdades",
    "subtopic": "inecuaciones",
-   "content": "Una reserva de $80\\,000$ pesos paga un servicio a $5\\,000$ pesos por hora y debe conservar al menos $20\\,000$ pesos al finalizar. Para la duración real $h\\geq0$, se exige además que el exceso respecto a $4$ horas sea positivo. ¿Qué intervalo de duraciones cumple ambas condiciones?",
+   "content": "Una reserva de $80\\,000$ pesos paga un servicio a $5\\,000$ pesos por hora y debe conservar al menos $20\\,000$ pesos al finalizar. Además, el servicio debe durar más de $4$ horas. Si $h\\geq0$ es la duración en horas, ¿qué intervalo de duraciones cumple ambas condiciones?",
    "options": [
     "$[12,\\infty)$",
     "$[0,4)$",

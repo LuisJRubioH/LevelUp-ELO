@@ -33,10 +33,10 @@
       "options": [
         "Tiene razón: una recta tangente toca la curva en un solo punto",
         "Tiene razón: la tangente en $x = 1$ es $y = x$, con pendiente $f(1) = 1$",
-        "Se equivoca: la tangente en $x = 1$ pasa por $(1, 1)$ con pendiente $3$, y es $y = 3x - 2$; que vuelva a cortar la curva lejos de ese punto no impide que sea tangente",
+        "Se equivoca: $y = 3x - 2$ sí es la tangente; cortar la curva lejos de $x = 1$ no lo impide",
         "Tiene razón: la tangente en $x = 1$ es $y = 3x^2(x - 1) + 1$"
       ],
-      "correct_option": "Se equivoca: la tangente en $x = 1$ pasa por $(1, 1)$ con pendiente $3$, y es $y = 3x - 2$; que vuelva a cortar la curva lejos de ese punto no impide que sea tangente",
+      "correct_option": "Se equivoca: $y = 3x - 2$ sí es la tangente; cortar la curva lejos de $x = 1$ no lo impide",
       "difficulty": 1050,
       "demanda": "argumentacion",
       "distractores": {
@@ -55,11 +55,11 @@
       "content": "Sea $f(x) = x^2$ si $x \\leq 1$ y $f(x) = 3x - 2$ si $x > 1$. Andrés dice: «$f$ es continua en $x = 1$, así que es derivable allí y tiene una tangente única en $(1, 1)$». ¿Qué se puede afirmar?",
       "options": [
         "Tiene razón: toda función continua en un punto es derivable allí",
-        "Se equivoca: es continua en $1$, pero la pendiente por la izquierda es $2$ y por la derecha $3$; como no coinciden, $f$ no es derivable en $1$",
+        "Se equivoca: las pendientes laterales en $1$ son $2$ y $3$; no es derivable allí",
         "Tiene razón: la tangente es $y = x$, con pendiente $f(1) = 1$",
         "Tiene razón: por la izquierda la pendiente es $2$, así que la tangente es $y = 2x - 1$"
       ],
-      "correct_option": "Se equivoca: es continua en $1$, pero la pendiente por la izquierda es $2$ y por la derecha $3$; como no coinciden, $f$ no es derivable en $1$",
+      "correct_option": "Se equivoca: las pendientes laterales en $1$ son $2$ y $3$; no es derivable allí",
       "difficulty": 1200,
       "demanda": "argumentacion",
       "distractores": {
@@ -103,9 +103,9 @@
         "Tiene razón: se deriva el denominador y se deja la fracción",
         "Se equivoca: $y' = x^{-4}$",
         "Se equivoca: $y' = 0$, porque la derivada del numerador es $0$",
-        "Se equivoca: $\\dfrac{1}{x^3} = x^{-3}$, así que $y' = -3x^{-4} = -\\dfrac{3}{x^4}$"
+        "Se equivoca: como $\\dfrac{1}{x^3}=x^{-3}$, $y'=-\\dfrac{3}{x^4}$"
       ],
-      "correct_option": "Se equivoca: $\\dfrac{1}{x^3} = x^{-3}$, así que $y' = -3x^{-4} = -\\dfrac{3}{x^4}$",
+      "correct_option": "Se equivoca: como $\\dfrac{1}{x^3}=x^{-3}$, $y'=-\\dfrac{3}{x^4}$",
       "difficulty": 1000,
       "demanda": "argumentacion",
       "distractores": {
@@ -148,7 +148,7 @@
       "options": [
         "Está bien: ya derivó el cuadrado y el seno",
         "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
-        "Se equivoca: $y' = 2\\cos(3x)\\cdot 3 = 6\\cos(3x)$",
+        "Se equivoca: $y' = 6\\cos(3x)$",
         "Se equivoca: $y' = 2\\sin(3x) + \\cos(3x) + 3$"
       ],
       "correct_option": "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
@@ -156,8 +156,8 @@
       "demanda": "argumentacion",
       "distractores": {
         "Está bien: ya derivó el cuadrado y el seno": "cadena_olvida_una_capa",
-        "Se equivoca: $y' = 2\\cos(3x)\\cdot 3 = 6\\cos(3x)$": "cadena_deriva_tambien_el_interior_de_afuera",
-        "Se equivoca: $y' = 2\\sin(3x) + \\cos(3x) + 3$": "cadena_suma_en_vez_de_multiplicar"
+        "Se equivoca: $y' = 2\\sin(3x) + \\cos(3x) + 3$": "cadena_suma_en_vez_de_multiplicar",
+        "Se equivoca: $y' = 6\\cos(3x)$": "cadena_deriva_tambien_el_interior_de_afuera"
       },
       "solucion": "Tres capas: u² con u = sen v y v = 3x. y′ = 2u · cos v · 3 = 6 sen(3x) cos(3x) (= 3 sen 6x). Ana multiplicó por dos derivadas y olvidó la de 3x. Cambiar sen por cos dentro del cuadrado al derivar la capa de afuera, o sumar las derivadas, no sigue la regla de la cadena.",
       "fuente": "propia"
@@ -217,17 +217,17 @@
       "content": "Valeria dice: «Si $y = \\ln(\\cos x)$, entonces $y' = \\dfrac{1}{\\cos x}$». ¿Qué se puede afirmar?",
       "options": [
         "Tiene razón: la derivada de $\\ln u$ es $\\dfrac{1}{u}$",
-        "Se equivoca: $y' = \\dfrac{\\sin x}{\\cos x} = \\tan x$",
-        "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$; $y' = -\\dfrac{\\sin x}{\\cos x} = -\\tan x$",
+        "Se equivoca: falta multiplicar por $(\\cos x)' = \\sin x$, así que $y' = \\tan x$",
+        "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$, así que $y' = -\\tan x$",
         "Se equivoca: $y' = \\ln(\\cos x)\\cdot(-\\sin x)$"
       ],
-      "correct_option": "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$; $y' = -\\dfrac{\\sin x}{\\cos x} = -\\tan x$",
+      "correct_option": "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$, así que $y' = -\\tan x$",
       "difficulty": 1150,
       "demanda": "argumentacion",
       "distractores": {
         "Tiene razón: la derivada de $\\ln u$ es $\\dfrac{1}{u}$": "derivada_ln_de_compuesta_sin_u_prima",
-        "Se equivoca: $y' = \\dfrac{\\sin x}{\\cos x} = \\tan x$": "derivada_coseno_sin_signo",
-        "Se equivoca: $y' = \\ln(\\cos x)\\cdot(-\\sin x)$": "derivada_ln_como_ln"
+        "Se equivoca: $y' = \\ln(\\cos x)\\cdot(-\\sin x)$": "derivada_ln_como_ln",
+        "Se equivoca: falta multiplicar por $(\\cos x)' = \\sin x$, así que $y' = \\tan x$": "derivada_coseno_sin_signo"
       },
       "solucion": "(ln u)′ = u′/u con u = cos x, u′ = −sen x: y′ = −sen x/cos x = −tan x. 1/cos x olvida u′; tan x olvida el signo de (cos x)′; multiplicar ln(cos x) por u′ deriva ln como si fuera ln.",
       "fuente": "propia"

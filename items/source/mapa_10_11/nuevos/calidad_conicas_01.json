@@ -30,18 +30,18 @@
    "subtopic": "distancia y punto medio",
    "content": "Pedro dice que el triángulo de vértices $A=(-2,1)$, $B=(2,4)$ y $C=(5,0)$ es equilátero porque $AB=BC$. ¿Qué afirmación lo clasifica bien?",
    "options": [
-    "Es rectángulo e isósceles: $AB=BC=5$ y $AB^2+BC^2=50=AC^2$.",
-    "Es isósceles y no rectángulo: $AB=BC=7$ y $AC=8$.",
-    "Los tres puntos están alineados: $AB+BC=25+25=50=AC$.",
-    "Pedro tiene razón: como $AB=BC=5$, también $AC=5$."
+    "Es rectángulo e isósceles: $AB$ y $BC$ miden $5$, y $AB^2+BC^2=AC^2$.",
+    "Es isósceles y no rectángulo: $AB$ y $BC$ miden $7$, y $AC$ mide $8$.",
+    "Los tres puntos están alineados: $AB+BC=50$, igual que $AC$.",
+    "Pedro tiene razón: $AB$ y $BC$ miden $5$, así que $AC$ también."
    ],
-   "correct_option": "Es rectángulo e isósceles: $AB=BC=5$ y $AB^2+BC^2=50=AC^2$.",
+   "correct_option": "Es rectángulo e isósceles: $AB$ y $BC$ miden $5$, y $AB^2+BC^2=AC^2$.",
    "difficulty": 1150,
    "demanda": "argumentacion",
    "distractores": {
-    "Es isósceles y no rectángulo: $AB=BC=7$ y $AC=8$.": "distancia_suma_las_diferencias",
-    "Los tres puntos están alineados: $AB+BC=25+25=50=AC$.": "distancia_olvida_la_raiz",
-    "Pedro tiene razón: como $AB=BC=5$, también $AC=5$.": "habito_se_detiene_en_un_paso_intermedio"
+    "Es isósceles y no rectángulo: $AB$ y $BC$ miden $7$, y $AC$ mide $8$.": "distancia_suma_las_diferencias",
+    "Los tres puntos están alineados: $AB+BC=50$, igual que $AC$.": "distancia_olvida_la_raiz",
+    "Pedro tiene razón: $AB$ y $BC$ miden $5$, así que $AC$ también.": "habito_se_detiene_en_un_paso_intermedio"
    },
    "solucion": "$AB=\\sqrt{4^2+3^2}=5$, $BC=\\sqrt{3^2+(-4)^2}=5$ y $AC=\\sqrt{7^2+(-1)^2}=\\sqrt{50}\\approx7{,}07$. No es equilátero. Como $AB^2+BC^2=25+25=50=AC^2$, el ángulo en $B$ es recto. Sumar las diferencias da $7$, $7$ y $8$; olvidar la raíz da $25$, $25$ y $50$, que parecen alineados; quedarse en $AB=BC$ sin calcular $AC$ es lo que hace Pedro.",
    "fuente": "propia"

@@ -52,7 +52,7 @@
       "nivel": "N1",
       "topic": "Triángulo rectángulo",
       "subtopic": "teorema de Pitágoras",
-      "content": "Ana tiene un triángulo con lados de $7$ cm y $9$ cm que forman un ángulo de $100°$. Calcula el tercer lado así: $\\sqrt{7^2 + 9^2} = \\sqrt{130} \\approx 11{,}4$ cm. ¿Qué se puede afirmar?",
+      "content": "Ana tiene un triángulo con lados de $7$ cm y $9$ cm que forman un ángulo de $100°$. Ella calcula el tercer lado así: $\\begin{aligned}\\sqrt{7^2 + 9^2} &= \\sqrt{130} \\\\ &\\approx 11{,}4\\end{aligned}$ cm. ¿Qué se puede afirmar?",
       "options": [
         "Tiene razón: el tercer lado mide $\\sqrt{130}$ cm",
         "Se equivoca: el tercer lado mide $\\sqrt{9^2 - 7^2} = \\sqrt{32}$ cm",
@@ -145,7 +145,7 @@
       "nivel": "N1",
       "topic": "Triángulo rectángulo",
       "subtopic": "ángulos de elevación y depresión",
-      "content": "Desde lo alto de un edificio de $30$ m, Juan ve un auto estacionado con un ángulo de depresión de $25°$. Calcula la distancia del auto a la base del edificio así: $d = 30\\tan 25° \\approx 14$ m. ¿Qué se puede afirmar?",
+      "content": "Desde lo alto de un edificio de $30$ m, Juan ve un auto estacionado con un ángulo de depresión de $25°$. Él calcula la distancia del auto a la base del edificio así: $\\begin{aligned}d &= 30\\tan 25° \\\\ &\\approx 14\\end{aligned}$ m. ¿Qué se puede afirmar?",
       "options": [
         "Tiene razón: $d \\approx 14$ m",
         "Se equivoca: $d = \\dfrac{30}{\\sin 25°} \\approx 71$ m",
