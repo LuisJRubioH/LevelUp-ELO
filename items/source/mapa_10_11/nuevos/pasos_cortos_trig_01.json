@@ -815,9 +815,9 @@
         "No: solo el punto medio $(4,2)$ está a la misma distancia de los dos",
         "No: las distancias son $5$ y $\\sqrt{41}$",
         "Tiene razón, pero solo porque $5$ es el promedio de las $y$",
-        "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos"
+        "Tiene razón: las dos distancias valen $5$"
       ],
-      "correct_option": "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos",
+      "correct_option": "Tiene razón: las dos distancias valen $5$",
       "difficulty": 1200,
       "demanda": "argumentacion",
       "distractores": {
@@ -999,9 +999,9 @@
         "Tiene razón, y su radio es $\\sqrt{7}$",
         "Tiene razón, y su radio es $\\sqrt{20}$",
         "Es una circunferencia de centro $(-2,3)$",
-        "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$"
+        "No es una circunferencia: no tiene puntos reales"
       ],
-      "correct_option": "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$",
+      "correct_option": "No es una circunferencia: no tiene puntos reales",
       "difficulty": 1350,
       "demanda": "argumentacion",
       "distractores": {
@@ -1091,9 +1091,9 @@
         "Tiene razón: el foco es $(0,3)$",
         "El foco es $(-3,0)$",
         "El foco es $(0,-12)$",
-        "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo"
+        "El foco es $(0,-3)$"
       ],
-      "correct_option": "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo",
+      "correct_option": "El foco es $(0,-3)$",
       "difficulty": 1300,
       "demanda": "argumentacion",
       "distractores": {
@@ -1183,9 +1183,9 @@
         "Tiene razón: no representa ninguna cónica",
         "Es una elipse con focos en $(\\pm3,0)$",
         "Es una hipérbola, porque $a=b$",
-        "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro"
+        "Es una circunferencia de radio $3$, que es una elipse con $a=b$"
       ],
-      "correct_option": "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro",
+      "correct_option": "Es una circunferencia de radio $3$, que es una elipse con $a=b$",
       "difficulty": 1400,
       "demanda": "argumentacion",
       "distractores": {
@@ -1275,9 +1275,9 @@
         "No: las asíntotas de una hipérbola son paralelas",
         "No: sus asíntotas son $y=\\pm4x$",
         "No tiene asíntotas, porque $a=b$",
-        "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$"
+        "Tiene razón: sus asíntotas son $y=\\pm x$"
       ],
-      "correct_option": "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$",
+      "correct_option": "Tiene razón: sus asíntotas son $y=\\pm x$",
       "difficulty": 1400,
       "demanda": "argumentacion",
       "distractores": {

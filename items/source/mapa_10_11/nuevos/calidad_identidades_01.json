@@ -31,7 +31,7 @@
       "content": "Se sabe que $\\cos x = \\dfrac{5}{13}$. ¿Qué hace falta para conocer $\\sin x$?",
       "options": [
         "Saber en qué cuadrante está $x$: $\\sin x$ puede ser $\\dfrac{12}{13}$ o $-\\dfrac{12}{13}$",
-        "Nada: $\\sin x = \\sqrt{1 - \\dfrac{25}{169}} = \\dfrac{12}{13}$",
+        "Nada: $1 - \\dfrac{25}{169} = \\dfrac{144}{169}$, así que $\\sin x = \\dfrac{12}{13}$",
         "Nada: $\\sin x = 1 - \\dfrac{5}{13} = \\dfrac{8}{13}$",
         "Conocer $x$ exacto: $\\sin^2 x + \\cos^2 x = 1$ solo se cumple para algunos ángulos"
       ],
@@ -39,9 +39,9 @@
       "difficulty": 1000,
       "demanda": "argumentacion",
       "distractores": {
-        "Nada: $\\sin x = \\sqrt{1 - \\dfrac{25}{169}} = \\dfrac{12}{13}$": "pitagorica_raiz_sin_mirar_el_signo",
         "Nada: $\\sin x = 1 - \\dfrac{5}{13} = \\dfrac{8}{13}$": "pitagorica_sin_cuadrados",
-        "Conocer $x$ exacto: $\\sin^2 x + \\cos^2 x = 1$ solo se cumple para algunos ángulos": "identidad_confundida_con_ecuacion"
+        "Conocer $x$ exacto: $\\sin^2 x + \\cos^2 x = 1$ solo se cumple para algunos ángulos": "identidad_confundida_con_ecuacion",
+        "Nada: $1 - \\dfrac{25}{169} = \\dfrac{144}{169}$, así que $\\sin x = \\dfrac{12}{13}$": "pitagorica_raiz_sin_mirar_el_signo"
       },
       "solucion": "sen²x = 1 − 25/169 = 144/169 vale para todo x, así que |sen x| = 12/13; el signo depende del cuadrante: con cos x > 0, x puede estar en el I (sen > 0) o en el IV (sen < 0). Tomar solo la raíz positiva supone el I cuadrante; 1 − 5/13 olvida los cuadrados; la pitagórica es una identidad, no una ecuación.",
       "fuente": "propia"
@@ -100,17 +100,17 @@
       "content": "Luis dice: «$\\cos(-120°) = \\dfrac{1}{2}$, porque el ángulo negativo le cambia el signo a $\\cos 120° = -\\dfrac{1}{2}$». ¿Qué se puede afirmar?",
       "options": [
         "Tiene razón: con un ángulo negativo cambia el signo de cualquier razón",
-        "Se equivoca: $\\cos(-120°) = -\\cos 30° = -\\dfrac{\\sqrt{3}}{2}$, porque $120° - 90° = 30°$",
-        "El resultado es correcto, pero porque $\\cos 120° = \\cos 60° = \\dfrac{1}{2}$, no por el signo del ángulo",
-        "Se equivoca: el coseno es par, así que $\\cos(-120°) = \\cos 120° = -\\dfrac{1}{2}$"
+        "Se equivoca: $\\cos(-120°) = -\\cos 30°$, porque $120° - 90° = 30°$, y eso da $-\\dfrac{\\sqrt{3}}{2}$",
+        "El resultado es correcto, pero porque $\\cos 120° = \\cos 60°$, y $\\cos 60° = \\dfrac{1}{2}$; no por el signo del ángulo",
+        "Se equivoca: el coseno es par, así que $\\cos(-120°) = \\cos 120°$, y $\\cos 120° = -\\dfrac{1}{2}$"
       ],
-      "correct_option": "Se equivoca: el coseno es par, así que $\\cos(-120°) = \\cos 120° = -\\dfrac{1}{2}$",
+      "correct_option": "Se equivoca: el coseno es par, así que $\\cos(-120°) = \\cos 120°$, y $\\cos 120° = -\\dfrac{1}{2}$",
       "difficulty": 1100,
       "demanda": "argumentacion",
       "distractores": {
         "Tiene razón: con un ángulo negativo cambia el signo de cualquier razón": "reduccion_angulo_negativo_cambia_todo_signo",
-        "Se equivoca: $\\cos(-120°) = -\\cos 30° = -\\dfrac{\\sqrt{3}}{2}$, porque $120° - 90° = 30°$": "reduccion_resta_90_sin_cofuncion",
-        "El resultado es correcto, pero porque $\\cos 120° = \\cos 60° = \\dfrac{1}{2}$, no por el signo del ángulo": "reduccion_sin_el_signo"
+        "Se equivoca: $\\cos(-120°) = -\\cos 30°$, porque $120° - 90° = 30°$, y eso da $-\\dfrac{\\sqrt{3}}{2}$": "reduccion_resta_90_sin_cofuncion",
+        "El resultado es correcto, pero porque $\\cos 120° = \\cos 60°$, y $\\cos 60° = \\dfrac{1}{2}$; no por el signo del ángulo": "reduccion_sin_el_signo"
       },
       "solucion": "−120° y 120° son simétricos respecto del eje x: tienen la misma abscisa, así que cos(−120°) = cos 120° = −cos 60° = −1/2 (III cuadrante). Solo el seno y la tangente cambian de signo con −x. Restar 90° sin pasar a seno da −√3/2; cos 120° = cos 60° olvida el signo del II cuadrante.",
       "fuente": "propia"

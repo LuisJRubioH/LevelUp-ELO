@@ -75,7 +75,7 @@
       "nivel": "N4",
       "topic": "Aplicaciones de la derivada",
       "subtopic": "extremos y optimización",
-      "content": "Para hallar el valor máximo de $f(x) = x^3 - 12x$ en $[-3, 5]$, Lina hace: $f'(x) = 3x^2 - 12 = 0$, $x = \\pm 2$; $f''(-2) = -12 < 0$, así que el máximo es $f(-2) = 16$. ¿Qué se puede afirmar?",
+      "content": "Para hallar el valor máximo de $f(x) = x^3 - 12x$ en $[-3, 5]$, Lina deriva, $f'(x) = 3x^2 - 12$, iguala a cero y obtiene $x = \\pm 2$; como $f''(-2) = -12 < 0$, concluye que el máximo es $f(-2) = 16$. ¿Qué se puede afirmar?",
       "options": [
         "Tiene razón: $f''(-2) < 0$ garantiza que $f(-2)$ es el mayor valor de $f$",
         "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$",
@@ -145,7 +145,7 @@
       "nivel": "N4",
       "topic": "Aplicaciones de la derivada",
       "subtopic": "movimiento y razón de cambio",
-      "content": "La figura muestra la velocidad $v(t)$ de un carrito que se mueve en línea recta durante $4$ segundos. ¿Qué afirmación es correcta?",
+      "content": "La figura muestra la velocidad $v(t)$ de un carrito que se mueve en línea recta durante $4$ segundos. En cada tramo, la distancia recorrida es el área entre la gráfica de $v$ y el eje $t$. ¿Qué afirmación es correcta?",
       "options": [
         "Entre $t = 0$ y $t = 4$ s recorre $0$ m, porque termina donde empezó",
         "Entre $t = 2$ y $t = 4$ s va frenando, porque su velocidad es negativa",

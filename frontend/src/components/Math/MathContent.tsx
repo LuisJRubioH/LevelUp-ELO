@@ -118,8 +118,89 @@ type MathTextProps = {
   className?: string;
 };
 
+// Una tabla de datos escrita en Markdown dentro de un enunciado («| x | 1 | 2 |», luego
+// «|---|---|---|»). Sin esto la tarjeta mostraba las barras y los guiones en un solo renglón y el
+// estudiante no podía leer los datos. Va con spans (display: table) porque el enunciado vive
+// dentro de un <p>, donde un <table> no es válido.
+const TABLE_SEPARATOR = /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?$/;
+
+function isTableBlock(block: string): boolean {
+  const lines = block.trim().split("\n");
+  return (
+    lines.length >= 2 &&
+    lines.every((line) => line.trim().startsWith("|")) &&
+    TABLE_SEPARATOR.test(lines[1].trim())
+  );
+}
+
+/** Las celdas de una fila; una barra dentro de `$…$` (un valor absoluto) no separa celdas. */
+function tableCells(line: string): string[] {
+  let row = line.trim();
+  if (row.startsWith("|")) row = row.slice(1);
+  if (row.endsWith("|") && !row.endsWith("\\|")) row = row.slice(0, -1);
+  const cells: string[] = [];
+  let current = "";
+  let inMath = false;
+  for (let i = 0; i < row.length; i += 1) {
+    const char = row[i];
+    if (char === "$" && row[i - 1] !== "\\") inMath = !inMath;
+    if (char === "|" && !inMath) {
+      cells.push(current.trim());
+      current = "";
+    } else {
+      current += char;
+    }
+  }
+  cells.push(current.trim());
+  return cells;
+}
+
+function MathTable({ block }: { block: string }) {
+  const [header, , ...body] = block.trim().split("\n");
+  return (
+    <span className="math-table-wrap">
+      <span className="math-table" role="table">
+        <span className="math-table-row math-table-head" role="row">
+          {tableCells(header).map((cell, index) => (
+            <span key={index} className="math-table-cell" role="columnheader">
+              <MathText text={cell} />
+            </span>
+          ))}
+        </span>
+        {body.map((line, row) => (
+          <span key={row} className="math-table-row" role="row">
+            {tableCells(line).map((cell, index) => (
+              <span key={index} className="math-table-cell" role="cell">
+                <MathText text={cell} />
+              </span>
+            ))}
+          </span>
+        ))}
+      </span>
+    </span>
+  );
+}
+
 /** Renderiza texto mixto con $, $$, \(...\) y \[...\] desde una sola implementación. */
 export function MathText({ text, className = "" }: MathTextProps) {
+  // Un texto con una tabla se parte en párrafos (renglón en blanco): cada tabla se dibuja como
+  // tabla y cada párrafo como texto mixto. Un texto sin tabla sigue exactamente igual.
+  const blocks = text.split(/\n\s*\n/);
+  if (blocks.some(isTableBlock)) {
+    return (
+      <span className={className}>
+        {blocks.map((block, index) =>
+          isTableBlock(block) ? (
+            <MathTable key={index} block={block} />
+          ) : (
+            <span key={index} className="math-paragraph">
+              <MathText text={block.trim()} />
+            </span>
+          ),
+        )}
+      </span>
+    );
+  }
   // Un \$ dentro de la expresión es moneda, no el delimitador de cierre.
   const tokens = text.split(
     /(\$\$(?:\\\$|[\s\S])*?\$\$|\\\[[\s\S]+?\\\]|(?<!\\)\$(?:\\\$|[^$\n])+?(?<!\\)\$|\\\([\s\S]+?\\\))/g,

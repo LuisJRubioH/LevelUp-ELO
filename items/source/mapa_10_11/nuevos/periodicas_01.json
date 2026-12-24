@@ -74,7 +74,7 @@
       "nivel": "N2",
       "topic": "Funciones trigonométricas",
       "subtopic": "modelación de fenómenos periódicos",
-      "content": "La temperatura de una ciudad, en °C, a las $h$ horas desde la medianoche, se modela con $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$. Según el modelo, ¿a qué hora se alcanza la temperatura máxima?",
+      "content": "La temperatura de una ciudad, en °C, a las $h$ horas desde la medianoche, se modela así: $\\begin{aligned}T(h)&=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)\\end{aligned}$ Según el modelo, ¿a qué hora se alcanza la temperatura máxima?",
       "options": [
         "A las 15 h (3 p. m.)",
         "A las 9 h (9 a. m.)",
@@ -143,7 +143,7 @@
       "nivel": "N2",
       "topic": "Funciones trigonométricas",
       "subtopic": "modelación de fenómenos periódicos",
-      "content": "Las horas de luz de una ciudad del hemisferio norte en el día $d$ del año se modelan con $L(d)=12+2{,}4\\,\\text{sen}\\!\\left(\\dfrac{2\\pi(d-80)}{365}\\right)$. Según el modelo, ¿cuál es el día más largo del año?",
+      "content": "Las horas de luz de una ciudad del hemisferio norte en el día $d$ del año se modelan así: $\\begin{aligned}L(d)&=12+2{,}4\\,\\text{sen}\\!\\left(\\dfrac{2\\pi(d-80)}{365}\\right)\\end{aligned}$ Según el modelo, ¿cuál es el día más largo del año?",
       "options": [
         "El día $80$",
         "El día $354$",
@@ -212,7 +212,7 @@
       "nivel": "N2",
       "topic": "Funciones trigonométricas",
       "subtopic": "razón de cambio",
-      "content": "La misma noria da una vuelta cada $8$ min; una cabina está a $2$ m del suelo en $t=0$ y vuelve a estar a $2$ m en $t=8$. Juan calcula la tasa de cambio promedio de la altura en $[0,8]$, obtiene $0$ m/min y concluye que la cabina no se movió. ¿Qué se le responde?",
+      "content": "Una noria da una vuelta cada $8$ min; una cabina está a $2$ m del suelo en $t=0$, llega a lo más alto, $42$ m, en $t=4$ y vuelve a estar a $2$ m en $t=8$. Juan calcula la tasa de cambio promedio de la altura en $[0,8]$, obtiene $0$ m/min y concluye que la cabina no se movió. ¿Qué se le responde?",
       "options": [
         "Tiene razón: si la tasa promedio es $0$, la altura no cambió en ningún momento del intervalo.",
         "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{80}{8}=10$ m/min, porque la cabina recorrió $80$ m de altura.",
@@ -235,7 +235,7 @@
       "nivel": "N2",
       "topic": "Funciones trigonométricas",
       "subtopic": "razón de cambio",
-      "content": "Con el modelo de temperatura $T(h)=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)$ (en °C, $h$ en horas), se calcula $T(8{,}75)\\approx 17{,}61$ y $T(9{,}25)\\approx 18{,}39$. ¿Cuál es la mejor estimación de qué tan rápido sube la temperatura a las 9 h?",
+      "content": "Con el modelo de temperatura (en °C, $h$ en horas) $\\begin{aligned}T(h)&=18+6\\,\\text{sen}\\!\\left(\\dfrac{\\pi(h-9)}{12}\\right)\\end{aligned}$ se calcula $T(8{,}75)\\approx 17{,}61$ y $T(9{,}25)\\approx 18{,}39$. ¿Cuál es la mejor estimación de qué tan rápido sube la temperatura a las 9 h?",
       "options": [
         "Unos $0{,}78$ °C por hora",
         "Unos $18$ °C por hora",
@@ -258,7 +258,7 @@
       "nivel": "N2",
       "topic": "Funciones trigonométricas",
       "subtopic": "razón de cambio",
-      "content": "La tabla da la temperatura de la misma ciudad a lo largo del día.\n\n| hora | $9$ | $12$ | $15$ | $18$ | $21$ |\n|---|---|---|---|---|---|\n| $T$ (°C) | $18$ | $22{,}24$ | $24$ | $22{,}24$ | $18$ |\n\n¿Cuál es la tasa de cambio promedio de la temperatura entre las 12 h y las 21 h?",
+      "content": "La tabla da la temperatura de una ciudad a lo largo del día.\n\n| hora | $9$ | $12$ | $15$ | $18$ | $21$ |\n|---|---|---|---|---|---|\n| $T$ (°C) | $18$ | $22{,}24$ | $24$ | $22{,}24$ | $18$ |\n\n¿Cuál es la tasa de cambio promedio de la temperatura entre las 12 h y las 21 h?",
       "options": [
         "Unos $-0{,}47$ °C/h",
         "Unos $0{,}47$ °C/h",

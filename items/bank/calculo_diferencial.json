@@ -19,9 +19,9 @@
         "topic": "Cálculo Diferencial",
         "options": [
             "$\\cos(x)$",
-            "-$\\cos(x)$",
+            "$-\\cos(x)$",
             "$\\sin(x)$",
-            "-$\\sin(x)$"
+            "$-\\sin(x)$"
         ],
         "correct_option": "$\\cos(x)$"
     },
@@ -59,7 +59,7 @@
         "options": [
             "$f' g + f g'$",
             "$f' g'$",
-            "$f g' + f' g$",
+            "$f' g - f g'$",
             "$f''(x) g(x) + f(x) g''(x)$"
         ],
         "correct_option": "$f' g + f g'$"
@@ -73,7 +73,7 @@
             "$\\sec^2(x)$",
             "$\\csc^2(x)$",
             "$\\sec(x)\\tan(x)$",
-            "$1+\\tan^2(x)$"
+            "$\\sec(x)$"
         ],
         "correct_option": "$\\sec^2(x)$"
     },
@@ -105,7 +105,7 @@
     },
     {
         "id": "q29",
-        "content": "Usando la definición de derivada, $f'(a) = \\lim_{h \\to 0} \\frac{f(a+h)-f(a)}{h}$, para $f(x)=x^2$, el límite es igual a:",
+        "content": "Usando la definición de derivada, $$f'(a) = \\lim_{h \\to 0} \\frac{f(a+h)-f(a)}{h}$$ para $f(x)=x^2$, el límite es igual a:",
         "difficulty": 1000,
         "topic": "Cálculo Diferencial",
         "options": [
@@ -151,7 +151,7 @@
             "x=1 y x=-1",
             "x=0 y x=1",
             "x=0 y x=-1",
-            "x=1 y x=0"
+            "$x=\\sqrt{3}$ y $x=-\\sqrt{3}$"
         ],
         "correct_option": "x=1 y x=-1"
     },
@@ -183,8 +183,8 @@
     },
     {
         "id": "q35",
-        "content": "Para f(x)=$x^{2}$, la segunda derivada es:",
-        "difficulty": 1300,
+        "content": "Para $f(x)=x^{2}$, la segunda derivada es:",
+        "difficulty": 650,
         "topic": "Cálculo Diferencial",
         "options": [
             "2",
@@ -236,7 +236,7 @@
     {
         "id": "q39",
         "content": "¿Es f(x)=|x| diferenciable en x=0?",
-        "difficulty": 1500,
+        "difficulty": 1000,
         "topic": "Cálculo Diferencial",
         "options": [
             "No",
@@ -306,7 +306,7 @@
         "options": [
             "$(2x+1)^2$",
             "$2x^2 + 1$",
-            "$4x^2 + 4x + 1$",
+            "$4x^2 + 1$",
             "$2x^2$"
         ],
         "correct_option": "$(2x+1)^2$"
@@ -384,7 +384,7 @@
         "options": [
             "Escalonada",
             "Continua",
-            "Diferenciable en todo punto",
+            "Inyectiva",
             "Biyectiva"
         ],
         "correct_option": "Escalonada"
@@ -396,7 +396,7 @@
         "topic": "Cálculo Diferencial",
         "options": [
             "$x$",
-            "$e^{\\ln(x)}$",
+            "$e^{x}$",
             "$\\ln(x) \\cdot e^x$",
             "$e^x + \\ln(x)$"
         ],
@@ -851,8 +851,8 @@
         "topic": "Cálculo Diferencial",
         "options": [
             "$\\lim_{x \\to a} f(x) = f(a)$",
-            "$f'(a)$ existe",
-            "$f$ es diferenciable en $a$",
+            "$f(a) = 0$",
+            "La gráfica de $f$ no tiene esquinas en $x = a$",
             "$f(a) > 0$"
         ],
         "correct_option": "$\\lim_{x \\to a} f(x) = f(a)$"
@@ -863,12 +863,12 @@
         "difficulty": 820,
         "topic": "Cálculo Diferencial",
         "options": [
-            "Removible",
+            "Evitable (removible)",
             "De salto",
             "Esencial",
             "No tiene discontinuidad"
         ],
-        "correct_option": "Removible"
+        "correct_option": "Evitable (removible)"
     },
     {
         "id": "q88",
@@ -903,7 +903,7 @@
         "topic": "Cálculo Diferencial",
         "options": [
             "Continua en ese punto",
-            "Integrable en ese punto",
+            "Creciente en ese punto",
             "Acotada globalmente",
             "Derivable de todo orden"
         ],
@@ -924,7 +924,7 @@
     },
     {
         "id": "q92",
-        "content": "La función $f(x) = \\frac{1}{x}$ es continua en:",
+        "content": "¿Cuál es el conjunto de todos los puntos donde la función $f(x) = \\frac{1}{x}$ es continua?",
         "difficulty": 700,
         "topic": "Cálculo Diferencial",
         "options": [
@@ -1249,7 +1249,7 @@
     },
     {
         "id": "q117",
-        "content": "Una escalera de 10 m está apoyada en una pared. La base se desliza a 1 m/s. ¿A qué tasa baja la parte superior cuando la base está a 6 m de la pared?",
+        "content": "Una escalera de 10 m está apoyada en una pared. La base se aleja de la pared a 1 m/s. ¿A qué tasa cambia la altura de la parte superior cuando la base está a 6 m de la pared?",
         "difficulty": 1250,
         "topic": "Cálculo Diferencial",
         "options": [
@@ -1457,16 +1457,16 @@
     },
     {
         "id": "q133",
-        "content": "Los puntos de inflexión de $f(x) = x^3 - 3x^2 + 2$ se encuentran donde:",
+        "content": "¿En qué valor de $x$ tiene $f(x) = x^3 - 3x^2 + 2$ un punto de inflexión?",
         "difficulty": 1100,
         "topic": "Cálculo Diferencial",
         "options": [
-            "$f''(x) = 0$, es decir $x = 1$",
-            "$f'(x) = 0$",
-            "$x = 0$",
-            "$x = 2$"
+            "En $x = 1$",
+            "En $x = 0$ y en $x = 2$",
+            "En $x = 0$",
+            "En $x = 2$"
         ],
-        "correct_option": "$f''(x) = 0$, es decir $x = 1$"
+        "correct_option": "En $x = 1$"
     },
     {
         "id": "q134",
@@ -1526,12 +1526,12 @@
         "difficulty": 1050,
         "topic": "Cálculo Diferencial",
         "options": [
-            "$(-\\infty, -2) \\cup (2, \\infty)$",
+            "$(-\\infty, -2)$ y $(2, \\infty)$",
             "$(-2, 2)$",
             "$(0, \\infty)$",
             "$(-\\infty, 0)$"
         ],
-        "correct_option": "$(-\\infty, -2) \\cup (2, \\infty)$"
+        "correct_option": "$(-\\infty, -2)$ y $(2, \\infty)$"
     },
     {
         "id": "q139",

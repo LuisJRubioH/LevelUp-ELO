@@ -321,9 +321,9 @@
         "subtopic": "ley del coseno",
         "options": [
             "$78.46°$",
-            "$60°$",
-            "$45°$",
-            "$90°$"
+            "$101.54°$",
+            "$44.42°$",
+            "$57.12°$"
         ],
         "correct_option": "$78.46°$",
         "tags": [
@@ -417,7 +417,7 @@
         ]
     },
     {
-        "id": "SEM11-TG10-595ef77d9c",
+        "id": "SEM11-TG10-346e694799",
         "content": "Para $A=35^\\circ$, $B=80^\\circ$ y $a=14$, con las letras de lados opuestas a las de ángulos, Ana escribe $c=14\\sin35^\\circ/\\sin65^\\circ$. ¿Qué expresión corrige su despeje?",
         "difficulty": 1250,
         "topic": "Triángulos oblicuángulos",
@@ -425,7 +425,7 @@
         "options": [
             "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(80^\\circ)}$",
             "$14\\,\\dfrac{\\sin(35^\\circ)}{\\sin(65^\\circ)}$",
-            "$-14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
+            "$14\\,\\dfrac{\\sin(80^\\circ)}{\\sin(35^\\circ)}$",
             "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$"
         ],
         "correct_option": "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
@@ -451,24 +451,24 @@
         ]
     },
     {
-        "id": "SEM11-TG10-8cc2f6a28d",
+        "id": "SEM11-TG10-41764b8210",
         "content": "Con $A=30^\\circ$, $a=8$ y $b=12$, una estudiante usa solo el valor principal de $\\arcsin(b\\sin A/a)$. ¿Cuál es el conjunto completo de ángulos $B$ posibles, redondeados a dos decimales, si cada lado se opone a la letra mayúscula correspondiente?",
         "difficulty": 1500,
         "topic": "Triángulos oblicuángulos",
         "subtopic": "ley del seno",
         "options": [
             "$B\\in\\{0{,}85^\\circ\\}$",
-            "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+            "$B\\in\\{48{,}59^\\circ;\\ 131{,}41^\\circ\\}$",
             "$B\\in\\{48{,}59^\\circ\\}$",
             "$B\\in\\{19{,}47^\\circ\\}$"
         ],
-        "correct_option": "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+        "correct_option": "$B\\in\\{48{,}59^\\circ;\\ 131{,}41^\\circ\\}$",
         "tags": [
             "Argumentación"
         ]
     },
     {
-        "id": "SEM11-TG10-abc1004549",
+        "id": "SEM11-TG10-5a455cf4f4",
         "content": "Una ficha de medición registra $a=9$, $b=12$ y $A=40^\\circ$, con $a$ opuesto a $A$ y $b$ a $B$. ¿Qué conjunto recoge todos los ángulos $B$ posibles, aproximados a dos decimales?",
         "difficulty": 1400,
         "topic": "Triángulos oblicuángulos",
@@ -476,10 +476,10 @@
         "options": [
             "$B\\in\\{28{,}82^\\circ\\}$",
             "$B\\in\\{1{,}03^\\circ\\}$",
-            "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+            "$B\\in\\{58{,}99^\\circ;\\ 121{,}01^\\circ\\}$",
             "$B\\in\\{58{,}99^\\circ\\}$"
         ],
-        "correct_option": "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+        "correct_option": "$B\\in\\{58{,}99^\\circ;\\ 121{,}01^\\circ\\}$",
         "tags": [
             "Rutina"
         ]
@@ -811,6 +811,60 @@
         ]
     },
     {
+        "id": "SEM11-TG10-595ef77d9c",
+        "content": "Para $A=35^\\circ$, $B=80^\\circ$ y $a=14$, con las letras de lados opuestas a las de ángulos, Ana escribe $c=14\\sin35^\\circ/\\sin65^\\circ$. ¿Qué expresión corrige su despeje?",
+        "difficulty": 1250,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(80^\\circ)}$",
+            "$14\\,\\dfrac{\\sin(35^\\circ)}{\\sin(65^\\circ)}$",
+            "$-14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
+            "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$"
+        ],
+        "correct_option": "$14\\,\\dfrac{\\sin(65^\\circ)}{\\sin(35^\\circ)}$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-8cc2f6a28d",
+        "content": "Con $A=30^\\circ$, $a=8$ y $b=12$, una estudiante usa solo el valor principal de $\\arcsin(b\\sin A/a)$. ¿Cuál es el conjunto completo de ángulos $B$ posibles, redondeados a dos decimales, si cada lado se opone a la letra mayúscula correspondiente?",
+        "difficulty": 1500,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$B\\in\\{0{,}85^\\circ\\}$",
+            "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+            "$B\\in\\{48{,}59^\\circ\\}$",
+            "$B\\in\\{19{,}47^\\circ\\}$"
+        ],
+        "correct_option": "$B\\in\\{48{,}59^\\circ,\\ 131{,}41^\\circ\\}$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-abc1004549",
+        "content": "Una ficha de medición registra $a=9$, $b=12$ y $A=40^\\circ$, con $a$ opuesto a $A$ y $b$ a $B$. ¿Qué conjunto recoge todos los ángulos $B$ posibles, aproximados a dos decimales?",
+        "difficulty": 1400,
+        "topic": "Triángulos oblicuángulos",
+        "subtopic": "ley del seno",
+        "options": [
+            "$B\\in\\{28{,}82^\\circ\\}$",
+            "$B\\in\\{1{,}03^\\circ\\}$",
+            "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+            "$B\\in\\{58{,}99^\\circ\\}$"
+        ],
+        "correct_option": "$B\\in\\{58{,}99^\\circ,\\ 121{,}01^\\circ\\}$",
+        "tags": [
+            "Rutina"
+        ],
+        "retired": true
+    },
+    {
         "id": "SEM11-TG10-572a1a88d7",
         "content": "En un parque, medido en metros, un poste está en $A=(-1,4)$. La fuente, en $M=(3,-1)$, queda exactamente a mitad de camino entre ese poste y un segundo poste $B$. ¿Dónde está $B$ y cuánto mide un cable recto de $A$ a $B$?",
         "difficulty": 1000,
@@ -828,18 +882,18 @@
         ]
     },
     {
-        "id": "SEM11-TG10-7c7b0e68b5",
+        "id": "SEM11-TG10-3b0d070acb",
         "content": "Pedro dice que el triángulo de vértices $A=(-2,1)$, $B=(2,4)$ y $C=(5,0)$ es equilátero porque $AB=BC$. ¿Qué afirmación lo clasifica bien?",
         "difficulty": 1150,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "distancia y punto medio",
         "options": [
-            "Es rectángulo e isósceles: $AB=BC=5$ y $AB^2+BC^2=50=AC^2$.",
-            "Es isósceles y no rectángulo: $AB=BC=7$ y $AC=8$.",
-            "Los tres puntos están alineados: $AB+BC=25+25=50=AC$.",
-            "Pedro tiene razón: como $AB=BC=5$, también $AC=5$."
+            "Es rectángulo e isósceles: $AB$ y $BC$ miden $5$, y $AB^2+BC^2=AC^2$.",
+            "Es isósceles y no rectángulo: $AB$ y $BC$ miden $7$, y $AC$ mide $8$.",
+            "Los tres puntos están alineados: $AB+BC=50$, igual que $AC$.",
+            "Pedro tiene razón: $AB$ y $BC$ miden $5$, así que $AC$ también."
         ],
-        "correct_option": "Es rectángulo e isósceles: $AB=BC=5$ y $AB^2+BC^2=50=AC^2$.",
+        "correct_option": "Es rectángulo e isósceles: $AB$ y $BC$ miden $5$, y $AB^2+BC^2=AC^2$.",
         "tags": [
             "Argumentación"
         ]
@@ -1119,8 +1173,8 @@
         ]
     },
     {
-        "id": "SEM11-TG10-d1e1eec73a",
-        "content": "Las coordenadas de $(x-200)^2+(y+300)^2=160\\,000$ están en centímetros. ¿Qué opción da el centro y el radio de la circunferencia en metros?",
+        "id": "SEM11-TG10-c8948fbfa5",
+        "content": "Las coordenadas de esta circunferencia están en centímetros: $$(x-200)^2+(y+300)^2=160\\,000$$ ¿Qué opción da el centro y el radio de la circunferencia en metros?",
         "difficulty": 850,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "circunferencia",
@@ -1188,8 +1242,8 @@
         ]
     },
     {
-        "id": "SEM11-TG10-512c5288e6",
-        "content": "Luis transforma $x^2+y^2+8x-2y=8$ en $(x+4)^2+(y-1)^2=8$, sin modificar el lado derecho. ¿Qué opción corrige su resultado y describe la circunferencia original, en metros?",
+        "id": "SEM11-TG10-82d0137167",
+        "content": "Luis transforma $x^2+y^2+8x-2y=8$, con coordenadas en metros, en $(x+4)^2+(y-1)^2=8$, sin modificar el lado derecho. ¿Qué opción corrige su resultado y describe la circunferencia original?",
         "difficulty": 1350,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "circunferencia",
@@ -1205,8 +1259,8 @@
         ]
     },
     {
-        "id": "SEM11-TG10-131c65198c",
-        "content": "Para $x^2+y^2-2x-10y=10$, Carla usa los cuadrados de $2$ y $10$ para completar cuadrados y concluye que el centro es $(2,10)$. ¿Cuál es el centro y radio correctos, en metros?",
+        "id": "SEM11-TG10-0414254b69",
+        "content": "Para $x^2+y^2-2x-10y=10$, con coordenadas en metros, Carla usa los cuadrados de $2$ y $10$ para completar cuadrados y concluye que el centro es $(2,10)$. ¿Cuáles son el centro y el radio correctos?",
         "difficulty": 1450,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "circunferencia",
@@ -1325,42 +1379,42 @@
         ]
     },
     {
-        "id": "SEM11-TG10-c53458a31c",
+        "id": "SEM11-TG10-fa9dc1673e",
         "content": "¿Dónde están los focos de $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$?",
         "difficulty": 850,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "elipse",
         "options": [
-            "$F_{1,2}=\\left(0\\pm 4 \\sqrt{34},0\\right)$.",
-            "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
-            "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
-            "$F_{1,2}=\\left(0\\pm \\sqrt{34},0\\right)$."
+            "$F_{1,2}=\\left(\\pm 4 \\sqrt{34},0\\right)$.",
+            "$F_{1,2}=\\left(0,\\pm 4\\right)$.",
+            "$F_{1,2}=\\left(\\pm 4,0\\right)$.",
+            "$F_{1,2}=\\left(\\pm \\sqrt{34},0\\right)$."
         ],
-        "correct_option": "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
+        "correct_option": "$F_{1,2}=\\left(\\pm 4,0\\right)$.",
         "tags": [
             "Rutina"
         ]
     },
     {
-        "id": "SEM11-TG10-73c0cb8bcc",
+        "id": "SEM11-TG10-400653fd5c",
         "content": "En $\\dfrac{x^2}{16}+\\dfrac{y^2}{49}=1$, ¿qué par de focos es correcto?",
         "difficulty": 1150,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "elipse",
         "options": [
-            "$F_{1,2}=\\left(0,0\\pm \\sqrt{65}\\right)$.",
-            "$F_{1,2}=\\left(0,0\\pm \\sqrt{2145}\\right)$.",
-            "$F_{1,2}=\\left(0\\pm \\sqrt{33},0\\right)$.",
-            "$F_{1,2}=\\left(0,0\\pm \\sqrt{33}\\right)$."
+            "$F_{1,2}=\\left(0,\\pm \\sqrt{65}\\right)$.",
+            "$F_{1,2}=\\left(0,\\pm \\sqrt{2145}\\right)$.",
+            "$F_{1,2}=\\left(\\pm \\sqrt{33},0\\right)$.",
+            "$F_{1,2}=\\left(0,\\pm \\sqrt{33}\\right)$."
         ],
-        "correct_option": "$F_{1,2}=\\left(0,0\\pm \\sqrt{33}\\right)$.",
+        "correct_option": "$F_{1,2}=\\left(0,\\pm \\sqrt{33}\\right)$.",
         "tags": [
             "Rutina"
         ]
     },
     {
-        "id": "SEM11-TG10-11cc0e3a8e",
-        "content": "La elipse $(x-1)^2/16+(y+1)^2/4=1$ está dibujada en una cuadrícula donde cada unidad representa $2$ m. ¿Qué opción da, en metros, el centro y las longitudes de los semiejes horizontal y vertical, en ese orden?",
+        "id": "SEM11-TG10-59b73da94b",
+        "content": "La elipse $\\dfrac{(x-1)^2}{16}+\\dfrac{(y+1)^2}{4}=1$ está dibujada en una cuadrícula donde cada unidad representa $2$ m. ¿Qué opción da, en metros, el centro y las longitudes de los semiejes horizontal y vertical, en ese orden?",
         "difficulty": 950,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "elipse",
@@ -1377,18 +1431,18 @@
         "image_url": "items/assets/trigonometria/conicas_02_05.webp"
     },
     {
-        "id": "SEM11-TG10-964bc8cf05",
+        "id": "SEM11-TG10-b7ed3c205a",
         "content": "Una tabla de cortes para $\\dfrac{y^2}{25}+\\dfrac{x^2}{9}=1$ registra $(3,0)$, $(-3,0)$, $(0,5)$ y $(0,-5)$. ¿Dónde deben ubicarse sus focos?",
         "difficulty": 1100,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "elipse",
         "options": [
-            "$F_{1,2}=\\left(0,0\\pm 4 \\sqrt{34}\\right)$.",
-            "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
-            "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
-            "$F_{1,2}=\\left(0,0\\pm \\sqrt{34}\\right)$."
+            "$F_{1,2}=\\left(0,\\pm 4 \\sqrt{34}\\right)$.",
+            "$F_{1,2}=\\left(0,\\pm 4\\right)$.",
+            "$F_{1,2}=\\left(\\pm 4,0\\right)$.",
+            "$F_{1,2}=\\left(0,\\pm \\sqrt{34}\\right)$."
         ],
-        "correct_option": "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
+        "correct_option": "$F_{1,2}=\\left(0,\\pm 4\\right)$.",
         "tags": [
             "Interpretación"
         ]
@@ -1686,7 +1740,7 @@
         ]
     },
     {
-        "id": "SEM11-TG10-7a5980744c",
+        "id": "SEM11-TG10-aab7f9ca6f",
         "content": "Juan dice que el punto $(4,5)$ está a la misma distancia de $A=(0,2)$ y de $B=(8,2)$ porque su coordenada $x$ es el promedio de $0$ y $8$. ¿Qué es correcto?",
         "difficulty": 1200,
         "topic": "Geometría analítica y cónicas",
@@ -1695,9 +1749,9 @@
             "No: solo el punto medio $(4,2)$ está a la misma distancia de los dos",
             "No: las distancias son $5$ y $\\sqrt{41}$",
             "Tiene razón, pero solo porque $5$ es el promedio de las $y$",
-            "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos"
+            "Tiene razón: las dos distancias valen $5$"
         ],
-        "correct_option": "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos",
+        "correct_option": "Tiene razón: las dos distancias valen $5$",
         "tags": [
             "Argumentación"
         ]
@@ -1822,7 +1876,7 @@
         ]
     },
     {
-        "id": "SEM11-TG10-f06efebc9f",
+        "id": "SEM11-TG10-e3adccebdf",
         "content": "Andrés dice que $x^2+y^2-4x+6y+20=0$ es una circunferencia de centro $(2,-3)$. ¿Qué es correcto?",
         "difficulty": 1350,
         "topic": "Geometría analítica y cónicas",
@@ -1831,9 +1885,9 @@
             "Tiene razón, y su radio es $\\sqrt{7}$",
             "Tiene razón, y su radio es $\\sqrt{20}$",
             "Es una circunferencia de centro $(-2,3)$",
-            "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$"
+            "No es una circunferencia: no tiene puntos reales"
         ],
-        "correct_option": "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$",
+        "correct_option": "No es una circunferencia: no tiene puntos reales",
         "tags": [
             "Argumentación"
         ]
@@ -1890,7 +1944,7 @@
         ]
     },
     {
-        "id": "SEM11-TG10-37ef61c571",
+        "id": "SEM11-TG10-f6ba830bb3",
         "content": "Marta dice que en $x^2=-12y$ el foco está en $(0,3)$, porque $4p=12$ da $p=3$. ¿Qué es correcto?",
         "difficulty": 1300,
         "topic": "Geometría analítica y cónicas",
@@ -1899,9 +1953,9 @@
             "Tiene razón: el foco es $(0,3)$",
             "El foco es $(-3,0)$",
             "El foco es $(0,-12)$",
-            "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo"
+            "El foco es $(0,-3)$"
         ],
-        "correct_option": "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo",
+        "correct_option": "El foco es $(0,-3)$",
         "tags": [
             "Argumentación"
         ]
@@ -1958,7 +2012,7 @@
         ]
     },
     {
-        "id": "SEM11-TG10-8db097c595",
+        "id": "SEM11-TG10-54fa23f6d0",
         "content": "Luis afirma que $\\frac{x^2}{9}+\\frac{y^2}{9}=1$ no es una elipse, porque los denominadores son iguales. ¿Qué es correcto?",
         "difficulty": 1400,
         "topic": "Geometría analítica y cónicas",
@@ -1967,9 +2021,9 @@
             "Tiene razón: no representa ninguna cónica",
             "Es una elipse con focos en $(\\pm3,0)$",
             "Es una hipérbola, porque $a=b$",
-            "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro"
+            "Es una circunferencia de radio $3$, que es una elipse con $a=b$"
         ],
-        "correct_option": "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro",
+        "correct_option": "Es una circunferencia de radio $3$, que es una elipse con $a=b$",
         "tags": [
             "Argumentación"
         ]
@@ -2026,7 +2080,7 @@
         ]
     },
     {
-        "id": "SEM11-TG10-a12e38fdf3",
+        "id": "SEM11-TG10-a41c88cc7d",
         "content": "Rita dice que la hipérbola $\\frac{x^2}{4}-\\frac{y^2}{4}=1$ tiene asíntotas perpendiculares. ¿Qué es correcto?",
         "difficulty": 1400,
         "topic": "Geometría analítica y cónicas",
@@ -2035,9 +2089,9 @@
             "No: las asíntotas de una hipérbola son paralelas",
             "No: sus asíntotas son $y=\\pm4x$",
             "No tiene asíntotas, porque $a=b$",
-            "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$"
+            "Tiene razón: sus asíntotas son $y=\\pm x$"
         ],
-        "correct_option": "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$",
+        "correct_option": "Tiene razón: sus asíntotas son $y=\\pm x$",
         "tags": [
             "Argumentación"
         ]
@@ -2177,5 +2231,240 @@
         "tags": [
             "Argumentación"
         ]
+    },
+    {
+        "id": "SEM11-TG10-11cc0e3a8e",
+        "content": "La elipse $(x-1)^2/16+(y+1)^2/4=1$ está dibujada en una cuadrícula donde cada unidad representa $2$ m. ¿Qué opción da, en metros, el centro y las longitudes de los semiejes horizontal y vertical, en ese orden?",
+        "difficulty": 950,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "Centro $\\left(2,-2\\right)$; semiejes $(8,4)$.",
+            "Centro $\\left(2,-2\\right)$; semiejes $(4,8)$.",
+            "Centro $\\left(2,-2\\right)$; semiejes $(32,8)$.",
+            "Centro $\\left(1,-1\\right)$; semiejes $(4,2)$."
+        ],
+        "correct_option": "Centro $\\left(2,-2\\right)$; semiejes $(8,4)$.",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/trigonometria/conicas_02_05.webp",
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-131c65198c",
+        "content": "Para $x^2+y^2-2x-10y=10$, Carla usa los cuadrados de $2$ y $10$ para completar cuadrados y concluye que el centro es $(2,10)$. ¿Cuál es el centro y radio correctos, en metros?",
+        "difficulty": 1450,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Centro $\\left(2,10\\right)$ y radio $\\sqrt{114}$ m.",
+            "Centro $\\left(1,5\\right)$ y radio $\\sqrt{10}$ m.",
+            "Centro $\\left(-1,-5\\right)$ y radio $6$ m.",
+            "Centro $\\left(1,5\\right)$ y radio $6$ m."
+        ],
+        "correct_option": "Centro $\\left(1,5\\right)$ y radio $6$ m.",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-37ef61c571",
+        "content": "Marta dice que en $x^2=-12y$ el foco está en $(0,3)$, porque $4p=12$ da $p=3$. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "parábola",
+        "options": [
+            "Tiene razón: el foco es $(0,3)$",
+            "El foco es $(-3,0)$",
+            "El foco es $(0,-12)$",
+            "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo"
+        ],
+        "correct_option": "El foco es $(0,-3)$: $4p=-12$ y la parábola abre hacia abajo",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-512c5288e6",
+        "content": "Luis transforma $x^2+y^2+8x-2y=8$ en $(x+4)^2+(y-1)^2=8$, sin modificar el lado derecho. ¿Qué opción corrige su resultado y describe la circunferencia original, en metros?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Centro $\\left(-8,2\\right)$ y radio $2 \\sqrt{19}$ m.",
+            "Centro $\\left(-4,1\\right)$ y radio $25$ m.",
+            "Centro $\\left(-4,1\\right)$ y radio $5$ m.",
+            "Centro $\\left(-4,1\\right)$ y radio $2 \\sqrt{2}$ m."
+        ],
+        "correct_option": "Centro $\\left(-4,1\\right)$ y radio $5$ m.",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-73c0cb8bcc",
+        "content": "En $\\dfrac{x^2}{16}+\\dfrac{y^2}{49}=1$, ¿qué par de focos es correcto?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$F_{1,2}=\\left(0,0\\pm \\sqrt{65}\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm \\sqrt{2145}\\right)$.",
+            "$F_{1,2}=\\left(0\\pm \\sqrt{33},0\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm \\sqrt{33}\\right)$."
+        ],
+        "correct_option": "$F_{1,2}=\\left(0,0\\pm \\sqrt{33}\\right)$.",
+        "tags": [
+            "Rutina"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-7a5980744c",
+        "content": "Juan dice que el punto $(4,5)$ está a la misma distancia de $A=(0,2)$ y de $B=(8,2)$ porque su coordenada $x$ es el promedio de $0$ y $8$. ¿Qué es correcto?",
+        "difficulty": 1200,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "No: solo el punto medio $(4,2)$ está a la misma distancia de los dos",
+            "No: las distancias son $5$ y $\\sqrt{41}$",
+            "Tiene razón, pero solo porque $5$ es el promedio de las $y$",
+            "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos"
+        ],
+        "correct_option": "Tiene razón: $A$ y $B$ tienen la misma $y$, así que todo punto con $x=4$ está a la misma distancia de los dos",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-7c7b0e68b5",
+        "content": "Pedro dice que el triángulo de vértices $A=(-2,1)$, $B=(2,4)$ y $C=(5,0)$ es equilátero porque $AB=BC$. ¿Qué afirmación lo clasifica bien?",
+        "difficulty": 1150,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "distancia y punto medio",
+        "options": [
+            "Es rectángulo e isósceles: $AB=BC=5$ y $AB^2+BC^2=50=AC^2$.",
+            "Es isósceles y no rectángulo: $AB=BC=7$ y $AC=8$.",
+            "Los tres puntos están alineados: $AB+BC=25+25=50=AC$.",
+            "Pedro tiene razón: como $AB=BC=5$, también $AC=5$."
+        ],
+        "correct_option": "Es rectángulo e isósceles: $AB=BC=5$ y $AB^2+BC^2=50=AC^2$.",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-8db097c595",
+        "content": "Luis afirma que $\\frac{x^2}{9}+\\frac{y^2}{9}=1$ no es una elipse, porque los denominadores son iguales. ¿Qué es correcto?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "Tiene razón: no representa ninguna cónica",
+            "Es una elipse con focos en $(\\pm3,0)$",
+            "Es una hipérbola, porque $a=b$",
+            "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro"
+        ],
+        "correct_option": "Es una circunferencia de radio $3$: la elipse con $a=b$, cuyos focos coinciden con el centro",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-964bc8cf05",
+        "content": "Una tabla de cortes para $\\dfrac{y^2}{25}+\\dfrac{x^2}{9}=1$ registra $(3,0)$, $(-3,0)$, $(0,5)$ y $(0,-5)$. ¿Dónde deben ubicarse sus focos?",
+        "difficulty": 1100,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$F_{1,2}=\\left(0,0\\pm 4 \\sqrt{34}\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
+            "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm \\sqrt{34}\\right)$."
+        ],
+        "correct_option": "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
+        "tags": [
+            "Interpretación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-a12e38fdf3",
+        "content": "Rita dice que la hipérbola $\\frac{x^2}{4}-\\frac{y^2}{4}=1$ tiene asíntotas perpendiculares. ¿Qué es correcto?",
+        "difficulty": 1400,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "hipérbola",
+        "options": [
+            "No: las asíntotas de una hipérbola son paralelas",
+            "No: sus asíntotas son $y=\\pm4x$",
+            "No tiene asíntotas, porque $a=b$",
+            "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$"
+        ],
+        "correct_option": "Tiene razón: sus asíntotas son $y=x$ y $y=-x$, y el producto de sus pendientes es $-1$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-c53458a31c",
+        "content": "¿Dónde están los focos de $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "elipse",
+        "options": [
+            "$F_{1,2}=\\left(0\\pm 4 \\sqrt{34},0\\right)$.",
+            "$F_{1,2}=\\left(0,0\\pm 4\\right)$.",
+            "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
+            "$F_{1,2}=\\left(0\\pm \\sqrt{34},0\\right)$."
+        ],
+        "correct_option": "$F_{1,2}=\\left(0\\pm 4,0\\right)$.",
+        "tags": [
+            "Rutina"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-d1e1eec73a",
+        "content": "Las coordenadas de $(x-200)^2+(y+300)^2=160\\,000$ están en centímetros. ¿Qué opción da el centro y el radio de la circunferencia en metros?",
+        "difficulty": 850,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Centro $\\left(2,-3\\right)$ y radio $1600$ m.",
+            "Centro $\\left(200,-300\\right)$ y radio $400$ m.",
+            "Centro $\\left(2,-3\\right)$ y radio $4$ m.",
+            "Centro $\\left(-2,3\\right)$ y radio $4$ m."
+        ],
+        "correct_option": "Centro $\\left(2,-3\\right)$ y radio $4$ m.",
+        "tags": [
+            "Rutina"
+        ],
+        "retired": true
+    },
+    {
+        "id": "SEM11-TG10-f06efebc9f",
+        "content": "Andrés dice que $x^2+y^2-4x+6y+20=0$ es una circunferencia de centro $(2,-3)$. ¿Qué es correcto?",
+        "difficulty": 1350,
+        "topic": "Geometría analítica y cónicas",
+        "subtopic": "circunferencia",
+        "options": [
+            "Tiene razón, y su radio es $\\sqrt{7}$",
+            "Tiene razón, y su radio es $\\sqrt{20}$",
+            "Es una circunferencia de centro $(-2,3)$",
+            "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$"
+        ],
+        "correct_option": "No representa ninguna circunferencia: al completar cuadrados queda $(x-2)^2+(y+3)^2=-7$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
     }
 ]

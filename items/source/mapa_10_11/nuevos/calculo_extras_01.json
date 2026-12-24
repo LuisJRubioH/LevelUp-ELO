@@ -284,7 +284,7 @@
       "content": "Si $e^{y}=x$ (con $x>0$), derivando implícitamente se obtiene:",
       "options": [
         "$y'=\\dfrac1x$",
-        "$y'=e^{y}$",
+        "$y'=\\ln x$",
         "$y'=x$",
         "$y'=e^{-x}$"
       ],
@@ -292,9 +292,9 @@
       "difficulty": 950,
       "demanda": "rutina",
       "distractores": {
-        "$y'=e^{y}$": "deriva_solo_el_lado_izquierdo",
         "$y'=x$": "olvida_despejar",
-        "$y'=e^{-x}$": "confunde_e_elevado_y_con_e_elevado_x"
+        "$y'=e^{-x}$": "confunde_e_elevado_y_con_e_elevado_x",
+        "$y'=\\ln x$": "derivada_implicita_confunde_y_con_y_prima"
       },
       "solucion": "$e^{y}\\,y'=1$, luego $y'=\\dfrac{1}{e^{y}}=\\dfrac1x$. Como $e^y=x$ equivale a $y=\\ln x$, esto explica por qué $(\\ln x)'=\\dfrac1x$.",
       "fuente": "propia"
@@ -306,12 +306,12 @@
       "subtopic": "regla de la cadena",
       "content": "Pedro deriva implícitamente $y^3+x=2$ y escribe $3y^2+1=0$. ¿Qué se puede afirmar?",
       "options": [
-        "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+        "Le falta el factor $y'$: debía escribir $3y^2\\,y'+1=0$",
         "Está bien: de $3y^2+1=0$ se despeja $y'$",
         "El error es que la derivada de $2$ es $2$",
         "El error es que $x$ debía derivarse como $0$"
       ],
-      "correct_option": "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+      "correct_option": "Le falta el factor $y'$: debía escribir $3y^2\\,y'+1=0$",
       "difficulty": 1100,
       "demanda": "argumentacion",
       "distractores": {
@@ -421,12 +421,12 @@
       "subtopic": "reglas de derivación",
       "content": "Lucía dice: «si $f$ es un polinomio de grado $4$, entonces $f^{(5)}(x)=0$ para todo $x$». ¿Qué se puede afirmar?",
       "options": [
-        "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+        "Tiene razón: la cuarta derivada es constante y la quinta es $0$",
         "No: la quinta derivada es una constante distinta de $0$",
         "Solo es cierto si el coeficiente de $x^4$ es $1$",
         "No: las derivadas de un polinomio nunca dan $0$"
       ],
-      "correct_option": "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+      "correct_option": "Tiene razón: la cuarta derivada es constante y la quinta es $0$",
       "difficulty": 1150,
       "demanda": "argumentacion",
       "distractores": {

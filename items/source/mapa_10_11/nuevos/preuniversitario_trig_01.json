@@ -509,7 +509,7 @@
    "nivel": "N2",
    "topic": "Funciones trigonométricas",
    "subtopic": "modelación de fenómenos periódicos",
-   "content": "Una población de conejos sigue ciclos de 8 años y se modela con $N(t)=600\\cos\\left(\\frac{\\pi t}{4}\\right)+2500$, con $t$ en años. Afirmaciones: (1) nunca habrá más de $3100$ conejos; (2) el menor número posible de conejos es $2000$. Se puede asegurar que",
+   "content": "Una población de conejos sigue ciclos de 8 años y se modela así, con $t$ en años: $\\begin{aligned}N(t)&=600\\cos\\left(\\frac{\\pi t}{4}\\right)+2500\\end{aligned}$ Afirmaciones: (1) nunca habrá más de $3100$ conejos; (2) el menor número posible de conejos es $2000$. Se puede asegurar que",
    "options": [
     "(1) es verdadera y (2) es falsa",
     "(1) es falsa y (2) es verdadera",

@@ -237,7 +237,7 @@
    "nivel": "N4",
    "topic": "Geometría analítica y cónicas",
    "subtopic": "circunferencia",
-   "content": "Las coordenadas de $(x-200)^2+(y+300)^2=160\\,000$ están en centímetros. ¿Qué opción da el centro y el radio de la circunferencia en metros?",
+   "content": "Las coordenadas de esta circunferencia están en centímetros: $$(x-200)^2+(y+300)^2=160\\,000$$ ¿Qué opción da el centro y el radio de la circunferencia en metros?",
    "options": [
     "Centro $\\left(2,-3\\right)$ y radio $1600$ m.",
     "Centro $\\left(200,-300\\right)$ y radio $400$ m.",
@@ -330,7 +330,7 @@
    "nivel": "N4",
    "topic": "Geometría analítica y cónicas",
    "subtopic": "circunferencia",
-   "content": "Luis transforma $x^2+y^2+8x-2y=8$ en $(x+4)^2+(y-1)^2=8$, sin modificar el lado derecho. ¿Qué opción corrige su resultado y describe la circunferencia original, en metros?",
+   "content": "Luis transforma $x^2+y^2+8x-2y=8$, con coordenadas en metros, en $(x+4)^2+(y-1)^2=8$, sin modificar el lado derecho. ¿Qué opción corrige su resultado y describe la circunferencia original?",
    "options": [
     "Centro $\\left(-8,2\\right)$ y radio $2 \\sqrt{19}$ m.",
     "Centro $\\left(-4,1\\right)$ y radio $25$ m.",
@@ -353,7 +353,7 @@
    "nivel": "N4",
    "topic": "Geometría analítica y cónicas",
    "subtopic": "circunferencia",
-   "content": "Para $x^2+y^2-2x-10y=10$, Carla usa los cuadrados de $2$ y $10$ para completar cuadrados y concluye que el centro es $(2,10)$. ¿Cuál es el centro y radio correctos, en metros?",
+   "content": "Para $x^2+y^2-2x-10y=10$, con coordenadas en metros, Carla usa los cuadrados de $2$ y $10$ para completar cuadrados y concluye que el centro es $(2,10)$. ¿Cuáles son el centro y el radio correctos?",
    "options": [
     "Centro $\\left(2,10\\right)$ y radio $\\sqrt{114}$ m.",
     "Centro $\\left(1,5\\right)$ y radio $\\sqrt{10}$ m.",

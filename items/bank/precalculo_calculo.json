@@ -24,9 +24,9 @@
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
             "$\\cos(x)$",
-            "-$\\cos(x)$",
+            "$-\\cos(x)$",
             "$\\sin(x)$",
-            "-$\\sin(x)$"
+            "$-\\sin(x)$"
         ],
         "correct_option": "$\\cos(x)$",
         "tags": [
@@ -76,7 +76,7 @@
         "options": [
             "$f' g + f g'$",
             "$f' g'$",
-            "$f g' + f' g$",
+            "$f' g - f g'$",
             "$f''(x) g(x) + f(x) g''(x)$"
         ],
         "correct_option": "$f' g + f g'$",
@@ -94,7 +94,7 @@
             "$\\sec^2(x)$",
             "$\\csc^2(x)$",
             "$\\sec(x)\\tan(x)$",
-            "$1+\\tan^2(x)$"
+            "$\\sec(x)$"
         ],
         "correct_option": "$\\sec^2(x)$",
         "tags": [
@@ -103,7 +103,7 @@
     },
     {
         "id": "PC11-q29",
-        "content": "Usando la definición de derivada, $f'(a) = \\lim_{h \\to 0} \\frac{f(a+h)-f(a)}{h}$, para $f(x)=x^2$, el límite es igual a:",
+        "content": "Usando la definición de derivada, $$f'(a) = \\lim_{h \\to 0} \\frac{f(a+h)-f(a)}{h}$$ para $f(x)=x^2$, el límite es igual a:",
         "difficulty": 1000,
         "topic": "La derivada",
         "subtopic": "definición y recta tangente",
@@ -145,7 +145,7 @@
             "x=1 y x=-1",
             "x=0 y x=1",
             "x=0 y x=-1",
-            "x=1 y x=0"
+            "$x=\\sqrt{3}$ y $x=-\\sqrt{3}$"
         ],
         "correct_option": "x=1 y x=-1",
         "tags": [
@@ -154,8 +154,8 @@
     },
     {
         "id": "PC11-q35",
-        "content": "Para f(x)=$x^{2}$, la segunda derivada es:",
-        "difficulty": 1300,
+        "content": "Para $f(x)=x^{2}$, la segunda derivada es:",
+        "difficulty": 650,
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
@@ -189,7 +189,7 @@
     {
         "id": "PC11-q39",
         "content": "¿Es f(x)=|x| diferenciable en x=0?",
-        "difficulty": 1500,
+        "difficulty": 1000,
         "topic": "La derivada",
         "subtopic": "definición y recta tangente",
         "options": [
@@ -263,7 +263,7 @@
         "options": [
             "$(2x+1)^2$",
             "$2x^2 + 1$",
-            "$4x^2 + 4x + 1$",
+            "$4x^2 + 1$",
             "$2x^2$"
         ],
         "correct_option": "$(2x+1)^2$",
@@ -365,7 +365,7 @@
         "options": [
             "Escalonada",
             "Continua",
-            "Diferenciable en todo punto",
+            "Inyectiva",
             "Biyectiva"
         ],
         "correct_option": "Escalonada",
@@ -381,7 +381,7 @@
         "subtopic": "composición e inversa",
         "options": [
             "$x$",
-            "$e^{\\ln(x)}$",
+            "$e^{x}$",
             "$\\ln(x) \\cdot e^x$",
             "$e^x + \\ln(x)$"
         ],
@@ -908,8 +908,8 @@
         "subtopic": "continuidad",
         "options": [
             "$\\lim_{x \\to a} f(x) = f(a)$",
-            "$f'(a)$ existe",
-            "$f$ es diferenciable en $a$",
+            "$f(a) = 0$",
+            "La gráfica de $f$ no tiene esquinas en $x = a$",
             "$f(a) > 0$"
         ],
         "correct_option": "$\\lim_{x \\to a} f(x) = f(a)$",
@@ -924,12 +924,12 @@
         "topic": "Límites y continuidad",
         "subtopic": "continuidad",
         "options": [
-            "Removible",
+            "Evitable (removible)",
             "De salto",
             "Esencial",
             "No tiene discontinuidad"
         ],
-        "correct_option": "Removible",
+        "correct_option": "Evitable (removible)",
         "tags": [
             "Rutina"
         ]
@@ -976,7 +976,7 @@
         "subtopic": "definición y recta tangente",
         "options": [
             "Continua en ese punto",
-            "Integrable en ese punto",
+            "Creciente en ese punto",
             "Acotada globalmente",
             "Derivable de todo orden"
         ],
@@ -1004,7 +1004,7 @@
     },
     {
         "id": "PC11-q92",
-        "content": "La función $f(x) = \\frac{1}{x}$ es continua en:",
+        "content": "¿Cuál es el conjunto de todos los puntos donde la función $f(x) = \\frac{1}{x}$ es continua?",
         "difficulty": 700,
         "topic": "Límites y continuidad",
         "subtopic": "continuidad",
@@ -1344,7 +1344,7 @@
     },
     {
         "id": "PC11-q117",
-        "content": "Una escalera de 10 m está apoyada en una pared. La base se desliza a 1 m/s. ¿A qué tasa baja la parte superior cuando la base está a 6 m de la pared?",
+        "content": "Una escalera de 10 m está apoyada en una pared. La base se aleja de la pared a 1 m/s. ¿A qué tasa cambia la altura de la parte superior cuando la base está a 6 m de la pared?",
         "difficulty": 1250,
         "topic": "Aplicaciones de la derivada",
         "subtopic": "movimiento y razón de cambio",
@@ -1599,17 +1599,17 @@
     },
     {
         "id": "PC11-q133",
-        "content": "Los puntos de inflexión de $f(x) = x^3 - 3x^2 + 2$ se encuentran donde:",
+        "content": "¿En qué valor de $x$ tiene $f(x) = x^3 - 3x^2 + 2$ un punto de inflexión?",
         "difficulty": 1100,
         "topic": "Aplicaciones de la derivada",
         "subtopic": "crecimiento y concavidad",
         "options": [
-            "$f''(x) = 0$, es decir $x = 1$",
-            "$f'(x) = 0$",
-            "$x = 0$",
-            "$x = 2$"
+            "En $x = 1$",
+            "En $x = 0$ y en $x = 2$",
+            "En $x = 0$",
+            "En $x = 2$"
         ],
-        "correct_option": "$f''(x) = 0$, es decir $x = 1$",
+        "correct_option": "En $x = 1$",
         "tags": [
             "Rutina"
         ]
@@ -1689,12 +1689,12 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "crecimiento y concavidad",
         "options": [
-            "$(-\\infty, -2) \\cup (2, \\infty)$",
+            "$(-\\infty, -2)$ y $(2, \\infty)$",
             "$(-2, 2)$",
             "$(0, \\infty)$",
             "$(-\\infty, 0)$"
         ],
-        "correct_option": "$(-\\infty, -2) \\cup (2, \\infty)$",
+        "correct_option": "$(-\\infty, -2)$ y $(2, \\infty)$",
         "tags": [
             "Rutina"
         ]
@@ -1921,14 +1921,14 @@
         ]
     },
     {
-        "id": "PC11-41de2eba98",
+        "id": "PC11-4c23559149",
         "content": "Si $e^{y}=x$ (con $x>0$), derivando implícitamente se obtiene:",
         "difficulty": 950,
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
             "$y'=\\dfrac1x$",
-            "$y'=e^{y}$",
+            "$y'=\\ln x$",
             "$y'=x$",
             "$y'=e^{-x}$"
         ],
@@ -1938,18 +1938,18 @@
         ]
     },
     {
-        "id": "PC11-8d0a5a46c9",
+        "id": "PC11-76ca885e35",
         "content": "Pedro deriva implícitamente $y^3+x=2$ y escribe $3y^2+1=0$. ¿Qué se puede afirmar?",
         "difficulty": 1100,
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+            "Le falta el factor $y'$: debía escribir $3y^2\\,y'+1=0$",
             "Está bien: de $3y^2+1=0$ se despeja $y'$",
             "El error es que la derivada de $2$ es $2$",
             "El error es que $x$ debía derivarse como $0$"
         ],
-        "correct_option": "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+        "correct_option": "Le falta el factor $y'$: debía escribir $3y^2\\,y'+1=0$",
         "tags": [
             "Argumentación"
         ]
@@ -2023,18 +2023,18 @@
         ]
     },
     {
-        "id": "PC11-ae05738fc7",
+        "id": "PC11-09c97bb359",
         "content": "Lucía dice: «si $f$ es un polinomio de grado $4$, entonces $f^{(5)}(x)=0$ para todo $x$». ¿Qué se puede afirmar?",
         "difficulty": 1150,
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
-            "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+            "Tiene razón: la cuarta derivada es constante y la quinta es $0$",
             "No: la quinta derivada es una constante distinta de $0$",
             "Solo es cierto si el coeficiente de $x^4$ es $1$",
             "No: las derivadas de un polinomio nunca dan $0$"
         ],
-        "correct_option": "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+        "correct_option": "Tiene razón: la cuarta derivada es constante y la quinta es $0$",
         "tags": [
             "Argumentación"
         ]
@@ -2211,8 +2211,8 @@
         ]
     },
     {
-        "id": "PC11-c137049317",
-        "content": "Para hallar el valor máximo de $f(x) = x^3 - 12x$ en $[-3, 5]$, Lina hace: $f'(x) = 3x^2 - 12 = 0$, $x = \\pm 2$; $f''(-2) = -12 < 0$, así que el máximo es $f(-2) = 16$. ¿Qué se puede afirmar?",
+        "id": "PC11-829f472d83",
+        "content": "Para hallar el valor máximo de $f(x) = x^3 - 12x$ en $[-3, 5]$, Lina deriva, $f'(x) = 3x^2 - 12$, iguala a cero y obtiene $x = \\pm 2$; como $f''(-2) = -12 < 0$, concluye que el máximo es $f(-2) = 16$. ¿Qué se puede afirmar?",
         "difficulty": 1050,
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
@@ -2263,8 +2263,8 @@
         ]
     },
     {
-        "id": "PC11-5cb21af61e",
-        "content": "La figura muestra la velocidad $v(t)$ de un carrito que se mueve en línea recta durante $4$ segundos. ¿Qué afirmación es correcta?",
+        "id": "PC11-2f0ff47548",
+        "content": "La figura muestra la velocidad $v(t)$ de un carrito que se mueve en línea recta durante $4$ segundos. En cada tramo, la distancia recorrida es el área entre la gráfica de $v$ y el eje $t$. ¿Qué afirmación es correcta?",
         "difficulty": 1000,
         "topic": "Aplicaciones de la derivada",
         "subtopic": "movimiento y razón de cambio",
@@ -2299,7 +2299,7 @@
         "image_url": "items/assets/precalculo/calidad_derivada_01_01.webp"
     },
     {
-        "id": "PC11-e33b0dd911",
+        "id": "PC11-24a2bbf235",
         "content": "Sofía dice: «La recta $y = 3x - 2$ no puede ser la tangente a $y = x^3$ en $x = 1$, porque vuelve a cortar la curva en $x = -2$». ¿Qué se puede afirmar?",
         "difficulty": 1050,
         "topic": "La derivada",
@@ -2307,27 +2307,27 @@
         "options": [
             "Tiene razón: una recta tangente toca la curva en un solo punto",
             "Tiene razón: la tangente en $x = 1$ es $y = x$, con pendiente $f(1) = 1$",
-            "Se equivoca: la tangente en $x = 1$ pasa por $(1, 1)$ con pendiente $3$, y es $y = 3x - 2$; que vuelva a cortar la curva lejos de ese punto no impide que sea tangente",
+            "Se equivoca: $y = 3x - 2$ sí es la tangente; cortar la curva lejos de $x = 1$ no lo impide",
             "Tiene razón: la tangente en $x = 1$ es $y = 3x^2(x - 1) + 1$"
         ],
-        "correct_option": "Se equivoca: la tangente en $x = 1$ pasa por $(1, 1)$ con pendiente $3$, y es $y = 3x - 2$; que vuelva a cortar la curva lejos de ese punto no impide que sea tangente",
+        "correct_option": "Se equivoca: $y = 3x - 2$ sí es la tangente; cortar la curva lejos de $x = 1$ no lo impide",
         "tags": [
             "Argumentación"
         ]
     },
     {
-        "id": "PC11-9e9d9f5d66",
+        "id": "PC11-6bb39ba03d",
         "content": "Sea $f(x) = x^2$ si $x \\leq 1$ y $f(x) = 3x - 2$ si $x > 1$. Andrés dice: «$f$ es continua en $x = 1$, así que es derivable allí y tiene una tangente única en $(1, 1)$». ¿Qué se puede afirmar?",
         "difficulty": 1200,
         "topic": "La derivada",
         "subtopic": "definición y recta tangente",
         "options": [
             "Tiene razón: toda función continua en un punto es derivable allí",
-            "Se equivoca: es continua en $1$, pero la pendiente por la izquierda es $2$ y por la derecha $3$; como no coinciden, $f$ no es derivable en $1$",
+            "Se equivoca: las pendientes laterales en $1$ son $2$ y $3$; no es derivable allí",
             "Tiene razón: la tangente es $y = x$, con pendiente $f(1) = 1$",
             "Tiene razón: por la izquierda la pendiente es $2$, así que la tangente es $y = 2x - 1$"
         ],
-        "correct_option": "Se equivoca: es continua en $1$, pero la pendiente por la izquierda es $2$ y por la derecha $3$; como no coinciden, $f$ no es derivable en $1$",
+        "correct_option": "Se equivoca: las pendientes laterales en $1$ son $2$ y $3$; no es derivable allí",
         "tags": [
             "Argumentación"
         ]
@@ -2350,7 +2350,7 @@
         ]
     },
     {
-        "id": "PC11-601738c57a",
+        "id": "PC11-311a8af582",
         "content": "Juan dice: «La derivada de $y = \\dfrac{1}{x^3}$ es $y' = \\dfrac{1}{3x^2}$». ¿Qué se puede afirmar?",
         "difficulty": 1000,
         "topic": "La derivada",
@@ -2359,9 +2359,9 @@
             "Tiene razón: se deriva el denominador y se deja la fracción",
             "Se equivoca: $y' = x^{-4}$",
             "Se equivoca: $y' = 0$, porque la derivada del numerador es $0$",
-            "Se equivoca: $\\dfrac{1}{x^3} = x^{-3}$, así que $y' = -3x^{-4} = -\\dfrac{3}{x^4}$"
+            "Se equivoca: como $\\dfrac{1}{x^3}=x^{-3}$, $y'=-\\dfrac{3}{x^4}$"
         ],
-        "correct_option": "Se equivoca: $\\dfrac{1}{x^3} = x^{-3}$, así que $y' = -3x^{-4} = -\\dfrac{3}{x^4}$",
+        "correct_option": "Se equivoca: como $\\dfrac{1}{x^3}=x^{-3}$, $y'=-\\dfrac{3}{x^4}$",
         "tags": [
             "Argumentación"
         ]
@@ -2384,7 +2384,7 @@
         ]
     },
     {
-        "id": "PC11-d8a26e1eb2",
+        "id": "PC11-bc5257aaa0",
         "content": "Ana deriva $y = \\sin^2(3x)$ y obtiene $y' = 2\\sin(3x)\\cos(3x)$. ¿Qué se puede afirmar?",
         "difficulty": 1200,
         "topic": "La derivada",
@@ -2392,7 +2392,7 @@
         "options": [
             "Está bien: ya derivó el cuadrado y el seno",
             "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
-            "Se equivoca: $y' = 2\\cos(3x)\\cdot 3 = 6\\cos(3x)$",
+            "Se equivoca: $y' = 6\\cos(3x)$",
             "Se equivoca: $y' = 2\\sin(3x) + \\cos(3x) + 3$"
         ],
         "correct_option": "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
@@ -2436,18 +2436,18 @@
         ]
     },
     {
-        "id": "PC11-99f5e8658e",
+        "id": "PC11-2c12973624",
         "content": "Valeria dice: «Si $y = \\ln(\\cos x)$, entonces $y' = \\dfrac{1}{\\cos x}$». ¿Qué se puede afirmar?",
         "difficulty": 1150,
         "topic": "La derivada",
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
             "Tiene razón: la derivada de $\\ln u$ es $\\dfrac{1}{u}$",
-            "Se equivoca: $y' = \\dfrac{\\sin x}{\\cos x} = \\tan x$",
-            "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$; $y' = -\\dfrac{\\sin x}{\\cos x} = -\\tan x$",
+            "Se equivoca: falta multiplicar por $(\\cos x)' = \\sin x$, así que $y' = \\tan x$",
+            "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$, así que $y' = -\\tan x$",
             "Se equivoca: $y' = \\ln(\\cos x)\\cdot(-\\sin x)$"
         ],
-        "correct_option": "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$; $y' = -\\dfrac{\\sin x}{\\cos x} = -\\tan x$",
+        "correct_option": "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$, así que $y' = -\\tan x$",
         "tags": [
             "Argumentación"
         ]
@@ -3219,13 +3219,13 @@
         ]
     },
     {
-        "id": "PC11-0800392c6b",
+        "id": "PC11-6ec2d0e10b",
         "content": "Un ahorro crece un $10\\,\\%$ anual compuesto. Sofía dice: «en $7$ años se duplica». ¿Qué se le responde?",
         "difficulty": 1300,
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
-            "No: $t=\\dfrac{\\log 2}{\\log 1{,}1}=\\log\\dfrac{2}{1{,}1}\\approx 0{,}26$ años.",
+            "No: como $\\dfrac{\\log 2}{\\log 1{,}1}$ es $\\log\\dfrac{2}{1{,}1}$, $t\\approx 0{,}26$ años.",
             "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.",
             "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
             "No: $10\\,\\%$ durante $7$ años es $70\\,\\%$; para duplicarse hacen falta $10$ años."
@@ -3576,8 +3576,8 @@
         ]
     },
     {
-        "id": "PC11-173457e6d1",
-        "content": "Una longitud se reporta como $12{,}4$ cm, redondeada a la décima. ¿Qué se sabe de la longitud real $\\ell$?",
+        "id": "PC11-0891ccf51c",
+        "content": "Una longitud se reporta como $12{,}4$ cm, redondeada a la décima. ¿Cuáles son exactamente todos los valores posibles de la longitud real $\\ell$?",
         "difficulty": 900,
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
@@ -3695,18 +3695,18 @@
         ]
     },
     {
-        "id": "PC11-39424ddc9c",
-        "content": "Sea $f(x)=ax+1$ si $x<2$ y $f(x)=x^2-a$ si $x\\ge2$. ¿Para qué valor de $a$ es $f$ continua en todo $\\mathbb{R}$?",
+        "id": "PC11-80f86db854",
+        "content": "Sea $f(x)=ax-2$ si $x<2$ y $f(x)=x^2-a$ si $x\\ge2$. ¿Para qué valor de $a$ es $f$ continua en todo $\\mathbb{R}$?",
         "difficulty": 1250,
         "topic": "Límites y continuidad",
         "subtopic": "continuidad",
         "options": [
-            "$a=3$",
+            "$a=6$",
             "Para ningún $a$: un trozo es una recta y el otro una parábola.",
             "Para cualquier $a$: cada trozo es continuo.",
-            "$a=1$"
+            "$a=2$"
         ],
-        "correct_option": "$a=1$",
+        "correct_option": "$a=2$",
         "tags": [
             "Argumentación"
         ]
@@ -4035,8 +4035,8 @@
         ]
     },
     {
-        "id": "PC11-7e012550ca",
-        "content": "Un faro en el origen ilumina hasta $8$ km. Un barco está en $(r,\\theta)=\\left(10,\\frac{\\pi}{6}\\right)$ y otro en $\\left(6,\\frac{4\\pi}{3}\\right)$, en kilómetros. ¿Qué es correcto?",
+        "id": "PC11-ee4f3791ed",
+        "content": "Un faro en el origen ilumina hasta $8$ km. Un barco está en $(r,\\theta)=\\left(10,\\frac{\\pi}{6}\\right)$ y otro en $\\left(6,\\frac{4\\pi}{3}\\right)$, en kilómetros. ¿Qué barcos están dentro del alcance del faro?",
         "difficulty": 1250,
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
@@ -4044,9 +4044,9 @@
             "Solo el primero, porque su ángulo es menor",
             "Los dos, porque sus ángulos están entre $0$ y $2\\pi$",
             "Ninguno, porque el segundo está en el tercer cuadrante",
-            "Solo el segundo barco está dentro del alcance del faro"
+            "Solo el segundo, porque está a $6$ km del faro y $6\\le8$"
         ],
-        "correct_option": "Solo el segundo barco está dentro del alcance del faro",
+        "correct_option": "Solo el segundo, porque está a $6$ km del faro y $6\\le8$",
         "tags": [
             "Modelación"
         ]
@@ -4239,15 +4239,15 @@
         ]
     },
     {
-        "id": "PC11-16ab3f83fb",
+        "id": "PC11-2ef413e94c",
         "content": "Si $f'(x)=x^3$, Iván dice que $f$ tiene un punto de inflexión en $x=0$, porque $f'(0)=0$. ¿Qué es correcto?",
         "difficulty": 1300,
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
             "Tiene razón: $f'(0)=0$ indica inflexión",
-            "Hay un máximo local",
-            "No pasa nada en $x=0$",
+            "Hay un máximo local: $f'$ pasa de positiva a negativa",
+            "No hay extremo: $f'$ no cambia de signo en $x=0$",
             "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva"
         ],
         "correct_option": "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva",
@@ -4545,18 +4545,18 @@
         ]
     },
     {
-        "id": "PC11-f410111621",
+        "id": "PC11-7eaef12fac",
         "content": "Un laboratorio acepta discos cuyo diámetro difiera de $200$ mm en, como máximo, $3$ mm. Si el diámetro $d$ se reporta en centímetros, ¿qué intervalo de valores se acepta?",
         "difficulty": 1300,
         "topic": "Números reales y desigualdades",
         "subtopic": "valor absoluto",
         "options": [
-            "$[197,203]$",
-            "$[19{,}7,20{,}3]$",
-            "$(-\\infty,19{,}7]\\cup[20{,}3,\\infty)$",
-            "$(-\\infty,-19{,}7]$"
+            "$[197;\\ 203]$",
+            "$[19{,}7;\\ 20{,}3]$",
+            "$(-\\infty;\\ 19{,}7]\\cup[20{,}3;\\ \\infty)$",
+            "$(-\\infty;\\ -19{,}7]$"
         ],
-        "correct_option": "$[19{,}7,20{,}3]$",
+        "correct_option": "$[19{,}7;\\ 20{,}3]$",
         "tags": [
             "Modelación"
         ]
@@ -4647,8 +4647,8 @@
         ]
     },
     {
-        "id": "PC11-841e39871e",
-        "content": "Una reserva de $80\\,000$ pesos paga un servicio a $5\\,000$ pesos por hora y debe conservar al menos $20\\,000$ pesos al finalizar. Para la duración real $h\\geq0$, se exige además que el exceso respecto a $4$ horas sea positivo. ¿Qué intervalo de duraciones cumple ambas condiciones?",
+        "id": "PC11-0cdd38be47",
+        "content": "Una reserva de $80\\,000$ pesos paga un servicio a $5\\,000$ pesos por hora y debe conservar al menos $20\\,000$ pesos al finalizar. Además, el servicio debe durar más de $4$ horas. Si $h\\geq0$ es la duración en horas, ¿qué intervalo de duraciones cumple ambas condiciones?",
         "difficulty": 1100,
         "topic": "Números reales y desigualdades",
         "subtopic": "inecuaciones",
@@ -4852,5 +4852,312 @@
             "Interpretación"
         ],
         "image_url": "items/assets/precalculo/transformaciones_01_05.webp"
+    },
+    {
+        "id": "PC11-0800392c6b",
+        "content": "Un ahorro crece un $10\\,\\%$ anual compuesto. Sofía dice: «en $7$ años se duplica». ¿Qué se le responde?",
+        "difficulty": 1300,
+        "topic": "Funciones",
+        "subtopic": "exponencial y logarítmica",
+        "options": [
+            "No: $t=\\dfrac{\\log 2}{\\log 1{,}1}=\\log\\dfrac{2}{1{,}1}\\approx 0{,}26$ años.",
+            "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.",
+            "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
+            "No: $10\\,\\%$ durante $7$ años es $70\\,\\%$; para duplicarse hacen falta $10$ años."
+        ],
+        "correct_option": "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-16ab3f83fb",
+        "content": "Si $f'(x)=x^3$, Iván dice que $f$ tiene un punto de inflexión en $x=0$, porque $f'(0)=0$. ¿Qué es correcto?",
+        "difficulty": 1300,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "gráfica a partir de la derivada",
+        "options": [
+            "Tiene razón: $f'(0)=0$ indica inflexión",
+            "Hay un máximo local",
+            "No pasa nada en $x=0$",
+            "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva"
+        ],
+        "correct_option": "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-173457e6d1",
+        "content": "Una longitud se reporta como $12{,}4$ cm, redondeada a la décima. ¿Qué se sabe de la longitud real $\\ell$?",
+        "difficulty": 900,
+        "topic": "Límites y continuidad",
+        "subtopic": "error y precisión",
+        "options": [
+            "$12{,}3\\le\\ell\\le12{,}5$",
+            "$12{,}35\\le\\ell<12{,}45$",
+            "$12{,}4\\le\\ell<12{,}5$",
+            "$\\ell=12{,}4$ exactamente"
+        ],
+        "correct_option": "$12{,}35\\le\\ell<12{,}45$",
+        "tags": [
+            "Rutina"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-39424ddc9c",
+        "content": "Sea $f(x)=ax+1$ si $x<2$ y $f(x)=x^2-a$ si $x\\ge2$. ¿Para qué valor de $a$ es $f$ continua en todo $\\mathbb{R}$?",
+        "difficulty": 1250,
+        "topic": "Límites y continuidad",
+        "subtopic": "continuidad",
+        "options": [
+            "$a=3$",
+            "Para ningún $a$: un trozo es una recta y el otro una parábola.",
+            "Para cualquier $a$: cada trozo es continuo.",
+            "$a=1$"
+        ],
+        "correct_option": "$a=1$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-41de2eba98",
+        "content": "Si $e^{y}=x$ (con $x>0$), derivando implícitamente se obtiene:",
+        "difficulty": 950,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "$y'=\\dfrac1x$",
+            "$y'=e^{y}$",
+            "$y'=x$",
+            "$y'=e^{-x}$"
+        ],
+        "correct_option": "$y'=\\dfrac1x$",
+        "tags": [
+            "Rutina"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-5cb21af61e",
+        "content": "La figura muestra la velocidad $v(t)$ de un carrito que se mueve en línea recta durante $4$ segundos. ¿Qué afirmación es correcta?",
+        "difficulty": 1000,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "movimiento y razón de cambio",
+        "options": [
+            "Entre $t = 0$ y $t = 4$ s recorre $0$ m, porque termina donde empezó",
+            "Entre $t = 2$ y $t = 4$ s va frenando, porque su velocidad es negativa",
+            "Entre $t = 0$ y $t = 4$ s recorre $8$ m, aunque termina en el punto de partida",
+            "En $t = 2$ s está de vuelta en el punto de partida, porque la gráfica corta el eje"
+        ],
+        "correct_option": "Entre $t = 0$ y $t = 4$ s recorre $8$ m, aunque termina en el punto de partida",
+        "tags": [
+            "Interpretación"
+        ],
+        "image_url": "items/assets/precalculo/calidad_aplicaciones_01_07.webp",
+        "retired": true
+    },
+    {
+        "id": "PC11-601738c57a",
+        "content": "Juan dice: «La derivada de $y = \\dfrac{1}{x^3}$ es $y' = \\dfrac{1}{3x^2}$». ¿Qué se puede afirmar?",
+        "difficulty": 1000,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "Tiene razón: se deriva el denominador y se deja la fracción",
+            "Se equivoca: $y' = x^{-4}$",
+            "Se equivoca: $y' = 0$, porque la derivada del numerador es $0$",
+            "Se equivoca: $\\dfrac{1}{x^3} = x^{-3}$, así que $y' = -3x^{-4} = -\\dfrac{3}{x^4}$"
+        ],
+        "correct_option": "Se equivoca: $\\dfrac{1}{x^3} = x^{-3}$, así que $y' = -3x^{-4} = -\\dfrac{3}{x^4}$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-7e012550ca",
+        "content": "Un faro en el origen ilumina hasta $8$ km. Un barco está en $(r,\\theta)=\\left(10,\\frac{\\pi}{6}\\right)$ y otro en $\\left(6,\\frac{4\\pi}{3}\\right)$, en kilómetros. ¿Qué es correcto?",
+        "difficulty": 1250,
+        "topic": "Funciones",
+        "subtopic": "coordenadas polares",
+        "options": [
+            "Solo el primero, porque su ángulo es menor",
+            "Los dos, porque sus ángulos están entre $0$ y $2\\pi$",
+            "Ninguno, porque el segundo está en el tercer cuadrante",
+            "Solo el segundo barco está dentro del alcance del faro"
+        ],
+        "correct_option": "Solo el segundo barco está dentro del alcance del faro",
+        "tags": [
+            "Modelación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-841e39871e",
+        "content": "Una reserva de $80\\,000$ pesos paga un servicio a $5\\,000$ pesos por hora y debe conservar al menos $20\\,000$ pesos al finalizar. Para la duración real $h\\geq0$, se exige además que el exceso respecto a $4$ horas sea positivo. ¿Qué intervalo de duraciones cumple ambas condiciones?",
+        "difficulty": 1100,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "inecuaciones",
+        "options": [
+            "$[12,\\infty)$",
+            "$[0,4)$",
+            "$[0,12]$",
+            "$(4,12]$"
+        ],
+        "correct_option": "$(4,12]$",
+        "tags": [
+            "Modelación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-8d0a5a46c9",
+        "content": "Pedro deriva implícitamente $y^3+x=2$ y escribe $3y^2+1=0$. ¿Qué se puede afirmar?",
+        "difficulty": 1100,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+            "Está bien: de $3y^2+1=0$ se despeja $y'$",
+            "El error es que la derivada de $2$ es $2$",
+            "El error es que $x$ debía derivarse como $0$"
+        ],
+        "correct_option": "Le falta multiplicar $3y^2$ por $y'$: queda $3y^2\\,y'+1=0$, es decir, $y'=-\\dfrac{1}{3y^2}$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-99f5e8658e",
+        "content": "Valeria dice: «Si $y = \\ln(\\cos x)$, entonces $y' = \\dfrac{1}{\\cos x}$». ¿Qué se puede afirmar?",
+        "difficulty": 1150,
+        "topic": "La derivada",
+        "subtopic": "derivadas de funciones trascendentes",
+        "options": [
+            "Tiene razón: la derivada de $\\ln u$ es $\\dfrac{1}{u}$",
+            "Se equivoca: $y' = \\dfrac{\\sin x}{\\cos x} = \\tan x$",
+            "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$; $y' = -\\dfrac{\\sin x}{\\cos x} = -\\tan x$",
+            "Se equivoca: $y' = \\ln(\\cos x)\\cdot(-\\sin x)$"
+        ],
+        "correct_option": "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$; $y' = -\\dfrac{\\sin x}{\\cos x} = -\\tan x$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-9e9d9f5d66",
+        "content": "Sea $f(x) = x^2$ si $x \\leq 1$ y $f(x) = 3x - 2$ si $x > 1$. Andrés dice: «$f$ es continua en $x = 1$, así que es derivable allí y tiene una tangente única en $(1, 1)$». ¿Qué se puede afirmar?",
+        "difficulty": 1200,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "Tiene razón: toda función continua en un punto es derivable allí",
+            "Se equivoca: es continua en $1$, pero la pendiente por la izquierda es $2$ y por la derecha $3$; como no coinciden, $f$ no es derivable en $1$",
+            "Tiene razón: la tangente es $y = x$, con pendiente $f(1) = 1$",
+            "Tiene razón: por la izquierda la pendiente es $2$, así que la tangente es $y = 2x - 1$"
+        ],
+        "correct_option": "Se equivoca: es continua en $1$, pero la pendiente por la izquierda es $2$ y por la derecha $3$; como no coinciden, $f$ no es derivable en $1$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-ae05738fc7",
+        "content": "Lucía dice: «si $f$ es un polinomio de grado $4$, entonces $f^{(5)}(x)=0$ para todo $x$». ¿Qué se puede afirmar?",
+        "difficulty": 1150,
+        "topic": "La derivada",
+        "subtopic": "reglas de derivación",
+        "options": [
+            "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+            "No: la quinta derivada es una constante distinta de $0$",
+            "Solo es cierto si el coeficiente de $x^4$ es $1$",
+            "No: las derivadas de un polinomio nunca dan $0$"
+        ],
+        "correct_option": "Tiene razón: cada derivada baja el grado en $1$, la cuarta derivada es una constante y la quinta es $0$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-c137049317",
+        "content": "Para hallar el valor máximo de $f(x) = x^3 - 12x$ en $[-3, 5]$, Lina hace: $f'(x) = 3x^2 - 12 = 0$, $x = \\pm 2$; $f''(-2) = -12 < 0$, así que el máximo es $f(-2) = 16$. ¿Qué se puede afirmar?",
+        "difficulty": 1050,
+        "topic": "Aplicaciones de la derivada",
+        "subtopic": "extremos y optimización",
+        "options": [
+            "Tiene razón: $f''(-2) < 0$ garantiza que $f(-2)$ es el mayor valor de $f$",
+            "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$",
+            "Tiene razón: $f(-2) = 16$ es mayor que $f(2) = -16$, el otro punto crítico",
+            "Se equivoca: lo que se pide es el valor de $x$, así que la respuesta es $-2$"
+        ],
+        "correct_option": "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-d8a26e1eb2",
+        "content": "Ana deriva $y = \\sin^2(3x)$ y obtiene $y' = 2\\sin(3x)\\cos(3x)$. ¿Qué se puede afirmar?",
+        "difficulty": 1200,
+        "topic": "La derivada",
+        "subtopic": "regla de la cadena",
+        "options": [
+            "Está bien: ya derivó el cuadrado y el seno",
+            "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
+            "Se equivoca: $y' = 2\\cos(3x)\\cdot 3 = 6\\cos(3x)$",
+            "Se equivoca: $y' = 2\\sin(3x) + \\cos(3x) + 3$"
+        ],
+        "correct_option": "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-e33b0dd911",
+        "content": "Sofía dice: «La recta $y = 3x - 2$ no puede ser la tangente a $y = x^3$ en $x = 1$, porque vuelve a cortar la curva en $x = -2$». ¿Qué se puede afirmar?",
+        "difficulty": 1050,
+        "topic": "La derivada",
+        "subtopic": "definición y recta tangente",
+        "options": [
+            "Tiene razón: una recta tangente toca la curva en un solo punto",
+            "Tiene razón: la tangente en $x = 1$ es $y = x$, con pendiente $f(1) = 1$",
+            "Se equivoca: la tangente en $x = 1$ pasa por $(1, 1)$ con pendiente $3$, y es $y = 3x - 2$; que vuelva a cortar la curva lejos de ese punto no impide que sea tangente",
+            "Tiene razón: la tangente en $x = 1$ es $y = 3x^2(x - 1) + 1$"
+        ],
+        "correct_option": "Se equivoca: la tangente en $x = 1$ pasa por $(1, 1)$ con pendiente $3$, y es $y = 3x - 2$; que vuelva a cortar la curva lejos de ese punto no impide que sea tangente",
+        "tags": [
+            "Argumentación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "PC11-f410111621",
+        "content": "Un laboratorio acepta discos cuyo diámetro difiera de $200$ mm en, como máximo, $3$ mm. Si el diámetro $d$ se reporta en centímetros, ¿qué intervalo de valores se acepta?",
+        "difficulty": 1300,
+        "topic": "Números reales y desigualdades",
+        "subtopic": "valor absoluto",
+        "options": [
+            "$[197,203]$",
+            "$[19{,}7,20{,}3]$",
+            "$(-\\infty,19{,}7]\\cup[20{,}3,\\infty)$",
+            "$(-\\infty,-19{,}7]$"
+        ],
+        "correct_option": "$[19{,}7,20{,}3]$",
+        "tags": [
+            "Modelación"
+        ],
+        "retired": true
     }
 ]

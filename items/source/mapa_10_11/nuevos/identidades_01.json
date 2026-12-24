@@ -238,7 +238,7 @@
    "nivel": "N3",
    "topic": "Identidades y ecuaciones trigonométricas",
    "subtopic": "verificación de identidades",
-   "content": "Con $\\sin x\\cos x\\ne0$, se transforma $E=(\\sin x+\\cos x)^2/\\sin^2x$. Paso 1: $E=(1+\\cot x)^2$. Paso 2: $E=1+2\\cot x+\\cot^2x$. Paso 3: $E=\\csc^2x+2\\cot x$. Paso 4: $E=\\sec^2x+2\\cot x$. ¿Dónde aparece el primer error?",
+   "content": "Con $\\sin x\\cos x\\ne0$, se transforma $E=\\dfrac{(\\sin x+\\cos x)^2}{\\sin^2x}$ así: $\\begin{aligned}\\text{Paso 1: }E&=(1+\\cot x)^2\\\\\\text{Paso 2: }E&=1+2\\cot x+\\cot^2x\\\\\\text{Paso 3: }E&=\\csc^2x+2\\cot x\\\\\\text{Paso 4: }E&=\\sec^2x+2\\cot x\\end{aligned}$ ¿Dónde aparece el primer error?",
    "options": [
     "El paso 1: al cancelar el término seno, el cociente debería quedar solo $\\cos^2x$.",
     "El paso 2: el cuadrado debería quedar $1+\\cot^2x$, sin término doble.",
@@ -307,7 +307,7 @@
    "nivel": "N3",
    "topic": "Identidades y ecuaciones trigonométricas",
    "subtopic": "verificación de identidades",
-   "content": "Una igualdad trigonométrica se cumple para un valor permitido de x. ¿Cuál afirmación describe una manera lógicamente válida de decidir que NO es una identidad?",
+   "content": "Una igualdad trigonométrica se cumple para un valor permitido de $x$. ¿Cuál de estos razonamientos sobre ella es lógicamente válido?",
    "options": [
     "El primer valor que la cumple ya prueba que es identidad para todo x.",
     "Encontrar otro valor de su dominio en el que los miembros sean distintos: un solo contraejemplo basta para refutarla.",
@@ -330,7 +330,7 @@
    "nivel": "N3",
    "topic": "Identidades y ecuaciones trigonométricas",
    "subtopic": "verificación de identidades",
-   "content": "Con $\\sin x\\ne0$, se parte de $E=(\\sin x+\\cos x)/\\sin x$. Paso 1: $E=1+\\cot x$. Paso 2: $E^2=1+2\\cot x+\\cot^2x$. Paso 3: $E^2=\\csc^2x+2\\cot x$. Paso 4: $E=\\sqrt{\\csc^2x+2\\cot x}$. ¿Cuál es el primer paso que no vale para todo x del dominio?",
+   "content": "Con $\\sin x\\ne0$, se parte de $E=\\dfrac{\\sin x+\\cos x}{\\sin x}$: $\\begin{aligned}\\text{Paso 1: }E&=1+\\cot x\\\\\\text{Paso 2: }E^2&=1+2\\cot x+\\cot^2x\\\\\\text{Paso 3: }E^2&=\\csc^2x+2\\cot x\\\\\\text{Paso 4: }E&=\\sqrt{\\csc^2x+2\\cot x}\\end{aligned}$ ¿Cuál es el primer paso que no vale para todo $x$ del dominio?",
    "options": [
     "El paso 1: cancelar el seno como término de una suma debería dejar solamente $\\cos x$.",
     "El paso 2: elevar $1+\\cot x$ al cuadrado no produce el término $2\\cot x$.",

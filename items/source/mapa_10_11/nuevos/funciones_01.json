@@ -122,7 +122,7 @@
       "subtopic": "exponencial y logarítmica",
       "content": "Un ahorro crece un $10\\,\\%$ anual compuesto. Sofía dice: «en $7$ años se duplica». ¿Qué se le responde?",
       "options": [
-        "No: $t=\\dfrac{\\log 2}{\\log 1{,}1}=\\log\\dfrac{2}{1{,}1}\\approx 0{,}26$ años.",
+        "No: como $\\dfrac{\\log 2}{\\log 1{,}1}$ es $\\log\\dfrac{2}{1{,}1}$, $t\\approx 0{,}26$ años.",
         "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.",
         "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
         "No: $10\\,\\%$ durante $7$ años es $70\\,\\%$; para duplicarse hacen falta $10$ años."
@@ -132,8 +132,8 @@
       "demanda": "argumentacion",
       "distractores": {
         "No: $10\\,\\%$ durante $7$ años es $70\\,\\%$; para duplicarse hacen falta $10$ años.": "porcentaje_compuesto_como_lineal",
-        "No: $t=\\dfrac{\\log 2}{\\log 1{,}1}=\\log\\dfrac{2}{1{,}1}\\approx 0{,}26$ años.": "log_cociente_de_logs_como_log_del_cociente",
-        "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.": "exp_multiplica_base_por_exponente"
+        "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.": "exp_multiplica_base_por_exponente",
+        "No: como $\\dfrac{\\log 2}{\\log 1{,}1}$ es $\\log\\dfrac{2}{1{,}1}$, $t\\approx 0{,}26$ años.": "log_cociente_de_logs_como_log_del_cociente"
       },
       "solucion": "El capital se multiplica por $1{,}1$ cada año: $C(t)=C_0\\cdot 1{,}1^t$. $1{,}1^7\\approx 1{,}949$, todavía no el doble. De $1{,}1^t=2$: $t=\\log 2/\\log 1{,}1\\approx 7{,}27$ años, entre el año $7$ y el $8$. El interés compuesto duplica antes de $10$ años porque cada año gana intereses sobre los intereses.",
       "fuente": "propia"

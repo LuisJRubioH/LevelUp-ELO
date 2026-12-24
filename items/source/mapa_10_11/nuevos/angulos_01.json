@@ -383,7 +383,7 @@
    "options": [
     "$12$ rpm; los bordes comparten rapidez lineal, no rapidez angular.",
     "$30$ rpm; el contacto obliga a igualar las rpm.",
-    "$75$ rpm; se usa la relación incorrecta v = ω/r y se invierte para la otra pieza.",
+    "$75$ rpm; el engranaje grande gira más rápido porque su borde es más largo.",
     "$\\frac{2}{5}$ rpm; basta dar la razón entre los radios."
    ],
    "correct_option": "$12$ rpm; los bordes comparten rapidez lineal, no rapidez angular.",
@@ -391,8 +391,8 @@
    "demanda": "argumentacion",
    "distractores": {
     "$30$ rpm; el contacto obliga a igualar las rpm.": "poleas_con_la_misma_velocidad_angular",
-    "$75$ rpm; se usa la relación incorrecta v = ω/r y se invierte para la otra pieza.": "velocidad_lineal_divide_por_el_radio",
-    "$\\frac{2}{5}$ rpm; basta dar la razón entre los radios.": "habito_se_detiene_en_un_paso_intermedio"
+    "$\\frac{2}{5}$ rpm; basta dar la razón entre los radios.": "habito_se_detiene_en_un_paso_intermedio",
+    "$75$ rpm; el engranaje grande gira más rápido porque su borde es más largo.": "velocidad_lineal_divide_por_el_radio"
    },
    "solucion": "Sin deslizamiento $\\omega_1r_1=\\omega_2r_2$. La razón de radios es $4/10$, y la rapidez del grande es $30(4/10)=12$ rpm.",
    "fuente": "propia"
