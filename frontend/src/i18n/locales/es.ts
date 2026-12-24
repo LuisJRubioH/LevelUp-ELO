@@ -285,7 +285,7 @@ const es = {
       before: "Conviene haber visto antes",
       answers: "Respuestas: {{answers}} · correctas: {{correct}}.",
       noAnswers: "Aún no has practicado este subtema.",
-      doneRule: "Se completa con {{n}} respuestas y al menos 70 % correctas.",
+      doneRule: "Se completa con 4 aciertos en 5 respuestas seguidas, o con {{n}} respuestas y al menos 70 % correctas.",
       done: "¡Paso completado! Puedes seguir practicándolo cuando quieras.",
       practice: "Practicar",
       readCard: "Leer la ficha",

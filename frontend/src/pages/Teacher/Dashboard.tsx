@@ -19,6 +19,7 @@ import { useMutation, useQuery } from "@tanstack/react-query";
 import { RankPill } from "../../components/ELO/RankBadge";
 import {
   teacherApi,
+  type AttentionReason,
   type ConsoleBasis,
   type ConsoleFigures,
   type ConsoleWindow,
@@ -70,6 +71,28 @@ const accColor = (a: number) => (a >= 80 ? "#34d399" : a >= 65 ? "#fbbf24" : "#f
 const toPct = (a: number) => Math.round(a <= 1 ? a * 100 : a);
 const fmtLast = (s: string | null) => (s ? String(s).slice(0, 10) : "—");
 
+/** Spec 006 FR-135: the last answer in the teacher's own time — «hace N min» within the hour,
+ * «hoy 10:42» today, else the day; the date alone when the server sent no time. */
+function fmtLastAnswer(at: string | null | undefined, day: string | null, now = new Date()) {
+  if (!at) return fmtLast(day);
+  const when = new Date(at);
+  if (Number.isNaN(when.getTime())) return fmtLast(day);
+  const minutes = Math.floor((now.getTime() - when.getTime()) / 60_000);
+  if (minutes < 1) return "hace un momento";
+  if (minutes < 60) return `hace ${minutes} min`;
+  const hhmm = when.toLocaleTimeString("es-CO", { hour: "2-digit", minute: "2-digit", hour12: false });
+  if (when.toDateString() === now.toDateString()) return `hoy ${hhmm}`;
+  return fmtLast(day);
+}
+
+/** Spec 006 FR-134: the reason the server gave for «attention», in words. */
+function attentionLabel(reason: AttentionReason | undefined) {
+  if (!reason) return "⚠ Necesita atención";
+  if (reason.reason === "stuck") return reason.step ? `⚠ Trabado en «${reason.step}»` : "⚠ Trabado";
+  if (reason.reason === "inactive") return "⚠ Sin actividad";
+  return "⚠ Acierto bajo";
+}
+
 /* ── stat card ───────────────────────────────────────────────────────────── */
 function StatCard({
   ic,
@@ -100,10 +123,12 @@ function StatCard({
 function StudentsView({
   students,
   attention,
+  reasons,
   onSelect,
 }: {
   students: StudentSummary[];
   attention: Set<number>;
+  reasons: Record<string, AttentionReason>;
   onSelect: (s: StudentSummary) => void;
 }) {
   const [q, setQ] = useState("");
@@ -187,8 +212,8 @@ function StudentsView({
                   </div>
                 </div>
                 <div className="stu-last">
-                  {fmtLast(s.last_activity)}
-                  {attn ? <span className="flag">⚠ Necesita atención</span> : null}
+                  {fmtLastAnswer(s.last_answer_at, s.last_activity)}
+                  {attn ? <span className="flag">{attentionLabel(reasons[String(s.user_id)])}</span> : null}
                 </div>
                 <button className="stu-go" title="Ver perfil" onClick={() => onSelect(s)}>
                   ›
@@ -443,6 +468,63 @@ function StudentSubtopicSection({ studentId }: { studentId: number }) {
   );
 }
 
+const ROUTE_STATE: Record<string, string> = {
+  completed: "Completado",
+  current: "En este paso",
+  available: "Abierto",
+  blocked: "Bloqueado",
+};
+
+/** Spec 008 FR-131: the student's steps of the 10.° and 11.° route, as their map shows them —
+ * steps done, the step they are on and each step's answers. Hidden for a course without a route. */
+function StudentRouteSection({ studentId, courseId }: { studentId: number; courseId: string }) {
+  const q = useQuery({
+    queryKey: ["teacher-student-route", studentId, courseId],
+    queryFn: () => teacherApi.studentRoute(studentId, courseId),
+    retry: false,
+  });
+  // A course without a 10.° and 11.° route is 404; anything not shaped as a route shows nothing.
+  if (q.isError || (q.data && !Array.isArray(q.data.steps))) return null;
+  if (q.isLoading || !q.data) {
+    return (
+      <div className="sd-section">
+        <h4>Pasos del mapa</h4>
+        <p className="sd-ai-hint">Cargando…</p>
+      </div>
+    );
+  }
+  const { done, total, steps } = q.data;
+  const current = steps.find((s) => s.state === "current");
+  return (
+    <div className="sd-section">
+      <h4>
+        Pasos del mapa · {done} de {total}
+      </h4>
+      <p className="sd-ai-hint">
+        {current ? `Va en: ${current.title}.` : "Completó todos los pasos."} La columna de la
+        derecha son las respuestas correctas de cada paso.
+      </p>
+      <ul className="sd-path">
+        {steps.map((s, i) => (
+          <li key={s.step_id}>
+            {(i === 0 || steps[i - 1].unit !== s.unit) && (
+              <p className="sd-route-unit">{s.unit_title}</p>
+            )}
+            <div className={`sd-path-row sd-route-row st-row-${s.state}`}>
+              <span className="t">
+                {s.kind === "lesson" ? "📖 " : ""}
+                {s.title}
+              </span>
+              <span className={`st st-${s.state}`}>{ROUTE_STATE[s.state] ?? s.state}</span>
+              <span className="n">{s.kind === "lesson" ? "" : `${s.correct}/${s.answers}`}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 /** Spec 003 L4 (FR-042): the student's path, data first (D3) — one row per node with activity,
  * the answer history unfolded on demand. Right or wrong and the tag; never the value (N11). */
 function StudentPathSection({ studentId, courseId }: { studentId: number; courseId: string }) {
@@ -655,6 +737,7 @@ function StudentDrawer({
         </div>
 
         {courseId && <StudentPathSection studentId={student.user_id} courseId={courseId} />}
+        {courseId && <StudentRouteSection studentId={student.user_id} courseId={courseId} />}
         <StudentSubtopicSection studentId={student.user_id} />
         {courseId && <StudentKatiaSection studentId={student.user_id} courseId={courseId} />}
         <StudentLeagueSection studentId={student.user_id} />
@@ -743,6 +826,7 @@ export function TeacherDashboard() {
     queryKey: ["teacher-dashboard", days],
     queryFn: () => teacherApi.dashboard(days),
     staleTime: 60_000,
+    refetchInterval: 60_000, // spec 006 FR-135: during a class the panel follows the group
     placeholderData: (previous) => previous, // keep the screen while another window loads
   });
 
@@ -752,7 +836,8 @@ export function TeacherDashboard() {
   // The whole set, or one group's figures; a student in two of the teacher's groups is in both.
   const figures =
     (groupId === "all" ? summary : summary?.groups?.[String(groupId)]) ?? NO_FIGURES;
-  const attention = useMemo(() => new Set(summary?.attention ?? []), [summary]);
+  // Spec 006 FR-133: the chosen set's own list — a group judges a step of its own course.
+  const attention = useMemo(() => new Set(figures.attention), [figures]);
 
   const { filtered, ranked } = useMemo(() => {
     const byId = new Map(students.map((s) => [s.user_id, s] as const));
@@ -868,7 +953,12 @@ export function TeacherDashboard() {
       </div>
 
       {tab === "estudiantes" ? (
-        <StudentsView students={filtered} attention={attention} onSelect={setSelected} />
+        <StudentsView
+          students={filtered}
+          attention={attention}
+          reasons={figures.attention_reasons ?? {}}
+          onSelect={setSelected}
+        />
       ) : tab === "ranking" ? (
         <RankingView ranked={ranked} basis={figures.basis} />
       ) : (

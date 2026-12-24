@@ -51,6 +51,8 @@ export interface StudentSummary {
   total_attempts: number;
   accuracy: number;
   last_activity: string | null;
+  /** Spec 006 FR-135: the time of the last answer in the window, UTC with its zone. */
+  last_answer_at?: string | null;
   group_id?: number | null;
   group_name?: string | null;
   education_level?: string | null;
@@ -93,6 +95,49 @@ export interface StudentPath {
   nodes: PathRecordNode[];
 }
 
+/** Spec 008 FR-131: a step of a student's 10.° and 11.° route, as the student's map shows it. */
+export interface TeacherRouteStep {
+  step_id: string;
+  kind: "subtopic" | "lesson";
+  unit: string;
+  unit_title: string;
+  title: string;
+  answers: number;
+  correct: number;
+  state: "completed" | "current" | "available" | "blocked";
+}
+
+export interface StudentRoute {
+  student_id: number;
+  course_id: string;
+  done: number;
+  total: number;
+  steps: TeacherRouteStep[];
+}
+
+/** Spec 008 FR-132: a group's route — each student's steps and, per step, who did it or is on it. */
+export interface GroupRoute {
+  group_id: number;
+  course_id: string;
+  total: number;
+  students: {
+    user_id: number;
+    name: string;
+    done: number;
+    current: string | null;
+    /** Spec 006 FR-133: stuck on the step they are on. */
+    stuck?: boolean;
+  }[];
+  steps: {
+    step_id: string;
+    unit: string;
+    unit_title: string;
+    title: string;
+    completed: number;
+    current: number;
+  }[];
+}
+
 /** Spec 006 FR-041a/b: what a set is ranked on — a course, or the courses that link each student
  * to the teacher. */
 export type ConsoleBasis =
@@ -107,6 +152,12 @@ export interface ConsolePlace {
   rank_label: string | null;
 }
 
+/** Spec 006 FR-133: stuck on a step of the route, no answer in the window, or low accuracy. */
+export interface AttentionReason {
+  reason: "stuck" | "inactive" | "low_accuracy";
+  step: string | null;
+}
+
 /** Spec 006 FR-041: a set's figures, computed by the server; screens render them as given. */
 export interface ConsoleFigures {
   n: number;
@@ -114,6 +165,8 @@ export interface ConsoleFigures {
   accuracy: number | null; // percent, over students with attempts in the window
   attempts: number;
   attention: number[]; // user ids
+  /** Spec 006 FR-134: why each flagged student needs attention, by user id as text. */
+  attention_reasons?: Record<string, AttentionReason>;
   ranking: ConsolePlace[]; // competition ranks, pending last
   histogram: { label: string; count: number }[];
   basis: ConsoleBasis;
@@ -476,6 +529,13 @@ export const teacherApi = {
     api.get<LeagueStats>(`/api/teacher/student/${student_id}/league`),
 
   /** Spec 008 FR-042: the student's results per subtopic (from the student report). */
+  /** Spec 008 FR-131: 404 when the course has no 10.° and 11.° route. */
+  studentRoute: (student_id: number, course_id: string) =>
+    api.get<StudentRoute>(
+      `/api/teacher/student/${student_id}/route/${encodeURIComponent(course_id)}`,
+    ),
+  /** Spec 008 FR-132: 404 when the group's course has no 10.° and 11.° route. */
+  groupRoute: (group_id: number) => api.get<GroupRoute>(`/api/teacher/groups/${group_id}/route`),
   studentSubtopics: (student_id: number) =>
     api.get<{ subtopics: SubtopicResult[] }>(`/api/teacher/student/${student_id}`),
   /** Spec 005 FR-010/FR-011: the server picks provider and model from the key. */

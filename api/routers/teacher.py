@@ -61,8 +61,10 @@ from api.schemas.teacher import (
     PendingProcedure,
     ProcedureCopy,
     ProcedureGradingEntry,
+    GroupRouteResponse,
     StudentPathResponse,
     StudentReportResponse,
+    StudentRouteResponse,
     StudentAIAnalysisRequest,
     UserAdminRow,
 )
@@ -90,6 +92,9 @@ from src.domain.learning.prealgebra import lesson_course, path_record
 from src.domain.procedures import ReviewRoundSuperseded
 from api.config import settings
 from api.rate_limit import limiter
+from api.routers.student import _course_route
+from api.ruta import route_of
+from src.domain.elo.console import STUCK_ANSWERS
 
 router = APIRouter(
     prefix="/teacher",
@@ -136,6 +141,32 @@ def _days(window: str) -> int | None:
     return None if window == "all" else int(window)
 
 
+def _stuck_step(rows: list[dict]) -> str | None:
+    """Spec 006 FR-133: the title of the route step the student is on when it is a practice step
+    with `STUCK_ANSWERS` answers or more and still not completed; else None."""
+    current = next((r for r in rows if r["state"] == "current"), None)
+    if current and current["kind"] == "subtopic" and current["answers"] >= STUCK_ANSWERS:
+        return current["title"]
+    return None
+
+
+def _stuck_steps(repo, links: list[dict]) -> dict:
+    """Spec 006 FR-133: student id → {course id → the step they are stuck on}, for the courses
+    with a 10.° and 11.° route that link them to the teacher. Each course's items are read once."""
+    items, stuck = {}, {}
+    for link in links:
+        course_id = link["course_id"]
+        if not course_id or not route_of(course_id):
+            continue
+        if course_id in stuck.get(link["user_id"], {}):
+            continue
+        if course_id not in items:
+            items[course_id] = repo.get_items_from_db(course_id=course_id)
+        step = _stuck_step(_route_rows(repo, link["user_id"], course_id, items[course_id]))
+        stuck.setdefault(link["user_id"], {})[course_id] = step
+    return {uid: {c: t for c, t in steps.items() if t} for uid, steps in stuck.items()}
+
+
 @router.get("/dashboard")
 def dashboard(user: CurrentUser, repo: RepoDep, days: Window = "30"):
     """The teacher's students (spec 006 FR-040) with their attempts in the window (FR-043), the
@@ -143,16 +174,19 @@ def dashboard(user: CurrentUser, repo: RepoDep, days: Window = "30"):
     svc = _svc(repo)
     students = repo.get_teacher_dashboard_stats(user["user_id"], days=_days(days))
     groups = repo.get_groups_by_teacher(user["user_id"])
+    links = repo.get_teacher_student_links(user["user_id"])
+    stuck = _stuck_steps(repo, links)
     summary = svc.ratings.console_summary(
         [
             {
                 "user_id": s["user_id"],
                 "accuracy": s["accuracy"],
                 "total_attempts": s["total_attempts"],
+                "stuck": stuck.get(s["user_id"], {}),
             }
             for s in students
         ],
-        repo.get_teacher_student_links(user["user_id"]),
+        links,
         {g["group_id"]: g["course_id"] for g in groups},
     )
     # FR-041c: each row carries its «Todos» rating and no other — not the overall rating, which
@@ -196,6 +230,67 @@ def get_groups(user: CurrentUser, repo: RepoDep):
             )
         )
     return result
+
+
+@router.get("/groups/{group_id}/route", response_model=GroupRouteResponse)
+def group_route(group_id: int, user: CurrentUser, repo: RepoDep):
+    """Spec 008 FR-132: the 10.° and 11.° route of the teacher's group — each student's steps
+    done and the step they are on, and per step how many did it and are on it. The group's
+    students are those the dashboard lists for it, by main group or enrolment (spec 006 FR-040).
+    404 for a group not of this teacher or whose course has no route."""
+    group = next(
+        (g for g in repo.get_groups_by_teacher(user["user_id"]) if g["group_id"] == group_id),
+        None,
+    )
+    course_id = group.get("course_id") if group else None
+    if not course_id or not route_of(course_id):
+        raise HTTPException(status_code=404, detail="Este grupo no tiene ruta de pasos")
+    members = {
+        link["user_id"]
+        for link in repo.get_teacher_student_links(user["user_id"])
+        if link["group_id"] == group_id
+    }
+    names = {
+        row["user_id"]: row["name"]
+        for row in repo.get_teacher_dashboard_stats(user["user_id"], days=None)
+        if row["user_id"] in members
+    }
+    items = repo.get_items_from_db(course_id=course_id)
+    students, steps = [], []
+    for student_id in sorted(names, key=lambda uid: names[uid].lower()):
+        rows = _route_rows(repo, student_id, course_id, items)
+        if not steps:
+            steps = [
+                {k: row[k] for k in ("step_id", "unit", "unit_title", "title")}
+                | {"completed": 0, "current": 0}
+                for row in rows
+            ]
+        for step, row in zip(steps, rows):
+            step["completed"] += row["state"] == "completed"
+            step["current"] += row["state"] == "current"
+        students.append(
+            {
+                "user_id": student_id,
+                "name": names[student_id],
+                "done": sum(1 for row in rows if row["state"] == "completed"),
+                "current": next((r["title"] for r in rows if r["state"] == "current"), None),
+                # Spec 006 FR-133: stuck on the step they are on.
+                "stuck": _stuck_step(rows) is not None,
+            }
+        )
+    if not steps:  # a group with no student yet still names its steps
+        steps = [
+            {k: row[k] for k in ("step_id", "unit", "unit_title", "title")}
+            | {"completed": 0, "current": 0}
+            for row in _route_rows(repo, None, course_id, items)
+        ]
+    return {
+        "group_id": group_id,
+        "course_id": course_id,
+        "total": len(steps),
+        "students": students,
+        "steps": steps,
+    }
 
 
 @router.post("/groups", status_code=status.HTTP_201_CREATED, response_model=GroupResponse)
@@ -508,6 +603,42 @@ def reset_student_password(student_id: int, user: CurrentUser, repo: RepoDep):
         raise HTTPException(status_code=404, detail="Estudiante no encontrado.")
     close_user_sync(student_id)
     return {"user_id": student_id, "temporary_password": temporary}
+
+
+def _route_rows(repo, student_id: int, course_id: str, items: list[dict]) -> list[dict]:
+    """Spec 008 FR-131: the student's route as the student's own map computes it (FR-094, FR-117,
+    FR-128), so the teacher reads the same states the student sees."""
+    return [
+        {
+            "step_id": step.step_id,
+            "kind": step.kind,
+            "unit": step.unit,
+            "unit_title": step.unit_title,
+            "title": step.title,
+            "answers": step.answers,
+            "correct": step.correct,
+            "state": step.state,
+        }
+        for step in _course_route(repo, student_id, course_id, items)
+    ]
+
+
+@router.get("/student/{student_id}/route/{course_id}", response_model=StudentRouteResponse)
+def student_route(student_id: int, course_id: str, user: CurrentUser, repo: RepoDep):
+    """Spec 008 FR-131: a student's steps of the 10.° and 11.° route — each step's state and
+    answers, and how many are done. 404 for a student not of this teacher or a course without a
+    route."""
+    _require_teacher_student(repo, student_id, user)
+    if not route_of(course_id):
+        raise HTTPException(status_code=404, detail="Esta materia no tiene ruta de pasos")
+    steps = _route_rows(repo, student_id, course_id, repo.get_items_from_db(course_id=course_id))
+    return {
+        "student_id": student_id,
+        "course_id": course_id,
+        "done": sum(1 for s in steps if s["state"] == "completed"),
+        "total": len(steps),
+        "steps": steps,
+    }
 
 
 @router.get("/student/{student_id}/elo-history")

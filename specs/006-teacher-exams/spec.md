@@ -112,6 +112,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **PA** | The final's sheets on paper (olympiad, adjustment 13: an extraordinary plan if the room cannot take the test in Oulad): the author or a co-organiser prepares one sheet per finalist — a new attempt drawn as online, or the running one continued on paper — and prints it with the finalist's code, the options lettered in the session's order and each procedure on a page carrying only its code; while it waits the finalist cannot take the test online, no sweep grades it and the classification stays provisional; it is captured after the test and graded as any submission, marked «en papel»; a typing mistake is corrected with a reason, logged with who, when, before and after; additive `active_exam_sessions.paper_by`, `paper_at`, `exam_sessions.paper`, `exam_paper_captures` (both engines, `SCHEMA_VERSION` 20) | closed |
 | **LT** | The exam load rehearsal (olympiad, the plan's operation: «un ensayo de carga con varios cientos de estudiantes simultáneos antes de la fase 1»): `scripts/load_test_exam.py` prepares, through the target's own API, a teacher, one group per institution with the grade's olympiad course, invented students imported as the form will be (access ending in a few days) and an assigned test; then has them take it at once — sign in, list, start, save each answer, a share resuming after a drop, the procedure's photo, submit — and reports each step's percentiles, its errors and a verdict; `local` runs it on a server of its own over a throwaway database; it never runs against production | closed |
 | **BK** | A phase's backups (olympiad, the plan's operation: «respaldo antes y después de cada fase»): `scripts/backup_phase.py backup` copies the database — the application's schema, dumped in the snapshot where it also records each table's rows and fingerprint, the schema version and the phase's counts for the tests named, so a copy taken while students answer agrees with its record — and, if asked, the bucket's photos; it writes the file sums and, if asked, encrypts it all into one file proved by decrypting it; `verify` restores it into an empty local database and finds the same tables, version, counts and photos; the bucket's check counts the exam photos too; a runbook for each phase's day | closed |
+| **EC** | The class rehearsal (the team's teacher, 2026-12-23: Oulad in class from 2027-01-18): «attention» names the student stuck on a step of the 10.° and 11.° route, the one with no answer in the window and the one whose accuracy is low over enough answers, each with its reason — a low rating alone flags no one; the group's steps mark who is stuck; each dashboard row carries the time of the last answer; the dashboard and the group's steps are asked again every minute | closed |
 
 ## Clarifications
 
@@ -431,6 +432,29 @@ request that completes a delivery marks it closed and fills all its rows.
   restore procedure serves both; the plain copy is removed once the encrypted file is proved.
 - The bucket's check (`backup_storage_bucket.py`) read only `procedure_submissions` and missed the
   exam photos stored since spec 006 AB; it reads `exam_open_answers` too.
+
+### Session 2026-12-23 (delivery EC)
+
+- The team's teacher will use Oulad in class from 2027-01-18 (Trigonometría and Precálculo y
+  cálculo, groups of 30–40). A rehearsal on a local copy — 35 invented students of one group, some
+  advancing, seven stuck on the first step, five who never signed in — found that the console did
+  not say who was stuck: 24 of the 35 were flagged «Necesita atención», those with 91 % right among
+  them, because every student starts near 1000 and the flag asked for 1100; the five who never
+  signed in were not flagged; the step a student is on showed only on each student's panel. She
+  approved the list of fixes (2026-12-23: «Aprobar la lista»).
+- «Attention» now has three reasons, in this order: stuck on the step of the route the student is
+  on — a practice step with 15 answers or more and still not completed (FR-094, FR-128 complete it
+  with 5 answers at 70 % or 4 right in 5 in a row); no answer in the window; accuracy below 60 %
+  over at least 10 answers in the window. The rating no longer flags anyone. 15 and 10 are
+  defaults, one constant each in `src/domain/elo/console.py`.
+- A group judges a step of its own course: a student stuck in Trigonometría is flagged in the
+  Trigonometría group and under «Todos», not in the group of another course. The dashboard's list
+  of flags follows the set chosen (it followed «Todos» always).
+- The time of the last answer goes with each row, as UTC with its zone; the screen shows «hace N
+  min» within the hour, «hoy HH:MM» the same day, else the day. The dashboard and the group's steps
+  are asked again every minute while open: a teacher in class sees who stopped answering.
+- The group's steps are spec 008 delivery PD (FR-132); EC adds to each of its students whether
+  they are stuck, by the same rule.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -886,6 +910,27 @@ follow.
    corrects it with a reason, **Then** the grade follows and the correction is logged with who,
    when, before and after, and the record counts it.
 
+### User Story 24 - In class, the console says who is stuck and who stopped (Priority: P1) — EC
+
+**Why this priority**: in a class of 30–40, the teacher walks to the student who needs her; a flag
+on almost everyone, or no flag on the one who never signed in, sends her to the wrong desk.
+
+**Independent Test**: on both engines, a group with a student stuck on a step, one with no answer
+and one who completed a step; read the dashboard, the group's steps and the rows' times.
+
+**Acceptance Scenarios**:
+
+1. **US24-AS1** — **Given** a student stuck on a practice step of the route, one with no answer in
+   the window, one with low accuracy over enough answers, and others with a low rating only or few
+   answers, **When** the teacher opens the dashboard, **Then** the first three are flagged with
+   their reason — the step's title for the stuck one — and no one else.
+2. **US24-AS2** — **Given** a student stuck on a step of course X, in a group of X and in a group
+   of another course, **When** the teacher opens each group, **Then** the student is flagged in X's
+   group and marked stuck in its steps, and not in the other group.
+3. **US24-AS3** — **Given** a student who answered minutes ago and one who never answered, **When**
+   the teacher keeps the dashboard open, **Then** the first row shows how long ago, the second no
+   time, and the dashboard is asked again every minute.
+
 ### Edge Cases
 
 - **A student moved to another group** keeps their first submissions; the former teacher keeps
@@ -1299,6 +1344,23 @@ follow.
   student's name, an answer, a reason or a stored path; the copy itself holds student data and is
   never committed.
 
+**The class rehearsal (EC)**
+
+- **FR-133** [CHANGE]: The system shall flag a student of the teacher's set for «attention», in
+  this order of reasons: stuck — on the step of the 10.° and 11.° route they are on, a practice step
+  with `STUCK_ANSWERS` (15) answers or more and not completed; inactive — no answer in the window;
+  low accuracy — below 60 % over `ATTENTION_MIN_ANSWERS` (10) answers or more in the window. A
+  group judges the step of its own course, «Todos» any course that links the student to the
+  teacher; the rating alone flags no one (this changes FR-041's list). The group's steps (spec 008
+  FR-132) shall mark each student stuck by the same rule.
+- **FR-134** [CHANGE]: Each set's figures shall carry, for each flagged student, the reason and,
+  when stuck, the step's title; the screen shall show them in words («Trabado en «…»», «Sin
+  actividad», «Acierto bajo») and take its flags from the set chosen.
+- **FR-135** [CHANGE]: Each dashboard row shall carry the time of the student's last answer in the
+  window as UTC with its zone (none without an answer); the screen shall show it in the teacher's
+  time — «hace N min» within the hour, «hoy HH:MM» the same day, else the day — and ask the server
+  again for the dashboard and for the group's steps every minute while they are open.
+
 **Templates and results (X2)**
 
 - **FR-030** [CHANGE]: While a template has no assignment, the system shall show it to no student
@@ -1424,6 +1486,8 @@ spec 001 FR-024m (delivery PM). The earlier approval of a 409 was withdrawn.
   while students answer, and a rehearsal deployment itself — the owner provides it (LT).
 - In the phase backups: restoring production from a copy (the owner's, `docs/transfer.md` § 4.1),
   copies on a schedule, and Supabase's own backups (BK).
+- In the class rehearsal: a live board of practice, notifications to the teacher, and a stuck
+  rule for courses without the 10.° and 11.° route (EC).
 
 ## Traceability *(mandatory)*
 
@@ -1528,7 +1592,7 @@ closes their delivery.
 | FR-032 | X2 | `tests/integration/test_spec006_x2_templates.py::test_an_assignment_is_one_course_and_all_or_nothing` |
 | FR-033 | X2 | `tests/integration/test_spec006_x2_templates.py::test_results_count_my_students_first_submission`<br>`tests/unit/domain/test_spec006_exam_results.py::test_only_my_students_first_submission_count`<br>`tests/unit/domain/test_spec006_exam_results.py::test_each_student_keeps_the_option_chosen`<br>`tests/unit/domain/test_spec006_exam_results.py::test_per_item_counts_the_wrong_options`<br>`tests/unit/domain/test_spec006_exam_results.py::test_per_topic_and_the_topic_to_reinforce`<br>`tests/unit/domain/test_spec006_exam_results.py::test_no_submission_is_an_empty_result` |
 | FR-040 | C1 | `tests/integration/test_spec006_c1_console.py::test_every_place_lists_the_same_students`<br>`tests/integration/test_spec006_c1_console.py::test_a_moved_student_shows_only_the_shared_course` |
-| FR-041 | C1 | `tests/integration/test_spec006_c1_console.py::test_the_summary_comes_from_the_server`<br>`tests/integration/test_spec006_c1_console.py::test_the_group_ranking_leaves_out_test_students`<br>`tests/unit/domain/test_spec006_console.py::test_ranks_are_competition_ranks_with_pending_last`<br>`tests/unit/domain/test_spec006_console.py::test_mean_accuracy_and_attempts`<br>`tests/unit/domain/test_spec006_console.py::test_attention_needs_a_low_rating_or_low_accuracy_with_attempts`<br>`tests/unit/domain/test_spec006_console.py::test_histogram_counts_rated_students`<br>`tests/unit/domain/test_spec006_console.py::test_each_group_has_its_own_figures`<br>`tests/unit/domain/test_spec006_console.py::test_no_students_is_an_empty_summary`<br>`frontend/e2e/spec006-c1-console.spec.ts › el ranking, el promedio y «atención» son los del servidor (US4-AS1, FR-041)` |
+| FR-041 | C1 | `tests/integration/test_spec006_c1_console.py::test_the_summary_comes_from_the_server`<br>`tests/integration/test_spec006_c1_console.py::test_the_group_ranking_leaves_out_test_students`<br>`tests/unit/domain/test_spec006_console.py::test_ranks_are_competition_ranks_with_pending_last`<br>`tests/unit/domain/test_spec006_console.py::test_mean_accuracy_and_attempts`<br>`tests/unit/domain/test_spec006_console.py::test_attention_is_no_answer_or_low_accuracy_over_enough_answers`<br>`tests/unit/domain/test_spec006_console.py::test_histogram_counts_rated_students`<br>`tests/unit/domain/test_spec006_console.py::test_each_group_has_its_own_figures`<br>`tests/unit/domain/test_spec006_console.py::test_no_students_is_an_empty_summary`<br>`frontend/e2e/spec006-c1-console.spec.ts › el ranking, el promedio y «atención» son los del servidor (US4-AS1, FR-041)` |
 | FR-041a | RV | `tests/integration/test_spec006_c1_console.py::test_a_group_ranks_on_its_course`<br>`tests/integration/test_spec006_c1_console.py::test_all_groups_rank_on_the_courses_linked_to_the_teacher`<br>`tests/unit/domain/test_spec006_console.py::test_each_set_ranks_on_its_basis` |
 | FR-041b | RV | `tests/integration/test_spec006_c1_console.py::test_all_groups_rank_on_the_courses_linked_to_the_teacher`<br>`tests/unit/domain/test_spec006_console.py::test_the_linked_rating` |
 | FR-041c | RV | `tests/integration/test_spec006_c1_console.py::test_all_groups_rank_on_the_courses_linked_to_the_teacher`<br>`tests/unit/domain/test_spec006_console.py::test_each_set_ranks_on_its_basis`<br>`frontend/e2e/spec006-c1-console.spec.ts › cada grupo se ordena por su curso y «Todos» por la media de sus cursos contigo (US4-AS5, FR-041c)` |
@@ -1612,8 +1676,14 @@ closes their delivery.
 | US23-AS1 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_phase_backup_restores_with_the_same_content`<br>`tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_the_copy_and_its_record_see_the_same_moment` |
 | US23-AS2 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_damaged_backup_fails_its_verification`<br>`tests/unit/scripts/test_spec006_bk_phase_backup.py::test_spec006_bk_the_sums_catch_a_changed_a_missing_and_an_extra_file` |
 | US23-AS3 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_every_cited_photo_is_in_the_bucket_copy` |
+| US24-AS1 | EC | `tests/integration/test_spec006_ec_console.py::test_spec006_ec_attention_names_the_stuck_and_the_inactive`<br>`tests/unit/domain/test_spec006_console.py::test_spec006_ec_attention_names_stuck_inactive_and_low_accuracy`<br>`frontend/e2e/spec006-ec-console.spec.ts › cada marca dice por qué y cada fila la hora de la última respuesta (US24-AS1, US24-AS3, FR-134, FR-135)` |
+| US24-AS2 | EC | `tests/integration/test_spec006_ec_console.py::test_spec006_ec_the_groups_steps_mark_who_is_stuck`<br>`tests/unit/domain/test_spec006_console.py::test_spec006_ec_a_group_judges_a_step_of_its_own_course`<br>`frontend/e2e/spec006-ec-console.spec.ts › los pasos del grupo marcan a quien está trabado (US24-AS2, FR-133)` |
+| US24-AS3 | EC | `tests/integration/test_spec006_ec_console.py::test_spec006_ec_each_row_carries_the_time_of_the_last_answer`<br>`frontend/e2e/spec006-ec-console.spec.ts › el panel se vuelve a pedir cada minuto (US24-AS3, FR-135)` |
 | FR-128 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_phase_backup_restores_with_the_same_content`<br>`tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_the_copy_and_its_record_see_the_same_moment`<br>`tests/unit/scripts/test_spec006_bk_phase_backup.py::test_spec006_bk_templates_are_ids_separated_by_commas` |
 | FR-129 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_an_encrypted_backup_decrypts_and_restores` |
 | FR-130 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_damaged_backup_fails_its_verification`<br>`tests/unit/scripts/test_spec006_bk_phase_backup.py::test_spec006_bk_a_restored_copy_is_compared_table_by_table` |
 | FR-131 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_every_cited_photo_is_in_the_bucket_copy` |
 | FR-132 | BK | `tests/integration/test_spec006_bk_phase_backup.py::test_spec006_bk_a_phase_backup_restores_with_the_same_content` |
+| FR-133 | EC | `tests/unit/domain/test_spec006_console.py::test_spec006_ec_attention_names_stuck_inactive_and_low_accuracy`<br>`tests/unit/domain/test_spec006_console.py::test_spec006_ec_a_group_judges_a_step_of_its_own_course`<br>`tests/integration/test_spec006_ec_console.py::test_spec006_ec_attention_names_the_stuck_and_the_inactive`<br>`tests/integration/test_spec006_ec_console.py::test_spec006_ec_the_groups_steps_mark_who_is_stuck` |
+| FR-134 | EC | `tests/integration/test_spec006_ec_console.py::test_spec006_ec_attention_names_the_stuck_and_the_inactive`<br>`frontend/e2e/spec006-ec-console.spec.ts › cada marca dice por qué y cada fila la hora de la última respuesta (US24-AS1, US24-AS3, FR-134, FR-135)` |
+| FR-135 | EC | `tests/integration/test_spec006_ec_console.py::test_spec006_ec_each_row_carries_the_time_of_the_last_answer`<br>`frontend/e2e/spec006-ec-console.spec.ts › cada marca dice por qué y cada fila la hora de la última respuesta (US24-AS1, US24-AS3, FR-134, FR-135)`<br>`frontend/e2e/spec006-ec-console.spec.ts › el panel se vuelve a pedir cada minuto (US24-AS3, FR-135)` |
