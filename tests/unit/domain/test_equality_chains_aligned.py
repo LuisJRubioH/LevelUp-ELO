@@ -87,3 +87,47 @@ def test_an_aligned_line_never_starts_with_a_letter_right_after_the_break():
             if re.search(r"\\\\[A-Za-z]", block):
                 glued.append(f"{path.name}: {block}")
     assert not glued, "\n".join(glued)
+
+
+# Too wide for a phone with the = beside the expression: the expression stands alone on the first
+# line and every line starts with its = (owner, 2026-12-26: «dejarlas como están»).
+EXPRESSION_ON_ITS_OWN_LINE = {
+    ("C11.D0_la_velocidad_de_un_instante.md", 45),
+    ("C11.D0_la_velocidad_de_un_instante.md", 70),
+    ("C11.D0_la_velocidad_de_un_instante.md", 109),
+    ("C11.D2_definicion_y_recta_tangente.md", 27),
+    ("C11.L3_calculo_de_limites.md", 39),
+    ("C11.R0_repaso_expresiones_algebraicas.md", 93),
+    ("E10.C0_el_hombre_promedio.md", 63),
+}
+
+
+def _aligned_blocks():
+    for path in LESSON_FILES:
+        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            for block in re.findall(r"\\begin\{aligned\}(.*?)\\end\{aligned\}", line):
+                yield path.name, number, block
+
+
+def test_each_aligned_line_has_one_equals_and_the_first_line_keeps_it():
+    """One step per line: no line of an aligned block holds two =, and the first line is
+    `expresión &= …` unless the block is listed as too wide for a phone."""
+    found = []
+    for name, number, block in _aligned_blocks():
+        rows = re.split(r"\\\\", block)
+        for row in rows:
+            if _top_level_equals(row.replace("&", "")) >= 2:
+                found.append(f"{name}:{number}: two = in «{row}»")
+        if rows[0].lstrip().startswith("&") and (name, number) not in EXPRESSION_ON_ITS_OWN_LINE:
+            found.append(f"{name}:{number}: the first line has no =: «{rows[0]}»")
+    assert not found, "\n".join(found)
+
+
+def test_no_line_starts_with_a_broken_command():
+    """`\\\\\\ text{árbol}` showed «textárbol»: the break must be `\\\\ \\text{árbol}`."""
+    broken = [
+        f"{name}:{number}"
+        for name, number, block in _aligned_blocks()
+        if re.search(r"\\\\\\ [A-Za-z]", block)
+    ]
+    assert not broken, broken
