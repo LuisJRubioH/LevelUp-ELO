@@ -2,7 +2,7 @@
 
 ## Phase 1 — Tests first
 
-- [x] T001 [FR-131, US29-AS1] `tests/unit/scripts/test_spec008_pc_bank.py`:
+- [x] T001 [FR-134, US30-AS1] `tests/unit/scripts/test_spec008_pc_bank.py`:
   `test_spec008_cx_calculus_extras_are_in_the_bank_and_the_cards` (fails before the batch).
 
 ## Phase 2 — Data

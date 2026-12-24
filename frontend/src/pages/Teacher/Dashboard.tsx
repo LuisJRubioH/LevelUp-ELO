@@ -443,6 +443,63 @@ function StudentSubtopicSection({ studentId }: { studentId: number }) {
   );
 }
 
+const ROUTE_STATE: Record<string, string> = {
+  completed: "Completado",
+  current: "En este paso",
+  available: "Abierto",
+  blocked: "Bloqueado",
+};
+
+/** Spec 008 FR-131: the student's steps of the 10.° and 11.° route, as their map shows them —
+ * steps done, the step they are on and each step's answers. Hidden for a course without a route. */
+function StudentRouteSection({ studentId, courseId }: { studentId: number; courseId: string }) {
+  const q = useQuery({
+    queryKey: ["teacher-student-route", studentId, courseId],
+    queryFn: () => teacherApi.studentRoute(studentId, courseId),
+    retry: false,
+  });
+  // A course without a 10.° and 11.° route is 404; anything not shaped as a route shows nothing.
+  if (q.isError || (q.data && !Array.isArray(q.data.steps))) return null;
+  if (q.isLoading || !q.data) {
+    return (
+      <div className="sd-section">
+        <h4>Pasos del mapa</h4>
+        <p className="sd-ai-hint">Cargando…</p>
+      </div>
+    );
+  }
+  const { done, total, steps } = q.data;
+  const current = steps.find((s) => s.state === "current");
+  return (
+    <div className="sd-section">
+      <h4>
+        Pasos del mapa · {done} de {total}
+      </h4>
+      <p className="sd-ai-hint">
+        {current ? `Va en: ${current.title}.` : "Completó todos los pasos."} La columna de la
+        derecha son las respuestas correctas de cada paso.
+      </p>
+      <ul className="sd-path">
+        {steps.map((s, i) => (
+          <li key={s.step_id}>
+            {(i === 0 || steps[i - 1].unit !== s.unit) && (
+              <p className="sd-route-unit">{s.unit_title}</p>
+            )}
+            <div className={`sd-path-row sd-route-row st-row-${s.state}`}>
+              <span className="t">
+                {s.kind === "lesson" ? "📖 " : ""}
+                {s.title}
+              </span>
+              <span className={`st st-${s.state}`}>{ROUTE_STATE[s.state] ?? s.state}</span>
+              <span className="n">{s.kind === "lesson" ? "" : `${s.correct}/${s.answers}`}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 /** Spec 003 L4 (FR-042): the student's path, data first (D3) — one row per node with activity,
  * the answer history unfolded on demand. Right or wrong and the tag; never the value (N11). */
 function StudentPathSection({ studentId, courseId }: { studentId: number; courseId: string }) {
@@ -655,6 +712,7 @@ function StudentDrawer({
         </div>
 
         {courseId && <StudentPathSection studentId={student.user_id} courseId={courseId} />}
+        {courseId && <StudentRouteSection studentId={student.user_id} courseId={courseId} />}
         <StudentSubtopicSection studentId={student.user_id} />
         {courseId && <StudentKatiaSection studentId={student.user_id} courseId={courseId} />}
         <StudentLeagueSection studentId={student.user_id} />

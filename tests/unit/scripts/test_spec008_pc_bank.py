@@ -349,7 +349,7 @@ def test_spec008_pe_polar_and_error_reach_the_maps_goals():
 
 
 def test_spec008_cx_calculus_extras_are_in_the_bank_and_the_cards():
-    """FR-131, US29-AS1: the 26 approved extras of 11.° (one-sided and trigonometric limits,
+    """FR-134, US30-AS1: the 26 approved extras of 11.° (one-sided and trigonometric limits,
     implicit and higher-order derivatives, spherical coordinates) are live in the bank with their
     demand tag, and the four cards they practise explain each of them."""
     bank = {i["id"]: i for i in json.loads(script.BANK.read_text(encoding="utf-8"))}

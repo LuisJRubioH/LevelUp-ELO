@@ -14,7 +14,7 @@ sheet and answered «Todo aprobado».
 
 | Principle | CX |
 |---|---|
-| Tests first (I) | FR-131 and US29 have a test, written to fail before the batch |
+| Tests first (I) | FR-134 and US30 have a test, written to fail before the batch |
 | Ratings (I, R15) | none moves: new items enter at their written difficulty |
 | Layers (II, R2) | data and card text only; no code change |
 | Dual database (IV, R1) | no schema change; the sync reads the banks as before |
