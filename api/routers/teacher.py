@@ -91,6 +91,7 @@ from api.config import settings
 from api.rate_limit import limiter
 from api.routers.student import _course_route
 from api.ruta import route_of
+from src.domain.elo.console import STUCK_ANSWERS
 
 router = APIRouter(
     prefix="/teacher",
@@ -137,6 +138,32 @@ def _days(window: str) -> int | None:
     return None if window == "all" else int(window)
 
 
+def _stuck_step(rows: list[dict]) -> str | None:
+    """Spec 006 FR-133: the title of the route step the student is on when it is a practice step
+    with `STUCK_ANSWERS` answers or more and still not completed; else None."""
+    current = next((r for r in rows if r["state"] == "current"), None)
+    if current and current["kind"] == "subtopic" and current["answers"] >= STUCK_ANSWERS:
+        return current["title"]
+    return None
+
+
+def _stuck_steps(repo, links: list[dict]) -> dict:
+    """Spec 006 FR-133: student id → {course id → the step they are stuck on}, for the courses
+    with a 10.° and 11.° route that link them to the teacher. Each course's items are read once."""
+    items, stuck = {}, {}
+    for link in links:
+        course_id = link["course_id"]
+        if not course_id or not route_of(course_id):
+            continue
+        if course_id in stuck.get(link["user_id"], {}):
+            continue
+        if course_id not in items:
+            items[course_id] = repo.get_items_from_db(course_id=course_id)
+        step = _stuck_step(_route_rows(repo, link["user_id"], course_id, items[course_id]))
+        stuck.setdefault(link["user_id"], {})[course_id] = step
+    return {uid: {c: t for c, t in steps.items() if t} for uid, steps in stuck.items()}
+
+
 @router.get("/dashboard")
 def dashboard(user: CurrentUser, repo: RepoDep, days: Window = "30"):
     """The teacher's students (spec 006 FR-040) with their attempts in the window (FR-043), the
@@ -144,16 +171,19 @@ def dashboard(user: CurrentUser, repo: RepoDep, days: Window = "30"):
     svc = _svc(repo)
     students = repo.get_teacher_dashboard_stats(user["user_id"], days=_days(days))
     groups = repo.get_groups_by_teacher(user["user_id"])
+    links = repo.get_teacher_student_links(user["user_id"])
+    stuck = _stuck_steps(repo, links)
     summary = svc.ratings.console_summary(
         [
             {
                 "user_id": s["user_id"],
                 "accuracy": s["accuracy"],
                 "total_attempts": s["total_attempts"],
+                "stuck": stuck.get(s["user_id"], {}),
             }
             for s in students
         ],
-        repo.get_teacher_student_links(user["user_id"]),
+        links,
         {g["group_id"]: g["course_id"] for g in groups},
     )
     # FR-041c: each row carries its «Todos» rating and no other — not the overall rating, which
@@ -241,6 +271,8 @@ def group_route(group_id: int, user: CurrentUser, repo: RepoDep):
                 "name": names[student_id],
                 "done": sum(1 for row in rows if row["state"] == "completed"),
                 "current": next((r["title"] for r in rows if r["state"] == "current"), None),
+                # Spec 006 FR-133: stuck on the step they are on.
+                "stuck": _stuck_step(rows) is not None,
             }
         )
     if not steps:  # a group with no student yet still names its steps

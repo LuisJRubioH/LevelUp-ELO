@@ -187,7 +187,10 @@ def test_the_summary_comes_from_the_server(repo, client):
     assert [e["user_id"] for e in summary["ranking"]][-1] == pending
     assert summary["mean"] == round((1200 + 1200 + 1000) / 3)
     assert sum(b["count"] for b in summary["histogram"]) == 3
-    assert low in summary["attention"] and one not in summary["attention"]
+    # FR-133 (delivery EC) changed who needs attention: none of them answered in the window, so
+    # all four are flagged as inactive — the low rating flags no one by itself.
+    assert set(summary["attention"]) == {one, two, low, pending}
+    assert summary["attention_reasons"][str(low)] == {"reason": "inactive", "step": None}
     groups = summary["groups"]
     assert groups[str(group)]["n"] == 4 and groups[str(group)]["mean"] == summary["mean"]
 
