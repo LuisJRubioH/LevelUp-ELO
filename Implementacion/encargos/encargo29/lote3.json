@@ -1985,19 +1985,21 @@
         {
           "type": "text",
           "at": [
-            2,
+            2.15,
             0.45
           ],
           "text": "Ana",
+          "ha": "left",
           "size": 14
         },
         {
           "type": "text",
           "at": [
-            4,
+            3.85,
             0.45
           ],
           "text": "Beto",
+          "ha": "right",
           "size": 14
         },
         {
