@@ -1,0 +1,21 @@
+Imagen 1: frontend/public/leccion/04-prealg-n4-puerto/c00-ice2-postes-primos-v4.webp, Imagen 2: Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png
+Precise localized edit of image 1. Preserve the composition, the characters and their
+clothes, the camera, the light, the palette and the refined 16/32-bit pixel-art style of image 1
+(visible pixel clusters, stepped edges, block shading, subtle dithering; no smooth painting, no
+blur, no photorealism). Change ONLY what is described below. If image 2 is attached, it is the
+identity reference for KatIA: adult white cat, asymmetric orange/black marking, natural green
+eye on viewer RIGHT, teal mechanical ocular with a grey plate on viewer LEFT, silver ear
+piercings, her anatomical LEFT arm fully robotic through every finger (viewer RIGHT when
+frontal), her other arm and hand organic white fur; do not mirror her. All other characters
+are adult anthropomorphic cats, never humans. No legible text, numbers, letters or formulas
+anywhere; marks on tablets are illegible strokes. Nothing in the picture can be counted to
+solve the exercise. No watermark, no border.
+
+Replace the five wooden posts with colored plaques by five separate piles of clay oil
+amphorae on the dock, in the same row, clearly growing in size from the smallest pile on the
+left to the largest on the right (the smallest is a pair, the largest a big heap; the exact
+number in each pile does not need to be countable). Replace the rope in the grey cat's paws:
+he is now a harbor scribe trying to split one of the middle piles into two equal groups, with
+one amphora left over in his paws and a puzzled expression. No posts, no colored plaques, no
+rope dividing anything. Keep KatIA, her pose and her arm sides, the lantern, the ships and the
+sunset.

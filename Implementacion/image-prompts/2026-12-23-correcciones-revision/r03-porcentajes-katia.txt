@@ -1,0 +1,20 @@
+Imagen 1: frontend/public/leccion/05-alg-n1-kemet/r03-porcentajes-katia.webp, Imagen 2: Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png
+Precise localized edit of image 1. Preserve the composition, the characters and their
+clothes, the camera, the light, the palette and the refined 16/32-bit pixel-art style of image 1
+(visible pixel clusters, stepped edges, block shading, subtle dithering; no smooth painting, no
+blur, no photorealism). Change ONLY what is described below. If image 2 is attached, it is the
+identity reference for KatIA: adult white cat, asymmetric orange/black marking, natural green
+eye on viewer RIGHT, teal mechanical ocular with a grey plate on viewer LEFT, silver ear
+piercings, her anatomical LEFT arm fully robotic through every finger (viewer RIGHT when
+frontal), her other arm and hand organic white fur; do not mirror her. All other characters
+are adult anthropomorphic cats, never humans. No legible text, numbers, letters or formulas
+anywhere; marks on tablets are illegible strokes. Nothing in the picture can be counted to
+solve the exercise. No watermark, no border.
+
+Change the gold beater (the spotted white cat on the left): instead of stepping back with
+open, empty hands, he now holds out on his flat palm a small separate stack of finished gold
+leaves, offering what is left over, with a puzzled look. On the table, next to the stack of
+parchment-separated gold leaves, there is no gap any more: the work for the frieze looks
+finished and set aside. The grey cat on the right (Iuty) holds his tablet and looks at the
+leftover leaves. KatIA looks at the leftover stack. Keep the stone table, the mallet, the
+tweezers, the Egyptian blue columns and the restrained golds.
