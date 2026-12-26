@@ -7,6 +7,15 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { teacherApi, type Group, type LeagueExhibition } from "../../api/teacher";
 
+/** Spec 007 FR-085: the server's UTC time ("YYYY-MM-DD HH:MM:SS") in the teacher's own clock. */
+function localTime(utc: string): string {
+  const iso = /[zZ]|[+-]\d\d:?\d\d$/.test(utc) ? utc : utc.replace(" ", "T") + "Z";
+  const d = new Date(iso);
+  return isNaN(d.getTime())
+    ? utc.slice(11, 16)
+    : d.toLocaleTimeString("es-CO", { hour: "2-digit", minute: "2-digit" });
+}
+
 export function LeagueExhibitionModal({
   groups,
   courseNames,
@@ -109,10 +118,16 @@ export function LeagueExhibitionModal({
               <li key={x.id}>
                 <span>
                   <b>{x.title}</b> · {courseNames.get(x.course_id) ?? x.course_id} · hasta{" "}
-                  {x.ends_at.slice(11, 16)} UTC
+                  {localTime(x.ends_at)}
                 </span>
                 {x.open ? (
-                  <button className="btn-soft" onClick={() => close(x.id)}>
+                  <button
+                    className="btn-soft"
+                    onClick={() => {
+                      // Spec 007 FR-085: the exhibition ends only once the teacher says so.
+                      if (confirm(`¿Terminar la exhibición «${x.title}»? Se cierra para todos.`)) close(x.id);
+                    }}
+                  >
                     Terminar
                   </button>
                 ) : (

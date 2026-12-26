@@ -67,6 +67,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | Delivery | Content | State |
 |---|---|---|
 | **UF** | A fix from the screens inventory before class (the team's teacher, 2026-12-26: «Arreglarlos ya»): the diagnostic offers one way to pass a question, «No lo sé», instead of a «Saltar» that did exactly the same | closed |
+| **UD** | The groups screen's invitations (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): every unused code is copied at once and a code is revoked only after asking; a group shows its course's name and a new group opens where its invitations are made | closed |
 | **UC** | The courses screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it opens on the student's enrolments when they have one, and leaving a course asks first and is never offered for the course of their group | closed |
 | **S1** | The rating engine as specified 2026-10-05 … 2026-10-08, with follow-ups F-1 and F-4 | closed |
 | **B5** | Block 5: the diagnostic result shows the current rating (LuisJRubioH/LevelUp-ELO#62) | closed |
@@ -915,6 +916,14 @@ to the second; another teacher's group is refused.
 
 ### Functional Requirements
 
+Delivery UD — the groups screen before class:
+
+- **FR-051** [CHANGE]: A group's invitations shall offer to copy every unused code at once, one
+  per line («Copiar los N sin usar»), and «Anular» shall ask first («¿Anular el código …?») and
+  revoke the code only on yes.
+- **FR-052** [CHANGE]: The teacher's groups screen shall name each group's course by its name,
+  not its code, and open a group as soon as it is created.
+
 Delivery UF — the diagnostic before class:
 
 - **FR-020e** [CHANGE]: The diagnostic shall offer one way to pass a question, «No lo sé», which
@@ -1490,6 +1499,8 @@ match the scenarios' text.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-051 | UD | `frontend/e2e/teacher-functions.spec.ts › copia todos los códigos sin usar de una vez (FR-051)`<br>`frontend/e2e/spec001-invitations.spec.ts › El docente genera invitaciones, ve sus estados, copia y anula (US10-AS1, FR-028t)` |
+| FR-052 | UD | `frontend/e2e/teacher-functions.spec.ts › el grupo muestra el nombre del curso y uno nuevo se abre al crearlo (FR-052)` |
 | FR-020e | UF | `frontend/e2e/screens-fixes.spec.ts › ofrece «No lo sé» y no un «Saltar» que hace lo mismo (FR-020e)` |
 | FR-028y | UC | `frontend/e2e/class-screens.spec.ts › con matrículas abre en «Mis matrículas»; sin ninguna, en «Explorar» (FR-028y)`<br>`frontend/e2e/f1-catalogue.spec.ts › Un curso por invitación solo aparece en Mis matrículas (FR-028l)` |
 | FR-028z | UC | `frontend/e2e/class-screens.spec.ts › la materia del grupo no tiene «Salir»; otra lo pregunta antes (FR-028z)` |

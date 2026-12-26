@@ -89,6 +89,7 @@ request that completes a delivery marks it closed and fills all its rows.
 |---|---|---|
 | **UC** | The console before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): the student list opens with the students flagged for «attention» first | closed |
 | **UF** | A fix from the screens inventory before class (the team's teacher, 2026-12-26: «Arreglarlos ya»): the exam form's tab goes back to the exam being created or edited as it was, instead of emptying it, and an unsaved change is dropped only once the teacher says so | closed |
+| **UD** | The console's working parts (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): assigning with no start asks first and says what it did, and the exam list opens on a course of the teacher's groups; the dashboard's figures follow the chosen group, the weakest topics come first and a row opens its profile; the procedures queue hides the AI's score until the work is opened and a photo opens at full size | closed |
 | **A** | As-is pins: what exams and the console already guarantee, each requirement tied to a test that exists today | closed |
 | **X1** | Exam access and attempts: enrolled students only, one graded attempt per template, pending exams shown and dropped once submitted, server-side course name, a rate limit, stale sessions cleaned, a removed item no longer blocks a submission | closed |
 | **X2** | Templates and results: private until assigned, locked once taken, assignment checks the course and commits all groups or none, results of the teacher's own students on their first attempt, per student, with the chosen option kept | closed |
@@ -963,6 +964,18 @@ Delivery UC — the console before class:
   «attention» (FR-133) first, then by rating, with «Ordenar: Necesita atención» chosen; the other
   orders stay available.
 
+Delivery UD — the console's working parts before class:
+
+- **FR-138** [CHANGE]: The exam list shall open on a course of the teacher's own groups when she has
+  one; saving an assignment with no start shall ask first («Sin fecha de inicio, el examen queda
+  abierto ya para …»), assign nothing on no, and say after saving which groups it was assigned to;
+  a refusal of the exam form shall also show beside its buttons.
+- **FR-139** [CHANGE]: With a group chosen, the dashboard's students, mean rating and accuracy shall
+  be that group's; «Dominio por tópico» shall list the topics with the lowest accuracy first; a
+  click anywhere on a student's row shall open their profile.
+- **FR-140** [CHANGE]: The procedures queue shall not show the AI's score, which the teacher sees
+  inside the work once she opens it; a photo shall carry a link that opens it at full size.
+
 Delivery UF — the exam form before class:
 
 - **FR-137** [CHANGE]: The exam form shall keep what the teacher typed until it is saved or
@@ -1512,6 +1525,9 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-138 | UD | `frontend/e2e/teacher-functions.spec.ts › la lista abre en el curso de sus grupos; sin inicio, asignar pregunta antes y dice lo que hizo (FR-138)` |
+| FR-139 | UD | `frontend/e2e/teacher-functions.spec.ts › con un grupo elegido, las cifras son las de ese grupo (FR-139)`<br>`frontend/e2e/teacher-functions.spec.ts › los temas más flojos van primero y la fila abre el perfil (FR-139)` |
+| FR-140 | UD | `frontend/e2e/teacher-functions.spec.ts › la cola no muestra el puntaje de la IA y la foto se abre en tamaño completo (FR-140)` |
 | FR-137 | UF | `frontend/e2e/screens-fixes.spec.ts › la pestaña del formulario vuelve al examen que estabas editando, tal como iba (FR-137)`<br>`frontend/e2e/screens-fixes.spec.ts › «Cancelar» con cambios sin guardar pregunta antes de descartarlos (FR-137)`<br>`frontend/e2e/screens-fixes.spec.ts › sin cambios, «Cancelar» cierra sin preguntar (FR-137)` |
 | FR-136 | UC | `frontend/e2e/class-screens.spec.ts › la lista abre con quien necesita atención primero (FR-136)` |
 | US1-AS1 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |

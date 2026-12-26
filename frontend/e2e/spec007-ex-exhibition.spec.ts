@@ -82,6 +82,7 @@ test("la docente abre una exhibición de una de sus materias y la termina", asyn
   await expect(dialog.getByRole("list", { name: "Exhibiciones" })).toContainText("Final");
   expect(opened[0]).toEqual({ course_id: "olimpiada_8", minutes: 120, title: "Final" });
 
+  page.once("dialog", (d) => d.accept()); // «Terminar» asks first (spec 006 FR-140)
   await dialog.getByRole("button", { name: "Terminar" }).click();
   await expect(dialog.getByText("cerrada")).toBeVisible();
 });

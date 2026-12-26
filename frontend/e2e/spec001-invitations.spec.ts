@@ -106,6 +106,12 @@ test.describe("Invitaciones de un solo uso (spec 001 INV)", () => {
     await expect(item("K7M2P-QX9RT").getByRole("button", { name: "✓ Copiado" })).toBeVisible();
     expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("K7M2P-QX9RT");
 
+    // FR-052: «Anular» asks first; nothing is revoked until the teacher says yes.
+    page.once("dialog", (d) => d.dismiss());
+    await item("K7M2P-QX9RT").getByRole("button", { name: "Anular" }).click();
+    await expect(item("K7M2P-QX9RT")).toContainText("Sin usar");
+    expect(revoked).toEqual([]);
+    page.once("dialog", (d) => d.accept());
     await item("K7M2P-QX9RT").getByRole("button", { name: "Anular" }).click();
     await expect(item("K7M2P-QX9RT")).toContainText("Anulada");
     await expect(item("K7M2P-QX9RT").getByRole("button")).toHaveCount(0);

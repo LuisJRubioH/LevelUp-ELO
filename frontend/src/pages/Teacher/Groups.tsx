@@ -155,7 +155,23 @@ function InvitationsPanel({ groupId }: { groupId: number }) {
   };
 
   const invitations = data?.invitations ?? [];
-  const unused = invitations.filter((i) => i.status === "unused").length;
+  const unusedTokens = invitations.filter((i) => i.status === "unused").map((i) => i.token);
+  const unused = unusedTokens.length;
+  // Spec 001 FR-051: every unused code at once, one per line, to paste in a list or a message.
+  const [copiedAll, setCopiedAll] = useState(false);
+  const copyAll = async () => {
+    try {
+      await navigator.clipboard.writeText(unusedTokens.join("\n"));
+      setCopiedAll(true);
+      setTimeout(() => setCopiedAll(false), 1400);
+    } catch {
+      setError("No se pudo copiar. Selecciona los códigos y cópialos a mano.");
+    }
+  };
+  // Spec 001 FR-051: a code is revoked only once the teacher says so.
+  const confirmRevoke = (i: Invitation) => {
+    if (confirm(`¿Anular el código ${i.token}? Ningún estudiante podrá usarlo.`)) revoke.mutate(i.id);
+  };
   const countOk = Number.isInteger(count) && count >= 1 && count <= MAX_INVITATIONS;
 
   return (
@@ -164,6 +180,11 @@ function InvitationsPanel({ groupId }: { groupId: number }) {
         <h4>
           Invitaciones <span>· {unused} sin usar</span>
         </h4>
+        {unused > 0 && (
+          <button className="inv-btn" onClick={copyAll}>
+            {copiedAll ? "✓ Copiados" : `Copiar los ${unused} sin usar`}
+          </button>
+        )}
       </div>
       {data && (
         <p className="inv-hint">
@@ -223,7 +244,7 @@ function InvitationsPanel({ groupId }: { groupId: number }) {
                     </button>
                     <button
                       className="inv-btn danger"
-                      onClick={() => revoke.mutate(i.id)}
+                      onClick={() => confirmRevoke(i)}
                       disabled={revoke.isPending}
                     >
                       Anular
@@ -262,11 +283,14 @@ function AvaStack({ members, max = 5 }: { members: StudentSummary[]; max?: numbe
 /* ── group card ──────────────────────────────────────────────────────────── */
 function GroupCard({
   g,
+  courseName,
   color,
   st,
   onOpen,
 }: {
   g: Group;
+  /** Spec 001 FR-052: the course's name, not its code. */
+  courseName: string | null;
   color: string;
   st: GroupStats;
   onOpen: () => void;
@@ -279,7 +303,7 @@ function GroupCard({
         </span>
         <div className="gc-id">
           <h3>{g.name}</h3>
-          <span className="gc-meta">{g.course_id ?? "Sin curso"}</span>
+          <span className="gc-meta">{courseName ?? "Sin curso"}</span>
         </div>
         {st.attn > 0 ? (
           <span className="gc-attn" title={st.attn + " necesitan atención"}>
@@ -329,12 +353,15 @@ function GroupCard({
 /* ── detail drawer ───────────────────────────────────────────────────────── */
 function GroupDrawer({
   g,
+  courseName,
   color,
   st,
   others,
   onClose,
 }: {
   g: Group;
+  /** Spec 001 FR-052: the course's name, not its code. */
+  courseName: string | null;
   color: string;
   st: GroupStats;
   others: Group[];
@@ -359,7 +386,7 @@ function GroupDrawer({
             </button>
           </div>
           <h2>{g.name}</h2>
-          <p className="gd-sub">{g.course_id ?? "Sin curso"}</p>
+          <p className="gd-sub">{courseName ?? "Sin curso"}</p>
           {g.course_id && (
             // Spec 003 L1: the path the group's students walk, read only.
             <Link className="gd-path-link" to={`/student/course/${encodeURIComponent(g.course_id)}/map`}>
@@ -436,7 +463,7 @@ function GroupDrawer({
               <span>Curso</span>
               <b>
                 <span className="gd-dot" style={{ background: color }} />
-                {g.course_id ?? "—"}
+                {courseName ?? "—"}
               </b>
             </div>
             <div className="gcf">
@@ -508,7 +535,7 @@ function CreateGroupModal({
             ✕
           </button>
         </div>
-        <p className="gm-sub">Genera un curso nuevo. Los estudiantes se unen con invitaciones de un solo uso.</p>
+        <p className="gm-sub">Crea un grupo de un curso. Los estudiantes se unen con invitaciones de un solo uso.</p>
 
         <label className="gm-field">
           <span>Nombre del grupo</span>
@@ -647,23 +674,31 @@ export function TeacherGroups() {
     () => new Map((dash?.students ?? []).map((s) => [s.user_id, s] as const)),
     [dash]
   );
+  const courseNames = useMemo(
+    () => new Map(allCourses.map((c) => [c.id, c.name] as const)),
+    [allCourses]
+  );
+  // Spec 001 FR-052: the course's name; its code only while the names load or for an unknown one.
+  const courseNameOf = (g: Group) => (g.course_id ? courseNames.get(g.course_id) ?? g.course_id : null);
   const statsOf = (g: Group) => statsFor(dash?.summary?.groups?.[String(g.group_id)] ?? NO_FIGURES, byId);
 
   const createMutation = useMutation({
     mutationFn: ({ course_id, name }: { course_id: string; name: string }) =>
       teacherApi.createGroup(course_id, name),
-    onSuccess: () => {
+    onSuccess: (created) => {
       qc.invalidateQueries({ queryKey: ["teacher-groups"] });
       qc.invalidateQueries({ queryKey: ["teacher-dashboard"] });
       setCreating(false);
       setCreateError("");
+      // Spec 001 FR-052: the new group opens, where its invitations are made.
+      if (created?.group_id) setOpenId(created.group_id);
     },
     onError: (err: Error) => setCreateError(err.message),
   });
 
   const colorFor = (i: number) => COLORS[i % COLORS.length];
   const filtered = groups.filter((g) =>
-    (g.name + (g.course_id ?? "")).toLowerCase().includes(q.toLowerCase())
+    (g.name + (g.course_id ?? "") + (courseNameOf(g) ?? "")).toLowerCase().includes(q.toLowerCase())
   );
   const totalStudents = groups.reduce((s, g) => s + g.student_count, 0);
   const totalAttn = dash?.summary?.attention.length ?? 0; // a student in two groups counts once
@@ -744,6 +779,7 @@ export function TeacherGroups() {
             <GroupCard
               key={g.group_id}
               g={g}
+              courseName={courseNameOf(g)}
               color={colorFor(idx)}
               st={statsOf(g)}
               onOpen={() => setOpenId(g.group_id)}
@@ -754,7 +790,7 @@ export function TeacherGroups() {
           <button className="grp-card add" onClick={() => setCreating(true)}>
             <span className="ag-plus">＋</span>
             <b>Crear grupo</b>
-            <span>Nuevo curso; cada estudiante entra con su propia invitación</span>
+            <span>Nuevo grupo; cada estudiante entra con su propia invitación</span>
           </button>
         )}
       </div>
@@ -762,6 +798,7 @@ export function TeacherGroups() {
       {openGroup && (
         <GroupDrawer
           g={openGroup}
+          courseName={courseNameOf(openGroup)}
           color={colorFor(openIndex)}
           st={statsOf(openGroup)}
           others={groups.filter((x) => x.group_id !== openGroup.group_id)}
@@ -781,7 +818,7 @@ export function TeacherGroups() {
       {exhibiting && (
         <LeagueExhibitionModal
           groups={groups}
-          courseNames={new Map(allCourses.map((c) => [c.id, c.name] as const))}
+          courseNames={courseNames}
           onClose={() => setExhibiting(false)}
         />
       )}

@@ -69,6 +69,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **H** | History: every match with its outcome reason and subject, as many as the screen shows (D10); a close that fails is retried, then recorded as not saved (V11) | closed |
 | **S** | Statistics: the League's answers feed the student's and the teacher's statistics (V23) | closed |
 | **EX** | The exhibition (olympiad, adjustment 15): a teacher opens a subject's exhibition for some minutes; while it is open the subject's enrolled students may join its own queue, where students of different institutions meet (test users still apart), no rating in the subject is needed, and no match moves a rating (reason `exhibition`) | closed |
+| **UD** | The exhibition before class (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): its end shows in the teacher's own clock and «Terminar» asks first | closed |
 
 ## Clarifications
 
@@ -270,6 +271,11 @@ their match changes no rating.
 
 ### Functional Requirements
 
+Delivery UD — the exhibition before class:
+
+- **FR-085** [CHANGE]: The exhibitions' list shall show each one's end in the teacher's own time,
+  never in UTC, and «Terminar» shall ask first and close it only on yes.
+
 **What already holds (A)**
 
 - **FR-001** [AS-IS]: The system shall admit to a subject's League only an authenticated student
@@ -439,6 +445,7 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-085 | UD | `frontend/e2e/teacher-functions.spec.ts › dice la hora de cierre en el reloj de la docente y pregunta antes de terminar (FR-085)`<br>`frontend/e2e/spec007-ex-exhibition.spec.ts › la docente abre una exhibición de una de sus materias y la termina` |
 | US1-AS1 | A | `tests/integration/test_pvp_enrolment.py::test_pvp_matches_and_finishes_a_game_between_enrolled_students`<br>`tests/integration/test_pvp_waiting_player.py::test_the_waiting_players_first_answer_is_never_lost`<br>`tests/integration/test_pvp_normal_close.py::test_spec007_finished_match_closes_both_sockets_normally` |
 | US1-AS2 | A | `tests/integration/test_pvp_answer_integrity.py::test_an_answer_outside_the_match_scores_nothing`<br>`tests/integration/test_pvp_answer_integrity.py::test_an_answer_after_the_match_ended_is_ignored`<br>`tests/integration/test_pvp_waiting_player.py::test_a_malformed_message_does_not_end_the_players_match` |
 | US1-AS3 | A | `tests/integration/test_pvp_repository.py::TestPvpStateSurvivesTheProcess::test_closing_a_match_twice_applies_the_delta_once`<br>`tests/integration/test_spec001_concurrent_rating_writers.py::test_spec001_a_pvp_result_applied_during_an_answer_keeps_its_delta`<br>`tests/integration/test_pvp_history_display.py::test_the_history_sends_the_shown_delta` |
