@@ -55,19 +55,20 @@ test.describe("Materias (spec 001 FR-053)", () => {
 test.describe("Retroalimentación (spec 001 FR-054)", () => {
   test("si no carga, el aviso trae el botón para reintentar (FR-054)", async ({ page }) => {
     await mockStudentApi(page);
-    let calls = 0;
-    await page.route("**/api/student/procedures", (route) => {
-      calls += 1;
-      return calls === 1
-        ? route.fulfill({ status: 404, json: { detail: "no" } })
-        : route.fulfill({ json: { submissions: [] } });
-    });
+    // The server fails until the student retries, however many times the screen asks before.
+    let back = false;
+    await page.route("**/api/student/procedures", (route) =>
+      back
+        ? route.fulfill({ json: { submissions: [] } })
+        : route.fulfill({ status: 404, json: { detail: "no" } }),
+    );
     await injectAuth(page);
     await page.goto("/student/feedback");
-    await expect(page.getByRole("alert")).toContainText("No pude cargar tus procedimientos");
-    await page.getByRole("button", { name: "Reintentar" }).click();
-    await expect(page.getByRole("alert")).toHaveCount(0);
-    expect(calls).toBeGreaterThan(1);
+    const alert = page.getByRole("alert").filter({ hasText: "No pude cargar tus procedimientos" });
+    await expect(alert).toBeVisible();
+    back = true;
+    await alert.locator("xpath=..").getByRole("button", { name: "Reintentar" }).click();
+    await expect(alert).toHaveCount(0);
   });
 });
 
