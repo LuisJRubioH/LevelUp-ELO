@@ -163,9 +163,7 @@ function Diagnostic({
           </div>
           {error && <p style={{ color: "#f87171", marginTop: 12 }}>{error}</p>}
           <div className="dx-foot">
-            <button className="dx-link" onClick={() => skip("")}>
-              ⏭ Saltar
-            </button>
+            {/* Spec 001 FR-020e: one way to pass a question — «No lo sé» (a skipped answer, US3-AS4). */}
             <button className="dx-link" onClick={() => skip("")}>
               🤔 No lo sé
             </button>

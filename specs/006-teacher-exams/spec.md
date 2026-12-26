@@ -88,6 +88,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | Delivery | Content | State |
 |---|---|---|
 | **UC** | The console before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): the student list opens with the students flagged for «attention» first | closed |
+| **UF** | A fix from the screens inventory before class (the team's teacher, 2026-12-26: «Arreglarlos ya»): the exam form's tab goes back to the exam being created or edited as it was, instead of emptying it, and an unsaved change is dropped only once the teacher says so | closed |
 | **A** | As-is pins: what exams and the console already guarantee, each requirement tied to a test that exists today | closed |
 | **X1** | Exam access and attempts: enrolled students only, one graded attempt per template, pending exams shown and dropped once submitted, server-side course name, a rate limit, stale sessions cleaned, a removed item no longer blocks a submission | closed |
 | **X2** | Templates and results: private until assigned, locked once taken, assignment checks the course and commits all groups or none, results of the teacher's own students on their first attempt, per student, with the chosen option kept | closed |
@@ -962,6 +963,14 @@ Delivery UC — the console before class:
   «attention» (FR-133) first, then by rating, with «Ordenar: Necesita atención» chosen; the other
   orders stay available.
 
+Delivery UF — the exam form before class:
+
+- **FR-137** [CHANGE]: The exam form shall keep what the teacher typed until it is saved or
+  discarded: its tab shall go back to the exam being created or edited as it was, and start an empty
+  one only when no form is open; «Cancelar», «Crear examen» and «Editar» on another exam shall ask
+  first («Tienes cambios sin guardar en el examen. ¿Descartarlos?») when the form has unsaved
+  changes, and keep them on «Cancelar» of that question.
+
 **What already holds (A)**
 
 - **FR-001** [AS-IS]: When a student starts an exam, the system shall return its items and time
@@ -1503,6 +1512,7 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-137 | UF | `frontend/e2e/screens-fixes.spec.ts › la pestaña del formulario vuelve al examen que estabas editando, tal como iba (FR-137)`<br>`frontend/e2e/screens-fixes.spec.ts › «Cancelar» con cambios sin guardar pregunta antes de descartarlos (FR-137)`<br>`frontend/e2e/screens-fixes.spec.ts › sin cambios, «Cancelar» cierra sin preguntar (FR-137)` |
 | FR-136 | UC | `frontend/e2e/class-screens.spec.ts › la lista abre con quien necesita atención primero (FR-136)` |
 | US1-AS1 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
 | US1-AS2 | A | `tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_exam_submission_changes_no_rating` |

@@ -328,9 +328,49 @@ export function TeacherExams() {
   const toggleItem = (id: string) =>
     setFormItemIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
 
+  // Spec 006 FR-137: the form's values as one string, to tell an unsaved change from the values the
+  // form opened with («baseline», null when no form is open).
+  const formSnapshot = (v: {
+    course: string;
+    title: string;
+    time: number;
+    attempts: number;
+    practice: boolean;
+    weight: number;
+    draw: number;
+    quota: number;
+    tie: TieRule;
+    previous: number | null;
+    items: string[];
+    open: OpenQuestionInput[];
+  }) => JSON.stringify(v);
+  const [baseline, setBaseline] = useState<string | null>(null);
+  const dirty =
+    baseline !== null &&
+    formSnapshot({
+      course: formCourseId,
+      title: formTitle,
+      time: formTime,
+      attempts: formAttempts,
+      practice: formPractice,
+      weight: formWeight,
+      draw: formDraw,
+      quota: formQuota,
+      tie: formTieRule,
+      previous: formPrevious,
+      items: formItemIds,
+      open: formOpen,
+    }) !== baseline;
+
+  // Spec 006 FR-137: an unsaved change is dropped only once the teacher says so.
+  const confirmDiscard = () =>
+    !dirty || confirm("Tienes cambios sin guardar en el examen. ¿Descartarlos?");
+
   const startCreate = () => {
+    if (!confirmDiscard()) return;
+    const course = filterCourse || courses[0]?.id || "";
     setEditing(null);
-    setFormCourseId(filterCourse || courses[0]?.id || "");
+    setFormCourseId(course);
     setFormTitle("");
     setFormTime(20);
     setFormAttempts(1);
@@ -343,10 +383,33 @@ export function TeacherExams() {
     setFormItemIds([]);
     setFormOpen([]);
     setFilterTopic("");
+    setBaseline(
+      formSnapshot({
+        course,
+        title: "",
+        time: 20,
+        attempts: 1,
+        practice: false,
+        weight: 0,
+        draw: 0,
+        quota: 0,
+        tie: "all",
+        previous: null,
+        items: [],
+        open: [],
+      }),
+    );
     setTab("form");
   };
 
   const startEdit = (tpl: ExamTemplate) => {
+    if (!confirmDiscard()) return;
+    const open = (tpl.open_questions ?? []).map((q) => ({
+      kind: q.kind,
+      statement: q.statement,
+      accepted_answers: q.accepted_answers,
+      reference_solution: q.reference_solution,
+    }));
     setEditing(tpl);
     setFormCourseId(tpl.course_id);
     setFormTitle(tpl.title);
@@ -359,16 +422,41 @@ export function TeacherExams() {
     setFormTieRule(tpl.tie_rule ?? "all");
     setFormPrevious(tpl.previous_template_id ?? null);
     setFormItemIds(tpl.item_ids);
-    setFormOpen(
-      (tpl.open_questions ?? []).map((q) => ({
-        kind: q.kind,
-        statement: q.statement,
-        accepted_answers: q.accepted_answers,
-        reference_solution: q.reference_solution,
-      })),
-    );
+    setFormOpen(open);
     setFilterTopic("");
+    setBaseline(
+      formSnapshot({
+        course: tpl.course_id,
+        title: tpl.title,
+        time: tpl.time_limit_min,
+        attempts: tpl.max_attempts ?? 1,
+        practice: tpl.practice ?? false,
+        weight: tpl.open_weight ?? 0,
+        draw: tpl.draw_count ?? 0,
+        quota: tpl.quota ?? 0,
+        tie: tpl.tie_rule ?? "all",
+        previous: tpl.previous_template_id ?? null,
+        items: tpl.item_ids,
+        open,
+      }),
+    );
     setTab("form");
+  };
+
+  // Spec 006 FR-137: the form's tab goes back to the exam being created or edited, as it was; only
+  // with no form open does it start a new one.
+  const openFormTab = () => {
+    if (tab === "form") return;
+    if (baseline !== null) setTab("form");
+    else startCreate();
+  };
+
+  // Spec 006 FR-137: «Cancelar» closes the form, asking first when it has unsaved changes.
+  const cancelForm = () => {
+    if (!confirmDiscard()) return;
+    setBaseline(null);
+    setEditing(null);
+    setTab("list");
   };
 
   const archive = async (tpl: ExamTemplate) => {
@@ -525,6 +613,8 @@ export function TeacherExams() {
       }
       const updated = await teacherApi.examTemplates(filterCourse);
       setTemplates(updated);
+      setBaseline(null);
+      setEditing(null);
       setTab("list");
     } catch (e) {
       setError(e instanceof Error ? e.message : "No se pudo guardar el examen.");
@@ -587,7 +677,7 @@ export function TeacherExams() {
         <button className={tab === "list" ? "on" : ""} onClick={() => setTab("list")}>
           📋 Mis exámenes
         </button>
-        <button className={tab === "form" ? "on" : ""} onClick={startCreate}>
+        <button className={tab === "form" ? "on" : ""} onClick={openFormTab}>
           ＋ {editing ? "Editar examen" : "Crear examen"}
         </button>
       </div>
@@ -960,7 +1050,7 @@ export function TeacherExams() {
             </fieldset>
 
             <div className="gm-foot">
-              <button className="btn-soft" onClick={() => setTab("list")}>
+              <button className="btn-soft" onClick={cancelForm}>
                 Cancelar
               </button>
               <button className="btn-pri" onClick={submitForm} disabled={saving}>
