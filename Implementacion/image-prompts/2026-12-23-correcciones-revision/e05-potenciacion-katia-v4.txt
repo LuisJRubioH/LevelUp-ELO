@@ -1,0 +1,19 @@
+Imagen 1: frontend/public/leccion/02-prealg-n2-mercado/e05-potenciacion-katia-v4.webp, Imagen 2: Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png
+Precise localized edit of image 1. Preserve the composition, the characters and their
+clothes, the camera, the light, the palette and the refined 16/32-bit pixel-art style of image 1
+(visible pixel clusters, stepped edges, block shading, subtle dithering; no smooth painting, no
+blur, no photorealism). Change ONLY what is described below. If image 2 is attached, it is the
+identity reference for KatIA: adult white cat, asymmetric orange/black marking, natural green
+eye on viewer RIGHT, teal mechanical ocular with a grey plate on viewer LEFT, silver ear
+piercings, her anatomical LEFT arm fully robotic through every finger (viewer RIGHT when
+frontal), her other arm and hand organic white fur; do not mirror her. All other characters
+are adult anthropomorphic cats, never humans. No legible text, numbers, letters or formulas
+anywhere; marks on tablets are illegible strokes. Nothing in the picture can be counted to
+solve the exercise. No watermark, no border.
+
+Replace the glass roof and the glass panes of the walls with thin slabs of translucent
+stone (alabaster-like, milky white and honey colored, with visible veins), set in the same
+wooden frames, letting through a soft diffuse light; at night they glow faintly from the
+moon outside, but the moon itself is not visible through them. No transparent glass, no
+window panes, no reflections like glass. Keep KatIA, the gardener cat, the trays of
+cuttings, the watering can, the log by the door and the lamps.

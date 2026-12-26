@@ -1,0 +1,18 @@
+Imagen 1: frontend/public/leccion/07-alg-n3-caravana/g04-cubos-katia.webp, Imagen 2: Implementacion/image-prompts/referencias/katia-primer-plano-enteros.png
+Precise localized edit of image 1. Preserve the composition, the characters and their
+clothes, the camera, the light, the palette and the refined 16/32-bit pixel-art style of image 1
+(visible pixel clusters, stepped edges, block shading, subtle dithering; no smooth painting, no
+blur, no photorealism). Change ONLY what is described below. If image 2 is attached, it is the
+identity reference for KatIA: adult white cat, asymmetric orange/black marking, natural green
+eye on viewer RIGHT, teal mechanical ocular with a grey plate on viewer LEFT, silver ear
+piercings, her anatomical LEFT arm fully robotic through every finger (viewer RIGHT when
+frontal), her other arm and hand organic white fur; do not mirror her. All other characters
+are adult anthropomorphic cats, never humans. No legible text, numbers, letters or formulas
+anywhere; marks on tablets are illegible strokes. Nothing in the picture can be counted to
+solve the exercise. No watermark, no border.
+
+Change the dark red liquid running down the barrel and the pool on the floor into golden-amber
+olive oil: a thick, slow trickle with a warm shine under the lamp, and an oily amber pool on
+the floor. Nothing red or wine-colored anywhere. Keep KatIA touching the badly fitted bung,
+Salim on the stairs with the lamp, the barrels, the crossed-out chalk marks on the wall and
+the dark-blue vault.
