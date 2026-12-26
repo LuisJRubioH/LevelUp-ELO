@@ -66,6 +66,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UF** | A fix from the screens inventory before class (the team's teacher, 2026-12-26: «Arreglarlos ya»): the diagnostic offers one way to pass a question, «No lo sé», instead of a «Saltar» that did exactly the same | closed |
 | **UC** | The courses screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it opens on the student's enrolments when they have one, and leaving a course asks first and is never offered for the course of their group | closed |
 | **S1** | The rating engine as specified 2026-10-05 … 2026-10-08, with follow-ups F-1 and F-4 | closed |
 | **B5** | Block 5: the diagnostic result shows the current rating (LuisJRubioH/LevelUp-ELO#62) | closed |
@@ -914,6 +915,12 @@ to the second; another teacher's group is refused.
 
 ### Functional Requirements
 
+Delivery UF — the diagnostic before class:
+
+- **FR-020e** [CHANGE]: The diagnostic shall offer one way to pass a question, «No lo sé», which
+  records it as skipped (US3-AS4) and moves to the next one; it shall not offer a second button with
+  the same effect.
+
 Delivery UC — the courses screen before class:
 
 - **FR-028y** [CHANGE]: The courses screen shall open on «Mis matrículas» when the student has an
@@ -1483,6 +1490,7 @@ match the scenarios' text.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-020e | UF | `frontend/e2e/screens-fixes.spec.ts › ofrece «No lo sé» y no un «Saltar» que hace lo mismo (FR-020e)` |
 | FR-028y | UC | `frontend/e2e/class-screens.spec.ts › con matrículas abre en «Mis matrículas»; sin ninguna, en «Explorar» (FR-028y)`<br>`frontend/e2e/f1-catalogue.spec.ts › Un curso por invitación solo aparece en Mis matrículas (FR-028l)` |
 | FR-028z | UC | `frontend/e2e/class-screens.spec.ts › la materia del grupo no tiene «Salir»; otra lo pregunta antes (FR-028z)` |
 | US1-AS1 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_answer_moves_rating_and_item_symmetrically`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_answer_writes_only_the_items_course_topic` |
