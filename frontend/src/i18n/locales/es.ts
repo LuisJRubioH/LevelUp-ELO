@@ -908,6 +908,7 @@ const es = {
     intro: "Tus desarrollos revisados y los comentarios de KatIA.",
     submissionsCount: "{{count}} envío(s)",
     loadError: "No pude cargar tus procedimientos. Reintenta.",
+    retry: "Reintentar",
     emptyTitle: "Aún no enviaste ningún procedimiento.",
     emptyHint: "Sube una foto desde la sección",
     emptySection: "Procedimientos",

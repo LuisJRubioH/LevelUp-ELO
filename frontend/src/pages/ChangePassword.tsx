@@ -96,6 +96,7 @@ export function ChangePassword() {
             />
             <PasswordField
               label="Nueva contraseña"
+              hint={`Al menos ${MIN_LENGTH} caracteres.`}
               value={next}
               onChange={setNext}
               autoComplete="new-password"
@@ -107,14 +108,15 @@ export function ChangePassword() {
               autoComplete="new-password"
             />
           </div>
-          <button type="submit" className="auth-submit" disabled={loading}>
-            {loading ? "Guardando…" : "Guardar contraseña"}
-          </button>
+          {/* Spec 004 FR-102: the refusal sits above the button, in view with the phone's keyboard open. */}
           {error && (
             <div className="auth-msg error" role="alert">
               {error}
             </div>
           )}
+          <button type="submit" className="auth-submit" disabled={loading}>
+            {loading ? "Guardando…" : "Guardar contraseña"}
+          </button>
           <div className="pw-actions">
             {forced ? (
               <span />
@@ -138,13 +140,18 @@ function PasswordField({
   value,
   onChange,
   autoComplete,
+  hint,
 }: {
   label: string;
   value: string;
   onChange: (v: string) => void;
   autoComplete: string;
+  /** Spec 004 FR-102: the rule, said before the student types, not only after a refusal. */
+  hint?: string;
 }) {
   const id = `pw-${label.replace(/\s+/g, "-").toLowerCase()}`;
+  // Spec 004 FR-102: «ver» shows what was typed, as on the sign-in screen.
+  const [show, setShow] = useState(false);
   return (
     <div className="field">
       <label htmlFor={id}>{label}</label>
@@ -152,13 +159,22 @@ function PasswordField({
         <span className="lead">🔒</span>
         <input
           id={id}
-          type="password"
+          type={show ? "text" : "password"}
           value={value}
           onChange={(e) => onChange(e.target.value)}
           required
           autoComplete={autoComplete}
+          aria-describedby={hint ? `${id}-hint` : undefined}
         />
+        <button type="button" className="reveal-pw" onClick={() => setShow((v) => !v)}>
+          {show ? "ocultar" : "ver"}
+        </button>
       </div>
+      {hint && (
+        <span id={`${id}-hint`} className="opt" style={{ display: "block", marginTop: 4, fontSize: 12 }}>
+          {hint}
+        </span>
+      )}
     </div>
   );
 }

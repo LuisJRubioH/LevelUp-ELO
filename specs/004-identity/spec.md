@@ -72,6 +72,7 @@ request that completes a delivery marks it `closed` and fills all its rows.
 
 | Delivery | Content | Order rule | State |
 |---|---|---|---|
+| **UG** | The sign-in and password screens (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): no «Recordarme» that did nothing; the new password says its rule first, can be shown, and a refusal sits above the button | None: screen behaviour only | closed |
 | **UC** | The sign-in screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it says what goes in the user field, the phone's keyboard does not alter it, spaces around the user name are ignored, and no Google or Microsoft button is shown while there is no such sign-in | None: screen and request validation only | closed |
 | **LC** | The notification socket stays open through a class (the team's teacher, 2026-12-24: «Preparar PR», after the 40-student load rehearsal): the server reads what the client sends, so the protocol's keepalive is answered and a client that leaves is seen at once | None: one handler | closed |
 | **E1** | Public registration closed by default (one server setting, refused on the server, reflected by the screen); login limits per normalised account and global | Needed for the switch (LuisJRubioH/LevelUp-ELO#3). Built on LuisJRubioH/LevelUp-ELO#33, whose login-by-address limit it replaces. | closed |
@@ -549,6 +550,13 @@ The initial import's user story is spec 009's; the stories keep their numbers.
 
 ### Functional Requirements
 
+Delivery UG — the sign-in and password screens before class:
+
+- **FR-101** [CHANGE]: The sign-in screen shall not offer «Recordarme», which kept nothing.
+- **FR-102** [CHANGE]: The password change shall say the new password's rule («Al menos 6
+  caracteres.») under its field before the user types, offer «ver» on each field, and show a refusal
+  above «Guardar contraseña».
+
 Delivery UC — the sign-in screen before class:
 
 - **FR-098** [CHANGE]: The sign-in screen shall say under the user field that at school the user
@@ -814,6 +822,8 @@ scenario. Reuse adequate existing tests; create or strengthen tests where covera
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-101 | UG | `frontend/e2e/more-functions.spec.ts › la entrada no ofrece un «Recordarme» que no hace nada (FR-101)` |
+| FR-102 | UG | `frontend/e2e/more-functions.spec.ts › la nueva contraseña dice su regla antes y se puede ver (FR-102)`<br>`frontend/e2e/spec004-passwords.spec.ts › una contraseña temporal se cambia antes de seguir (spec 004 US5-AS1, FR-030)` |
 | FR-098 | UC | `tests/integration/test_spec004_uc_login.py::test_spec004_uc_spaces_around_the_user_name_are_not_part_of_it`<br>`tests/integration/test_spec004_uc_login.py::test_spec004_uc_the_password_is_sent_as_typed`<br>`frontend/e2e/class-screens.spec.ts › dice qué va en el usuario, no lo corrige el teclado y quita los espacios (FR-098)` |
 | FR-099 | UC | `frontend/e2e/class-screens.spec.ts › no muestra botones de Google ni Microsoft, que aún no existen (FR-099)` |
 | FR-100 | LC | `tests/api/test_spec004_lc_live_notices.py::test_spec004_lc_the_server_reads_the_answers_and_sees_the_client_leave`<br>`tests/api/test_spec004_lc_live_notices.py::test_spec004_lc_the_socket_keeps_delivering_after_the_client_answers` |

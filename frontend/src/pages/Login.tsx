@@ -438,11 +438,8 @@ export function Login() {
                     />
                   </div>
                   <div className="auth-row">
-                    <label className="check">
-                      <input type="checkbox" />
-                      <span className="box" />
-                      {t({ es: "Recordarme", en: "Remember me" })}
-                    </label>
+                    {/* Spec 004 FR-101: no «Recordarme» that did nothing; the session already lasts. */}
+                    <span />
                     <button
                       type="button"
                       className="link-forgot"
