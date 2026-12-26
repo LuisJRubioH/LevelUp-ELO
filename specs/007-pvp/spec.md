@@ -70,6 +70,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **S** | Statistics: the League's answers feed the student's and the teacher's statistics (V23) | closed |
 | **EX** | The exhibition (olympiad, adjustment 15): a teacher opens a subject's exhibition for some minutes; while it is open the subject's enrolled students may join its own queue, where students of different institutions meet (test users still apart), no rating in the subject is needed, and no match moves a rating (reason `exhibition`) | closed |
 | **UD** | The exhibition before class (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): its end shows in the teacher's own clock and «Terminar» asks first | closed |
+| **UG** | The League's lobby (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): the only subject comes chosen and its label is tied to its list | closed |
 
 ## Clarifications
 
@@ -271,6 +272,11 @@ their match changes no rating.
 
 ### Functional Requirements
 
+Delivery UG — the League's lobby before class:
+
+- **FR-086** [CHANGE]: With one enrolled subject, the League's lobby shall have it chosen already;
+  «Elige una materia» shall label its list.
+
 Delivery UD — the exhibition before class:
 
 - **FR-085** [CHANGE]: The exhibitions' list shall show each one's end in the teacher's own time,
@@ -445,6 +451,7 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-086 | UG | `frontend/e2e/more-functions.spec.ts › con una sola materia, ya viene elegida y su etiqueta nombra la lista (FR-086)` |
 | FR-085 | UD | `frontend/e2e/teacher-functions.spec.ts › dice la hora de cierre en el reloj de la docente y pregunta antes de terminar (FR-085)`<br>`frontend/e2e/spec007-ex-exhibition.spec.ts › la docente abre una exhibición de una de sus materias y la termina` |
 | US1-AS1 | A | `tests/integration/test_pvp_enrolment.py::test_pvp_matches_and_finishes_a_game_between_enrolled_students`<br>`tests/integration/test_pvp_waiting_player.py::test_the_waiting_players_first_answer_is_never_lost`<br>`tests/integration/test_pvp_normal_close.py::test_spec007_finished_match_closes_both_sockets_normally` |
 | US1-AS2 | A | `tests/integration/test_pvp_answer_integrity.py::test_an_answer_outside_the_match_scores_nothing`<br>`tests/integration/test_pvp_answer_integrity.py::test_an_answer_after_the_match_ended_is_ignored`<br>`tests/integration/test_pvp_waiting_player.py::test_a_malformed_message_does_not_end_the_players_match` |

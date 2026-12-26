@@ -64,6 +64,11 @@ export function League() {
     refetchInterval: 60_000,
   });
   const enrolled = courses?.filter((c) => c.enrolled) ?? [];
+  // Spec 007 FR-086: with one enrolled subject, it is chosen already.
+  const onlyCourse = enrolled.length === 1 ? enrolled[0].id : "";
+  useEffect(() => {
+    if (onlyCourse && !selectedCourse) setSelectedCourse(onlyCourse);
+  }, [onlyCourse, selectedCourse]);
 
   const {
     phase, connect, disconnect, sendAnswer,
@@ -114,8 +119,9 @@ export function League() {
                 {t("league.introAfter")}
               </p>
 
-              <label className="pv-field-label">{t("league.pickCourse")}</label>
+              <label className="pv-field-label" htmlFor="league-course">{t("league.pickCourse")}</label>
               <select
+                id="league-course"
                 className="pv-select"
                 value={selectedCourse}
                 onChange={(e) => setSelectedCourse(e.target.value)}

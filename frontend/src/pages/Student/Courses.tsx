@@ -59,7 +59,9 @@ export function Courses() {
   const codeMutation = useMutation({
     mutationFn: (code: string) => studentApi.enrollByCode(code),
     onSuccess: (data) => {
-      setCodeMsg(`✅ ${t("courses.codeActivated", { course: data.course_id })}`);
+      // Spec 001 FR-053: the course by its name, not its code.
+      const name = courses.find((c) => c.id === data.course_id)?.name ?? data.course_id;
+      setCodeMsg(`✅ ${t("courses.codeActivated", { course: name })}`);
       qc.invalidateQueries({ queryKey: ["courses"] });
       setInviteCode("");
     },
@@ -213,7 +215,8 @@ export function Courses() {
                           <Button
                             size="sm"
                             onClick={() => enrollMutation.mutate(c.id)}
-                            loading={enrollMutation.isPending}
+                            // Spec 001 FR-053: only the button pressed waits.
+                            loading={enrollMutation.isPending && enrollMutation.variables === c.id}
                             className="w-full"
                           >
                             {t("courses.enroll")}
@@ -269,7 +272,7 @@ export function Courses() {
                             onClick={() =>
                               unenrollMutation.mutate(c.id, { onSettled: () => setConfirmLeave(null) })
                             }
-                            loading={unenrollMutation.isPending}
+                            loading={unenrollMutation.isPending && unenrollMutation.variables === c.id}
                           >
                             {t("courses.unenrollYes")}
                           </Button>

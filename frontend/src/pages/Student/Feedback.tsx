@@ -168,7 +168,7 @@ export function PendingCard({
 
 export function Feedback() {
   const { t } = useTranslation();
-  const { data, isLoading, isError } = useQuery({
+  const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ["my-procedures"],
     queryFn: () => studentApi.myProcedures(),
     refetchInterval: 30_000,
@@ -196,7 +196,11 @@ export function Feedback() {
   if (isError) {
     return (
       <div className="sp-page-wide">
-        <p className="text-sm text-rose-400">{t("feedback.loadError")}</p>
+        <p className="text-sm text-rose-400" role="alert">{t("feedback.loadError")}</p>
+        {/* Spec 001 FR-054: the message that says «Reintenta» carries the button that does it. */}
+        <button type="button" className="mt-3 text-sm underline" onClick={() => refetch()}>
+          {t("feedback.retry")}
+        </button>
       </div>
     );
   }

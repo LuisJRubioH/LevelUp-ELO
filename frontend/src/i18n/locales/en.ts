@@ -906,6 +906,7 @@ const en: TranslationKeys = {
     intro: "Your reviewed worked solutions and KatIA's comments.",
     submissionsCount: "{{count}} submission(s)",
     loadError: "Could not load your procedures. Retry.",
+    retry: "Try again",
     emptyTitle: "You haven't submitted any procedure yet.",
     emptyHint: "Upload a photo from the",
     emptySection: "Procedures",
