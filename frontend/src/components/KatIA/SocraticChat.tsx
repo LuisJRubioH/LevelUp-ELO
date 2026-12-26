@@ -6,7 +6,7 @@
  * Personalidad: metáforas felinas + tecnológicas, socrática, nunca revela respuestas.
  */
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { authorizedFetch } from "../../api/client";
@@ -49,19 +49,19 @@ export function SocraticChat({
   ]);
   const [input, setInput] = useState("");
   const [sending, setSending] = useState(false);
-  const messagesEndRef = useRef<HTMLDivElement>(null);
+  const messagesRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
+  // Spec 005 FR-041: while KatIA writes, only the chat's own list scrolls, never the page.
   const scrollToBottom = useCallback(() => {
     setTimeout(() => {
-      messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+      const box = messagesRef.current;
+      if (box) box.scrollTop = box.scrollHeight;
     }, 50);
   }, []);
 
-  // Auto-focus input on mount
-  useEffect(() => {
-    inputRef.current?.focus();
-  }, []);
+  // Spec 005 FR-041: opening the chat does not focus its input, so a phone's keyboard does not
+  // rise over the question; the student taps the input to write.
 
   const sendMessage = useCallback(
     async (e: FormEvent) => {
@@ -195,7 +195,7 @@ export function SocraticChat({
       </div>
 
       {/* Mensajes */}
-      <div className="flex-1 overflow-y-auto px-3 py-3 space-y-3">
+      <div ref={messagesRef} className="flex-1 overflow-y-auto px-3 py-3 space-y-3">
         {messages.map((msg, i) => (
           <div
             key={i}
@@ -224,7 +224,6 @@ export function SocraticChat({
             </div>
           </div>
         ))}
-        <div ref={messagesEndRef} />
       </div>
 
       {/* Input */}

@@ -309,6 +309,8 @@ function ExamSetup({
             <button
               type="button"
               onClick={() => {
+                // Spec 006 FR-141: a saved exam is thrown away only once the student says so.
+                if (!confirm(t("exam.discardConfirm"))) return;
                 clearDraft();
                 setPendingDraft(null);
               }}

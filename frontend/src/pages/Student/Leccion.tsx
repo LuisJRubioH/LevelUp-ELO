@@ -7,6 +7,7 @@
  * mapa queda hecho (spec 008 FR-097). Reusa los bloques y estilos de la ficha (FichaView).
  */
 
+import { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
@@ -32,13 +33,23 @@ export function Leccion() {
   const toMap = () => navigate(`/student/course/${courseId}/map`);
   const queryClient = useQueryClient();
   // Spec 008 FR-097: marcar la lección leída; el mapa se vuelve a pedir para ver el paso hecho.
-  const markRead = async () => {
+  // Spec 008 FR-144: while it is sent the buttons wait; if it fails the student is told and stays,
+  // so the step is never left pending without a word.
+  const [marking, setMarking] = useState(false);
+  const [markFailed, setMarkFailed] = useState(false);
+  const markRead = async (): Promise<boolean> => {
+    setMarking(true);
+    setMarkFailed(false);
     try {
       await studentApi.leccionLeida(courseId, lessonId);
     } catch {
-      /* sin conexión: la lección se leyó igual; el paso queda pendiente */
+      setMarking(false);
+      setMarkFailed(true);
+      return false;
     }
     await queryClient.invalidateQueries({ queryKey: ["course-map", courseId] });
+    setMarking(false);
+    return true;
   };
 
   return (
@@ -76,18 +87,24 @@ export function Leccion() {
           </article>
           {isStudent && (
             <div className="fp-actions">
+              {markFailed && (
+                <p className="fp-state" role="alert" style={{ width: "100%" }}>
+                  {t("leccion.markFailed")}
+                </p>
+              )}
               <Button
+                disabled={marking}
                 onClick={async () => {
-                  await markRead();
-                  toMap();
+                  if (await markRead()) toMap();
                 }}
               >
                 {t("leccion.finished")}
               </Button>
               <Button
                 variant="secondary"
+                disabled={marking}
                 onClick={async () => {
-                  await markRead();
+                  if (!(await markRead())) return;
                   startSession(courseId, undefined, data.topic);
                   navigate("/student");
                 }}

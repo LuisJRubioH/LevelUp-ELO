@@ -70,6 +70,12 @@ function Diagnostic({
   };
 
   const pick = (opt: string) => setAnswers((a) => ({ ...a, [q.id]: opt }));
+  // Spec 001 FR-020f: leaving a diagnostic under way asks first; its answers are not kept.
+  const confirmExit = () => {
+    const started = index > 0 || Object.keys(answers).length > 0;
+    if (started && !confirm("¿Salir del diagnóstico? Se pierden las respuestas que llevas.")) return;
+    onExit();
+  };
   const skip = (val: string) => {
     setAnswers((a) => ({ ...a, [q.id]: val }));
     advance();
@@ -126,7 +132,7 @@ function Diagnostic({
   return (
     <div className="lue-dx">
       <div className="dx-top">
-        <button className="dx-close" onClick={onExit} aria-label="Salir">
+        <button className="dx-close" onClick={confirmExit} aria-label="Salir">
           ✕
         </button>
         <div className="dx-progress" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
@@ -309,7 +315,7 @@ export function CourseEntry() {
   const courseName = course?.name ?? courseId;
   const isConcours = course?.block === "Concursos";
 
-  const { data, isLoading, isError } = useQuery({
+  const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ["diagnostic", courseId, redo],
     queryFn: () => studentApi.diagnostic(courseId, redo),
     enabled: !!courseId && !isConcours,
@@ -357,8 +363,17 @@ export function CourseEntry() {
     return (
       <div className="lue-dx">
         <div className="dx-body">
-          <div className="dx-center" style={{ textAlign: "center", color: "#f87171" }}>
+          <div className="dx-center" style={{ textAlign: "center", color: "#f87171" }} role="alert">
             No se pudo cargar la materia.
+            {/* Spec 001 FR-020f: a failed load offers to try again or go back, never a dead end. */}
+            <div style={{ display: "flex", gap: 12, justifyContent: "center", marginTop: 16 }}>
+              <button className="dx-btn" onClick={() => refetch()}>
+                Reintentar
+              </button>
+              <button className="dx-link" onClick={() => navigate("/student/courses")}>
+                Volver a materias
+              </button>
+            </div>
           </div>
         </div>
       </div>

@@ -178,6 +178,8 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 .lue-map .node-anchor.lbl-right .node-label { left: calc(50% + var(--node-current) / 2 + 14px); text-align: left; }
 .lue-map .node-anchor.lbl-left  .node-label { right: calc(50% + var(--node-current) / 2 + 14px); text-align: right; }
 .lue-map .node-label .nl-idx { display: block; font-family: var(--font-pixel); font-size: 7px; color: var(--mute); margin-bottom: 4px; letter-spacing: .04em; }
+/* Spec 008 FR-143: what opens a locked step. */
+.lue-map .node-label .nl-lock { display: block; margin-top: 3px; font-family: var(--font-body, inherit); font-weight: 500; font-size: 11px; color: var(--dim); }
 
 /* ============================================================ ESTADOS */
 .lue-map .lm-state { grid-column: 1 / -1; display: grid; place-items: center; min-height: 60vh; text-align: center; padding: 40px; }

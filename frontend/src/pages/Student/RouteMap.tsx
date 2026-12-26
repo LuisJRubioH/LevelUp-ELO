@@ -10,7 +10,7 @@
  * cartel de una unidad abre su escena (UnitScene.tsx, FR-119).
  */
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -118,6 +118,15 @@ export function RouteMap({
   const [scene, setScene] = useState<{ unit: string; n: number; title: string } | null>(
     null,
   );
+
+  // Spec 008 FR-143: on opening, the route scrolls to the step the student is on.
+  const scrolled = useRef(false);
+  useEffect(() => {
+    if (scrolled.current || steps.length === 0) return;
+    scrolled.current = true;
+    const here = document.querySelector('.node-anchor[data-current="true"]');
+    here?.scrollIntoView?.({ block: "center" });
+  }, [steps.length]);
 
   // Escape cierra la hoja o la escena.
   useEffect(() => {
@@ -264,6 +273,7 @@ export function RouteMap({
                   key={slot.step.step_id}
                   className={`node-anchor ${slot.lane === "R" ? "lbl-left" : "lbl-right"}`}
                   style={{ left: slot.x, top: slot.y }}
+                  data-current={slot.step.state === "current" ? "true" : undefined}
                 >
                   <button
                     className={`node ${slot.step.state}${slot.step.kind === "lesson" ? " lesson" : ""}`}
@@ -303,6 +313,10 @@ export function RouteMap({
                         ` · ${t("courseMap.route.lessonTag")}`}
                     </span>
                     {short(slot.step.title)}
+                    {/* Spec 008 FR-143: a locked step says what opens it, where it is. */}
+                    {slot.step.state === "blocked" && (
+                      <span className="nl-lock">{t("courseMap.route.blockedHint")}</span>
+                    )}
                   </span>
                 </div>
               ),

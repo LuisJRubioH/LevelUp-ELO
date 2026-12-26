@@ -282,6 +282,7 @@ const en: TranslationKeys = {
     },
     // Spec 008 RM (FR-096): the 10.° and 11.° route, in the content map's order.
     route: {
+      blockedHint: "Opens when you finish the step before",
       progress: "{{done}} of {{total}} steps",
       unit: "Unit {{n}}",
       lessonTag: "Lesson",
@@ -1010,6 +1011,7 @@ const en: TranslationKeys = {
     timeAgo: "{{mins}} min ago",
     resume: "Resume exam",
     discard: "Discard",
+    discardConfirm: "Discard the saved exam? Your answers will be lost.",
     courseLabel: "Course",
     coursePlaceholder: "Select a course…",
     noEnrolledCourses: "You are not enrolled in any course.",
@@ -1435,6 +1437,7 @@ const en: TranslationKeys = {
 
   // ── General errors ────────────────────────────────────────────────────────────
   leccion: {
+    markFailed: "We couldn't mark the lesson as read. Check your connection and tap the button again.",
     kicker: "Warm-up lesson",
     noRating: "Does not count for your ELO",
     loading: "Loading the lesson…",
