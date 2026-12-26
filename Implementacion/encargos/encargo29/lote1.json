@@ -1,0 +1,1358 @@
+{
+  "lote": 1,
+  "carpeta_img": "items/source/mapa_10_11/nuevos/img",
+  "figures": [
+    {
+      "file": "p1_elevacion_01.png",
+      "kind": "plano",
+      "xlim": [
+        -2.6,
+        11.6
+      ],
+      "ylim": [
+        -1.8,
+        7.0
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -2,
+            0
+          ],
+          "to": [
+            11.2,
+            0
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -0.231,
+              0
+            ],
+            [
+              0.231,
+              0
+            ],
+            [
+              0.231,
+              3.774
+            ],
+            [
+              -0.231,
+              3.774
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "circle",
+          "center": [
+            0,
+            4.524
+          ],
+          "r": 1.25,
+          "fill": "claro"
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            5.774
+          ],
+          "to": [
+            10,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "arc",
+          "center": [
+            10,
+            0
+          ],
+          "r": 1.4,
+          "from": 150,
+          "to": 180
+        },
+        {
+          "type": "text",
+          "at": [
+            7.778,
+            0.595
+          ],
+          "text": "$30°$",
+          "size": 15
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              0.45,
+              0.0
+            ],
+            [
+              0.45,
+              0.45
+            ],
+            [
+              0.0,
+              0.45
+            ]
+          ]
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            10,
+            0
+          ],
+          "offset": [
+            0,
+            -0.9
+          ],
+          "text": "$10$ m"
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            5.774
+          ],
+          "offset": [
+            -1.3,
+            0
+          ],
+          "text": "$h$"
+        }
+      ]
+    },
+    {
+      "file": "p1_elevacion_02.png",
+      "kind": "plano",
+      "xlim": [
+        -2.4,
+        8.0
+      ],
+      "ylim": [
+        -1.8,
+        7.2
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -1.8,
+            0
+          ],
+          "to": [
+            7.6,
+            0
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -0.15,
+              0
+            ],
+            [
+              0.15,
+              0
+            ],
+            [
+              0.15,
+              6
+            ],
+            [
+              -0.15,
+              6
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            6
+          ],
+          "to": [
+            6,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "arc",
+          "center": [
+            6,
+            0
+          ],
+          "r": 1.0,
+          "from": 135,
+          "to": 180
+        },
+        {
+          "type": "text",
+          "at": [
+            4.429,
+            0.651
+          ],
+          "text": "$\\theta$",
+          "size": 15
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              0.55,
+              0.0
+            ],
+            [
+              0.55,
+              0.4
+            ],
+            [
+              0.15,
+              0.4
+            ]
+          ]
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            6,
+            0
+          ],
+          "offset": [
+            0,
+            -0.9
+          ],
+          "text": "$6$ m"
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            6
+          ],
+          "offset": [
+            -1.2,
+            0
+          ],
+          "text": "$6$ m"
+        }
+      ]
+    },
+    {
+      "file": "p1_elevacion_03.png",
+      "kind": "plano",
+      "xlim": [
+        -1.2,
+        9.6
+      ],
+      "ylim": [
+        -1.6,
+        6.0
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              2.2,
+              0
+            ],
+            [
+              3.6,
+              2.6
+            ],
+            [
+              4.3,
+              3.4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6.1,
+              3.9
+            ],
+            [
+              7.2,
+              2.2
+            ],
+            [
+              9.2,
+              0
+            ]
+          ],
+          "fill": "claro"
+        },
+        {
+          "type": "segment",
+          "from": [
+            -1,
+            0
+          ],
+          "to": [
+            9.4,
+            0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            5,
+            5
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            5,
+            5
+          ],
+          "to": [
+            5,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              4.7,
+              0.0
+            ],
+            [
+              4.7,
+              0.3
+            ],
+            [
+              5.0,
+              0.3
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            0,
+            -0.45
+          ],
+          "text": "observador",
+          "size": 13
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.0,
+          "from": 0,
+          "to": 45
+        },
+        {
+          "type": "text",
+          "at": [
+            1.478,
+            0.612
+          ],
+          "text": "$45°$",
+          "size": 15
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            5,
+            0
+          ],
+          "offset": [
+            0,
+            -1.0
+          ],
+          "text": "$500$ m"
+        },
+        {
+          "type": "text",
+          "at": [
+            5.35,
+            2.4
+          ],
+          "text": "$h$",
+          "size": 16
+        }
+      ]
+    },
+    {
+      "file": "p1_elevacion_04.png",
+      "kind": "plano",
+      "xlim": [
+        -2.4,
+        8.32820323027551
+      ],
+      "ylim": [
+        -1.8,
+        5.0
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -1.8,
+            0
+          ],
+          "to": [
+            7.928,
+            0
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -0.35,
+              0
+            ],
+            [
+              0.35,
+              0
+            ],
+            [
+              0.25,
+              4
+            ],
+            [
+              -0.25,
+              4
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            4
+          ],
+          "to": [
+            6.928,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "arc",
+          "center": [
+            6.928,
+            0
+          ],
+          "r": 1.2,
+          "from": 150,
+          "to": 180
+        },
+        {
+          "type": "text",
+          "at": [
+            4.996,
+            0.518
+          ],
+          "text": "$\\theta$",
+          "size": 15
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            6.928,
+            0
+          ],
+          "offset": [
+            0,
+            -0.9
+          ],
+          "text": "$20\\sqrt{3}$ m"
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4
+          ],
+          "offset": [
+            -1.3,
+            0
+          ],
+          "text": "$20$ m"
+        }
+      ]
+    },
+    {
+      "file": "p1_elevacion_05.png",
+      "kind": "plano",
+      "xlim": [
+        -2.6,
+        7.6
+      ],
+      "ylim": [
+        -1.8,
+        8.8
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -2,
+            0
+          ],
+          "to": [
+            7.2,
+            0
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -0.32,
+              0
+            ],
+            [
+              0.32,
+              0
+            ],
+            [
+              0.32,
+              6.0
+            ],
+            [
+              -0.32,
+              6.0
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "circle",
+          "center": [
+            0,
+            6.75
+          ],
+          "r": 1.25,
+          "fill": "claro"
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            8
+          ],
+          "to": [
+            6,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "arc",
+          "center": [
+            6,
+            0
+          ],
+          "r": 1.0,
+          "from": 126.87,
+          "to": 180
+        },
+        {
+          "type": "text",
+          "at": [
+            4.479,
+            0.76
+          ],
+          "text": "$\\theta$",
+          "size": 15
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              0.4,
+              0.0
+            ],
+            [
+              0.4,
+              0.4
+            ],
+            [
+              0.0,
+              0.4
+            ]
+          ]
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            6,
+            0
+          ],
+          "offset": [
+            0,
+            -0.9
+          ],
+          "text": "$6$ m"
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            8
+          ],
+          "offset": [
+            -1.4,
+            0
+          ],
+          "text": "$8$ m"
+        }
+      ]
+    },
+    {
+      "file": "p1_elevacion_06.png",
+      "kind": "plano",
+      "xlim": [
+        -1.6,
+        12.0
+      ],
+      "ylim": [
+        -2.0,
+        3.0
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -1.2,
+            0
+          ],
+          "to": [
+            11.6,
+            0
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              10,
+              0
+            ],
+            [
+              10.5,
+              0
+            ],
+            [
+              10.38,
+              1.763
+            ],
+            [
+              10.12,
+              1.763
+            ]
+          ],
+          "fill": "claro"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              10.06,
+              1.763
+            ],
+            [
+              10.44,
+              1.763
+            ],
+            [
+              10.44,
+              2.063
+            ],
+            [
+              10.06,
+              2.063
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            10.25,
+            1.763
+          ],
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -0.6,
+              0
+            ],
+            [
+              0.6,
+              0
+            ],
+            [
+              0.4,
+              -0.3
+            ],
+            [
+              -0.4,
+              -0.3
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 2.6,
+          "from": 0,
+          "to": 10
+        },
+        {
+          "type": "text",
+          "at": [
+            3.487,
+            0.305
+          ],
+          "text": "$10°$",
+          "size": 15
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            10.25,
+            0
+          ],
+          "offset": [
+            0,
+            -1.1
+          ],
+          "text": "$500$ m"
+        },
+        {
+          "type": "text",
+          "at": [
+            11.3,
+            0.882
+          ],
+          "text": "$h$",
+          "size": 16
+        }
+      ]
+    },
+    {
+      "file": "p1_elevacion_07.png",
+      "kind": "plano",
+      "xlim": [
+        -1.6,
+        10.92992092188979
+      ],
+      "ylim": [
+        -2.0,
+        4.231843269359167
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              8.33,
+              0
+            ],
+            [
+              10.53,
+              0
+            ],
+            [
+              10.53,
+              3.032
+            ],
+            [
+              8.33,
+              3.032
+            ]
+          ],
+          "fill": "claro"
+        },
+        {
+          "type": "segment",
+          "from": [
+            -1.2,
+            0
+          ],
+          "to": [
+            8.33,
+            0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            8.33,
+            3.032
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            4.0,
+            0
+          ],
+          "to": [
+            8.33,
+            3.032
+          ],
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            4.0,
+            0
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            0,
+            -0.45
+          ],
+          "text": "$A$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            4.0,
+            -0.45
+          ],
+          "text": "$B$",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.6,
+          "from": 0,
+          "to": 20
+        },
+        {
+          "type": "text",
+          "at": [
+            2.462,
+            0.434
+          ],
+          "text": "$20°$",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            4.0,
+            0
+          ],
+          "r": 1.2,
+          "from": 0,
+          "to": 35
+        },
+        {
+          "type": "text",
+          "at": [
+            5.812,
+            0.571
+          ],
+          "text": "$35°$",
+          "size": 15
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            4.0,
+            0
+          ],
+          "offset": [
+            0,
+            -1.2
+          ],
+          "text": "$100$ m"
+        },
+        {
+          "type": "dimension",
+          "from": [
+            8.33,
+            0
+          ],
+          "to": [
+            8.33,
+            3.032
+          ],
+          "offset": [
+            -0.5,
+            0
+          ],
+          "text": "$h$"
+        }
+      ]
+    },
+    {
+      "file": "p1_elevacion_08.png",
+      "kind": "plano",
+      "xlim": [
+        -3.2,
+        15.067041523057352
+      ],
+      "ylim": [
+        -2.0,
+        7.4
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -1.6,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              -1.6,
+              6
+            ]
+          ],
+          "fill": "claro"
+        },
+        {
+          "type": "segment",
+          "from": [
+            -2.6,
+            0
+          ],
+          "to": [
+            14.667,
+            0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            6
+          ],
+          "to": [
+            13.467,
+            6
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            6
+          ],
+          "to": [
+            12.867,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              12.267,
+              0.05
+            ],
+            [
+              13.467,
+              0.05
+            ],
+            [
+              13.367,
+              0.45
+            ],
+            [
+              12.417,
+              0.45
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "point",
+          "at": [
+            0,
+            6
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            6
+          ],
+          "r": 2.2,
+          "from": -25,
+          "to": 0
+        },
+        {
+          "type": "text",
+          "at": [
+            3.124,
+            5.307
+          ],
+          "text": "$25°$",
+          "size": 15
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12.867,
+            0
+          ],
+          "offset": [
+            0,
+            -1.0
+          ],
+          "text": "$d$"
+        },
+        {
+          "type": "dimension",
+          "from": [
+            -1.6,
+            0
+          ],
+          "to": [
+            -1.6,
+            6
+          ],
+          "offset": [
+            -0.8,
+            0
+          ],
+          "text": "$30$ m"
+        }
+      ]
+    },
+    {
+      "file": "p1_elevacion_09.png",
+      "kind": "plano",
+      "xlim": [
+        -2.0,
+        8.827876096865394
+      ],
+      "ylim": [
+        -1.3,
+        8.91044443118978
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -1.6,
+            0
+          ],
+          "to": [
+            8.428,
+            0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0.25
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            0,
+            0.25
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.2,
+            -0.55
+          ],
+          "text": "mano a $1{,}5$ m del suelo",
+          "ha": "left",
+          "size": 13
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0.25
+          ],
+          "to": [
+            6.428,
+            7.91
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0.25
+          ],
+          "to": [
+            3.0,
+            0.25
+          ],
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              6.428,
+              8.36
+            ],
+            [
+              6.728,
+              7.91
+            ],
+            [
+              6.428,
+              7.36
+            ],
+            [
+              6.128,
+              7.91
+            ]
+          ],
+          "fill": "claro"
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0.25
+          ],
+          "r": 1.4,
+          "from": 0,
+          "to": 50
+        },
+        {
+          "type": "text",
+          "at": [
+            1.903,
+            1.137
+          ],
+          "text": "$50°$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            2.614,
+            4.455
+          ],
+          "text": "$60$ m",
+          "size": 15
+        },
+        {
+          "type": "dimension",
+          "from": [
+            6.428,
+            0
+          ],
+          "to": [
+            6.428,
+            7.91
+          ],
+          "offset": [
+            1.2,
+            0
+          ],
+          "text": "$h$"
+        }
+      ]
+    }
+  ],
+  "asignacion": [
+    {
+      "id": "trig8",
+      "fuente": "items/source/mapa_10_11/trigonometria_base.json",
+      "image": "p1_elevacion_01.png",
+      "inicio": "Un árbol proyecta una sombra de $10$ m cuando el ángulo de e",
+      "image_url": "items/assets/trigonometria/p1_elevacion_01.webp"
+    },
+    {
+      "id": "trig18",
+      "fuente": "items/source/mapa_10_11/trigonometria_base.json",
+      "image": "p1_elevacion_02.png",
+      "inicio": "Un poste de $6$ m de altura produce una sombra de $6$ m. ¿Cu",
+      "image_url": "items/assets/trigonometria/p1_elevacion_02.webp"
+    },
+    {
+      "id": "trig33",
+      "fuente": "items/source/mapa_10_11/trigonometria_base.json",
+      "image": "p1_elevacion_03.png",
+      "inicio": "Un observador ve la cima de una montaña con un ángulo de ele",
+      "image_url": "items/assets/trigonometria/p1_elevacion_03.webp"
+    },
+    {
+      "id": "trig39",
+      "fuente": "items/source/mapa_10_11/trigonometria_base.json",
+      "image": "p1_elevacion_04.png",
+      "inicio": "Una torre de $20$ m de altura proyecta una sombra de $20\\sqr",
+      "image_url": "items/assets/trigonometria/p1_elevacion_04.webp"
+    },
+    {
+      "id": "trig80",
+      "fuente": "items/source/mapa_10_11/trigonometria_base.json",
+      "image": "p1_elevacion_05.png",
+      "inicio": "Un árbol de $8$ m proyecta una sombra de $6$ m. ¿Cuál es el ",
+      "image_url": "items/assets/trigonometria/p1_elevacion_05.webp"
+    },
+    {
+      "id": "trig84",
+      "fuente": "items/source/mapa_10_11/trigonometria_base.json",
+      "image": "p1_elevacion_06.png",
+      "inicio": "Desde un barco que está a $500$ m de la base de un faro, se ",
+      "image_url": "items/assets/trigonometria/p1_elevacion_06.webp"
+    },
+    {
+      "id": "trig104",
+      "fuente": "items/source/mapa_10_11/trigonometria_base.json",
+      "image": "p1_elevacion_07.png",
+      "inicio": "Desde un barco, un observador ve la cima de un acantilado ve",
+      "image_url": "items/assets/trigonometria/p1_elevacion_07.webp"
+    },
+    {
+      "id": "TG10-b0857089be",
+      "fuente": "items/source/mapa_10_11/nuevos/calidad_rectangulo_01.json",
+      "image": "p1_elevacion_08.png",
+      "inicio": "Desde lo alto de un edificio de $30$ m, Juan ve un auto esta"
+    },
+    {
+      "id": "TG10-3617db0894",
+      "fuente": "items/source/mapa_10_11/nuevos/calidad_rectangulo_01.json",
+      "image": "p1_elevacion_09.png",
+      "inicio": "Lina eleva una cometa. Sostiene el hilo a $1{,}5$ m del suel"
+    }
+  ]
+}
