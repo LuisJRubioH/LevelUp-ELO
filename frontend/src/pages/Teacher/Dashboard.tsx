@@ -190,7 +190,8 @@ function StudentsView({
             const acc = toPct(s.accuracy);
             const attn = attention.has(s.user_id);
             return (
-              <div className="stu-row" key={s.user_id}>
+              // Spec 006 FR-139: the whole row opens the student's profile; «›» stays for the keyboard.
+              <div className="stu-row" key={s.user_id} onClick={() => onSelect(s)} style={{ cursor: "pointer" }}>
                 <div className="stu-id">
                   <div className="av" style={{ background: avaFor(s.name) }}>{initials(s.name)}</div>
                   <div className="nm">
@@ -220,7 +221,15 @@ function StudentsView({
                   {fmtLastAnswer(s.last_answer_at, s.last_activity)}
                   {attn ? <span className="flag">{attentionLabel(reasons[String(s.user_id)])}</span> : null}
                 </div>
-                <button className="stu-go" title="Ver perfil" onClick={() => onSelect(s)}>
+                <button
+                  className="stu-go"
+                  title="Ver perfil"
+                  aria-label={`Ver perfil de ${s.name}`}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    onSelect(s);
+                  }}
+                >
                   ›
                 </button>
               </div>
@@ -327,7 +336,8 @@ function MetricsView({
 
   const topics = (m?.topic_stats ?? [])
     .slice()
-    .sort((a, b) => toPct(b.accuracy) - toPct(a.accuracy))
+    // Spec 006 FR-139: the weakest topics first, where the teacher acts.
+    .sort((a, b) => toPct(a.accuracy) - toPct(b.accuracy))
     .slice(0, 8);
 
   const flagged = new Set(figures.attention);
@@ -357,7 +367,7 @@ function MetricsView({
       )}
       <div className="metric-card">
         <h4>Dominio por tópico</h4>
-        <div className="mc-sub">Acierto promedio de los estudiantes en cada materia</div>
+        <div className="mc-sub">Acierto promedio en cada tema, los más flojos primero</div>
         {topics.length === 0 ? (
           <p style={{ color: "var(--mute)", fontSize: 13 }}>Sin datos de tópicos todavía.</p>
         ) : (
@@ -911,12 +921,13 @@ export function TeacherDashboard() {
 
       <div className="stat-grid">
         <StatCard ic="👥" color="#8b5cf6" val={groups.length} lbl="Grupos activos" />
-        <StatCard ic="🎓" color="#2dd4bf" val={students.length} lbl="Estudiantes" />
-        <StatCard ic="♛" color="#ffd700" val={summary?.mean ?? "—"} lbl="ELO promedio" />
+        {/* Spec 006 FR-139: with a group chosen, the figures are that group's. */}
+        <StatCard ic="🎓" color="#2dd4bf" val={groupId === "all" ? students.length : figures.n} lbl="Estudiantes" />
+        <StatCard ic="♛" color="#ffd700" val={figures.mean ?? "—"} lbl="ELO promedio" />
         <StatCard
           ic="🎯"
           color="#34d399"
-          val={summary?.accuracy == null ? "—" : summary.accuracy + "%"}
+          val={figures.accuracy == null ? "—" : figures.accuracy + "%"}
           lbl="Acierto promedio"
         />
       </div>

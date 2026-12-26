@@ -50,7 +50,13 @@ function ProcedureImage({ submissionId, reviewRound }: { submissionId: number; r
       </div>
     );
   }
-  return <img className="pd-image" src={file.url} alt="Procedimiento manuscrito del estudiante" />;
+  // Spec 006 FR-140: the photo opens at full size in its own tab, to read the handwriting.
+  return (
+    <div className="pd-photo">
+      <img className="pd-image" src={file.url} alt="Procedimiento manuscrito del estudiante" />
+      <a href={file.url} target="_blank" rel="noopener noreferrer">Abrir la foto en tamaño completo</a>
+    </div>
+  );
 }
 
 /* ── copias detectadas (spec 001 FR-024i) ─────────────────────────────────── */
@@ -367,7 +373,7 @@ export function TeacherProcedures() {
                     <b>{p.student_name}</b>
                     <span>{p.item_id}</span>
                   </div>
-                  {p.ai_score != null && <span className="pq-ai">{Math.round(p.ai_score)}</span>}
+                  {/* Spec 006 FR-140: the AI's score shows only inside the work, after the teacher opens it. */}
                 </div>
                 <div className="pq-foot-row">
                   <span className="pq-status">Pendiente</span>

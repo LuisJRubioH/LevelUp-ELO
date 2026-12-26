@@ -254,6 +254,8 @@ export function TeacherExams() {
   const [assignEndsAt, setAssignEndsAt] = useState("");
   const [assignSaving, setAssignSaving] = useState(false);
   const [assignError, setAssignError] = useState("");
+  // Spec 006 FR-138: what the last saved assignment did, said after saving.
+  const [assignDone, setAssignDone] = useState("");
   const [resultsFor, setResultsFor] = useState<ExamTemplate | null>(null);
   // Spec 006 FR-065: the template whose open answers the teacher is reviewing.
   const [reviewFor, setReviewFor] = useState<ExamTemplate | null>(null);
@@ -268,11 +270,14 @@ export function TeacherExams() {
   const myId = useAuthStore((s) => s.user?.user_id);
 
   useEffect(() => {
-    teacherApi
-      .allCourses()
-      .then((cs) => {
+    // Spec 006 FR-138: the list opens on a course of the teacher's own groups, if she has one.
+    Promise.all([teacherApi.allCourses(), teacherApi.groups().catch(() => [] as Group[])])
+      .then(([cs, grps]) => {
         setCourses(cs);
-        if (cs.length && !filterCourse) setFilterCourse(cs[0].id);
+        const own = (Array.isArray(grps) ? grps : [])
+          .map((g) => g.course_id)
+          .find((id) => id && cs.some((c) => c.id === id));
+        if (cs.length && !filterCourse) setFilterCourse(own ?? cs[0].id);
       })
       .catch(() => setError("No se pudieron cargar los cursos."));
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -492,6 +497,7 @@ export function TeacherExams() {
   const openAssign = async (tpl: ExamTemplate) => {
     setAssigningTo(tpl);
     setAssignError("");
+    setAssignDone("");
     setAssignGroupIds([]);
     setAssignStartsAt("");
     setAssignEndsAt("");
@@ -511,6 +517,7 @@ export function TeacherExams() {
     setAssignStartsAt("");
     setAssignEndsAt("");
     setAssignError("");
+    setAssignDone("");
   };
 
   const submitAssignments = async () => {
@@ -518,8 +525,18 @@ export function TeacherExams() {
       setAssignError("Selecciona al menos un grupo.");
       return;
     }
+    const chosen = groups.filter((g) => assignGroupIds.includes(g.group_id)).map((g) => g.name);
+    // Spec 006 FR-138: with no start, the test opens at once; the teacher confirms that first.
+    if (
+      !assignStartsAt &&
+      !confirm(
+        `Sin fecha de inicio, el examen queda abierto ya para ${chosen.join(", ")}. ¿Asignarlo así?`,
+      )
+    )
+      return;
     setAssignSaving(true);
     setAssignError("");
+    setAssignDone("");
     try {
       const updated = await teacherApi.createAssignments(assigningTo.id, {
         group_ids: assignGroupIds,
@@ -532,6 +549,7 @@ export function TeacherExams() {
       setAssignGroupIds([]);
       setAssignStartsAt("");
       setAssignEndsAt("");
+      setAssignDone(`Listo: asignado a ${chosen.join(", ")}.`);
     } catch (e) {
       setAssignError(e instanceof Error ? e.message : "No se pudo guardar la asignación.");
     } finally {
@@ -1049,6 +1067,12 @@ export function TeacherExams() {
               )}
             </fieldset>
 
+            {/* Spec 006 FR-138: a refusal shows beside the button that met it, not only at the top. */}
+            {error && (
+              <p role="alert" style={{ color: "#f87171", fontSize: 13, margin: "8px 0 0" }}>
+                {error}
+              </p>
+            )}
             <div className="gm-foot">
               <button className="btn-soft" onClick={cancelForm}>
                 Cancelar
@@ -1190,6 +1214,11 @@ export function TeacherExams() {
               </label>
             </div>
 
+            {assignDone && (
+              <p role="status" style={{ color: "var(--ok, #22c55e)", fontSize: 13, margin: "8px 0 0" }}>
+                {assignDone}
+              </p>
+            )}
             <div className="gm-foot">
               <button className="btn-soft" onClick={closeAssign}>
                 Cerrar
