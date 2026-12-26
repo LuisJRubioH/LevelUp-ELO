@@ -124,6 +124,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UE** | The route and lessons in class (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): the route scrolls to the current step, a locked step says what opens it and «back» leaves the map for the courses; a lesson that could not be marked read says so and stays | closed |
 | **UC** | The screens before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): practising a route step names the step, its answers and how it is completed, leads back to the route without closing the session and, when the step is done, says so and offers the next open step; a reload keeps the practice; with a course open the phone's bottom bar carries «Mapa»; entering a route course with its diagnostic done opens the route | closed |
 | **A** | As-is pins: the validator's checks, the bank content tests, a failed sync releasing the database, duplicate ids resolved alike on both engines, a map change resyncing, the calibrator loaded once, the retired repository methods staying gone | closed |
 | **T** | Topics and subtopics (B19): the coarse topic carries the rating, the fine label becomes `subtopic` (additive `items.subtopic` column, both engines, `SCHEMA_VERSION` bump); DIAN and EPA8 regrouped once; a warning for a topic with fewer than 5 items. Lands **before** V commits the id manifest | closed |
@@ -1101,6 +1102,14 @@ map, answer items of one step, open a unit's banner.
 
 ### Functional Requirements
 
+Delivery UE — the route and lessons in class:
+
+- **FR-143** [CHANGE]: The 10.° and 11.° route shall open scrolled to the student's current step; a
+  locked step shall say, under its label, that it opens when the step before is finished; the map's
+  «back» shall go to the courses screen for a course with a route.
+- **FR-144** [CHANGE]: While a lesson is marked read its buttons shall wait; if the mark fails, the
+  screen shall say so and stay on the lesson, so the route's step is never left pending unsaid.
+
 Delivery UC — the screens before class:
 
 - **FR-135** [CHANGE]: While a practice session is on a subtopic step of the route (FR-094,
@@ -1840,6 +1849,8 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-143 | UE | `frontend/e2e/student-functions.spec.ts › abre en el paso actual y un paso bloqueado dice qué lo abre (FR-143)`<br>`frontend/e2e/student-functions.spec.ts › «Volver» deja el mapa y va a las materias, sin volver al mismo mapa (FR-143)` |
+| FR-144 | UE | `frontend/e2e/student-functions.spec.ts › si no se pudo marcar leída, lo dice y no se va (FR-144)`<br>`frontend/e2e/route-map.spec.ts › «Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)` |
 | FR-135 | UC | `frontend/e2e/class-screens.spec.ts › la práctica de un paso dice qué paso es y vuelve a la ruta sin salir de la materia (FR-135)`<br>`frontend/e2e/class-screens.spec.ts › al completar el paso avisa y ofrece el siguiente (FR-135)` |
 | FR-136 | UC | `frontend/e2e/class-screens.spec.ts › una recarga sigue en la misma práctica y conserva «Mapa» (FR-136)` |
 | FR-137 | UC | `frontend/e2e/class-screens.spec.ts › en el celular, con una materia abierta, «Mapa» va en la barra de abajo (FR-137)` |

@@ -280,6 +280,7 @@ const es = {
     },
     // Spec 008 RM (FR-096): la ruta de 10.° y 11.°, en el orden del mapa de contenido.
     route: {
+      blockedHint: "Se abre al completar el paso anterior",
       progress: "{{done}} de {{total}} pasos",
       unit: "Unidad {{n}}",
       lessonTag: "Lección",
@@ -1012,6 +1013,7 @@ const es = {
     timeAgo: "hace {{mins}} min",
     resume: "Continuar examen",
     discard: "Descartar",
+    discardConfirm: "¿Descartar el examen guardado? Se pierden tus respuestas.",
     courseLabel: "Materia",
     coursePlaceholder: "Selecciona una materia…",
     noEnrolledCourses: "No estás matriculado en ninguna materia.",
@@ -1437,6 +1439,7 @@ const es = {
   },
 
   leccion: {
+    markFailed: "No pudimos marcar la lección como leída. Revisa tu conexión y vuelve a tocar el botón.",
     kicker: "Lección de entrada",
     noRating: "No cuenta para tu ELO",
     loading: "Cargando la lección…",

@@ -42,6 +42,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UE** | KatIA's chat in class (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): opening it does not focus its input, and while it writes only its own list scrolls | closed |
 | **A** | As-is pins: what the AI features already guarantee, each requirement tied to a test | closed |
 | **K1** | One key, the right provider: the provider from the key's prefix, one model per function from settings, timeouts, Groq-only review said in the interface, the teacher analysis's real inputs, no exception text to the client | closed |
 | **K2** | KatIA's guardrails and access: no correct answer in the prompt, every reply checked, the statement read from the item, only enrolled students | closed |
@@ -148,6 +149,11 @@ double that records the prompt and returns chosen replies.
 ## Requirements *(mandatory)*
 
 ### Functional Requirements
+
+Delivery UE — KatIA's chat in class:
+
+- **FR-041** [CHANGE]: Opening KatIA's chat shall not focus its input, so a phone's keyboard does not
+  cover the question; while an answer streams in, only the chat's own list shall scroll.
 
 **As-is (A)**
 
@@ -271,6 +277,7 @@ request that closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-041 | UE | `frontend/e2e/student-functions.spec.ts › al abrir el chat no sube el teclado del celular (FR-041)` |
 | US1-AS1 | K2 | `tests/api/test_spec005_k2_katia.py::test_the_prompt_never_holds_the_correct_answer` |
 | US1-AS2 | K2 | `tests/api/test_spec005_k2_katia.py::test_a_reply_that_gives_the_answer_is_replaced_and_not_stored` |
 | US1-AS3 | K2 | `tests/api/test_spec005_k2_katia.py::test_only_enrolled_students_reach_katia_or_the_review` |

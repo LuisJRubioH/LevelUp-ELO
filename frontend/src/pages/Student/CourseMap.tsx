@@ -231,7 +231,12 @@ export function CourseMap() {
     <div className="lue-map">
       {/* barra superior del curso (sticky) */}
       <header className="lm-bar">
-        <button className="lm-iconbtn" onClick={() => navigate(`/student/course/${courseId}`)} aria-label={t("courseMap.backToCourse")}>
+        {/* Spec 008 FR-143: a route course's entry opens this map again, so «back» goes to the courses. */}
+        <button
+          className="lm-iconbtn"
+          onClick={() => navigate(hasRoute ? "/student/courses" : `/student/course/${courseId}`)}
+          aria-label={t("courseMap.backToCourse")}
+        >
           <Chevron />
         </button>
         <div className="lm-title">
