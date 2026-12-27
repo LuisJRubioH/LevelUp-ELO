@@ -13,7 +13,7 @@
     "$- \\frac{\\sqrt{2}}{4}$"
    ],
    "correct_option": "$- \\frac{\\sqrt{6}}{4} - \\frac{\\sqrt{2}}{4}$",
-   "difficulty": 850,
+   "difficulty": 1100,
    "demanda": "rutina",
    "distractores": {
     "$- \\frac{\\sqrt{2}}{4} + \\frac{\\sqrt{6}}{4}$": "coseno_de_suma_con_signo_mas",
@@ -130,7 +130,7 @@
     "$\\left(\\frac{60}{169},\\frac{119}{169}\\right)$"
    ],
    "correct_option": "$\\left(\\frac{120}{169},\\frac{119}{169}\\right)$",
-   "difficulty": 850,
+   "difficulty": 1000,
    "demanda": "rutina",
    "distractores": {
     "$\\left(\\frac{10}{13},\\frac{119}{169}\\right)$": "angulo_doble_es_el_doble_de_la_razon",
@@ -223,7 +223,7 @@
     "$1+\\tan^2x=\\sec^2x$"
    ],
    "correct_option": "$\\sin x=\\sqrt{1-\\cos^2x}$",
-   "difficulty": 800,
+   "difficulty": 1000,
    "demanda": "argumentacion",
    "distractores": {
     "$(\\sin x+\\cos x)^2=1+2\\sin x\\cos x$": "cuadrado_de_suma_sin_doble_producto",
