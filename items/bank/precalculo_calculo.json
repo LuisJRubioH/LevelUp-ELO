@@ -2139,7 +2139,8 @@
         "correct_option": "$50$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p2_polares_02.webp"
     },
     {
         "id": "PC11-6fcfd3adbe",
@@ -3267,7 +3268,8 @@
         "correct_option": "$\\left(2,\\ 2\\sqrt3\\right)$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p2_polares_04.webp"
     },
     {
         "id": "PC11-eebd7623a7",
@@ -3284,7 +3286,8 @@
         "correct_option": "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p2_polares_05.webp"
     },
     {
         "id": "PC11-dfb1b8d75f",
@@ -3318,7 +3321,8 @@
         "correct_option": "$\\left(-25\\sqrt3,\\ -25\\right)$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p2_polares_01.webp"
     },
     {
         "id": "PC11-0a99f665fc",
@@ -3369,7 +3373,8 @@
         "correct_option": "$3200\\sqrt3\\approx5543$ km",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p2_polares_03.webp"
     },
     {
         "id": "PC11-73a3c71b9e",
@@ -3898,7 +3903,8 @@
         "correct_option": "$2h(x-3)$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p2_polares_06.webp"
     },
     {
         "id": "PC11-2fae176aa0",
