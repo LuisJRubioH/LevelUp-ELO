@@ -986,6 +986,12 @@ export function Home() {
                   en: "Math with adaptive rank. Level up, one move at a time.",
                 })}
               </p>
+              <p className="foot-support">
+                {t({
+                  es: "Soporte: lunes a viernes, de 7 a. m. a 6 p. m. (hora de Colombia)",
+                  en: "Support: Monday to Friday, 7 a.m. to 6 p.m. (Colombia time)",
+                })}
+              </p>
             </div>
             <div className="foot-col">
               <h5>{t({ es: "Producto", en: "Product" })}</h5>

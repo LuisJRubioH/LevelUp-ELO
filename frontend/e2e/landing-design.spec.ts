@@ -5,7 +5,8 @@ import { mockPublicApi } from "./helpers/auth";
  * The public page's redesign rounds after contrast (the team's teacher, 2026-12-26, «Sigue con
  * las tres», applying her Claude Design course's principles in the order the page broke them).
  * Spec 001 UJ (FR-061): one accent, the brand's violet. Spec 001 UK (FR-062): one name for
- * creating an account. Spec 001 UT (FR-063): a short, fixed set of type sizes. The API is mocked.
+ * creating an account. Spec 001 UT (FR-063): a short, fixed set of type sizes. Spec 001 UV
+ * (FR-064): the support hours in the footer. The API is mocked.
  */
 
 test.describe("Página pública: un solo acento (spec 001 UJ)", () => {
@@ -67,5 +68,15 @@ test.describe("Página pública: pocos tamaños de letra (spec 001 UT)", () => {
     const catalogue = ["8px", "10px", "12px", "14px", "16px", "20px", "24px", "30px"];
     expect(sizes.length).toBeGreaterThan(0);
     expect(sizes.filter((x) => !catalogue.includes(x))).toEqual([]);
+  });
+});
+
+test.describe("Página pública: horario de soporte (spec 001 UV)", () => {
+  test("el pie muestra el horario de soporte (FR-064)", async ({ page }) => {
+    await mockPublicApi(page);
+    await page.goto("/");
+    await expect(page.locator("footer .foot-support")).toHaveText(
+      "Soporte: lunes a viernes, de 7 a. m. a 6 p. m. (hora de Colombia)",
+    );
   });
 });

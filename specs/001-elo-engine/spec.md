@@ -75,6 +75,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **UJ** | Hierarchy on the public page, the second round of its redesign (the team's teacher, 2026-12-26, «Sigue con las tres»): one accent, the brand's violet #6C63FF; the turquoise and its glow leave | closed |
 | **UK** | Consistency on the public page, the third round of its redesign (the team's teacher, 2026-12-26, «Sigue con las tres»): the same action keeps one name, «Crear cuenta», wherever it appears | closed |
 | **UT** | Typography on the public page, the fourth round of its redesign (the team's teacher, 2026-12-26, «Sigue con las tres»): a fixed catalogue of type sizes instead of 19 | closed |
+| **UV** | Space on the public page, the fifth round of its redesign (the team's teacher, 2026-12-27, «Pon el horario ya»): the support hours in the footer; the PQRS channel waits for the team | closed |
 | **UC** | The courses screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it opens on the student's enrolments when they have one, and leaving a course asks first and is never offered for the course of their group | closed |
 | **S1** | The rating engine as specified 2026-10-05 … 2026-10-08, with follow-ups F-1 and F-4 | closed |
 | **B5** | Block 5: the diagnostic result shows the current rating (LuisJRubioH/LevelUp-ELO#62) | closed |
@@ -975,6 +976,11 @@ Delivery UT — few type sizes on the public page:
   (12, 14, 16, 20, 24 and 30 px, with 10 px for the pixel labels alone and headings in clamp)
   instead of the 19 sizes it used.
 
+Delivery UV — support hours on the public page:
+
+- **FR-064** [CHANGE]: The public page's footer shall show the support hours, Monday to Friday,
+  7 a.m. to 6 p.m. Colombia time (the landing brief).
+
 Delivery UE — the diagnostic in class:
 
 - **FR-020f** [CHANGE]: Leaving a diagnostic once a question was answered or passed shall ask first
@@ -1569,6 +1575,7 @@ match the scenarios' text.
 | FR-061 | UJ | `frontend/e2e/landing-design.spec.ts › el acento es el violeta de la marca y no queda turquesa (FR-061)` |
 | FR-062 | UK | `frontend/e2e/landing-design.spec.ts › todos los botones para crear la cuenta se llaman «Crear cuenta» (FR-062)` |
 | FR-063 | UT | `frontend/e2e/landing-design.spec.ts › los estilos de la portada usan solo los tamaños del catálogo (FR-063)` |
+| FR-064 | UV | `frontend/e2e/landing-design.spec.ts › el pie muestra el horario de soporte (FR-064)` |
 | FR-020f | UE | `frontend/e2e/student-functions.spec.ts › salir con el diagnóstico empezado pregunta antes (FR-020f)`<br>`frontend/e2e/student-functions.spec.ts › si la materia no carga, ofrece reintentar o volver (FR-020f)` |
 | FR-020e | UF | `frontend/e2e/screens-fixes.spec.ts › ofrece «No lo sé» y no un «Saltar» que hace lo mismo (FR-020e)` |
 | FR-028y | UC | `frontend/e2e/class-screens.spec.ts › con matrículas abre en «Mis matrículas»; sin ninguna, en «Explorar» (FR-028y)`<br>`frontend/e2e/f1-catalogue.spec.ts › Un curso por invitación solo aparece en Mis matrículas (FR-028l)` |

@@ -349,6 +349,7 @@ html.light .lue-home .nav-logo-dark { display: none; }
 .lue-home .footer { border-top: 1px solid var(--border); padding: 64px 0 36px; }
 .lue-home .foot-grid { display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr; gap: 36px; }
 .lue-home .foot-brand p { color: var(--mute); font-size: 14px; line-height: 1.6; margin-top: 18px; max-width: 32ch; }
+.lue-home .foot-brand .foot-support { color: var(--dim); margin-top: 12px; }
 .lue-home .foot-col h5 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); font-family: var(--font-body); font-weight: 700; margin-bottom: 16px; }
 .lue-home .foot-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; }
 .lue-home .foot-col a { font-size: 14px; color: var(--dim); transition: color .2s ease; cursor: pointer; }
