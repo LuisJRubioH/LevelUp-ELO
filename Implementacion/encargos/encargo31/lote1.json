@@ -1,0 +1,1589 @@
+{
+  "lote": 1,
+  "carpeta_img": "items/source/mapa_10_11/nuevos/img",
+  "figures": [
+    {
+      "file": "p3_identidades_01.png",
+      "kind": "plano",
+      "xlim": [
+        -1.6,
+        1.6
+      ],
+      "ylim": [
+        -1.35,
+        1.45
+      ],
+      "primitives": [
+        {
+          "type": "circle",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1,
+          "fill": "none"
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0.819,
+            0.574
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            0.819,
+            0.574
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            0.879,
+            0.674
+          ],
+          "text": "$(0{,}82;\\ 0{,}57)$",
+          "ha": "left",
+          "size": 15
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            -0.574,
+            0.819
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            -0.574,
+            0.819
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.634,
+            0.919
+          ],
+          "text": "$(?;\\ ?)$",
+          "ha": "right",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.25,
+          "from": 0,
+          "to": 35
+        },
+        {
+          "type": "text",
+          "at": [
+            0.402,
+            0.123
+          ],
+          "text": "$35°$",
+          "size": 14
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.5,
+          "from": 0,
+          "to": 125
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.115,
+            0.65
+          ],
+          "text": "$125°$",
+          "size": 14
+        }
+      ],
+      "axes": {
+        "step": 0.5,
+        "x_label": "$x$",
+        "y_label": "$y$",
+        "numbers": false
+      }
+    },
+    {
+      "file": "p3_identidades_02.png",
+      "kind": "plano",
+      "xlim": [
+        -3.0,
+        13.6
+      ],
+      "ylim": [
+        -1.6,
+        9.2
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -2.6,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              8.6
+            ],
+            [
+              -2.6,
+              8.6
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "text",
+          "at": [
+            -1.3,
+            8.95
+          ],
+          "text": "muelle",
+          "size": 13
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            13.2,
+            0
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            10.5,
+            -0.7
+          ],
+          "text": "fondo",
+          "size": 13
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            7
+          ],
+          "to": [
+            13.2,
+            7
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            13.0,
+            7.35
+          ],
+          "text": "marea alta: $7$ m",
+          "ha": "right",
+          "size": 14
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            6
+          ],
+          "to": [
+            13.2,
+            6
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            13.0,
+            5.6
+          ],
+          "text": "$6$ m: ¿a qué horas?",
+          "ha": "right",
+          "size": 14
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            3
+          ],
+          "to": [
+            13.2,
+            3
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            13.0,
+            3.35
+          ],
+          "text": "marea baja: $3$ m ($t=0$)",
+          "ha": "right",
+          "size": 14
+        },
+        {
+          "type": "text",
+          "at": [
+            -2.6,
+            -1.1
+          ],
+          "text": "el ciclo se repite cada $12$ h",
+          "ha": "left",
+          "size": 14
+        }
+      ]
+    },
+    {
+      "file": "p3_identidades_03.png",
+      "kind": "plano",
+      "xlim": [
+        -1.2,
+        7.6
+      ],
+      "ylim": [
+        -1.0,
+        10.6
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -0.8,
+            0
+          ],
+          "to": [
+            7.2,
+            0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            2.263,
+            2.263
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            2.263,
+            2.263
+          ],
+          "to": [
+            4.263,
+            9.727
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            2.263,
+            2.263
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.9,
+          "from": 0,
+          "to": 45
+        },
+        {
+          "type": "text",
+          "at": [
+            1.386,
+            0.574
+          ],
+          "text": "$45°$",
+          "size": 15
+        },
+        {
+          "type": "segment",
+          "from": [
+            2.263,
+            2.263
+          ],
+          "to": [
+            4.863,
+            2.263
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            2.263,
+            2.263
+          ],
+          "to": [
+            3.818,
+            3.818
+          ],
+          "dashed": true
+        },
+        {
+          "type": "arc",
+          "center": [
+            2.263,
+            2.263
+          ],
+          "r": 0.9,
+          "from": 45,
+          "to": 75
+        },
+        {
+          "type": "text",
+          "at": [
+            3.038,
+            3.605
+          ],
+          "text": "$30°$",
+          "size": 15
+        },
+        {
+          "type": "segment",
+          "from": [
+            4.263,
+            2.263
+          ],
+          "to": [
+            4.263,
+            9.727
+          ],
+          "dashed": true
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              4.013,
+              2.263
+            ],
+            [
+              4.013,
+              2.513
+            ],
+            [
+              4.263,
+              2.513
+            ]
+          ]
+        },
+        {
+          "type": "dimension",
+          "from": [
+            2.263,
+            2.263
+          ],
+          "to": [
+            4.263,
+            2.263
+          ],
+          "offset": [
+            0,
+            -0.55
+          ],
+          "text": "$2$ m"
+        },
+        {
+          "type": "text",
+          "at": [
+            4.513,
+            5.995
+          ],
+          "text": "$d$",
+          "ha": "left",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            1.0,
+            2.0
+          ],
+          "text": "primer riel",
+          "ha": "right",
+          "size": 13
+        },
+        {
+          "type": "text",
+          "at": [
+            2.763,
+            5.863
+          ],
+          "text": "segundo riel",
+          "ha": "right",
+          "size": 13
+        }
+      ]
+    },
+    {
+      "file": "p3_identidades_04.png",
+      "kind": "plano",
+      "xlim": [
+        -4.6,
+        4.6
+      ],
+      "ylim": [
+        -1.0,
+        5.4
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            -3.0,
+            4.0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            3.0,
+            4.0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            -3.0,
+            4.0
+          ],
+          "to": [
+            3.0,
+            4.0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              0.25,
+              4.0
+            ],
+            [
+              0.25,
+              3.75
+            ],
+            [
+              0.0,
+              3.75
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            0,
+            -0.45
+          ],
+          "text": "pivote",
+          "size": 14
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.0,
+          "from": 53.13,
+          "to": 126.87
+        },
+        {
+          "type": "text",
+          "at": [
+            0.35,
+            1.35
+          ],
+          "text": "$\\beta$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            -1.9,
+            2.0
+          ],
+          "text": "$5$ m",
+          "ha": "right",
+          "size": 16
+        },
+        {
+          "type": "text",
+          "at": [
+            1.9,
+            2.0
+          ],
+          "text": "$5$ m",
+          "ha": "left",
+          "size": 16
+        },
+        {
+          "type": "text",
+          "at": [
+            0.9,
+            4.35
+          ],
+          "text": "tirante $t$",
+          "ha": "left",
+          "size": 15
+        }
+      ]
+    },
+    {
+      "file": "p3_identidades_05.png",
+      "kind": "plano",
+      "xlim": [
+        -0.12,
+        1.08
+      ],
+      "ylim": [
+        -0.24,
+        0.42
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -0.08,
+            0
+          ],
+          "to": [
+            1.04,
+            0
+          ]
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.016,
+              0.021
+            ],
+            [
+              0.032,
+              0.041
+            ],
+            [
+              0.048,
+              0.061
+            ],
+            [
+              0.064,
+              0.08
+            ],
+            [
+              0.08,
+              0.098
+            ],
+            [
+              0.096,
+              0.115
+            ],
+            [
+              0.112,
+              0.132
+            ],
+            [
+              0.128,
+              0.148
+            ],
+            [
+              0.144,
+              0.163
+            ],
+            [
+              0.16,
+              0.178
+            ],
+            [
+              0.176,
+              0.192
+            ],
+            [
+              0.192,
+              0.205
+            ],
+            [
+              0.208,
+              0.217
+            ],
+            [
+              0.224,
+              0.229
+            ],
+            [
+              0.24,
+              0.24
+            ],
+            [
+              0.256,
+              0.25
+            ],
+            [
+              0.272,
+              0.26
+            ],
+            [
+              0.288,
+              0.269
+            ],
+            [
+              0.304,
+              0.277
+            ],
+            [
+              0.32,
+              0.284
+            ],
+            [
+              0.336,
+              0.291
+            ],
+            [
+              0.352,
+              0.297
+            ],
+            [
+              0.368,
+              0.303
+            ],
+            [
+              0.384,
+              0.307
+            ],
+            [
+              0.4,
+              0.311
+            ],
+            [
+              0.416,
+              0.314
+            ],
+            [
+              0.432,
+              0.317
+            ],
+            [
+              0.448,
+              0.319
+            ],
+            [
+              0.464,
+              0.32
+            ],
+            [
+              0.48,
+              0.32
+            ],
+            [
+              0.496,
+              0.32
+            ],
+            [
+              0.512,
+              0.319
+            ],
+            [
+              0.528,
+              0.317
+            ],
+            [
+              0.544,
+              0.314
+            ],
+            [
+              0.56,
+              0.311
+            ],
+            [
+              0.576,
+              0.307
+            ],
+            [
+              0.592,
+              0.303
+            ],
+            [
+              0.608,
+              0.297
+            ],
+            [
+              0.624,
+              0.291
+            ],
+            [
+              0.64,
+              0.284
+            ],
+            [
+              0.656,
+              0.277
+            ],
+            [
+              0.672,
+              0.269
+            ],
+            [
+              0.688,
+              0.26
+            ],
+            [
+              0.704,
+              0.25
+            ],
+            [
+              0.72,
+              0.24
+            ],
+            [
+              0.736,
+              0.229
+            ],
+            [
+              0.752,
+              0.217
+            ],
+            [
+              0.768,
+              0.205
+            ],
+            [
+              0.784,
+              0.192
+            ],
+            [
+              0.8,
+              0.178
+            ],
+            [
+              0.816,
+              0.163
+            ],
+            [
+              0.832,
+              0.148
+            ],
+            [
+              0.848,
+              0.132
+            ],
+            [
+              0.864,
+              0.115
+            ],
+            [
+              0.88,
+              0.098
+            ],
+            [
+              0.896,
+              0.08
+            ],
+            [
+              0.912,
+              0.061
+            ],
+            [
+              0.928,
+              0.041
+            ],
+            [
+              0.944,
+              0.021
+            ],
+            [
+              0.96,
+              0.0
+            ]
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0.15,
+            0.2
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.08,
+          "from": 0,
+          "to": 53.13
+        },
+        {
+          "type": "text",
+          "at": [
+            0.116,
+            0.058
+          ],
+          "text": "$\\theta$",
+          "size": 15
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0.96,
+            0
+          ],
+          "offset": [
+            0,
+            -0.1
+          ],
+          "text": "$R$"
+        }
+      ]
+    },
+    {
+      "file": "p3_identidades_06.png",
+      "kind": "plano",
+      "xlim": [
+        -1.6,
+        21.6
+      ],
+      "ylim": [
+        -2.8,
+        11.0
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            18,
+            0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            18,
+            0
+          ],
+          "to": [
+            18,
+            9.6
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            18,
+            6
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            18,
+            9
+          ],
+          "dashed": true
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              17.4,
+              0.0
+            ],
+            [
+              17.4,
+              0.6
+            ],
+            [
+              18.0,
+              0.6
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 4.0,
+          "from": 0,
+          "to": 18.435
+        },
+        {
+          "type": "text",
+          "at": [
+            5.528,
+            0.897
+          ],
+          "text": "$\\alpha$",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 7.5,
+          "from": 18.435,
+          "to": 26.565
+        },
+        {
+          "type": "text",
+          "at": [
+            8.13,
+            3.368
+          ],
+          "text": "$\\theta$",
+          "size": 15
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            18,
+            0
+          ],
+          "offset": [
+            0,
+            -1.5
+          ],
+          "text": "$18$ m"
+        },
+        {
+          "type": "dimension",
+          "from": [
+            18,
+            0
+          ],
+          "to": [
+            18,
+            6
+          ],
+          "offset": [
+            1.3,
+            0
+          ],
+          "text": "$6$ m"
+        },
+        {
+          "type": "dimension",
+          "from": [
+            18,
+            0
+          ],
+          "to": [
+            18,
+            9
+          ],
+          "offset": [
+            2.8,
+            0
+          ],
+          "text": "$9$ m"
+        },
+        {
+          "type": "text",
+          "at": [
+            10.0,
+            2.6
+          ],
+          "text": "rampa",
+          "size": 14
+        },
+        {
+          "type": "text",
+          "at": [
+            9.0,
+            5.6
+          ],
+          "text": "rampa nueva",
+          "ha": "right",
+          "size": 14
+        }
+      ]
+    },
+    {
+      "file": "p3_identidades_07.png",
+      "kind": "plano",
+      "xlim": [
+        -0.8,
+        7.0
+      ],
+      "ylim": [
+        -0.8,
+        4.6
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              3.8
+            ]
+          ],
+          "fill": "none"
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              5.65,
+              0.0
+            ],
+            [
+              5.65,
+              0.35
+            ],
+            [
+              6.0,
+              0.35
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.1,
+          "from": 0,
+          "to": 32.347
+        },
+        {
+          "type": "text",
+          "at": [
+            1.633,
+            0.474
+          ],
+          "text": "$\\alpha$",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            6,
+            3.8
+          ],
+          "r": 0.8,
+          "from": 212.347,
+          "to": 270
+        },
+        {
+          "type": "text",
+          "at": [
+            5.373,
+            2.661
+          ],
+          "text": "$\\beta$",
+          "size": 15
+        }
+      ]
+    },
+    {
+      "file": "p3_identidades_08.png",
+      "kind": "plano",
+      "xlim": [
+        -0.8,
+        10.6
+      ],
+      "ylim": [
+        -0.9,
+        4.8
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              4.5,
+              0
+            ],
+            [
+              4.5,
+              2.4
+            ]
+          ],
+          "fill": "none"
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              4.25,
+              0.0
+            ],
+            [
+              4.25,
+              0.25
+            ],
+            [
+              4.5,
+              0.25
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.9,
+          "from": 0,
+          "to": 28.072
+        },
+        {
+          "type": "text",
+          "at": [
+            1.358,
+            0.34
+          ],
+          "text": "$a$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            4.7,
+            1.2
+          ],
+          "text": "$8$",
+          "ha": "left",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            2.0,
+            1.8
+          ],
+          "text": "$17$",
+          "ha": "right",
+          "size": 17
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              6.4,
+              0
+            ],
+            [
+              9.4,
+              0
+            ],
+            [
+              9.4,
+              4.0
+            ]
+          ],
+          "fill": "none"
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              9.15,
+              0.0
+            ],
+            [
+              9.15,
+              0.25
+            ],
+            [
+              9.4,
+              0.25
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            6.4,
+            0
+          ],
+          "r": 0.7,
+          "from": 0,
+          "to": 53.13
+        },
+        {
+          "type": "text",
+          "at": [
+            7.429,
+            0.514
+          ],
+          "text": "$b$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            7.9,
+            -0.45
+          ],
+          "text": "$3$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            7.6,
+            2.4
+          ],
+          "text": "$5$",
+          "ha": "right",
+          "size": 17
+        }
+      ]
+    },
+    {
+      "file": "p3_identidades_09.png",
+      "kind": "plano",
+      "xlim": [
+        -0.9,
+        13.8
+      ],
+      "ylim": [
+        -1.2,
+        6.4
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              5
+            ]
+          ],
+          "fill": "none"
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              11.28,
+              0.0
+            ],
+            [
+              11.28,
+              0.72
+            ],
+            [
+              12.0,
+              0.72
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 2.16,
+          "from": 0,
+          "to": 22.62
+        },
+        {
+          "type": "text",
+          "at": [
+            3.53,
+            0.706
+          ],
+          "text": "$\\alpha$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            12.6,
+            2.5
+          ],
+          "text": "$5$",
+          "ha": "left",
+          "size": 17.0
+        },
+        {
+          "type": "text",
+          "at": [
+            5.28,
+            3.22
+          ],
+          "text": "$13$",
+          "ha": "right",
+          "size": 17.0
+        }
+      ]
+    },
+    {
+      "file": "p3_identidades_10.png",
+      "kind": "plano",
+      "xlim": [
+        -0.9,
+        4.4
+      ],
+      "ylim": [
+        -0.9,
+        4.6
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "fill": "none"
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              2.76,
+              0.0
+            ],
+            [
+              2.76,
+              0.24
+            ],
+            [
+              3.0,
+              0.24
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.54,
+          "from": 0,
+          "to": 53.13
+        },
+        {
+          "type": "text",
+          "at": [
+            0.805,
+            0.402
+          ],
+          "text": "$\\theta$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            1.5,
+            -0.28
+          ],
+          "text": "$3$",
+          "size": 17.0
+        },
+        {
+          "type": "text",
+          "at": [
+            1.26,
+            2.24
+          ],
+          "text": "$5$",
+          "ha": "right",
+          "size": 17.0
+        }
+      ]
+    }
+  ],
+  "asignacion": [
+    {
+      "id": "TG10-a70804d13e",
+      "fuente": "items/source/mapa_10_11/nuevos/calidad_identidades_01.json",
+      "image": "p3_identidades_01.png",
+      "inicio": "El punto del círculo unitario que corresponde a $35°$ es, ap"
+    },
+    {
+      "id": "TG10-bef9971bd1",
+      "fuente": "items/source/mapa_10_11/nuevos/calidad_identidades_01.json",
+      "image": "p3_identidades_02.png",
+      "inicio": "En un puerto, la profundidad del agua sube y baja con la mar"
+    },
+    {
+      "id": "TG10-2c9e947652",
+      "fuente": "items/source/mapa_10_11/nuevos/identidades_01.json",
+      "image": "p3_identidades_03.png",
+      "inicio": "Un primer riel forma $45^\\circ$ con la horizontal. Un acopla"
+    },
+    {
+      "id": "TG10-032b78b90c",
+      "fuente": "items/source/mapa_10_11/nuevos/identidades_01.json",
+      "image": "p3_identidades_04.png",
+      "inicio": "Dos brazos rígidos de una estructura miden 5 m cada uno y pa"
+    },
+    {
+      "id": "TG10-804b56cd18",
+      "fuente": "items/source/mapa_10_11/nuevos/pasos_cortos_trig_01.json",
+      "image": "p3_identidades_05.png",
+      "inicio": "El alcance de un proyectil es $R=\\frac{v^2\\sin(2\\theta)}{g}$"
+    },
+    {
+      "id": "TG10-6a4bc53030",
+      "fuente": "items/source/mapa_10_11/nuevos/preuniversitario_trig_01.json",
+      "image": "p3_identidades_06.png",
+      "inicio": "Una rampa sube $6$ m en una base horizontal de $18$ m y form"
+    },
+    {
+      "id": "TG10-e9f02b3ec6",
+      "fuente": "items/source/mapa_10_11/nuevos/preuniversitario_trig_01.json",
+      "image": "p3_identidades_07.png",
+      "inicio": "Si $\\alpha$ y $\\beta$ son los ángulos agudos de un triángulo"
+    },
+    {
+      "id": "TG10-0a21a947af",
+      "fuente": "items/source/mapa_10_11/nuevos/preuniversitario_trig_01.json",
+      "image": "p3_identidades_08.png",
+      "inicio": "Si $a$ y $b$ son ángulos agudos con $\\operatorname{sen}a=\\fr"
+    },
+    {
+      "id": "TG10-12d8fa57a3",
+      "fuente": "items/source/mapa_10_11/nuevos/identidades_01.json",
+      "image": "p3_identidades_09.png",
+      "inicio": "Si $\\sin\\alpha=5/13$ y α es agudo, ¿qué pareja da, en ese or"
+    },
+    {
+      "id": "TG10-f07d52f3c8",
+      "fuente": "items/source/mapa_10_11/nuevos/pasos_cortos_trig_01.json",
+      "image": "p3_identidades_10.png",
+      "inicio": "Si $\\cos\\theta=\\frac{3}{5}$ y $\\theta$ es agudo, ¿cuánto val"
+    }
+  ]
+}
