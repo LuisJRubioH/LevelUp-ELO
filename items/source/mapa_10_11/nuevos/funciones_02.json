@@ -21,7 +21,8 @@
         "$\\left(2,\\ 4\\sqrt3\\right)$": "polar_valor_notable_errado"
       },
       "solucion": "$x=r\\cos\\theta=4\\cdot\\tfrac12=2$ y $y=r\\sin\\theta=4\\cdot\\tfrac{\\sqrt3}{2}=2\\sqrt3$. Comprobación: $2^2+(2\\sqrt3)^2=4+12=16=4^2$. $\\left(\\tfrac12,\\tfrac{\\sqrt3}{2}\\right)$ son el coseno y el seno sin multiplicar por $r$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_polares_04.png"
     },
     {
       "grade": 11,
@@ -44,7 +45,8 @@
         "$\\left(18,\\ \\tfrac{3\\pi}{4}\\right)$": "polar_olvida_raiz"
       },
       "solucion": "$r=\\sqrt{(-3)^2+3^2}=\\sqrt{18}=3\\sqrt2$. El punto está en el segundo cuadrante, así que $\\theta=\\pi-\\tfrac{\\pi}{4}=\\tfrac{3\\pi}{4}$. La calculadora da $\\arctan\\!\\left(\\tfrac{3}{-3}\\right)=-\\tfrac{\\pi}{4}$, que señala el cuarto cuadrante (y además no cumple $0\\le\\theta<2\\pi$).",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_polares_05.png"
     },
     {
       "grade": 11,
@@ -90,7 +92,8 @@
         "$\\left(-25\\sqrt3,\\ 25\\right)$": "polar_signo_en_una_sola_coordenada"
       },
       "solucion": "$x=50\\cos210^\\circ=50\\cdot\\left(-\\tfrac{\\sqrt3}{2}\\right)=-25\\sqrt3\\approx-43{,}3$ y $y=50\\sin210^\\circ=50\\cdot\\left(-\\tfrac12\\right)=-25$. $210^\\circ$ está en el tercer cuadrante (suroeste): las dos coordenadas son negativas. Usar solo el ángulo de referencia $30^\\circ$ deja el avión al noreste.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_polares_01.png"
     },
     {
       "grade": 11,
@@ -159,7 +162,8 @@
         "$6400\\cdot\\tfrac{60}{90}\\approx4267$ km": "polar_angulo_proporcional"
       },
       "solucion": "La latitud se mide desde el ecuador; $\\varphi$, desde el polo: $\\varphi=90^\\circ-60^\\circ=30^\\circ$. Entonces $z=\\rho\\cos\\varphi=6400\\cos30^\\circ=3200\\sqrt3\\approx5543$ km (igual a $6400\\sin60^\\circ$). $3200=6400\\cos60^\\circ$ usa la latitud como si fuera $\\varphi$; $z$ no crece en proporción al ángulo.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_polares_03.png"
     },
     {
       "grade": 11,

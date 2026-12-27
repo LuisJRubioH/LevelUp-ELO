@@ -21,7 +21,8 @@
         "$h(t)=-35\\cos(4\\pi t)$": "linea_media_omitida"
       },
       "solucion": "La línea media está a $35$ cm (el eje) y la amplitud es $35$ cm. El periodo es $0{,}5$ s, así que $b=2\\pi/0{,}5=4\\pi$. En $t=0$ la válvula está en el punto más bajo, lo que da $-\\cos$: $h(t)=35-35\\cos(4\\pi t)$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_periodicos_01.png"
     },
     {
       "grade": 10,
@@ -44,7 +45,8 @@
         "$a=4$ m y $d=0$ m": "linea_media_omitida"
       },
       "solucion": "La línea media es el promedio del máximo y el mínimo: $d=(11+3)/2=7$ m. La amplitud es la mitad de la diferencia: $a=(11-3)/2=4$ m.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_periodicos_02.png"
     },
     {
       "grade": 10,
@@ -67,7 +69,8 @@
         "$8\\pi^2$ s": "periodo_multiplica_por_b"
       },
       "solucion": "El periodo de $\\cos(bt)$ es $2\\pi/b$; aquí $2\\pi/(4\\pi)=0{,}5$ s. El número $2$ es la frecuencia (oscilaciones por segundo), no el tiempo de una oscilación.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_periodicos_03.png"
     },
     {
       "grade": 10,
@@ -113,7 +116,8 @@
         "No: como empieza abajo, la función debería ser $22-20\\,\\text{sen}\\!\\left(\\dfrac{t}{10}\\right)$.": "arranque_en_el_punto_equivocado"
       },
       "solucion": "Amplitud $(42-2)/2=20$ y línea media $(42+2)/2=22$ están bien, y $-\\cos$ arranca en el mínimo. Pero el periodo de $\\cos(bt)$ es $2\\pi/b$: con $b=1/10$ da $20\\pi\\approx 63$ s. Para $10$ s, $b=2\\pi/10=\\pi/5$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_periodicos_04.png"
     },
     {
       "grade": 10,
@@ -136,7 +140,8 @@
         "$4$ s": "tiempo_proporcional_a_la_altura"
       },
       "solucion": "$P$ está bajo el agua cuando $h(t)<0$, es decir, $\\cos(\\pi t/6)<-\\tfrac13$. En una vuelta, $\\pi t/6$ va de $\\arccos(-\\tfrac13)\\approx 1{,}911$ a $2\\pi-1{,}911\\approx 4{,}373$ rad: un ángulo de $2{,}462$ rad, que equivale a $2{,}462\\cdot 6/\\pi\\approx 4{,}7$ s.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_periodicos_05.png"
     },
     {
       "grade": 10,
@@ -182,7 +187,8 @@
         "$y=3+4\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$": "amplitud_es_la_diferencia_completa"
       },
       "solucion": "Línea media $(5+1)/2=3$, amplitud $(5-1)/2=2$, $b=2\\pi/12=\\pi/6$. En $t=0$ está en el máximo, que es como arranca el coseno.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_periodicos_06.png"
     },
     {
       "grade": 10,
@@ -228,7 +234,8 @@
         "Se equivocó en la cuenta: la tasa promedio es $\\dfrac{42}{8}$ m/min, porque la altura máxima es $42$ m.": "tasa_es_el_valor_de_la_funcion"
       },
       "solucion": "$\\dfrac{h(8)-h(0)}{8-0}=\\dfrac{2-2}{8}=0$. La tasa promedio compara solo los extremos del intervalo: no ve que la cabina subió hasta $42$ m y volvió a bajar.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_periodicos_07.png"
     },
     {
       "grade": 10,
@@ -343,7 +350,8 @@
         "En todos por igual: el resorte oscila a ritmo constante": "ritmo_angular_constante_es_tasa_constante"
       },
       "solucion": "En los extremos ($t=0$ y $t=1$) la masa se detiene para cambiar de sentido: ahí su posición casi no cambia. Va más rápido al pasar por la posición de equilibrio, $y=0$, en $t=0{,}5$ s, donde la gráfica del coseno es más empinada.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_periodicos_08.png"
     }
   ]
 }
