@@ -65,9 +65,10 @@ def test_spec001_process_answer_reports_validity(seconds, valid):
     attempt, item_difficulty, _ = repo.written
     assert result["elo_valid"] is valid and attempt["elo_valid"] is valid
     if valid:
+        # FR-005a [CHANGE]: the item (uncertainty 350 here) moves by 64 × 0.5, not 32 × 0.5.
         assert (result["elo_after"], item_difficulty) == (
             pytest.approx(1016.0),
-            pytest.approx(984.0),
+            pytest.approx(968.0),
         )
     else:
         assert (result["elo_after"], result["rd_after"], item_difficulty) == (1000.0, 350.0, 1000.0)

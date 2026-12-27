@@ -9,7 +9,7 @@ from collections import defaultdict
 from src.application.interfaces.repositories import IRatingReadRepository
 from src.domain.elo.aggregation import course_rating, overall_rating
 from src.domain.elo.console import console_summary, linked_rating
-from src.domain.elo.model import rating_delta
+from src.domain.elo.model import RD_MAX, rating_delta
 from src.domain.elo.ranks import RANKS, rank_competition, rating_display, round_for_display
 
 _OVERALL = {"kind": "overall", "course_id": None, "source": "overall"}
@@ -95,11 +95,19 @@ class RatingReadService:
     def selection_rating(self, user_id: int, course_id: str, topic=None) -> float:
         """The rating item selection uses (FR-016–019): the topic's rating when practising one
         topic, otherwise the derived course rating; 1000 when nothing is rated (FR-004)."""
+        return self.selection_state(user_id, course_id, topic)[0]
+
+    def selection_state(self, user_id: int, course_id: str, topic=None) -> tuple[float, float]:
+        """(rating, uncertainty) of the selection (FR-016–019, FR-017a): the uncertainty is the
+        mean RD of the topics the rating comes from, 350 when nothing is rated (FR-004)."""
         rows = self.repository.get_course_topic_ratings(user_id, course_id=course_id)
         if topic is not None:
             rows = [r for r in rows if r["topic"] == topic]
         rating = course_rating([r["elo"] for r in rows])
-        return 1000.0 if rating is None else rating
+        if rating is None:
+            return 1000.0, RD_MAX
+        rds = [float(r.get("rd") if r.get("rd") is not None else RD_MAX) for r in rows]
+        return rating, sum(rds) / len(rds)
 
     def answer_preview(self, user_id: int, course_id: str, item: dict) -> dict:
         """The change the engine will apply for each outcome (FR-030): the same formula as the

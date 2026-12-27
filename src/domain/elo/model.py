@@ -104,9 +104,21 @@ def next_rd(rd: float) -> float:
     return max(RD_MIN, rd * (1 - RD_DECAY))
 
 
-def item_difficulty_delta(rating: float, difficulty: float, result: float) -> float:
-    """Change of the item's difficulty: 32 × ((1 − result) − (1 − P)) (FR-005)."""
-    return K_PRACTICE * ((1.0 - result) - (1.0 - expected_score(rating, difficulty)))
+def item_k(item_rd: float | None) -> float:
+    """The item's update factor: 32 × (1 + U / 350) for an item of uncertainty U (FR-005a), so a
+    new item (U = 350) moves twice as fast as the student and a well-answered one (U → 30) almost
+    as fast; None keeps the original 32 (FR-005)."""
+    if item_rd is None:
+        return K_PRACTICE
+    return K_PRACTICE * (1.0 + item_rd / RD_MAX)
+
+
+def item_difficulty_delta(
+    rating: float, difficulty: float, result: float, item_rd: float | None = None
+) -> float:
+    """Change of the item's difficulty: k × ((1 − result) − (1 − P)), with k = 32 (FR-005) or,
+    given the item's uncertainty, 32 × (1 + U / 350) (FR-005a)."""
+    return item_k(item_rd) * ((1.0 - result) - (1.0 - expected_score(rating, difficulty)))
 
 
 def is_valid_response_time(seconds: float | None) -> bool:

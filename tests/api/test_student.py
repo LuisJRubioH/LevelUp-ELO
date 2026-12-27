@@ -85,13 +85,14 @@ def test_first_practice_uses_diagnostic_rating(api_client, monkeypatch, from_map
     topic = items[0]["topic"]
     assert baselines[topic] != 1000
     observed = []
-    original = RatingReadService.selection_rating
+    original = RatingReadService.selection_state
 
     def capture(self, *args, **kwargs):
-        observed.append(original(self, *args, **kwargs))
-        return observed[-1]
+        state = original(self, *args, **kwargs)
+        observed.append(state[0])
+        return state
 
-    monkeypatch.setattr(RatingReadService, "selection_rating", capture)
+    monkeypatch.setattr(RatingReadService, "selection_state", capture)
     request = {"course_id": _COURSE_UNIV}
     if from_map:
         request["topic"] = topic
