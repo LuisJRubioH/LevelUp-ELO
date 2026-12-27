@@ -707,7 +707,8 @@
             "$\\dfrac{4}{3}$",
             "$-\\dfrac{4}{3}$"
         ],
-        "correct_option": "$-\\dfrac{3}{5}$"
+        "correct_option": "$-\\dfrac{3}{5}$",
+        "image_url": "items/assets/trigonometria/p2_circulo_01.webp"
     },
     {
         "id": "trig51",
@@ -820,7 +821,8 @@
             "$\\dfrac{\\sqrt{3}}{2}$",
             "$-\\dfrac{\\sqrt{3}}{2}$"
         ],
-        "correct_option": "$-\\dfrac{1}{2}$"
+        "correct_option": "$-\\dfrac{1}{2}$",
+        "image_url": "items/assets/trigonometria/p2_circulo_02.webp"
     },
     {
         "id": "trig59",

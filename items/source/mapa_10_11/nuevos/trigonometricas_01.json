@@ -256,7 +256,8 @@
     "$\\frac{5}{3}$": "inversa_leida_como_reciproco"
    },
    "solucion": "La rampa es la hipotenusa y la altura el cateto opuesto: $\\sin\\theta=6/10=3/5$. Como θ es agudo, $\\theta=\\arcsin(3/5)$.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p2_circulo_07.png"
   },
   {
    "grade": 10,

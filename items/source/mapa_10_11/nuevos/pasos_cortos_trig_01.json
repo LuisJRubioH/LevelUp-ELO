@@ -530,7 +530,8 @@
         "$\\arccos(2)$": "invierte_la_razon"
       },
       "solucion": "El cateto junto al ángulo es la base: $\\cos\\theta=\\frac{2{,}5}{5}=\\frac{1}{2}$, así que $\\theta=60^\\circ$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_circulo_06.png"
     },
     {
       "grade": 10,

@@ -857,7 +857,8 @@
         "correct_option": "$-\\dfrac{3}{5}$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_01.webp"
     },
     {
         "id": "trig51",
@@ -994,7 +995,8 @@
         "correct_option": "$-\\dfrac{1}{2}$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_02.webp"
     },
     {
         "id": "trig59",
@@ -2666,7 +2668,8 @@
         "correct_option": "$-\\dfrac{4}{3}$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_03.webp"
     },
     {
         "id": "TG10-9c7e703b25",
@@ -2700,7 +2703,8 @@
         "correct_option": "$-0{,}96$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_04.webp"
     },
     {
         "id": "TG10-c81440aedb",
@@ -4600,7 +4604,8 @@
         "correct_option": "$\\arccos\\left(\\frac{1}{2}\\right)=60^\\circ$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_06.webp"
     },
     {
         "id": "TG10-889830153c",
@@ -5944,7 +5949,8 @@
         "correct_option": "$-\\frac{3\\sqrt{10}}{10}$; $-\\frac{\\sqrt{10}}{10}$; $3$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_05.webp"
     },
     {
         "id": "TG10-0a21a947af",
@@ -5995,7 +6001,8 @@
         "correct_option": "$20^\\circ$ y $25^\\circ$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_08.webp"
     },
     {
         "id": "TG10-7f22648f1c",
@@ -6272,7 +6279,8 @@
         "correct_option": "$\\arcsin(3/5)$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_07.webp"
     },
     {
         "id": "TG10-513a400d77",
