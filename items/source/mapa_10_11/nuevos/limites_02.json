@@ -90,7 +90,8 @@
         "$1{,}29$ cm²": "error_cota_caso_favorable"
       },
       "solucion": "El área está entre $7{,}9\\cdot4{,}9=38{,}71$ y $8{,}1\\cdot5{,}1=41{,}31$ cm². Respecto a $40$, la diferencia puede llegar a $41{,}31-40=1{,}31$ cm² (por abajo, solo a $1{,}29$). Una cota es el peor caso: $1{,}31$. En un producto cada error se multiplica por el otro lado: $0{,}1\\cdot5+0{,}1\\cdot8+0{,}1\\cdot0{,}1=1{,}31$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p3_limites_03.png"
     },
     {
       "grade": 11,
@@ -136,7 +137,8 @@
         "$2$": "error_pasos_como_decimales"
       },
       "solucion": "Después de $k$ pasos la longitud es $\\dfrac{1}{2^k}$. Se pide $\\dfrac1{2^k}<0{,}01$, es decir, $2^k>100$. $2^6=64$ no basta ($\\tfrac1{64}\\approx0{,}016$); $2^7=128$ sí ($\\tfrac1{128}\\approx0{,}0078$). Cada paso divide la longitud entre $2$, no le resta $0{,}01$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p3_limites_04.png"
     },
     {
       "grade": 11,

@@ -228,7 +228,8 @@
         "Crece sin límite, porque $n$ crece": "mira_solo_un_factor"
       },
       "solucion": "Con $u=\\dfrac{2\\pi}{n}\\to0$: $A_n=\\pi\\cdot\\dfrac{\\sin u}{u}\\to\\pi\\cdot1=\\pi$. Tiene sentido: el polígono llena el círculo, cuya área es $\\pi\\cdot1^2$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p3_limites_02.png"
     },
     {
       "grade": 11,

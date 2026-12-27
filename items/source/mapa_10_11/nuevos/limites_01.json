@@ -67,7 +67,8 @@
         "$6$ m": "sucesion_multiplica_razon_por_n"
       },
       "solucion": "Después del rebote $n$ la altura es $h_n=2\\cdot 0{,}6^n$ (una sucesión geométrica de razón $0{,}6$). $h_5=2\\cdot 0{,}6^5=2\\cdot 0{,}07776\\approx 0{,}156$ m. $0{,}259$ m es $h_4$; $0{,}020$ m usa $0{,}4$, la parte que se pierde.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p3_limites_01.png"
     },
     {
       "grade": 11,
