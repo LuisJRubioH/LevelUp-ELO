@@ -136,7 +136,8 @@
         "$(-\\infty,5]$": "incluye_un_extremo_abierto"
       },
       "solucion": "La unión junta todo lo que está en $A$ o en $B$: desde $-\\infty$ hasta $5$, sin incluir el $5$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p1_reales_01.png"
     },
     {
       "grade": 11,
@@ -159,7 +160,8 @@
         "$(3,7)$; no, porque excluye los extremos": "excluye_los_extremos"
       },
       "solucion": "$5\\pm2$ da $[3,7]$, y $[3,7]\\subset[2,8]$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p1_reales_02.png"
     },
     {
       "grade": 11,

@@ -354,6 +354,19 @@ def _draw_plane(ax, s):
         if s.get("file") == "p1_giros_09.png" and p.get("text") == "$10$ cm":
             # Keep the anchor; align the label away from the radius.
             p = {**p, "ha": "right"}
+        if s.get("file") == "p1_reales_08.png" and p.get("text") in ("ℚ", "ℤ"):
+            # Place the glyph inside its ellipse without changing the specified anchor.
+            ax.annotate(
+                p["text"],
+                p["at"],
+                xytext=(4, -4),
+                textcoords="offset points",
+                ha="left",
+                va="top",
+                fontsize=p["size"],
+                zorder=i + 1,
+            )
+            continue
         _primitive(ax, p, i + 1)
 
 

@@ -3811,7 +3811,8 @@
         "correct_option": "$(-\\infty,5)$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_01.webp"
     },
     {
         "id": "PC11-58dd18a96a",
@@ -3828,7 +3829,8 @@
         "correct_option": "$[3,7]$; sí, porque está dentro de $[2,8]$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_02.webp"
     },
     {
         "id": "PC11-bb37a5260c",
@@ -4321,7 +4323,8 @@
         "correct_option": "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$.",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_08.webp"
     },
     {
         "id": "PC11-20130a756a",
@@ -4389,7 +4392,8 @@
         "correct_option": "$[-2,5)$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_03.webp"
     },
     {
         "id": "PC11-7e4de1a876",
@@ -4423,7 +4427,8 @@
         "correct_option": "$[1,7)$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_05.webp"
     },
     {
         "id": "PC11-55f15aa7bb",
@@ -4440,7 +4445,8 @@
         "correct_option": "$(-\\infty,-5]\\cup(2,\\infty)$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_04.webp"
     },
     {
         "id": "PC11-0d5ced9c80",
@@ -4525,7 +4531,8 @@
         "correct_option": "$A=\\{-2,4\\}$; $B=\\varnothing$.",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_06.webp"
     },
     {
         "id": "PC11-f7b5a10df5",
@@ -4542,7 +4549,8 @@
         "correct_option": "$[14,22]$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_07.webp"
     },
     {
         "id": "PC11-7eaef12fac",
@@ -4729,7 +4737,8 @@
         "correct_option": "$(-\\infty,-1]\\cup(3,\\infty)$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_09.webp"
     },
     {
         "id": "PC11-814d72e4e2",

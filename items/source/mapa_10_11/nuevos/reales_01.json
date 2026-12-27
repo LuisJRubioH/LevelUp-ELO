@@ -90,7 +90,8 @@
     "$\\pi$ está en $\\mathbb{Q}$ porque se aproxima por $3{,}14$.": "pi_es_racional_por_su_aproximacion"
    },
    "solucion": "La región contenida representa $\\mathbb{Q}\\subset\\mathbb{R}$: todo racional es real. Una raíz exacta y un decimal periódico son racionales, mientras que una aproximación decimal no convierte a $\\pi$ en racional.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_reales_08.png"
   },
   {
    "grade": 11,
@@ -182,7 +183,8 @@
     "$[-200,500)$": "habito_cambia_de_unidad_sin_convertir"
    },
    "solucion": "Dividir entre $100$ convierte los extremos a $-2$ m y $5$ m. El punto lleno incluye $-2$ y el abierto excluye $5$, por lo que corresponde $[-2,5)$.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_reales_03.png"
   },
   {
    "grade": 11,
@@ -228,7 +230,8 @@
     "$[7,1)$": "extremos_en_orden_inverso"
    },
    "solucion": "Un número común a ambos conjuntos cumple $x\\geq1$ y $x<7$. Por eso la intersección es $[1,7)$, mientras que su unión sí sería todo $\\mathbb{R}$.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_reales_05.png"
   },
   {
    "grade": 11,
@@ -251,7 +254,8 @@
     "$\\varnothing$": "interseccion_como_union"
    },
    "solucion": "La selección reúne las dos regiones, por lo que se usa la unión $(-\\infty,-5]\\cup(2,\\infty)$. Se incluye $-5$, se excluye $2$ y los infinitos nunca son extremos incluidos.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_reales_04.png"
   },
   {
    "grade": 11,
