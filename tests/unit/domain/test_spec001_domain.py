@@ -13,6 +13,7 @@ from src.domain.elo.model import (
     expected_score,
     is_valid_response_time,
     item_difficulty_delta,
+    item_k,
     next_rd,
     pvp_deltas,
     rating_delta,
@@ -45,6 +46,15 @@ def test_spec001_next_rd_has_a_floor_of_30():
 def test_spec001_item_difficulty_delta():
     assert item_difficulty_delta(1000.0, 1000.0, 1.0) == pytest.approx(-16.0)
     assert item_difficulty_delta(1000.0, 1000.0, 0.0) == pytest.approx(16.0)
+
+
+def test_spec001_uk_item_moves_by_its_uncertainty():
+    """FR-005a: k = 32 × (1 + U / 350) — 64 for a new item, about 35 at the floor of 30."""
+    assert item_k(350.0) == pytest.approx(64.0)
+    assert item_k(30.0) == pytest.approx(32.0 * (1 + 30 / 350))
+    assert item_k(None) == pytest.approx(32.0)
+    assert item_difficulty_delta(1000.0, 1000.0, 0.0, 350.0) == pytest.approx(32.0)
+    assert item_difficulty_delta(1000.0, 1000.0, 1.0, 350.0) == pytest.approx(-32.0)
 
 
 # ── Validity (FR-008, FR-008a) ──────────────────────────────────────────────

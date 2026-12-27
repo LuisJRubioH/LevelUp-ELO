@@ -66,6 +66,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UK** | The calibration safety net before class (the team's teacher, 2026-12-26: «no quiero quemar a mis testers. Necesito que las preguntas a las que se enfrenten tengan al menos un mínimo de calibración»; in the semillero trial questions shown as easy were too hard, and students stopped using the app; she chose «Las dos cosas»: this net and a review of the bank values): a real student's answer moves a new item faster and shrinks its uncertainty, test accounts never move or calibrate an item, and a student whose rating is still uncertain is served easier items | closed |
 | **UF** | A fix from the screens inventory before class (the team's teacher, 2026-12-26: «Arreglarlos ya»): the diagnostic offers one way to pass a question, «No lo sé», instead of a «Saltar» that did exactly the same | closed |
 | **UD** | The groups screen's invitations (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): every unused code is copied at once and a code is revoked only after asking; a group shows its course's name and a new group opens where its invitations are made | closed |
 | **UE** | The diagnostic in class (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): leaving it under way asks first, and a failed load offers to retry or go back | closed |
@@ -73,7 +74,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **UL** | What the public page says before class (the team's teacher, 2026-12-26, notes on the page's brief: «vamos a actualizar estas cifras», «vamos a ocultar esto de los concursos temporalmente»): the question count is the bank's on 2026-12-26 without «calibradas», and the public contests (DIAN, SENA) are neither named on the public page nor offered when signing up | closed |
 | **UA** | Contrast and accessibility of the public page, the first round of its redesign (the team's teacher, 2026-12-26, «Preparar la PR», after ranking the course's design principles and finding contrast and accessibility the one the page broke most): secondary text and accents meet 4.5:1 in both themes, no text below 10 px, less motion when asked, and the language switch says which language is chosen | closed |
 | **UJ** | Hierarchy on the public page, the second round of its redesign (the team's teacher, 2026-12-26, «Sigue con las tres»): one accent, the brand's violet #6C63FF; the turquoise and its glow leave | closed |
-| **UK** | Consistency on the public page, the third round of its redesign (the team's teacher, 2026-12-26, «Sigue con las tres»): the same action keeps one name, «Crear cuenta», wherever it appears | closed |
+| **UN** | Consistency on the public page, the third round of its redesign (the team's teacher, 2026-12-26, «Sigue con las tres»): the same action keeps one name, «Crear cuenta», wherever it appears | closed |
 | **UT** | Typography on the public page, the fourth round of its redesign (the team's teacher, 2026-12-26, «Sigue con las tres»): a fixed catalogue of type sizes instead of 19 | closed |
 | **UV** | Space on the public page, the fifth round of its redesign (the team's teacher, 2026-12-27, «Pon el horario ya»): the support hours in the footer; the PQRS channel waits for the team | closed |
 | **UC** | The courses screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it opens on the student's enrolments when they have one, and leaving a course asks first and is never offered for the course of their group | closed |
@@ -430,8 +431,11 @@ uncertainty and item difficulty with the formulas in FR-001…FR-006.
 1. **US1-AS1** — **Given** a student with no rating for the item's topic, **When** they answer an item
    of difficulty 1000 correctly in 20 s, **Then** their rating becomes 1016.00 (1000 + 32 × 1 ×
    (1 − 0.5)), their uncertainty becomes 332.5, and the item's difficulty becomes 984.
+   *(Since delivery UK the item's change follows its uncertainty, FR-005a: 968 for an item no real
+   student has answered, U = 350.)*
 2. **US1-AS2** — **Given** the same starting point, **When** they answer incorrectly in 20 s,
-   **Then** their rating becomes 984.00 and the item's difficulty becomes 1016.
+   **Then** their rating becomes 984.00 and the item's difficulty becomes 1016. *(Since delivery
+   UK: 1032 for an item no real student has answered, FR-005a.)*
 3. **US1-AS3** — **Given** a student, **When** they answer in 2 s (or 601 s), **Then** the
    attempt is recorded and neither their rating, their uncertainty nor the item's difficulty
    changes.
@@ -924,6 +928,26 @@ to the second; another teacher's group is refused.
 
 ### Functional Requirements
 
+Delivery UK — the calibration safety net before class:
+
+- **FR-005a** [CHANGE]: When a valid practice answer from an account that is not a test account is
+  processed, the system shall change the item's difficulty by
+  `32 × (1 + U / 350) × ((1 − result) − (1 − P))`, where U is the item's uncertainty, instead of
+  FR-005's `32 × …`, so that an item no real student has answered yet (U = 350) moves twice as fast
+  as the student. *(Bank difficulties were set by hand; in the semillero trial items shown as easy
+  were too hard.)*
+- **FR-006a** [CHANGE]: When a valid practice answer from an account that is not a test account is
+  processed, the system shall reduce the item's uncertainty to `max(30, U × 0.95)`, instead of
+  keeping it unchanged (FR-006).
+- **FR-008b** [CHANGE]: If a practice answer comes from a test account, then the system shall move
+  the account's own rating and uncertainty as usual and leave the item's difficulty and uncertainty
+  unchanged; the recalibration script's rows (spec 008 FR-032) shall leave test accounts' attempts
+  out.
+- **FR-017a** [CHANGE]: While the selection's uncertainty — the mean RD of the topics the selection
+  rating comes from, 350 when none is rated — is above 210 (about the first ten valid answers from
+  350), the system shall use the band 0.60–0.85 instead of FR-017's 0.40–0.75, widening it the same
+  way.
+
 Delivery UD — the groups screen before class:
 
 - **FR-051** [CHANGE]: A group's invitations shall offer to copy every unused code at once, one
@@ -964,7 +988,7 @@ Delivery UJ — one accent on the public page:
 - **FR-061** [CHANGE]: The public page shall use one accent, the brand's violet #6C63FF (DESIGN.md),
   with its light violet for emphasis; the turquoise second accent and its glow shall not be used.
 
-Delivery UK — one name per action on the public page:
+Delivery UN — one name per action on the public page:
 
 - **FR-062** [CHANGE]: Every link of the public page that leads to creating an account shall read
   «Crear cuenta» («Create account»), instead of «Empezar gratis», «Crear mi cuenta» or «Sign up»;
@@ -1016,8 +1040,10 @@ Delivery UC — the courses screen before class:
   *(Today a stored course-level rating can also be seeded from the diagnostic's course average;
   that path disappears with FR-029a.)*
 - **FR-005** [AS-IS]: When a valid practice answer is processed, the system shall change the item's
-  difficulty by `32 × ((1 − result) − (1 − P))`.
+  difficulty by `32 × ((1 − result) − (1 − P))`. *(Superseded for real accounts by FR-005a and for
+  test accounts by FR-008b, delivery UK.)*
 - **FR-006** [AS-IS]: The system shall keep the item's uncertainty unchanged by answers.
+  *(Superseded by FR-006a, delivery UK; it still holds for test accounts, FR-008b.)*
 - **FR-007** [AS-IS]: The system shall record every practice attempt, valid or not.
 - **FR-008** [AS-IS]: If a practice answer's response time is outside 3–600 s (inclusive), then
   the system shall leave the student's rating, the student's uncertainty and the item's
@@ -1064,6 +1090,7 @@ practising one topic, or the derived course rating (FR-029a) when practising the
 - **FR-017** [AS-IS]: When choosing among eligible items, the system shall keep items within ±250
   of the student's rating (all items if none qualify), then those with expected success between
   0.40 and 0.75, widening that band by 0.05 per side up to 10 times, then all of them.
+  *(While the selection is uncertain, FR-017a sets the band, delivery UK.)*
 - **FR-018** [AS-IS]: When several items qualify, the system shall pick at random among those whose
   informativeness `P × (1 − P)` is at least 95 % of the best.
 - **FR-019** [AS-IS]: While no eligible item remains and the student's rating is at least 1800,
@@ -1562,6 +1589,10 @@ match the scenarios' text.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-005a | UK | `tests/unit/application/test_spec001_service_pins.py::test_spec001_uk_answer_moves_the_item_by_its_uncertainty`<br>`tests/unit/domain/test_spec001_domain.py::test_spec001_uk_item_moves_by_its_uncertainty`<br>`tests/integration/test_spec001_uk_calibration_net.py::test_spec001_uk_a_real_wrong_answer_moves_a_new_item_twice_as_fast` |
+| FR-006a | UK | `tests/unit/application/test_spec001_service_pins.py::test_spec001_uk_answer_moves_the_item_by_its_uncertainty`<br>`tests/integration/test_spec001_uk_calibration_net.py::test_spec001_uk_a_real_wrong_answer_moves_a_new_item_twice_as_fast` |
+| FR-008b | UK | `tests/unit/application/test_spec001_service_pins.py::test_spec001_uk_a_test_account_moves_only_its_own_rating`<br>`tests/integration/test_spec001_uk_calibration_net.py::test_spec001_uk_a_test_account_leaves_the_item_as_it_was`<br>`tests/integration/test_spec001_uk_calibration_net.py::test_spec001_uk_recalibration_rows_leave_test_accounts_out` |
+| FR-017a | UK | `tests/unit/domain/test_item_selector.py::test_spec001_uk_selection_band_is_easier_while_the_rating_is_uncertain`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_uk_a_new_student_is_served_easier_items` |
 | FR-051 | UD | `frontend/e2e/teacher-functions.spec.ts › copia todos los códigos sin usar de una vez (FR-051)`<br>`frontend/e2e/spec001-invitations.spec.ts › El docente genera invitaciones, ve sus estados, copia y anula (US10-AS1, FR-028t)` |
 | FR-052 | UD | `frontend/e2e/teacher-functions.spec.ts › el grupo muestra el nombre del curso y uno nuevo se abre al crearlo (FR-052)` |
 | FR-053 | UG | `frontend/e2e/more-functions.spec.ts › el código activado nombra la materia por su nombre (FR-053)`<br>`frontend/e2e/more-functions.spec.ts › al matricularse, solo espera el botón que se tocó (FR-053)` |
@@ -1573,15 +1604,15 @@ match the scenarios' text.
 | FR-059 | UA | `frontend/e2e/landing-a11y.spec.ts › con menos movimiento, la cinta y los chips quedan quietos (FR-059)` |
 | FR-060 | UA | `frontend/e2e/landing-a11y.spec.ts › el selector de idioma dice cuál está elegido (FR-060)` |
 | FR-061 | UJ | `frontend/e2e/landing-design.spec.ts › el acento es el violeta de la marca y no queda turquesa (FR-061)` |
-| FR-062 | UK | `frontend/e2e/landing-design.spec.ts › todos los botones para crear la cuenta se llaman «Crear cuenta» (FR-062)` |
+| FR-062 | UN | `frontend/e2e/landing-design.spec.ts › todos los botones para crear la cuenta se llaman «Crear cuenta» (FR-062)` |
 | FR-063 | UT | `frontend/e2e/landing-design.spec.ts › los estilos de la portada usan solo los tamaños del catálogo (FR-063)` |
 | FR-064 | UV | `frontend/e2e/landing-design.spec.ts › el pie muestra el horario de soporte (FR-064)` |
 | FR-020f | UE | `frontend/e2e/student-functions.spec.ts › salir con el diagnóstico empezado pregunta antes (FR-020f)`<br>`frontend/e2e/student-functions.spec.ts › si la materia no carga, ofrece reintentar o volver (FR-020f)` |
 | FR-020e | UF | `frontend/e2e/screens-fixes.spec.ts › ofrece «No lo sé» y no un «Saltar» que hace lo mismo (FR-020e)` |
 | FR-028y | UC | `frontend/e2e/class-screens.spec.ts › con matrículas abre en «Mis matrículas»; sin ninguna, en «Explorar» (FR-028y)`<br>`frontend/e2e/f1-catalogue.spec.ts › Un curso por invitación solo aparece en Mis matrículas (FR-028l)` |
 | FR-028z | UC | `frontend/e2e/class-screens.spec.ts › la materia del grupo no tiene «Salir»; otra lo pregunta antes (FR-028z)` |
-| US1-AS1 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_answer_moves_rating_and_item_symmetrically`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_answer_writes_only_the_items_course_topic` |
-| US1-AS2 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_answer_moves_rating_and_item_symmetrically`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_answer_writes_only_the_items_course_topic` |
+| US1-AS1 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_uk_answer_moves_the_item_by_its_uncertainty`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_answer_writes_only_the_items_course_topic` |
+| US1-AS2 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_uk_answer_moves_the_item_by_its_uncertainty`<br>`tests/integration/test_spec001_course_topic_store.py::test_spec001_answer_writes_only_the_items_course_topic` |
 | US1-AS3 | S1 | `tests/integration/test_elo_single_source.py::test_an_invalid_attempt_does_not_move_the_rating`<br>`tests/integration/test_spec001_repository_pins.py::test_spec001_response_time_window_is_inclusive` |
 | US1-AS4 | S1 | `tests/api/test_spec001_answer_pins.py::test_spec001_retry_with_the_same_key_returns_the_stored_result`<br>`tests/integration/test_spec001_answer_retry.py::test_spec001_retry_returns_the_persisted_attempt_and_applies_once`<br>`tests/integration/test_postgres_production_guards.py::test_postgres_concurrent_answer_retry_has_one_effect` |
 | US1-AS5 | S1 | `tests/api/test_spec001_answer_pins.py::test_spec001_same_key_for_another_answer_is_a_conflict`<br>`tests/integration/test_postgres_production_guards.py::test_postgres_concurrent_answer_retry_has_one_effect` |
@@ -1666,8 +1697,8 @@ match the scenarios' text.
 | FR-002 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/domain/test_spec001_domain.py::test_spec001_rating_delta` |
 | FR-003 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_rd_floor_30_holds_and_scales_the_change`<br>`tests/unit/domain/test_spec001_domain.py::test_spec001_next_rd_has_a_floor_of_30` |
 | FR-004 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_new_topic_answer_from_defaults`<br>`tests/unit/application/test_spec001_service.py::test_spec001_unrated_course_selects_at_1000_and_ignores_the_diagnostic_average`<br>`tests/api/test_student.py::test_first_practice_uses_diagnostic_rating` |
-| FR-005 | S1 | `tests/unit/application/test_spec001_service_pins.py::test_spec001_answer_moves_rating_and_item_symmetrically`<br>`tests/unit/domain/test_spec001_domain.py::test_spec001_item_difficulty_delta` |
-| FR-006 | S1 | `tests/unit/application/test_spec001_service_pins.py::test_spec001_answer_moves_rating_and_item_symmetrically` |
+| FR-005 | S1 | `tests/unit/domain/test_spec001_domain.py::test_spec001_item_difficulty_delta` |
+| FR-006 | S1 | `tests/unit/application/test_spec001_service_pins.py::test_spec001_uk_a_test_account_moves_only_its_own_rating` |
 | FR-007 | S1 | `tests/integration/test_elo_single_source.py::test_an_invalid_attempt_does_not_move_the_rating`<br>`tests/integration/test_spec001_repository_pins.py::test_spec001_response_time_window_is_inclusive` |
 | FR-008 | S1 | `tests/integration/test_spec001_repository_pins.py::test_spec001_response_time_window_is_inclusive`<br>`tests/integration/test_elo_single_source.py::test_an_invalid_attempt_does_not_move_the_rating`<br>`tests/unit/domain/test_spec001_domain.py::test_spec001_is_valid_response_time` |
 | FR-008a | S1 | `tests/integration/test_spec001_course_topic_store.py::test_spec001_explicit_zero_seconds_is_invalid`<br>`tests/unit/domain/test_spec001_domain.py::test_spec001_is_valid_response_time`<br>`tests/unit/application/test_spec001_service.py::test_spec001_process_answer_reports_validity` |
@@ -1759,7 +1790,7 @@ Brownfield exception to "no implementation detail": where the current behaviour 
 |---|---|
 | FR-001–003 | `src/domain/elo/uncertainty.py:27-44`, `src/domain/elo/vector_elo.py` |
 | FR-004 | `src/domain/elo/vector_elo.py` defaults; `api/dependencies.py:198-203` (diagnostic seed) |
-| FR-005–006 | `src/application/services/student_service.py:158-162` (item RD passed through unchanged) |
+| FR-005–006 | `src/application/services/student_service.py:158-162` (item RD passed through unchanged; until delivery UK) |
 | FR-007–008 | `sqlite_repository.py:1294-1401`, `postgres_repository.py:1648-1700` |
 | FR-008a | `save_answer_transaction` in both repositories: `attempt_data.get("time_taken", 30.0) or 30.0` reads 0 as absent; `api/schemas/student.py:57` accepts `time_taken` with `ge=0` |
 | FR-009 | `api/routers/student.py:225-238` reports `elo_after − elo_before` from compute |

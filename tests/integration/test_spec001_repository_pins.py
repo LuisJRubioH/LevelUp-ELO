@@ -146,7 +146,7 @@ def test_spec001_response_time_window_is_inclusive(repo, student, seconds, moves
 
     if moves:
         assert rating_of(repo, student, course_id, TOPIC) == 1016.0
-        assert _difficulty(repo, item_id) == 984.0
+        assert _difficulty(repo, item_id) == 968.0  # FR-005a: new item, 64 × 0.5
     else:
         assert rating_of(repo, student, course_id, TOPIC) is None
         assert _difficulty(repo, item_id) == 1000.0
