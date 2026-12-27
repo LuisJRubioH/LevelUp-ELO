@@ -857,7 +857,8 @@
         "correct_option": "$-\\dfrac{3}{5}$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_01.webp"
     },
     {
         "id": "trig51",
@@ -994,7 +995,8 @@
         "correct_option": "$-\\dfrac{1}{2}$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_02.webp"
     },
     {
         "id": "trig59",
@@ -2666,7 +2668,8 @@
         "correct_option": "$-\\dfrac{4}{3}$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_03.webp"
     },
     {
         "id": "TG10-9c7e703b25",
@@ -2700,7 +2703,8 @@
         "correct_option": "$-0{,}96$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_04.webp"
     },
     {
         "id": "TG10-c81440aedb",
@@ -4600,7 +4604,8 @@
         "correct_option": "$\\arccos\\left(\\frac{1}{2}\\right)=60^\\circ$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_06.webp"
     },
     {
         "id": "TG10-889830153c",
@@ -5314,7 +5319,8 @@
         "correct_option": "$h(t)=35-35\\cos(4\\pi t)$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_01.webp"
     },
     {
         "id": "TG10-5038503a7e",
@@ -5331,7 +5337,8 @@
         "correct_option": "$a=4$ m y $d=7$ m",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_02.webp"
     },
     {
         "id": "TG10-64cef9fbc1",
@@ -5348,7 +5355,8 @@
         "correct_option": "$0{,}5$ s",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_03.webp"
     },
     {
         "id": "TG10-f07dc4e9b7",
@@ -5382,7 +5390,8 @@
         "correct_option": "No: con $b=\\tfrac{1}{10}$ el periodo sería $20\\pi$ s; para que sea $10$ s hace falta $b=\\tfrac{\\pi}{5}$.",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_04.webp"
     },
     {
         "id": "TG10-6eaf6ff28a",
@@ -5399,7 +5408,8 @@
         "correct_option": "Unos $4{,}7$ s",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_05.webp"
     },
     {
         "id": "TG10-8d16eab7a4",
@@ -5433,7 +5443,8 @@
         "correct_option": "$y=3+2\\cos\\!\\left(\\dfrac{\\pi t}{6}\\right)$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_06.webp"
     },
     {
         "id": "TG10-6546fab930",
@@ -5467,7 +5478,8 @@
         "correct_option": "La tasa promedio sí es $0$, pero solo dice que la altura final es igual a la inicial; en el camino la cabina subió $40$ m y bajó $40$ m.",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_07.webp"
     },
     {
         "id": "TG10-8db776fff0",
@@ -5552,7 +5564,8 @@
         "correct_option": "En $t=0{,}5$ s, cuando pasa por $y=0$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_08.webp"
     },
     {
         "id": "TG10-bc29af4059",
@@ -5910,7 +5923,8 @@
         "correct_option": "$35$ y $40$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_10.webp"
     },
     {
         "id": "TG10-e9f02b3ec6",
@@ -5944,7 +5958,8 @@
         "correct_option": "$-\\frac{3\\sqrt{10}}{10}$; $-\\frac{\\sqrt{10}}{10}$; $3$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_05.webp"
     },
     {
         "id": "TG10-0a21a947af",
@@ -5995,7 +6010,8 @@
         "correct_option": "$20^\\circ$ y $25^\\circ$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_08.webp"
     },
     {
         "id": "TG10-7f22648f1c",
@@ -6150,7 +6166,8 @@
         "correct_option": "$h(t)=4\\sin(\\pi t/4)+6$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_periodicos_09.webp"
     },
     {
         "id": "TG10-8365c44089",
@@ -6272,7 +6289,8 @@
         "correct_option": "$\\arcsin(3/5)$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p2_circulo_07.webp"
     },
     {
         "id": "TG10-513a400d77",

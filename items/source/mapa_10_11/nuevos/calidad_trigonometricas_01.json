@@ -21,7 +21,8 @@
         "No se puede saber sin calcular primero $\\theta$": "circulo_no_reduce_las_vueltas"
       },
       "solucion": "θ + 360° es coterminal con θ: tiene el mismo punto P. tan = y/x = 0,8/(−0,6) = −4/3 (II cuadrante, tangente negativa). x/y = −3/4 cambia seno por coseno; 4/3 tiene el signo de otro cuadrante; no hace falta θ, basta el punto.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_circulo_03.png"
     },
     {
       "grade": 10,
@@ -67,7 +68,8 @@
         "$-0{,}9216$": "habito_se_detiene_en_un_paso_intermedio"
       },
       "solucion": "El punto es (cos θ, sen θ) con cos θ = 0,28; por debajo del eje x, sen θ < 0 (IV cuadrante). sen²θ = 1 − 0,0784 = 0,9216 y sen θ = −√0,9216 = −0,96. 0,96 olvida que el punto está abajo; 0,28 es la abscisa, el coseno; −0,9216 es sen²θ, sin sacar la raíz.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_circulo_04.png"
     }
   ]
 }

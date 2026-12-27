@@ -253,7 +253,8 @@
         "$2h(x)-3$": "desplaza_verticalmente"
       },
       "solucion": "Multiplicar afuera estira en vertical; restar $3$ adentro mueve a la derecha.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_polares_06.png"
     },
     {
       "grade": 11,

@@ -377,7 +377,8 @@
    "difficulty": 1000,
    "demanda": "modelacion",
    "solucion": "$D=\\frac{400}{9{,}8}\\operatorname{sen}60^\\circ\\approx40{,}8\\cdot0{,}866\\approx35{,}3$ m.",
-   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)",
+   "image": "p2_periodicos_10.png"
   },
   {
    "grade": 10,
@@ -413,7 +414,8 @@
    "difficulty": 1150,
    "demanda": "rutina",
    "solucion": "Tome el punto $(-1,-3)$ de la recta, con $r=\\sqrt{10}$: $\\operatorname{sen}\\alpha=-3/\\sqrt{10}$, $\\cos\\alpha=-1/\\sqrt{10}$, $\\tan\\alpha=3$.",
-   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)",
+   "image": "p2_circulo_05.png"
   },
   {
    "grade": 10,
@@ -467,7 +469,8 @@
    "difficulty": 1050,
    "demanda": "modelacion",
    "solucion": "$\\operatorname{sen}b=0{,}5/1{,}33\\approx0{,}376$, y $\\operatorname{sen}20^\\circ\\approx0{,}342<0{,}376<\\operatorname{sen}25^\\circ\\approx0{,}423$.",
-   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)",
+   "image": "p2_circulo_08.png"
   },
   {
    "grade": 10,
