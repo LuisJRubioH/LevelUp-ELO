@@ -2722,7 +2722,8 @@ class PostgresRepository:
 
         The rating is the item's own (course, topic) row. `compute` is the domain calculation:
 
-            compute({"elo", "rd", "item_difficulty", "item_rd", "course_id", "topic"})
+            compute({"elo", "rd", "item_difficulty", "item_rd", "course_id", "topic",
+                     "is_test_user"})
                 -> (attempt_data, item_difficulty_new, item_rd_new)
 
         It runs on the locked state and must not do I/O. The attempt is always stored; the
@@ -2733,7 +2734,10 @@ class PostgresRepository:
         try:
             cursor = conn.cursor(cursor_factory=RealDictCursor)
             # Orden de bloqueo fijo (estudiante → ítem) para no cruzar deadlocks.
-            cursor.execute("SELECT id FROM users WHERE id = %s FOR UPDATE", (user_id,))
+            cursor.execute(
+                "SELECT id, is_test_user FROM users WHERE id = %s FOR UPDATE", (user_id,)
+            )
+            user_row = cursor.fetchone()
             cursor.execute(
                 "SELECT difficulty, rating_deviation, course_id, topic FROM items"
                 " WHERE id = %s FOR UPDATE",
@@ -2758,6 +2762,7 @@ class PostgresRepository:
                     "item_rd": float(item["rating_deviation"] or 350.0),
                     "course_id": course_id,
                     "topic": topic,
+                    "is_test_user": bool(user_row and user_row["is_test_user"]),
                 }
             )
             elo_valid = bool(attempt_data["elo_valid"])
@@ -6955,6 +6960,8 @@ class PostgresRepository:
             "SELECT i.id, i.course_id, i.difficulty, i.bank_difficulty, i.retired_at,"
             " a.elo_before, a.is_correct FROM items i"
             " LEFT JOIN attempts a ON a.item_id = i.id AND COALESCE(a.elo_valid, 1) = 1"
+            # Spec 001 FR-008b: test accounts never calibrate an item.
+            " AND a.user_id NOT IN (SELECT id FROM users WHERE COALESCE(is_test_user, 0) = 1)"
         )
         params = tuple(course_ids or ())
         if params:

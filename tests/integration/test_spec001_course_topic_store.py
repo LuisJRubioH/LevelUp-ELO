@@ -268,7 +268,8 @@ def test_spec001_explicit_zero_seconds_is_invalid(repo, student, seconds, moves)
         (student, course),
     )
     assert [r[0] for r in stored] == ([1016.0] if moves else [])
-    assert float(repo.get_item_by_id(item)["difficulty"]) == (984.0 if moves else 1000.0)
+    # FR-005a: a new item (uncertainty 350) moves by 64 × 0.5.
+    assert float(repo.get_item_by_id(item)["difficulty"]) == (968.0 if moves else 1000.0)
     recorded = sql(repo, "SELECT elo_valid FROM attempts WHERE user_id = ?", (student,))
     assert [int(r[0]) for r in recorded] == [1 if moves else 0]
 
