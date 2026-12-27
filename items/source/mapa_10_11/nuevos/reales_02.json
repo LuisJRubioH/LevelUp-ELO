@@ -315,7 +315,7 @@
     "$\\{-4,2\\}$"
    ],
    "correct_option": "$(-4,2)$",
-   "difficulty": 1500,
+   "difficulty": 1200,
    "demanda": "rutina",
    "distractores": {
     "$(-\\infty,-4)\\cup(-4,2)$": "multiplica_por_expresion_de_signo_desconocido",
