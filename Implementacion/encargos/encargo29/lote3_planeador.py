@@ -115,7 +115,7 @@ g1, g2 = (0, 0), (14, 0)
 fig("p1_giros_09.png", "TG10-3c8a8c64a3", ANG, [-5.4, 25.0], [-11.4, 11.4], [
     engranaje(g1, 4, 8, 0), engranaje(g2, 10, 20, 180 + 9), circ(g1, 0.3, "negro"), circ(g2, 0.3, "negro"),
     seg(g1, polar(g1, 4, 135)), seg(g2, polar(g2, 10, 60)),
-    txt(polar(g1, 2.0, 155), "$4$ cm", ha="right", size=14), txt(polar(g2, 5.2, 70), "$10$ cm", ha="left", size=14),
+    txt(polar(g1, 2.0, 155), "$4$ cm", ha="right", size=14), txt(polar(g2, 5.2, 70), "$10$ cm", ha="right", size=14),
     txt((0, -5.6), "$30$ rpm", size=14)])
 
 # 10 · TG10-dcbf0ef329: carrusel visto desde arriba, Ana a 2 m del centro y Beto a 4 m
