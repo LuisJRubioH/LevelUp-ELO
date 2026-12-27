@@ -90,7 +90,8 @@
         "$(0{,}57;\\ -0{,}82)$": "reduccion_signo_de_la_razon_nueva"
       },
       "solucion": "125° = 90° + 35°: cos 125° = −sen 35° ≈ −0,57 y sen 125° = cos 35° ≈ 0,82 (II cuadrante: x < 0, y > 0). Restar 90° sin cambiar de razón da (−0,82; 0,57); cambiar de razón sin signo, (0,57; 0,82); tomar el signo de la razón de llegada en el II cuadrante (sen +, cos −) da (0,57; −0,82).",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p3_identidades_01.png"
     },
     {
       "grade": 10,
@@ -229,7 +230,8 @@
         "A las $2{,}1$ y a las $4{,}2$ horas": "habito_se_detiene_en_un_paso_intermedio"
       },
       "solucion": "Centro 5 m, amplitud 2 m, periodo 12 h, mínimo en t = 0: h(t) = 5 − 2 cos(πt/6). h = 6 da cos(πt/6) = −1/2, πt/6 = 2π/3, 4π/3, 8π/3, 10π/3 (t en [0, 24) da πt/6 en [0, 4π)), t = 4, 8, 16, 20. Mirar solo un ciclo da 4 y 8; la calculadora sola, 4; 2,1 y 4,2 son los ángulos 2π/3 y 4π/3 tomados como horas.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p3_identidades_02.png"
     }
   ]
 }

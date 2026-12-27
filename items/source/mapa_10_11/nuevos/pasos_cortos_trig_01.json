@@ -576,7 +576,8 @@
         "$\\frac{24}{25}$": "calcula_el_seno_del_doble"
       },
       "solucion": "$\\cos2\\theta=2\\cos^2\\theta-1=2\\cdot\\frac{9}{25}-1=-\\frac{7}{25}$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p3_identidades_10.png"
     },
     {
       "grade": 10,
@@ -622,7 +623,8 @@
         "$\\frac{7}{25}$": "usa_el_coseno_del_doble"
       },
       "solucion": "$\\cos\\theta=\\frac{3}{5}$ y $\\sin2\\theta=2\\cdot\\frac{4}{5}\\cdot\\frac{3}{5}=\\frac{24}{25}$.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p3_identidades_05.png"
     },
     {
       "grade": 10,

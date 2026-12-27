@@ -233,7 +233,8 @@
    "difficulty": 1150,
    "demanda": "modelacion",
    "solucion": "$\\tan\\alpha=\\frac{6}{18}=\\frac13$ y $\\tan(\\alpha+\\theta)=\\frac{9}{18}=\\frac12$. Entonces $\\tan\\theta=\\frac{1/2-1/3}{1+1/6}=\\frac17$.",
-   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)",
+   "image": "p3_identidades_06.png"
   },
   {
    "grade": 10,
@@ -395,7 +396,8 @@
    "difficulty": 1050,
    "demanda": "argumentacion",
    "solucion": "$\\alpha+\\beta=90^\\circ$: $\\cos90^\\circ=0$, $\\operatorname{sen}90^\\circ=1$, $\\cot90^\\circ=0$ y $\\sec90^\\circ$ no está definida.",
-   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)",
+   "image": "p3_identidades_07.png"
   },
   {
    "grade": 10,
@@ -431,7 +433,8 @@
    "difficulty": 1050,
    "demanda": "rutina",
    "solucion": "$\\cos a=\\frac{15}{17}$ y $\\operatorname{sen}b=\\frac45$: $\\operatorname{sen}(a+b)=\\frac{8}{17}\\cdot\\frac35+\\frac{15}{17}\\cdot\\frac45=\\frac{24+60}{85}=\\frac{84}{85}$.",
-   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)",
+   "image": "p3_identidades_08.png"
   },
   {
    "grade": 10,

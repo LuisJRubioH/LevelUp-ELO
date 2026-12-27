@@ -92,7 +92,8 @@
     "$\\sqrt{3} + 2$ m": "habito_se_detiene_en_un_paso_intermedio"
    },
    "solucion": "El ángulo total es 75° y el desnivel es $2\\tan75^\\circ$. La fórmula de la suma da $\\tan75^\\circ=2+\\sqrt3$, luego el desnivel es $4+2\\sqrt3$ m.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p3_identidades_03.png"
   },
   {
    "grade": 10,
@@ -138,7 +139,8 @@
     "$\\left(\\frac{60}{169},\\frac{119}{169}\\right)$": "habito_se_detiene_en_un_paso_intermedio"
    },
    "solucion": "El coseno de α es $12/13$. Por ello $\\sin2\\alpha=2(5/13)(12/13)=120/169$ y $\\cos2\\alpha=(12/13)^2-(5/13)^2=119/169$.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p3_identidades_09.png"
   },
   {
    "grade": 10,
@@ -185,7 +187,8 @@
     "$3$ m": "habito_se_detiene_en_un_paso_intermedio"
    },
    "solucion": "La mitad del tirante mide $5\\sin(\\beta/2)$. Como $\\sin(\\beta/2)=3/5$, cada mitad mide 3 m y el tirante completo 6 m.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p3_identidades_04.png"
   },
   {
    "grade": 10,
