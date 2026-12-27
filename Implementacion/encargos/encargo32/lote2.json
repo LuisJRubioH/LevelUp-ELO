@@ -1,0 +1,1002 @@
+{
+  "lote": 2,
+  "carpeta_img": "items/source/mapa_10_11/nuevos/img",
+  "figures": [
+    {
+      "file": "p4_derivada_01.png",
+      "kind": "plano",
+      "xlim": [
+        -1.6,
+        8.0
+      ],
+      "ylim": [
+        -1.0,
+        7.0
+      ],
+      "primitives": [
+        {
+          "type": "polyline",
+          "points": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.12,
+              0.344
+            ],
+            [
+              0.24,
+              0.657
+            ],
+            [
+              0.36,
+              0.944
+            ],
+            [
+              0.48,
+              1.208
+            ],
+            [
+              0.6,
+              1.452
+            ],
+            [
+              0.72,
+              1.677
+            ],
+            [
+              0.84,
+              1.886
+            ],
+            [
+              0.96,
+              2.081
+            ],
+            [
+              1.08,
+              2.263
+            ],
+            [
+              1.2,
+              2.432
+            ],
+            [
+              1.32,
+              2.592
+            ],
+            [
+              1.44,
+              2.741
+            ],
+            [
+              1.56,
+              2.882
+            ],
+            [
+              1.68,
+              3.014
+            ],
+            [
+              1.8,
+              3.14
+            ],
+            [
+              1.92,
+              3.258
+            ],
+            [
+              2.04,
+              3.37
+            ],
+            [
+              2.16,
+              3.476
+            ],
+            [
+              2.28,
+              3.577
+            ],
+            [
+              2.4,
+              3.673
+            ],
+            [
+              2.52,
+              3.765
+            ],
+            [
+              2.64,
+              3.852
+            ],
+            [
+              2.76,
+              3.935
+            ],
+            [
+              2.88,
+              4.015
+            ],
+            [
+              3.0,
+              4.091
+            ],
+            [
+              3.12,
+              4.164
+            ],
+            [
+              3.24,
+              4.233
+            ],
+            [
+              3.36,
+              4.3
+            ],
+            [
+              3.48,
+              4.365
+            ],
+            [
+              3.6,
+              4.426
+            ],
+            [
+              3.72,
+              4.486
+            ],
+            [
+              3.84,
+              4.543
+            ],
+            [
+              3.96,
+              4.598
+            ],
+            [
+              4.08,
+              4.65
+            ],
+            [
+              4.2,
+              4.701
+            ],
+            [
+              4.32,
+              4.751
+            ],
+            [
+              4.44,
+              4.798
+            ],
+            [
+              4.56,
+              4.844
+            ],
+            [
+              4.68,
+              4.889
+            ],
+            [
+              4.8,
+              4.932
+            ],
+            [
+              4.92,
+              4.973
+            ],
+            [
+              5.04,
+              5.013
+            ],
+            [
+              5.16,
+              5.052
+            ],
+            [
+              5.28,
+              5.09
+            ],
+            [
+              5.4,
+              5.127
+            ],
+            [
+              5.52,
+              5.162
+            ],
+            [
+              5.64,
+              5.197
+            ],
+            [
+              5.76,
+              5.23
+            ],
+            [
+              5.88,
+              5.263
+            ],
+            [
+              6.0,
+              5.294
+            ],
+            [
+              6.12,
+              5.325
+            ],
+            [
+              6.24,
+              5.355
+            ],
+            [
+              6.36,
+              5.384
+            ],
+            [
+              6.48,
+              5.412
+            ],
+            [
+              6.6,
+              5.44
+            ],
+            [
+              6.72,
+              5.466
+            ],
+            [
+              6.84,
+              5.493
+            ],
+            [
+              6.96,
+              5.518
+            ],
+            [
+              7.08,
+              5.543
+            ],
+            [
+              7.2,
+              5.567
+            ]
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0.2,
+            1.774
+          ],
+          "to": [
+            7.0,
+            6.25
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            1.2,
+            2.432
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            5.2,
+            5.065
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            1.05,
+            2.782
+          ],
+          "text": "$P$",
+          "ha": "right",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            5.1,
+            5.515
+          ],
+          "text": "$Q$",
+          "ha": "right",
+          "size": 17
+        },
+        {
+          "type": "segment",
+          "from": [
+            1.2,
+            0
+          ],
+          "to": [
+            1.2,
+            2.432
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            5.2,
+            0
+          ],
+          "to": [
+            5.2,
+            5.065
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            2.432
+          ],
+          "to": [
+            1.2,
+            2.432
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            5.065
+          ],
+          "to": [
+            5.2,
+            5.065
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            1.2,
+            -0.45
+          ],
+          "text": "$t_1$",
+          "size": 16
+        },
+        {
+          "type": "text",
+          "at": [
+            5.2,
+            -0.45
+          ],
+          "text": "$t_2$",
+          "size": 16
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.12,
+            2.432
+          ],
+          "text": "$s(t_1)$",
+          "ha": "right",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.12,
+            5.065
+          ],
+          "text": "$s(t_2)$",
+          "ha": "right",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            6.9,
+            6.634
+          ],
+          "text": "secante $PQ$",
+          "ha": "right",
+          "size": 14
+        },
+        {
+          "type": "text",
+          "at": [
+            7.3,
+            5.467
+          ],
+          "text": "$s(t)$",
+          "ha": "left",
+          "size": 16
+        }
+      ],
+      "axes": {
+        "step": 1,
+        "x_label": "$t$",
+        "y_label": "$s$",
+        "numbers": false
+      }
+    },
+    {
+      "file": "p4_derivada_02.png",
+      "kind": "plano",
+      "xlim": [
+        -4.6,
+        6.4
+      ],
+      "ylim": [
+        -8.6,
+        1.6
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -4.2,
+              0
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              0.3,
+              0.45
+            ],
+            [
+              -4.2,
+              0.45
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "text",
+          "at": [
+            -2.0,
+            0.95
+          ],
+          "text": "puente",
+          "size": 14
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            -8.028
+          ],
+          "dashed": true
+        },
+        {
+          "type": "circle",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.11,
+          "fill": "negro"
+        },
+        {
+          "type": "circle",
+          "center": [
+            0,
+            -0.784
+          ],
+          "r": 0.11,
+          "fill": "negro"
+        },
+        {
+          "type": "circle",
+          "center": [
+            0,
+            -7.056
+          ],
+          "r": 0.11,
+          "fill": "negro"
+        },
+        {
+          "type": "text",
+          "at": [
+            0.35,
+            0
+          ],
+          "text": "$t=0$",
+          "ha": "left",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            0.35,
+            -0.784
+          ],
+          "text": "$t=1$ s",
+          "ha": "left",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            0.35,
+            -7.056
+          ],
+          "text": "$t=3$ s",
+          "ha": "left",
+          "size": 15
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            -7.056
+          ],
+          "offset": [
+            3.6,
+            0
+          ],
+          "text": "$s(3)$"
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            -0.784
+          ],
+          "offset": [
+            2.0,
+            0
+          ],
+          "text": "$s(1)$"
+        },
+        {
+          "type": "text",
+          "at": [
+            -4.2,
+            -6.2
+          ],
+          "text": "cae $s(t)=4{,}9t^2$ m\nen $t$ segundos",
+          "ha": "left",
+          "size": 15
+        }
+      ]
+    },
+    {
+      "file": "p4_derivada_03.png",
+      "kind": "plano",
+      "xlim": [
+        -0.8,
+        9.8
+      ],
+      "ylim": [
+        -1.3,
+        5.0
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3.5
+            ],
+            [
+              0,
+              3.5
+            ]
+          ],
+          "fill": "claro"
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              0,
+              4.4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              4.4
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            1.5,
+            1.75
+          ],
+          "text": "$350$ L",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            1.5,
+            -0.55
+          ],
+          "text": "$t=10$ min",
+          "size": 15
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              6,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              2.9
+            ],
+            [
+              6,
+              2.9
+            ]
+          ],
+          "fill": "claro"
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              6,
+              4.4
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              4.4
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            7.5,
+            1.45
+          ],
+          "text": "$290$ L",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            7.5,
+            -0.55
+          ],
+          "text": "$t=14$ min",
+          "size": 15
+        },
+        {
+          "type": "segment",
+          "from": [
+            3.6,
+            2.2
+          ],
+          "to": [
+            5.4,
+            2.2
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              5.4,
+              2.2
+            ],
+            [
+              5.1,
+              2.335
+            ],
+            [
+              5.1,
+              2.065
+            ]
+          ],
+          "fill": "negro"
+        },
+        {
+          "type": "text",
+          "at": [
+            4.5,
+            2.6
+          ],
+          "text": "$4$ min",
+          "size": 14
+        }
+      ]
+    },
+    {
+      "file": "p4_derivada_04.png",
+      "kind": "plano",
+      "xlim": [
+        -3.6,
+        7.4
+      ],
+      "ylim": [
+        -1.0,
+        4.6
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -3.2,
+            0
+          ],
+          "to": [
+            7.0,
+            0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            -0.12,
+            1
+          ],
+          "to": [
+            0.12,
+            1
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            -0.12,
+            2
+          ],
+          "to": [
+            0.12,
+            2
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            -0.12,
+            3
+          ],
+          "to": [
+            0.12,
+            3
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.25,
+            1
+          ],
+          "text": "$1$ km",
+          "ha": "right",
+          "size": 14
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.25,
+            2
+          ],
+          "text": "$2$ km",
+          "ha": "right",
+          "size": 14
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.25,
+            3
+          ],
+          "text": "$3$ km",
+          "ha": "right",
+          "size": 14
+        },
+        {
+          "type": "text",
+          "at": [
+            0.3,
+            0.5
+          ],
+          "text": "$-6{,}5$ °C",
+          "ha": "left",
+          "size": 14
+        },
+        {
+          "type": "text",
+          "at": [
+            0.3,
+            1.5
+          ],
+          "text": "$-6{,}5$ °C",
+          "ha": "left",
+          "size": 14
+        },
+        {
+          "type": "text",
+          "at": [
+            0.3,
+            2.5
+          ],
+          "text": "$-6{,}5$ °C",
+          "ha": "left",
+          "size": 14
+        },
+        {
+          "type": "text",
+          "at": [
+            -3.0,
+            4.2
+          ],
+          "text": "por cada km de altura",
+          "ha": "left",
+          "size": 14
+        },
+        {
+          "type": "circle",
+          "center": [
+            4.2,
+            2.6
+          ],
+          "r": 0.55,
+          "fill": "none"
+        },
+        {
+          "type": "segment",
+          "from": [
+            4.2,
+            2.05
+          ],
+          "to": [
+            4.2,
+            1.6
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              4.0,
+              1.6
+            ],
+            [
+              4.4,
+              1.6
+            ],
+            [
+              4.4,
+              1.3
+            ],
+            [
+              4.0,
+              1.3
+            ]
+          ],
+          "fill": "gris"
+        },
+        {
+          "type": "segment",
+          "from": [
+            5.3,
+            1.8
+          ],
+          "to": [
+            5.3,
+            3.3
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              5.3,
+              3.3
+            ],
+            [
+              5.188,
+              3.05
+            ],
+            [
+              5.412,
+              3.05
+            ]
+          ],
+          "fill": "negro"
+        },
+        {
+          "type": "text",
+          "at": [
+            5.55,
+            2.55
+          ],
+          "text": "sube $0{,}4$ km\npor minuto",
+          "ha": "left",
+          "size": 14
+        }
+      ]
+    }
+  ],
+  "asignacion": [
+    {
+      "id": "PC11-337344de91",
+      "fuente": "items/source/mapa_10_11/nuevos/derivada_01.json",
+      "image": "p4_derivada_01.png",
+      "inicio": "En la gráfica de la posición $s(t)$ de un ciclista se marcan"
+    },
+    {
+      "id": "PC11-fb6e214868",
+      "fuente": "items/source/mapa_10_11/nuevos/derivada_01.json",
+      "image": "p4_derivada_02.png",
+      "inicio": "Una piedra se deja caer desde un puente; a los $t$ segundos "
+    },
+    {
+      "id": "PC11-bb87d0ab39",
+      "fuente": "items/source/mapa_10_11/nuevos/derivada_01.json",
+      "image": "p4_derivada_03.png",
+      "inicio": "$V(t)$ es el volumen de agua, en litros, de un tanque a los "
+    },
+    {
+      "id": "PC11-d9e568db54",
+      "fuente": "items/source/mapa_10_11/nuevos/calidad_derivada_01.json",
+      "image": "p4_derivada_04.png",
+      "inicio": "En la atmósfera baja, la temperatura disminuye $6{,}5$ °C po"
+    }
+  ]
+}
