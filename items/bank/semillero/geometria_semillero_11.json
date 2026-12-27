@@ -367,7 +367,7 @@
     {
         "id": "SEM11-TG10-b5b434cc5b",
         "content": "En un triángulo, los lados $a$, $b$ y $c$ son opuestos a $A$, $B$ y $C$. Si $A=30^\\circ$, $B=70^\\circ$ y $a=10$, ¿qué expresión da la longitud de $c$?",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Triángulos oblicuángulos",
         "subtopic": "ley del seno",
         "options": [
@@ -487,7 +487,7 @@
     {
         "id": "SEM11-TG10-319d66ecd5",
         "content": "Dos lados de un triángulo miden $5$ y $8$, y el ángulo comprendido entre ellos es $60^\\circ$. ¿Cuánto mide el lado opuesto a ese ángulo?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Triángulos oblicuángulos",
         "subtopic": "ley del coseno",
         "options": [
@@ -1003,7 +1003,7 @@
     {
         "id": "SEM11-TG10-c81440aedb",
         "content": "Los extremos de un segmento son $A=(-4,2)$ y $B=(8,6)$, con coordenadas en centímetros. ¿Cuáles son las coordenadas de su punto medio al expresarlas en metros?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "distancia y punto medio",
         "options": [
@@ -2167,7 +2167,7 @@
     {
         "id": "SEM11-TG10-1100c0bdf3",
         "content": "Se traslada el punto $P=(-2,5)$ con el vector $(4,-3)$. ¿Dónde queda?",
-        "difficulty": 900,
+        "difficulty": 700,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "transformaciones en el plano",
         "options": [
