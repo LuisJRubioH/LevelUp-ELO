@@ -1,0 +1,1125 @@
+{
+  "lote": 3,
+  "carpeta_img": "items/source/mapa_10_11/nuevos/img",
+  "figures": [
+    {
+      "file": "p2_polares_01.png",
+      "kind": "plano",
+      "xlim": [
+        -5.6,
+        3.6
+      ],
+      "ylim": [
+        -3.6,
+        3.4
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            -4.33,
+            -2.5
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            -4.33,
+            -2.5
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            -4.48,
+            -2.85
+          ],
+          "text": "avión",
+          "ha": "right",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            -2.628,
+            -1.226
+          ],
+          "text": "$50$ km",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.9,
+          "from": 0,
+          "to": 210
+        },
+        {
+          "type": "text",
+          "at": [
+            0.95,
+            0.75
+          ],
+          "text": "$210°$",
+          "ha": "left",
+          "size": 15
+        },
+        {
+          "type": "point",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            0.2,
+            -0.35
+          ],
+          "text": "radar",
+          "ha": "left",
+          "size": 14
+        }
+      ],
+      "axes": {
+        "step": 1,
+        "x_label": "este",
+        "y_label": "norte",
+        "numbers": false
+      }
+    },
+    {
+      "file": "p2_polares_02.png",
+      "kind": "plano",
+      "xlim": [
+        -6.4,
+        10.6
+      ],
+      "ylim": [
+        -4.8,
+        10.2
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            9.6
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              0,
+              9.6
+            ],
+            [
+              -0.158,
+              9.25
+            ],
+            [
+              0.158,
+              9.25
+            ]
+          ],
+          "fill": "negro"
+        },
+        {
+          "type": "text",
+          "at": [
+            0.3,
+            9.6
+          ],
+          "text": "$z$",
+          "ha": "left",
+          "size": 16
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            9.8,
+            0
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              9.8,
+              0
+            ],
+            [
+              9.45,
+              0.158
+            ],
+            [
+              9.45,
+              -0.158
+            ]
+          ],
+          "fill": "negro"
+        },
+        {
+          "type": "text",
+          "at": [
+            9.9,
+            -0.4
+          ],
+          "text": "$y$",
+          "size": 16
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            -5.5,
+            -4.5
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -5.5,
+              -4.5
+            ],
+            [
+              -5.129,
+              -4.4
+            ],
+            [
+              -5.329,
+              -4.156
+            ]
+          ],
+          "fill": "negro"
+        },
+        {
+          "type": "text",
+          "at": [
+            -5.83,
+            -4.77
+          ],
+          "text": "$x$",
+          "size": 16
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            2.756,
+            2.244
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            2.756,
+            2.244
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            3.056,
+            2.544
+          ],
+          "text": "dron",
+          "ha": "left",
+          "size": 15
+        },
+        {
+          "type": "segment",
+          "from": [
+            2.756,
+            2.244
+          ],
+          "to": [
+            2.756,
+            -2.756
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            2.756,
+            -2.756
+          ],
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": [
+            2.756,
+            -2.756
+          ],
+          "open": true
+        },
+        {
+          "type": "text",
+          "at": [
+            3.056,
+            -1.4
+          ],
+          "text": "$h$",
+          "ha": "left",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            1.6,
+            0.5
+          ],
+          "text": "$100$ m",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.6,
+          "from": 39.161,
+          "to": 90
+        },
+        {
+          "type": "text",
+          "at": [
+            0.75,
+            2.4
+          ],
+          "text": "$60°$",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.4,
+          "from": 219.289,
+          "to": 315.0
+        },
+        {
+          "type": "text",
+          "at": [
+            0.15,
+            -2.2
+          ],
+          "text": "$45°$",
+          "size": 15
+        },
+        {
+          "type": "point",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.35,
+            0.4
+          ],
+          "text": "estación",
+          "ha": "right",
+          "size": 14
+        }
+      ]
+    },
+    {
+      "file": "p2_polares_03.png",
+      "kind": "plano",
+      "xlim": [
+        -8.0,
+        9.4
+      ],
+      "ylim": [
+        -7.4,
+        8.4
+      ],
+      "primitives": [
+        {
+          "type": "circle",
+          "center": [
+            0,
+            0
+          ],
+          "r": 6.4,
+          "fill": "none"
+        },
+        {
+          "type": "segment",
+          "from": [
+            -7.4,
+            0
+          ],
+          "to": [
+            7.4,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            7.5,
+            0
+          ],
+          "text": "ecuador",
+          "ha": "left",
+          "size": 14
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            -7.2
+          ],
+          "to": [
+            0,
+            8.0
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              0,
+              8.0
+            ],
+            [
+              -0.158,
+              7.65
+            ],
+            [
+              0.158,
+              7.65
+            ]
+          ],
+          "fill": "negro"
+        },
+        {
+          "type": "text",
+          "at": [
+            0.3,
+            8.0
+          ],
+          "text": "$z$",
+          "ha": "left",
+          "size": 16
+        },
+        {
+          "type": "text",
+          "at": [
+            0.3,
+            6.75
+          ],
+          "text": "polo norte",
+          "ha": "left",
+          "size": 13
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            3.2,
+            5.543
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            3.2,
+            5.543
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            3.5,
+            5.843
+          ],
+          "text": "ciudad",
+          "ha": "left",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            1.3,
+            4.7
+          ],
+          "text": "$6400$ km",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.3,
+          "from": 0,
+          "to": 60
+        },
+        {
+          "type": "text",
+          "at": [
+            1.819,
+            1.05
+          ],
+          "text": "$60°$",
+          "size": 15
+        },
+        {
+          "type": "segment",
+          "from": [
+            3.2,
+            5.543
+          ],
+          "to": [
+            3.2,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            3.5,
+            2.771
+          ],
+          "text": "$z$",
+          "ha": "left",
+          "size": 17
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              2.9,
+              0.0
+            ],
+            [
+              2.9,
+              0.3
+            ],
+            [
+              3.2,
+              0.3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "p2_polares_04.png",
+      "kind": "plano",
+      "xlim": [
+        -1.2,
+        4.6
+      ],
+      "ylim": [
+        -1.0,
+        4.4
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            2.0,
+            3.464
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            2.0,
+            3.464
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            2.15,
+            3.664
+          ],
+          "text": "$P$",
+          "ha": "left",
+          "size": 17
+        },
+        {
+          "type": "segment",
+          "from": [
+            2.0,
+            3.464
+          ],
+          "to": [
+            2.0,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            2.0,
+            3.464
+          ],
+          "to": [
+            0,
+            3.464
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            2.0,
+            -0.35
+          ],
+          "text": "$x$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.3,
+            3.464
+          ],
+          "text": "$y$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            0.7,
+            2.05
+          ],
+          "text": "$4$",
+          "size": 17
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.6,
+          "from": 0,
+          "to": 60
+        },
+        {
+          "type": "text",
+          "at": [
+            0.909,
+            0.525
+          ],
+          "text": "$\\dfrac{\\pi}{3}$",
+          "size": 15
+        }
+      ],
+      "axes": {
+        "step": 1,
+        "x_label": "",
+        "y_label": "",
+        "numbers": false
+      }
+    },
+    {
+      "file": "p2_polares_05.png",
+      "kind": "plano",
+      "xlim": [
+        -4.4,
+        2.4
+      ],
+      "ylim": [
+        -1.4,
+        4.2
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            3
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            -3,
+            3
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            -3.15,
+            3.35
+          ],
+          "text": "$(-3,\\ 3)$",
+          "ha": "right",
+          "size": 16
+        },
+        {
+          "type": "segment",
+          "from": [
+            -3,
+            3
+          ],
+          "to": [
+            -3,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            -1.75,
+            1.25
+          ],
+          "text": "$r$",
+          "size": 17
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.55,
+          "from": 0,
+          "to": 135
+        },
+        {
+          "type": "text",
+          "at": [
+            0.5,
+            0.65
+          ],
+          "text": "$\\theta$",
+          "size": 17
+        }
+      ],
+      "axes": {
+        "step": 1,
+        "x_label": "$x$",
+        "y_label": "$y$",
+        "numbers": true,
+        "x_ticks": [
+          [
+            -3,
+            "−3"
+          ]
+        ],
+        "y_ticks": [
+          [
+            3,
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "file": "p2_polares_06.png",
+      "kind": "plano",
+      "xlim": [
+        -1.2,
+        9.4
+      ],
+      "ylim": [
+        -1.2,
+        4.6
+      ],
+      "primitives": [
+        {
+          "type": "polyline",
+          "points": [
+            [
+              0.0,
+              0
+            ],
+            [
+              0.25,
+              0
+            ],
+            [
+              0.5,
+              0
+            ],
+            [
+              0.75,
+              0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              1.25,
+              0.15
+            ],
+            [
+              1.5,
+              0.3
+            ],
+            [
+              1.75,
+              0.45
+            ],
+            [
+              2.0,
+              0.6
+            ],
+            [
+              2.25,
+              0.75
+            ],
+            [
+              2.5,
+              0.9
+            ],
+            [
+              2.75,
+              1.05
+            ],
+            [
+              3.0,
+              1.2
+            ],
+            [
+              3.25,
+              1.35
+            ],
+            [
+              3.5,
+              1.5
+            ],
+            [
+              3.75,
+              1.65
+            ],
+            [
+              4.0,
+              1.8
+            ],
+            [
+              4.25,
+              1.8
+            ],
+            [
+              4.5,
+              1.8
+            ],
+            [
+              4.75,
+              1.8
+            ],
+            [
+              5.0,
+              1.8
+            ],
+            [
+              5.25,
+              1.8
+            ],
+            [
+              5.5,
+              1.8
+            ]
+          ]
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              3.0,
+              0
+            ],
+            [
+              3.25,
+              0
+            ],
+            [
+              3.5,
+              0
+            ],
+            [
+              3.75,
+              0
+            ],
+            [
+              4.0,
+              0.0
+            ],
+            [
+              4.25,
+              0.3
+            ],
+            [
+              4.5,
+              0.6
+            ],
+            [
+              4.75,
+              0.9
+            ],
+            [
+              5.0,
+              1.2
+            ],
+            [
+              5.25,
+              1.5
+            ],
+            [
+              5.5,
+              1.8
+            ],
+            [
+              5.75,
+              2.1
+            ],
+            [
+              6.0,
+              2.4
+            ],
+            [
+              6.25,
+              2.7
+            ],
+            [
+              6.5,
+              3.0
+            ],
+            [
+              6.75,
+              3.3
+            ],
+            [
+              7.0,
+              3.6
+            ],
+            [
+              7.25,
+              3.6
+            ],
+            [
+              7.5,
+              3.6
+            ],
+            [
+              7.75,
+              3.6
+            ],
+            [
+              8.0,
+              3.6
+            ],
+            [
+              8.25,
+              3.6
+            ],
+            [
+              8.5,
+              3.6
+            ]
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            2.0,
+            1.3
+          ],
+          "text": "$h(x)$",
+          "ha": "right",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            5.6,
+            3.0
+          ],
+          "text": "nueva rampa",
+          "ha": "right",
+          "size": 15
+        },
+        {
+          "type": "segment",
+          "from": [
+            1.0,
+            -0.5
+          ],
+          "to": [
+            4.0,
+            -0.5
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              4.0,
+              -0.5
+            ],
+            [
+              3.75,
+              -0.388
+            ],
+            [
+              3.75,
+              -0.613
+            ]
+          ],
+          "fill": "negro"
+        },
+        {
+          "type": "text",
+          "at": [
+            2.5,
+            -0.85
+          ],
+          "text": "$3$ m",
+          "size": 15
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            1.8
+          ],
+          "to": [
+            4.0,
+            1.8
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            3.6
+          ],
+          "to": [
+            7.0,
+            3.6
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.3,
+            1.8
+          ],
+          "text": "$a$",
+          "ha": "right",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.3,
+            3.6
+          ],
+          "text": "$2a$",
+          "ha": "right",
+          "size": 17
+        }
+      ],
+      "axes": {
+        "step": 1,
+        "x_label": "$x$ (m)",
+        "y_label": "altura",
+        "numbers": false
+      }
+    }
+  ],
+  "asignacion": [
+    {
+      "id": "PC11-41944f3928",
+      "fuente": "items/source/mapa_10_11/nuevos/funciones_02.json",
+      "image": "p2_polares_01.png",
+      "inicio": "Un radar en el origen detecta un avión a $50$ km, en la dire"
+    },
+    {
+      "id": "PC11-ef4353474e",
+      "fuente": "items/source/mapa_10_11/nuevos/calculo_extras_01.json",
+      "image": "p2_polares_02.png",
+      "inicio": "Una estación en el suelo, en el origen, ve un dron a $100$ m"
+    },
+    {
+      "id": "PC11-91d42df407",
+      "fuente": "items/source/mapa_10_11/nuevos/funciones_02.json",
+      "image": "p2_polares_03.png",
+      "inicio": "Modela la Tierra como una esfera de radio $6400$ km con cent"
+    },
+    {
+      "id": "PC11-1e3a311ca7",
+      "fuente": "items/source/mapa_10_11/nuevos/funciones_02.json",
+      "image": "p2_polares_04.png",
+      "inicio": "El punto $P$ tiene coordenadas polares $(r,\\theta)=\\left(4,\\"
+    },
+    {
+      "id": "PC11-eebd7623a7",
+      "fuente": "items/source/mapa_10_11/nuevos/funciones_02.json",
+      "image": "p2_polares_05.png",
+      "inicio": "Escribe el punto cartesiano $(-3,\\ 3)$ en coordenadas polare"
+    },
+    {
+      "id": "PC11-e783f5ce73",
+      "fuente": "items/source/mapa_10_11/nuevos/pasos_cortos_pc_01.json",
+      "image": "p2_polares_06.png",
+      "inicio": "Una rampa tiene perfil $h(x)$. Se quiere otra igual, el dobl"
+    }
+  ]
+}

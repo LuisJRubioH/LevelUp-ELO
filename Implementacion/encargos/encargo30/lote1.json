@@ -1,0 +1,919 @@
+{
+  "lote": 1,
+  "carpeta_img": "items/source/mapa_10_11/nuevos/img",
+  "figures": [
+    {
+      "file": "p2_circulo_01.png",
+      "kind": "plano",
+      "xlim": [
+        -5.4,
+        2.4
+      ],
+      "ylim": [
+        -1.6,
+        5.6
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            4
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            -3,
+            4
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            -3,
+            4
+          ],
+          "to": [
+            -3,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              -3.0,
+              0.32
+            ],
+            [
+              -2.68,
+              0.32
+            ],
+            [
+              -2.68,
+              0.0
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.8,
+          "from": 0,
+          "to": 126.87
+        },
+        {
+          "type": "text",
+          "at": [
+            0.75,
+            0.95
+          ],
+          "text": "$\\theta$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            -1.85,
+            2.45
+          ],
+          "text": "$5$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            -3.35,
+            2.0
+          ],
+          "text": "$4$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            -1.5,
+            -0.45
+          ],
+          "text": "$x$",
+          "size": 17
+        }
+      ],
+      "axes": {
+        "step": 1,
+        "x_label": "$x$",
+        "y_label": "$y$",
+        "numbers": false
+      }
+    },
+    {
+      "file": "p2_circulo_02.png",
+      "kind": "plano",
+      "xlim": [
+        -2.8,
+        1.6
+      ],
+      "ylim": [
+        -1.9,
+        1.5
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            -1.732,
+            -1
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            -1.732,
+            -1
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            -1.732,
+            -1
+          ],
+          "to": [
+            -1.732,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              -1.732,
+              -0.16
+            ],
+            [
+              -1.572,
+              -0.16
+            ],
+            [
+              -1.572,
+              0.0
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.38,
+          "from": 0,
+          "to": 210
+        },
+        {
+          "type": "text",
+          "at": [
+            0.42,
+            0.42
+          ],
+          "text": "$\\theta$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.72,
+            -0.78
+          ],
+          "text": "$2$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.87,
+            0.22
+          ],
+          "text": "$\\sqrt{3}$",
+          "size": 16
+        },
+        {
+          "type": "text",
+          "at": [
+            -1.98,
+            -0.5
+          ],
+          "text": "$y$",
+          "size": 17
+        }
+      ],
+      "axes": {
+        "step": 0.5,
+        "x_label": "$x$",
+        "y_label": "$y$",
+        "numbers": false
+      }
+    },
+    {
+      "file": "p2_circulo_03.png",
+      "kind": "plano",
+      "xlim": [
+        -1.55,
+        1.55
+      ],
+      "ylim": [
+        -1.4,
+        1.45
+      ],
+      "primitives": [
+        {
+          "type": "circle",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1,
+          "fill": "none"
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            -0.6,
+            0.8
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            -0.6,
+            0.8
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.66,
+            0.96
+          ],
+          "text": "$P(-0{,}6;\\ 0{,}8)$",
+          "ha": "right",
+          "size": 16
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.22,
+          "from": 0,
+          "to": 126.87
+        },
+        {
+          "type": "text",
+          "at": [
+            0.2,
+            0.27
+          ],
+          "text": "$\\theta$",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            1.04,
+            -0.1
+          ],
+          "text": "$1$",
+          "ha": "left",
+          "size": 15
+        }
+      ],
+      "axes": {
+        "step": 0.5,
+        "x_label": "$x$",
+        "y_label": "$y$",
+        "numbers": false
+      }
+    },
+    {
+      "file": "p2_circulo_04.png",
+      "kind": "plano",
+      "xlim": [
+        -1.55,
+        1.55
+      ],
+      "ylim": [
+        -1.45,
+        1.4
+      ],
+      "primitives": [
+        {
+          "type": "circle",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1,
+          "fill": "none"
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0.28,
+            -0.96
+          ]
+        },
+        {
+          "type": "point",
+          "at": [
+            0.28,
+            -0.96
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0.28,
+            -0.96
+          ],
+          "to": [
+            0.28,
+            0
+          ],
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": [
+            0.28,
+            0.12
+          ],
+          "text": "$0{,}28$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            0.36,
+            -0.42
+          ],
+          "text": "$y$",
+          "ha": "left",
+          "size": 17
+        },
+        {
+          "type": "text",
+          "at": [
+            0.38,
+            -1.06
+          ],
+          "text": "$P$",
+          "ha": "left",
+          "size": 16
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.18,
+          "from": 0,
+          "to": 286.26
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.22,
+            0.2
+          ],
+          "text": "$\\theta$",
+          "size": 17
+        }
+      ],
+      "axes": {
+        "step": 0.5,
+        "x_label": "$x$",
+        "y_label": "$y$",
+        "numbers": false
+      }
+    },
+    {
+      "file": "p2_circulo_05.png",
+      "kind": "plano",
+      "xlim": [
+        -2.4,
+        2.4
+      ],
+      "ylim": [
+        -3.5,
+        3.5
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -1.1,
+            -3.3
+          ],
+          "to": [
+            1.1,
+            3.3
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            -1.0,
+            -3.0
+          ]
+        },
+        {
+          "type": "text",
+          "at": [
+            1.2,
+            3.0
+          ],
+          "text": "$y=3x$",
+          "ha": "left",
+          "size": 16
+        },
+        {
+          "type": "point",
+          "at": [
+            -1.0,
+            -3.0
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 0.55,
+          "from": 0,
+          "to": 251.565
+        },
+        {
+          "type": "text",
+          "at": [
+            0.55,
+            0.55
+          ],
+          "text": "$\\alpha$",
+          "size": 17
+        }
+      ],
+      "axes": {
+        "step": 1,
+        "x_label": "$x$",
+        "y_label": "$y$",
+        "numbers": false
+      }
+    },
+    {
+      "file": "p2_circulo_06.png",
+      "kind": "plano",
+      "xlim": [
+        -1.2,
+        4.4
+      ],
+      "ylim": [
+        -1.3,
+        5.0
+      ],
+      "primitives": [
+        {
+          "type": "segment",
+          "from": [
+            -0.6,
+            0
+          ],
+          "to": [
+            4.0,
+            0
+          ]
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              3.0,
+              0
+            ],
+            [
+              3.5,
+              0
+            ],
+            [
+              3.5,
+              4.8
+            ],
+            [
+              3.0,
+              4.8
+            ]
+          ],
+          "fill": "claro"
+        },
+        {
+          "type": "segment",
+          "from": [
+            0.5,
+            0
+          ],
+          "to": [
+            3.0,
+            4.33
+          ]
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              2.72,
+              0.0
+            ],
+            [
+              2.72,
+              0.28
+            ],
+            [
+              3.0,
+              0.28
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0.5,
+            0
+          ],
+          "r": 0.6,
+          "from": 0,
+          "to": 60
+        },
+        {
+          "type": "text",
+          "at": [
+            1.366,
+            0.5
+          ],
+          "text": "$\\theta$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            1.45,
+            2.35
+          ],
+          "text": "$5$ m",
+          "ha": "right",
+          "size": 16
+        },
+        {
+          "type": "dimension",
+          "from": [
+            0.5,
+            0
+          ],
+          "to": [
+            3.0,
+            0
+          ],
+          "offset": [
+            0,
+            -0.6
+          ],
+          "text": "$2{,}5$ m"
+        },
+        {
+          "type": "text",
+          "at": [
+            3.25,
+            4.95
+          ],
+          "text": "pared",
+          "size": 13
+        }
+      ]
+    },
+    {
+      "file": "p2_circulo_07.png",
+      "kind": "plano",
+      "xlim": [
+        -1.4,
+        9.8
+      ],
+      "ylim": [
+        -1.0,
+        7.4
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "fill": "claro"
+        },
+        {
+          "type": "polyline",
+          "points": [
+            [
+              7.6,
+              0.0
+            ],
+            [
+              7.6,
+              0.4
+            ],
+            [
+              8.0,
+              0.4
+            ]
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.3,
+          "from": 0,
+          "to": 36.87
+        },
+        {
+          "type": "text",
+          "at": [
+            1.897,
+            0.632
+          ],
+          "text": "$\\theta$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            3.6,
+            3.4
+          ],
+          "text": "$10$ m",
+          "ha": "right",
+          "size": 16
+        },
+        {
+          "type": "dimension",
+          "from": [
+            8,
+            0
+          ],
+          "to": [
+            8,
+            6
+          ],
+          "offset": [
+            0.8,
+            0
+          ],
+          "text": "$6$ m"
+        }
+      ]
+    },
+    {
+      "file": "p2_circulo_08.png",
+      "kind": "plano",
+      "xlim": [
+        -4.2,
+        4.2
+      ],
+      "ylim": [
+        -4.0,
+        4.0
+      ],
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -4.0,
+              0
+            ],
+            [
+              4.0,
+              0
+            ],
+            [
+              4.0,
+              -3.8
+            ],
+            [
+              -4.0,
+              -3.8
+            ]
+          ],
+          "fill": "claro",
+          "edge": false
+        },
+        {
+          "type": "segment",
+          "from": [
+            -4.0,
+            0
+          ],
+          "to": [
+            4.0,
+            0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            3.7
+          ],
+          "to": [
+            0,
+            -3.7
+          ],
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": [
+            -2.079,
+            3.6
+          ],
+          "to": [
+            0,
+            0
+          ]
+        },
+        {
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            1.379,
+            -3.4
+          ]
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.2,
+          "from": 90,
+          "to": 120
+        },
+        {
+          "type": "text",
+          "at": [
+            -0.569,
+            2.125
+          ],
+          "text": "$a=30°$",
+          "size": 15
+        },
+        {
+          "type": "arc",
+          "center": [
+            0,
+            0
+          ],
+          "r": 1.2,
+          "from": 270,
+          "to": 292.082
+        },
+        {
+          "type": "text",
+          "at": [
+            0.383,
+            -1.963
+          ],
+          "text": "$b$",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            -3.2,
+            0.4
+          ],
+          "text": "aire",
+          "ha": "left",
+          "size": 15
+        },
+        {
+          "type": "text",
+          "at": [
+            -3.2,
+            -0.45
+          ],
+          "text": "agua",
+          "ha": "left",
+          "size": 15
+        }
+      ]
+    }
+  ],
+  "asignacion": [
+    {
+      "id": "trig50",
+      "fuente": "items/source/mapa_10_11/trigonometria_base.json",
+      "image": "p2_circulo_01.png",
+      "inicio": "Si $\\sin(\\theta) = \\dfrac{4}{5}$ y $\\theta$ está en el segun",
+      "image_url": "items/assets/trigonometria/p2_circulo_01.webp"
+    },
+    {
+      "id": "trig58",
+      "fuente": "items/source/mapa_10_11/trigonometria_base.json",
+      "image": "p2_circulo_02.png",
+      "inicio": "Si $\\cos(\\theta) = -\\dfrac{\\sqrt{3}}{2}$ y $\\theta$ está en ",
+      "image_url": "items/assets/trigonometria/p2_circulo_02.webp"
+    },
+    {
+      "id": "TG10-07b9a29be8",
+      "fuente": "items/source/mapa_10_11/nuevos/calidad_trigonometricas_01.json",
+      "image": "p2_circulo_03.png",
+      "inicio": "El lado terminal del ángulo $\\theta$ corta el círculo unitar"
+    },
+    {
+      "id": "TG10-83823e726d",
+      "fuente": "items/source/mapa_10_11/nuevos/calidad_trigonometricas_01.json",
+      "image": "p2_circulo_04.png",
+      "inicio": "El lado terminal de un ángulo $\\theta$ corta el círculo unit"
+    },
+    {
+      "id": "TG10-20a1bdcca6",
+      "fuente": "items/source/mapa_10_11/nuevos/preuniversitario_trig_01.json",
+      "image": "p2_circulo_05.png",
+      "inicio": "Si $\\alpha$ es un ángulo del tercer cuadrante cuyo lado fina"
+    },
+    {
+      "id": "TG10-1d27130f8d",
+      "fuente": "items/source/mapa_10_11/nuevos/pasos_cortos_trig_01.json",
+      "image": "p2_circulo_06.png",
+      "inicio": "Una escalera de $5$ m se apoya en una pared y su base queda "
+    },
+    {
+      "id": "TG10-d1a87cb664",
+      "fuente": "items/source/mapa_10_11/nuevos/trigonometricas_01.json",
+      "image": "p2_circulo_07.png",
+      "inicio": "Una rampa recta mide 10 m de largo y salva una altura de 6 m"
+    },
+    {
+      "id": "TG10-9fca79e4fa",
+      "fuente": "items/source/mapa_10_11/nuevos/preuniversitario_trig_01.json",
+      "image": "p2_circulo_08.png",
+      "inicio": "Cuando la luz pasa del aire al agua se cumple $\\operatorname"
+    }
+  ]
+}
