@@ -9,7 +9,7 @@ from src.domain.elo.model import (
     rating_delta,
 )
 from src.domain.procedures import classify_upload
-from src.domain.selector.item_selector import AdaptiveItemSelector
+from src.domain.selector.item_selector import AdaptiveItemSelector, selection_band
 from src.domain.entities import (
     LEVEL_SEMILLERO,
     LEVEL_UNIVERSIDAD,
@@ -92,7 +92,7 @@ class StudentService:
                         narrowed_to_subtopic = True
 
         answered_ids = set(self.repository.get_answered_item_ids(student_id))
-        current_elo = self.ratings.selection_rating(student_id, course_id, topic_filter)
+        current_elo, current_rd = self.ratings.selection_state(student_id, course_id, topic_filter)
 
         # Excluir siempre las respondidas correctamente en esta sesión
         eligible = [i for i in pool if i["id"] not in session_correct_ids]
@@ -135,7 +135,7 @@ class StudentService:
         # Seleccionar óptima
         from src.domain.elo.model import Item
 
-        selector = AdaptiveItemSelector()
+        selector = AdaptiveItemSelector(*selection_band(current_rd))
         items_objs = [Item(difficulty=i["difficulty"]) for i in filtered]
         target_item_obj = selector.select_optimal_item(current_elo, items_objs)
 
@@ -204,12 +204,22 @@ class StudentService:
         def compute(state):
             """Domain calculation on the state read under lock (no I/O)."""
             rating, rd, difficulty = state["elo"], state["rd"], state["item_difficulty"]
+            item_rd = state["item_rd"]
             if valid:
                 rating_after = rating + rating_delta(rating, rd, difficulty, score)
                 rd_after = next_rd(rd)
-                difficulty_after = difficulty + item_difficulty_delta(rating, difficulty, score)
+                if state.get("is_test_user"):
+                    # FR-008b: a test account's answer moves its own rating, never the item.
+                    difficulty_after, item_rd_after = difficulty, item_rd
+                else:
+                    # FR-005a: a new item (high uncertainty) learns faster from real answers.
+                    difficulty_after = difficulty + item_difficulty_delta(
+                        rating, difficulty, score, item_rd
+                    )
+                    item_rd_after = next_rd(item_rd)
             else:
                 rating_after, rd_after, difficulty_after = rating, rd, difficulty
+                item_rd_after = item_rd
 
             # The calibrated value only feeds dashboards; the delta always uses the raw P.
             p_success = expected_score(rating, difficulty)
@@ -232,7 +242,7 @@ class StudentService:
                 "confidence_score": result["confidence_score"],
                 "error_type": result["error_type"],
             }
-            return attempt_data, difficulty_after, state["item_rd"]
+            return attempt_data, difficulty_after, item_rd_after
 
         save_kwargs = dict(user_id=user_id, item_id=item_data["id"], compute=compute)
         if request_id is not None:

@@ -5,6 +5,18 @@ import random
 from typing import List
 from src.domain.elo.model import Item, expected_score
 
+# Spec 001 FR-017a: while the selection rating is still uncertain (about the first ten valid
+# answers from 350, since RD × 0.95^10 ≈ 210), aim easier, so that a bank value set too low cannot
+# meet a new student with a run of failures.
+WARMUP_RD = 210.0
+WARMUP_BAND = (0.60, 0.85)
+DEFAULT_BAND = (0.40, 0.75)
+
+
+def selection_band(rd: float) -> tuple[float, float]:
+    """The target success band for a selection rating of uncertainty `rd` (FR-017, FR-017a)."""
+    return WARMUP_BAND if rd > WARMUP_RD else DEFAULT_BAND
+
 
 class AdaptiveItemSelector:
     """

@@ -16,7 +16,7 @@ import random
 
 import pytest
 from src.domain.elo.model import Item, expected_score
-from src.domain.selector.item_selector import AdaptiveItemSelector
+from src.domain.selector.item_selector import AdaptiveItemSelector, selection_band
 
 
 @pytest.fixture
@@ -158,3 +158,11 @@ def test_spec001_band_widens_by_005_up_to_10_steps_then_whole_pool():
 
     beyond = _make_items(2000.0, 2100.0)
     assert selector.select_optimal_item(1000.0, beyond).difficulty == 2000.0
+
+
+def test_spec001_uk_selection_band_is_easier_while_the_rating_is_uncertain():
+    """FR-017a: above RD 210 (about the first ten answers) the band is 0.60–0.85."""
+    assert selection_band(350.0) == (0.60, 0.85)
+    assert selection_band(211.0) == (0.60, 0.85)
+    assert selection_band(210.0) == (0.40, 0.75)
+    assert selection_band(30.0) == (0.40, 0.75)

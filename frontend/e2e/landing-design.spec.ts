@@ -4,7 +4,7 @@ import { mockPublicApi } from "./helpers/auth";
 /**
  * The public page's redesign rounds after contrast (the team's teacher, 2026-12-26, «Sigue con
  * las tres», applying her Claude Design course's principles in the order the page broke them).
- * Spec 001 UJ (FR-061): one accent, the brand's violet. Spec 001 UK (FR-062): one name for
+ * Spec 001 UJ (FR-061): one accent, the brand's violet. Spec 001 UN (FR-062): one name for
  * creating an account. Spec 001 UT (FR-063): a short, fixed set of type sizes. The API is mocked.
  */
 
@@ -23,7 +23,7 @@ test.describe("Página pública: un solo acento (spec 001 UJ)", () => {
   });
 });
 
-test.describe("Página pública: un nombre por acción (spec 001 UK)", () => {
+test.describe("Página pública: un nombre por acción (spec 001 UN)", () => {
   test("todos los botones para crear la cuenta se llaman «Crear cuenta» (FR-062)", async ({ page }) => {
     await mockPublicApi(page);
     await page.goto("/");

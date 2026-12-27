@@ -85,13 +85,14 @@ def test_first_practice_uses_diagnostic_rating(api_client, monkeypatch, from_map
     topic = items[0]["topic"]
     assert baselines[topic] != 1000
     observed = []
-    original = RatingReadService.selection_rating
+    original = RatingReadService.selection_state
 
     def capture(self, *args, **kwargs):
-        observed.append(original(self, *args, **kwargs))
-        return observed[-1]
+        state = original(self, *args, **kwargs)
+        observed.append(state[0])
+        return state
 
-    monkeypatch.setattr(RatingReadService, "selection_rating", capture)
+    monkeypatch.setattr(RatingReadService, "selection_state", capture)
     request = {"course_id": _COURSE_UNIV}
     if from_map:
         request["topic"] = topic
@@ -308,7 +309,7 @@ class TestAnswer:
 
     def test_ignores_tampered_item_data(self, api_client, student_headers):
         from api.dependencies import get_repository
-        from src.domain.elo.model import expected_score
+        from src.domain.elo.model import expected_score, item_k, next_rd
 
         repo = get_repository()
         pool = repo.get_items_from_db(course_id=_COURSE_ID)
@@ -345,10 +346,12 @@ class TestAnswer:
         assert attempt == (canonical["id"], canonical["difficulty"], canonical["topic"])
         updated = repo.get_item_by_id(canonical["id"])
         p = expected_score(result["elo_before"], canonical["difficulty"])
+        # Spec 001 FR-005a/FR-006a: the item moves by its own uncertainty, not the forged one.
+        item_rd = float(canonical["rating_deviation"] or 350.0)
         assert updated["difficulty"] == pytest.approx(
-            canonical["difficulty"] + 32 * (p - 1), abs=0.001
+            canonical["difficulty"] + item_k(item_rd) * (p - 1), abs=0.001
         )
-        assert updated["rating_deviation"] == canonical["rating_deviation"]
+        assert updated["rating_deviation"] == pytest.approx(next_rd(item_rd))
         assert repo.get_item_by_id(other["id"]) == other
 
     # Spec 001 (FR-029, research R6): `elo_topic` is ignored, so it no longer causes a 400;

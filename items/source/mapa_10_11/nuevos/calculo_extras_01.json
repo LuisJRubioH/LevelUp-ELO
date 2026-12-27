@@ -573,7 +573,8 @@
         "$70{,}7$ m": "usa_el_angulo_theta"
       },
       "solucion": "La altura es $z=\\rho\\cos\\varphi=100\\cos60^\\circ=50$ m. El ángulo $\\theta$ solo dice hacia qué lado del horizonte está el dron, no cambia la altura.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p2_polares_02.png"
     },
     {
       "grade": 11,
