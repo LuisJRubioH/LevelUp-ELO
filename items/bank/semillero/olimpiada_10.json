@@ -1583,7 +1583,8 @@
         "correct_option": "$8$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_09.webp"
     },
     {
         "id": "OLI10-trig4",
@@ -1754,7 +1755,8 @@
         "correct_option": "$1$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_10.webp"
     },
     {
         "id": "OLI10-trig14",
@@ -1908,7 +1910,8 @@
         "correct_option": "$4.33$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_01.webp"
     },
     {
         "id": "OLI10-trig23",
@@ -2027,7 +2030,8 @@
         "correct_option": "$5$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_02.webp"
     },
     {
         "id": "OLI10-trig30",
@@ -2352,7 +2356,8 @@
         "correct_option": "$17$ km",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_03.webp"
     },
     {
         "id": "OLI10-trig49",
@@ -2454,7 +2459,8 @@
         "correct_option": "$517.6$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_04.webp"
     },
     {
         "id": "OLI10-trig55",
@@ -2539,7 +2545,8 @@
         "correct_option": "$5$ km",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_05.webp"
     },
     {
         "id": "OLI10-trig60",
@@ -2675,7 +2682,8 @@
         "correct_option": "$5$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_06.webp"
     },
     {
         "id": "OLI10-trig68",
@@ -2811,7 +2819,8 @@
         "correct_option": "$56.44°$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_07.webp"
     },
     {
         "id": "OLI10-trig76",
@@ -3202,7 +3211,8 @@
         "correct_option": "$18.67$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_08.webp"
     },
     {
         "id": "OLI10-trig99",

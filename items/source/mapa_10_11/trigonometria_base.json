@@ -39,7 +39,8 @@
             "$8$",
             "$\\sqrt{136}$"
         ],
-        "correct_option": "$8$"
+        "correct_option": "$8$",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_09.webp"
     },
     {
         "id": "trig4",
@@ -180,7 +181,8 @@
             "$\\sqrt{3}$",
             "$2$"
         ],
-        "correct_option": "$1$"
+        "correct_option": "$1$",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_10.webp"
     },
     {
         "id": "trig14",
@@ -307,7 +309,8 @@
             "$5$ m",
             "$10$ m"
         ],
-        "correct_option": "$4.33$ m"
+        "correct_option": "$4.33$ m",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_01.webp"
     },
     {
         "id": "trig23",
@@ -405,7 +408,8 @@
             "$10$",
             "$\\dfrac{10}{\\sqrt{3}}$"
         ],
-        "correct_option": "$5$"
+        "correct_option": "$5$",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_02.webp"
     },
     {
         "id": "trig30",
@@ -673,7 +677,8 @@
             "$7$ km",
             "$\\sqrt{161}$ km"
         ],
-        "correct_option": "$17$ km"
+        "correct_option": "$17$ km",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_03.webp"
     },
     {
         "id": "trig49",
@@ -757,7 +762,8 @@
             "$2000$ m",
             "$500$ m"
         ],
-        "correct_option": "$517.6$ m"
+        "correct_option": "$517.6$ m",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_04.webp"
     },
     {
         "id": "trig55",
@@ -827,7 +833,8 @@
             "$1$ km",
             "$12$ km"
         ],
-        "correct_option": "$5$ km"
+        "correct_option": "$5$ km",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_05.webp"
     },
     {
         "id": "trig60",
@@ -939,7 +946,8 @@
             "$10$ m",
             "$20$ m"
         ],
-        "correct_option": "$5$ m"
+        "correct_option": "$5$ m",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_06.webp"
     },
     {
         "id": "trig68",
@@ -1051,7 +1059,8 @@
             "$56.44°$",
             "$60°$"
         ],
-        "correct_option": "$56.44°$"
+        "correct_option": "$56.44°$",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_07.webp"
     },
     {
         "id": "trig76",
@@ -1376,7 +1385,8 @@
             "$14.34$ m",
             "$12.56$ m"
         ],
-        "correct_option": "$18.67$ m"
+        "correct_option": "$18.67$ m",
+        "image_url": "items/assets/trigonometria/p1_rectangulo_08.webp"
     },
     {
         "id": "trig99",
