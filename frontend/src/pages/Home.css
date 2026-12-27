@@ -2,7 +2,7 @@
    LevelUp-ELO — Landing (Home) — portado del diseño.
    Todo scopeado bajo .lue-home para no filtrar resets globales
    al resto de la app (que usa Tailwind v4 + paleta slate).
-   Tokens propios del landing: violet #8b5cf6, teal #2dd4bf.
+   Un solo acento, el violeta de la marca #6C63FF (DESIGN.md); el turquesa salió (spec 001 FR-061).
    El tema claro engancha con html.light (la misma clase que ya
    togglea la app).
    ============================================================ */
@@ -19,14 +19,15 @@
   --dim: #a9b0c0;
   --mute: #8a93a6; /* ≥ 5,4:1 sobre todas las superficies oscuras (antes #6b7280, 3,5–4,1:1) */
 
-  --accent: #8b5cf6;
+  --accent: #6c63ff;
   --accent-soft: #a78bfa;
-  --accent-2: #2dd4bf;
-  --accent-2-soft: #5eead4;
+  /* --accent-2 era un turquesa que competía con el violeta; ahora es el violeta claro del mismo acento. */
+  --accent-2: #a78bfa;
+  --accent-2-soft: #c4b5fd;
   --gold: #ffd700;
 
-  --glow-a: rgba(139, 92, 246, 0.42);
-  --glow-b: rgba(45, 212, 191, 0.30);
+  --glow-a: rgba(108, 99, 255, 0.32);
+  --glow-b: transparent;
 
   --font-body: "Inter", system-ui, sans-serif;
   --font-display: "Poppins", "Inter", sans-serif;
@@ -68,12 +69,12 @@ html.light .lue-home {
   --text: #10162a;
   --dim: #4a5568;
   --mute: #5b6478; /* ≥ 5,2:1 sobre las superficies claras (antes #8a93a6, 2,7–3,1:1) */
-  /* El turquesa y el violeta suave se leían a 1,7:1 y 2,5:1 sobre fondo claro: en tema claro
-     van sus tonos oscuros, que pasan 4,5:1 en texto y 3:1 en el anillo de foco. */
-  --accent-2: #0f766e;
-  --accent-soft: #7c3aed;
-  --glow-a: rgba(139, 92, 246, 0.18);
-  --glow-b: rgba(45, 212, 191, 0.16);
+  /* Sobre fondo claro, los violetas del acento van en sus tonos oscuros: 4,5:1 en texto y al menos
+     3:1 en el anillo de foco (spec 001 FR-057). */
+  --accent-2: #4f46e5;
+  --accent-soft: #5b52e6;
+  --glow-a: rgba(108, 99, 255, 0.14);
+  --glow-b: transparent;
 }
 
 .lue-home, .lue-home * { box-sizing: border-box; }
@@ -244,7 +245,7 @@ html.light .lue-home .nav-logo-dark { display: none; }
 .lue-home .demo-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: clamp(28px, 4vw, 48px); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 4vw, 56px); align-items: center; position: relative; overflow: hidden; }
 .lue-home .demo-wrap .glow { z-index: 0; opacity: .4; }
 .lue-home .demo-left { position: relative; z-index: 1; }
-.lue-home .demo-elo { font-family: var(--font-display); font-weight: 800; font-size: clamp(56px, 8vw, 92px); letter-spacing: -.03em; line-height: 1; background: linear-gradient(135deg, var(--accent-soft), var(--accent-2)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.lue-home .demo-elo { font-family: var(--font-display); font-weight: 800; font-size: clamp(56px, 8vw, 92px); letter-spacing: -.03em; line-height: 1; color: var(--accent-soft); }
 .lue-home .demo-rank { font-family: var(--font-pixel); font-size: 13px; margin-top: 14px; display: flex; align-items: center; gap: 10px; }
 .lue-home .demo-rank .delta { font-family: var(--font-body); font-weight: 700; font-size: 14px; color: var(--accent-2); opacity: 0; transform: translateY(6px); transition: all .4s; }
 .lue-home .demo-rank .delta.show { opacity: 1; transform: none; }
