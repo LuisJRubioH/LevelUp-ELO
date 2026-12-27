@@ -1560,7 +1560,8 @@
         "correct_option": "$8$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_09.webp"
     },
     {
         "id": "OLI11-trig4",
@@ -1645,7 +1646,8 @@
         "correct_option": "$5.77$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_01.webp"
     },
     {
         "id": "OLI11-trig9",
@@ -1730,7 +1732,8 @@
         "correct_option": "$1$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_10.webp"
     },
     {
         "id": "OLI11-trig14",
@@ -1815,7 +1818,8 @@
         "correct_option": "$45°$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_02.webp"
     },
     {
         "id": "OLI11-trig19",
@@ -1883,7 +1887,8 @@
         "correct_option": "$4.33$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_01.webp"
     },
     {
         "id": "OLI11-trig23",
@@ -1968,7 +1973,8 @@
         "correct_option": "$\\dfrac{4\\pi}{3}$ cm",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_03.webp"
     },
     {
         "id": "OLI11-trig28",
@@ -2002,7 +2008,8 @@
         "correct_option": "$5$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_02.webp"
     },
     {
         "id": "OLI11-trig30",
@@ -2070,7 +2077,8 @@
         "correct_option": "$500$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_03.webp"
     },
     {
         "id": "OLI11-trig34",
@@ -2172,7 +2180,8 @@
         "correct_option": "$30°$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_04.webp"
     },
     {
         "id": "OLI11-trig40",
@@ -2325,7 +2334,8 @@
         "correct_option": "$17$ km",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_03.webp"
     },
     {
         "id": "OLI11-trig49",
@@ -2427,7 +2437,8 @@
         "correct_option": "$517.6$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_04.webp"
     },
     {
         "id": "OLI11-trig55",
@@ -2512,7 +2523,8 @@
         "correct_option": "$5$ km",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_05.webp"
     },
     {
         "id": "OLI11-trig60",
@@ -2648,7 +2660,8 @@
         "correct_option": "$5$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_06.webp"
     },
     {
         "id": "OLI11-trig68",
@@ -2784,7 +2797,8 @@
         "correct_option": "$56.44°$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_07.webp"
     },
     {
         "id": "OLI11-trig76",
@@ -2869,7 +2883,8 @@
         "correct_option": "$53.13°$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_05.webp"
     },
     {
         "id": "OLI11-trig81",
@@ -2937,7 +2952,8 @@
         "correct_option": "$88.16$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_06.webp"
     },
     {
         "id": "OLI11-trig85",
@@ -3173,7 +3189,8 @@
         "correct_option": "$18.67$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_rectangulo_08.webp"
     },
     {
         "id": "OLI11-trig99",
@@ -3275,7 +3292,8 @@
         "correct_option": "$75.8$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_07.webp"
     },
     {
         "id": "OLI11-TG10-9b83ceeeaa",
@@ -3327,7 +3345,8 @@
         "correct_option": "$\\frac{3 \\pi}{50}$ m$^2$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_04.webp"
     },
     {
         "id": "OLI11-TG10-a3c408fcca",
@@ -3344,7 +3363,8 @@
         "correct_option": "$4 \\pi$ cm$^2$; debe usar $\\tfrac12 r^2\\theta$, pues calculó una longitud.",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_05.webp"
     },
     {
         "id": "OLI11-TG10-87fbe523bc",
@@ -3518,7 +3538,8 @@
         "correct_option": "$2$ rad/s",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_08.webp"
     },
     {
         "id": "OLI11-TG10-c6e1806814",
@@ -3570,7 +3591,8 @@
         "correct_option": "$12$ rpm; los bordes comparten rapidez lineal, no rapidez angular.",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_09.webp"
     },
     {
         "id": "OLI11-TG10-8b6cf27afb",
@@ -3980,7 +4002,8 @@
         "correct_option": "Se equivoca: el triángulo no es rectángulo; como el ángulo entre esos lados mide más de $90°$, el tercer lado mide más de $\\sqrt{130}$ cm",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_02.webp"
     },
     {
         "id": "OLI11-TG10-2a211fd059",
@@ -4049,7 +4072,8 @@
         "correct_option": "Se equivoca: el ángulo de $25°$ también está en el auto (son alternos internos), así que $\\tan 25° = \\dfrac{30}{d}$ y $d \\approx 64$ m",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_08.webp"
     },
     {
         "id": "OLI11-TG10-057cdf2f0e",
@@ -4084,7 +4108,8 @@
         "correct_option": "$47{,}5$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_09.webp"
     },
     {
         "id": "OLI11-TG10-c83bf6aebc",
@@ -5494,7 +5519,8 @@
         "correct_option": "$6\\pi$ cm²",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_06.webp"
     },
     {
         "id": "OLI11-TG10-de8f58d5c8",
@@ -5528,7 +5554,8 @@
         "correct_option": "$40\\pi$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_07.webp"
     },
     {
         "id": "OLI11-TG10-4806238706",
@@ -5681,7 +5708,8 @@
         "correct_option": "Tienen la misma velocidad angular, pero la rapidez lineal de Beto es el doble",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_10.webp"
     },
     {
         "id": "OLI11-TG10-7b83e91805",
@@ -6939,7 +6967,8 @@
         "correct_option": "$\\frac{\\sqrt{3}}{3}$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_01.webp"
     },
     {
         "id": "OLI11-TG10-1f0a24aba3",
@@ -12114,7 +12143,8 @@
         "correct_option": "$(-\\infty,5)$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_01.webp"
     },
     {
         "id": "OLI11-PC11-58dd18a96a",
@@ -12131,7 +12161,8 @@
         "correct_option": "$[3,7]$; sí, porque está dentro de $[2,8]$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_02.webp"
     },
     {
         "id": "OLI11-PC11-bb37a5260c",
@@ -12420,7 +12451,8 @@
         "correct_option": "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$.",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_08.webp"
     },
     {
         "id": "OLI11-PC11-20130a756a",
@@ -12488,7 +12520,8 @@
         "correct_option": "$[-2,5)$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_03.webp"
     },
     {
         "id": "OLI11-PC11-7e4de1a876",
@@ -12522,7 +12555,8 @@
         "correct_option": "$[1,7)$",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_05.webp"
     },
     {
         "id": "OLI11-PC11-55f15aa7bb",
@@ -12539,7 +12573,8 @@
         "correct_option": "$(-\\infty,-5]\\cup(2,\\infty)$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_04.webp"
     },
     {
         "id": "OLI11-PC11-0d5ced9c80",
@@ -12624,7 +12659,8 @@
         "correct_option": "$A=\\{-2,4\\}$; $B=\\varnothing$.",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_06.webp"
     },
     {
         "id": "OLI11-PC11-f7b5a10df5",
@@ -12641,7 +12677,8 @@
         "correct_option": "$[14,22]$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_07.webp"
     },
     {
         "id": "OLI11-PC11-7eaef12fac",
@@ -12828,7 +12865,8 @@
         "correct_option": "$(-\\infty,-1]\\cup(3,\\infty)$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/precalculo/p1_reales_09.webp"
     },
     {
         "id": "OLI11-PC11-814d72e4e2",

@@ -111,8 +111,8 @@ q = pregunta("PC11-6b06de6101")
 assert "diagrama de conjuntos" in q["content"] and "dentro de $\\mathbb{R}$" in q["content"]
 fig("p1_reales_08.png", "PC11-6b06de6101", R1, [-0.4, 12.4], [-0.4, 7.4], [
     poly([(0, 0), (12, 0), (12, 7), (0, 7)]), txt((0.5, 6.45), "ℝ", ha="left", size=24),
-    ellipse((4.6, 3.4), 8.2, 5.8), txt((1.6, 5.2), "ℚ", size=22),
-    ellipse((5.2, 3.0), 5.6, 3.8), txt((3.0, 4.2), "ℤ", size=22),
+    ellipse((4.6, 3.4), 8.2, 5.8), txt((1.6, 5.2), "ℚ", ha="left", va="top", size=22),
+    ellipse((5.2, 3.0), 5.6, 3.8), txt((3.0, 4.2), "ℤ", ha="left", va="top", size=22),
     ellipse((5.8, 2.7), 2.8, 2.0), txt((5.8, 2.7), "ℕ", size=22),
     txt((10.6, 3.5), "𝕀", size=22), txt((10.6, 2.6), "irracionales", size=12)])
 

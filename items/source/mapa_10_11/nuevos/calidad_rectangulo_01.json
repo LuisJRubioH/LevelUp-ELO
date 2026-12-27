@@ -68,7 +68,8 @@
         "Se equivoca: el tercer lado mide $7 + 9 = 16$ cm": "pitagoras_suma_lados_sin_cuadrado"
       },
       "solucion": "a² + b² = c² vale solo si el ángulo entre a y b es recto. Con 100° el lado opuesto es más largo que con 90° (por la ley del coseno, c² = 130 − 126·cos 100° ≈ 151,9, c ≈ 12,3 cm). Tomar 9 como hipotenusa da √32; sumar los lados da 16, que además no cumple la desigualdad triangular.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p1_giros_02.png"
     },
     {
       "grade": 10,
@@ -161,7 +162,8 @@
         "Se equivoca: en el auto el ángulo es $65°$, así que $d = \\dfrac{30}{\\tan 65°} \\approx 14$ m": "elevacion_y_depresion_complementarias"
       },
       "solucion": "La depresión se mide desde la horizontal de Juan; por ser paralela al suelo, el ángulo de elevación desde el auto también es 25°. Ahí tan 25° = 30/d, d = 30/tan 25° ≈ 64,3 m. 30·tan 25° toma el ángulo como si se midiera desde el edificio (la vertical); 30/sen 25° ≈ 71 m es la línea de visión; los dos ángulos no suman 90°, son iguales.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p1_elevacion_08.png"
     },
     {
       "grade": 10,
@@ -208,7 +210,8 @@
         "$73{,}0$ m": "elevacion_linea_de_vision_como_horizontal"
       },
       "solucion": "El hilo es la hipotenusa: la altura sobre la mano es 60·sen 50° ≈ 45,96 m, y desde el suelo 45,96 + 1,5 ≈ 47,5 m. Sin la mano, 46,0 m; con coseno, 60·cos 50° + 1,5 ≈ 40,1 m; tomar los 60 m como distancia horizontal da 60·tan 50° + 1,5 ≈ 73,0 m.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p1_elevacion_09.png"
     },
     {
       "grade": 10,

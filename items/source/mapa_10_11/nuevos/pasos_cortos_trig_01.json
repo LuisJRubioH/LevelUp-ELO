@@ -21,7 +21,8 @@
         "$36\\pi$ cm²": "usa_el_area_del_circulo_completo"
       },
       "solucion": "El área de un sector es $A=\\frac{1}{2}r^2\\theta=\\frac{1}{2}\\cdot36\\cdot\\frac{\\pi}{3}=6\\pi$ cm².",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p1_giros_06.png"
     },
     {
       "grade": 10,
@@ -67,7 +68,8 @@
         "$20$ m": "aplica_la_fraccion_al_radio"
       },
       "solucion": "Una vuelta mide $2\\pi\\cdot50=100\\pi$ m, y $\\frac{2}{5}$ de ella son $40\\pi\\approx125{,}7$ m.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p1_giros_07.png"
     },
     {
       "grade": 10,
@@ -274,7 +276,8 @@
         "Beto tiene el doble de velocidad angular": "duplica_la_velocidad_angular"
       },
       "solucion": "Los dos barren el mismo ángulo en el mismo tiempo (igual $\\omega$), y con $v=\\omega r$ Beto recorre el doble.",
-      "fuente": "propia"
+      "fuente": "propia",
+      "image": "p1_giros_10.png"
     },
     {
       "grade": 10,

@@ -3093,7 +3093,9 @@
             5.2
           ],
           "text": "ℚ",
-          "size": 22
+          "size": 22,
+          "ha": "left",
+          "va": "top"
         },
         {
           "type": "ellipse",
@@ -3111,7 +3113,9 @@
             4.2
           ],
           "text": "ℤ",
-          "size": 22
+          "size": 22,
+          "ha": "left",
+          "va": "top"
         },
         {
           "type": "ellipse",

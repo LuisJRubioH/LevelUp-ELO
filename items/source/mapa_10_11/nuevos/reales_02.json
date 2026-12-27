@@ -21,7 +21,8 @@
     "$A=\\{2\\}$; $B=\\varnothing$.": "valor_absoluto_quita_signos_de_adentro"
    },
    "solucion": "Para $A$, $|x-1|=3$ da $x=-2$ y $x=4$. Para $B$ no hay puntos, porque una distancia, equivalente a $|x+2|$, nunca puede ser negativa.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_reales_06.png"
   },
   {
    "grade": 11,
@@ -44,7 +45,8 @@
     "$[-4,4]$": "habito_se_detiene_en_un_paso_intermedio"
    },
    "solucion": "La especificación se modela como $|T-18|\\leq4$. Esto equivale a $-4\\leq T-18\\leq4$, y al sumar $18$ se obtiene $14\\leq T\\leq22$.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_reales_07.png"
   },
   {
    "grade": 11,
@@ -297,7 +299,8 @@
     "$\\{-1,3\\}$": "habito_se_detiene_en_un_paso_intermedio"
    },
    "solucion": "Se toman los tramos positivos y se añade $x=-1$, donde el numerador vale cero y el denominador no. Se excluye $x=3$ porque anula el denominador, por lo que queda $(-\\infty,-1]\\cup(3,\\infty)$.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_reales_09.png"
   },
   {
    "grade": 11,

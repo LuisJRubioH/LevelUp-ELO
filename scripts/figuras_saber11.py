@@ -449,6 +449,13 @@ def draw(spec: dict, out: Path) -> None:
 
 def run(lote: Path, image_dir: Path = IMG, check: bool = False) -> int:
     spec = json.loads(lote.read_text(encoding="utf-8"))
+    if "carpeta_img" in spec:
+        folder = Path(spec["carpeta_img"])
+        if folder.is_absolute() or folder.anchor:
+            raise ValueError("carpeta_img debe ser relativa a la raíz del repositorio")
+        image_dir = (ROOT / folder).resolve()
+        if not image_dir.is_relative_to(ROOT.resolve()):
+            raise ValueError("carpeta_img sale del repositorio")
     with tempfile.TemporaryDirectory() as tmp:
         for f in spec["figures"]:
             name = f["file"]
