@@ -324,10 +324,10 @@ export function Home() {
           </nav>
           <div className="nav-actions">
             <div className="lang" role="group" aria-label="Idioma">
-              <button className={lang === "es" ? "on" : ""} onClick={() => switchLang("es")}>
+              <button type="button" className={lang === "es" ? "on" : ""} aria-pressed={lang === "es"} onClick={() => switchLang("es")}>
                 ES
               </button>
-              <button className={lang === "en" ? "on" : ""} onClick={() => switchLang("en")}>
+              <button type="button" className={lang === "en" ? "on" : ""} aria-pressed={lang === "en"} onClick={() => switchLang("en")}>
                 EN
               </button>
             </div>
@@ -590,7 +590,7 @@ export function Home() {
           <div className="demo-wrap reveal" id="eloDemo">
             <span className="glow a" style={{ top: -120, left: -80 }} />
             <div className="demo-left">
-              <div className="pixel" style={{ fontSize: 9, color: "var(--mute)", marginBottom: 14 }}>
+              <div className="pixel" style={{ fontSize: 10, color: "var(--mute)", marginBottom: 14 }}>
                 {t({ es: "TU ELO ACTUAL", en: "YOUR CURRENT ELO" })}
               </div>
               <div className="demo-elo">{fmt(displayElo)}</div>
@@ -1018,7 +1018,7 @@ export function Home() {
           </div>
           <div className="foot-bot">
             <span>© 2026 Oulad</span>
-            <span className="pixel" style={{ fontSize: 8 }}>
+            <span className="pixel" style={{ fontSize: 10 }}>
               {t({ es: "HECHO PARA SUBIR DE NIVEL", en: "MADE TO LEVEL UP" })}
             </span>
           </div>

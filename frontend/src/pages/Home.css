@@ -17,7 +17,7 @@
 
   --text: #f3f4f8;
   --dim: #a9b0c0;
-  --mute: #6b7280;
+  --mute: #8a93a6; /* ≥ 5,4:1 sobre todas las superficies oscuras (antes #6b7280, 3,5–4,1:1) */
 
   --accent: #8b5cf6;
   --accent-soft: #a78bfa;
@@ -67,7 +67,11 @@ html.light .lue-home {
   --border-strong: rgba(15, 23, 42, 0.17);
   --text: #10162a;
   --dim: #4a5568;
-  --mute: #8a93a6;
+  --mute: #5b6478; /* ≥ 5,2:1 sobre las superficies claras (antes #8a93a6, 2,7–3,1:1) */
+  /* El turquesa y el violeta suave se leían a 1,7:1 y 2,5:1 sobre fondo claro: en tema claro
+     van sus tonos oscuros, que pasan 4,5:1 en texto y 3:1 en el anillo de foco. */
+  --accent-2: #0f766e;
+  --accent-soft: #7c3aed;
   --glow-a: rgba(139, 92, 246, 0.18);
   --glow-b: rgba(45, 212, 191, 0.16);
 }
@@ -160,7 +164,7 @@ html.light .lue-home .nav-logo-dark { display: none; }
 .lue-home .nav-actions { display: flex; align-items: center; gap: 14px; }
 .lue-home .nav-login { font-size: 14.5px; font-weight: 600; color: var(--dim); cursor: pointer; }
 .lue-home .nav-login:hover { color: var(--text); }
-.lue-home .lang { display: flex; border: 1px solid var(--border-strong); border-radius: 8px; overflow: hidden; font-family: var(--font-pixel); font-size: 8px; }
+.lue-home .lang { display: flex; border: 1px solid var(--border-strong); border-radius: 8px; overflow: hidden; font-family: var(--font-pixel); font-size: 10px; }
 .lue-home .lang button { background: none; border: none; color: var(--mute); padding: 8px 9px; cursor: pointer; font-family: inherit; transition: background .2s, color .2s; }
 .lue-home .lang button.on { background: var(--accent); color: #fff; }
 .lue-home .nav-burger { display: none; background: none; border: 1px solid var(--border-strong); border-radius: 9px; width: 40px; height: 40px; cursor: pointer; color: var(--text); font-size: 18px; }
@@ -194,18 +198,18 @@ html.light .lue-home .nav-logo-dark { display: none; }
 .lue-home .charframe { position: relative; border-radius: 22px; overflow: hidden; border: 1px solid var(--border-strong); background: #0c0c14; box-shadow: 0 50px 100px -34px rgba(0,0,0,.8); }
 .lue-home .charframe .hud { position: absolute; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 7px; padding: 13px 15px; background: linear-gradient(180deg, rgba(0,0,0,.6), transparent); z-index: 2; }
 .lue-home .fdot { width: 9px; height: 9px; border-radius: 50%; }
-.lue-home .hud .lbl { margin-left: auto; font-family: var(--font-pixel); font-size: 8px; color: #fff; opacity: .85; letter-spacing: .05em; }
+.lue-home .hud .lbl { margin-left: auto; font-family: var(--font-pixel); font-size: 10px; color: #fff; opacity: .85; letter-spacing: .05em; }
 .lue-home .charframe img { width: 100%; display: block; image-rendering: pixelated; }
 .lue-home .charframe .nameplate { position: absolute; left: 0; right: 0; bottom: 0; padding: 16px 16px 14px; background: linear-gradient(0deg, rgba(0,0,0,.8), transparent); display: flex; align-items: flex-end; justify-content: space-between; z-index: 2; }
 .lue-home .nameplate .who { font-family: var(--font-pixel); font-size: 11px; color: #fff; }
-.lue-home .nameplate .who small { display: block; font-family: var(--font-body); font-size: 11px; color: var(--accent-2); margin-top: 7px; letter-spacing: 0; }
+.lue-home .nameplate .who small { display: block; font-family: var(--font-body); font-size: 12px; color: var(--accent-2); margin-top: 7px; letter-spacing: 0; }
 .lue-home .hpbar { width: 120px; }
-.lue-home .hpbar .t { font-family: var(--font-pixel); font-size: 7px; color: var(--gold); margin-bottom: 5px; text-align: right; }
+.lue-home .hpbar .t { font-family: var(--font-pixel); font-size: 10px; color: var(--gold); margin-bottom: 5px; text-align: right; }
 .lue-home .hpbar .bar { height: 7px; border-radius: 4px; background: rgba(255,255,255,.14); overflow: hidden; }
 .lue-home .hpbar .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: 4px; transition: width 1.4s cubic-bezier(.2,.7,.2,1); }
 .lue-home .float-chip { position: absolute; background: var(--surface); border: 1px solid var(--border-strong); border-radius: 14px; padding: 11px 14px; display: flex; align-items: center; gap: 11px; box-shadow: 0 20px 44px -18px rgba(0,0,0,.7); z-index: 6; }
 .lue-home .float-chip .ico { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; font-size: 18px; }
-.lue-home .float-chip .ck { font-family: var(--font-pixel); font-size: 8px; color: var(--mute); margin-bottom: 5px; }
+.lue-home .float-chip .ck { font-family: var(--font-pixel); font-size: 10px; color: var(--mute); margin-bottom: 5px; }
 .lue-home .float-chip .cv { font-family: var(--font-display); font-weight: 800; font-size: 15px; }
 .lue-home .chip-elo { top: -20px; right: -14px; animation: lue-floaty 5s ease-in-out infinite; }
 .lue-home .chip-elo .ico { background: color-mix(in srgb, var(--gold) 16%, transparent); color: var(--gold); }
@@ -254,9 +258,9 @@ html.light .lue-home .nav-logo-dark { display: none; }
 .lue-home .rung { display: grid; grid-template-columns: 26px 1fr auto; align-items: center; gap: 14px; padding: 12px 16px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface-2); opacity: .42; transition: opacity .35s ease, border-color .35s ease, transform .35s ease, background .35s ease; }
 .lue-home .rung.reached { opacity: 1; border-color: color-mix(in srgb, var(--rc, var(--accent)) 50%, transparent); }
 .lue-home .rung.current { transform: translateX(6px); background: color-mix(in srgb, var(--rc, var(--accent)) 12%, var(--surface-2)); box-shadow: 0 0 0 1px color-mix(in srgb, var(--rc, var(--accent)) 40%, transparent); }
-.lue-home .rung .ri { font-family: var(--font-pixel); font-size: 9px; color: var(--rc, var(--accent)); }
+.lue-home .rung .ri { font-family: var(--font-pixel); font-size: 10px; color: var(--rc, var(--accent)); }
 .lue-home .rung .rn { font-family: var(--font-display); font-weight: 600; font-size: 14.5px; }
-.lue-home .rung .rv { font-family: var(--font-pixel); font-size: 8px; color: var(--mute); }
+.lue-home .rung .rv { font-family: var(--font-pixel); font-size: 10px; color: var(--mute); }
 
 /* ============================================================ KATIA */
 .lue-home .katia-wrap { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: clamp(34px, 5vw, 64px); align-items: center; }
@@ -275,7 +279,7 @@ html.light .lue-home .nav-logo-dark { display: none; }
 .lue-home .chat-top .av { width: 34px; height: 34px; border-radius: 9px; overflow: hidden; border: 1px solid var(--border-strong); }
 .lue-home .chat-top .av img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
 .lue-home .chat-top .nm { font-family: var(--font-pixel); font-size: 10px; }
-.lue-home .chat-top .st { font-size: 11px; color: var(--accent-2); margin-top: 6px; display: flex; align-items: center; gap: 6px; }
+.lue-home .chat-top .st { font-size: 12px; color: var(--accent-2); margin-top: 6px; display: flex; align-items: center; gap: 6px; }
 .lue-home .chat-top .st::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-2); }
 .lue-home .chat-body { padding: 20px 18px; display: flex; flex-direction: column; gap: 12px; min-height: 240px; }
 .lue-home .msg { max-width: 80%; padding: 11px 14px; border-radius: 14px; font-size: 13.5px; line-height: 1.5; animation: lue-pop .35s cubic-bezier(.2,.8,.2,1); }
@@ -302,7 +306,7 @@ html.light .lue-home .nav-logo-dark { display: none; }
 .lue-home .tfeat p { font-size: 13px; color: var(--dim); line-height: 1.5; }
 .lue-home .teach-visual { background: var(--canvas); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
 .lue-home .tv-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
-.lue-home .tv-head .pixel { font-size: 9px; color: var(--mute); }
+.lue-home .tv-head .pixel { font-size: 10px; color: var(--mute); }
 .lue-home .mini-bars { display: flex; align-items: flex-end; gap: 11px; height: 140px; margin-bottom: 16px; }
 .lue-home .mini-bars .mb { flex: 1; border-radius: 6px 6px 0 0; background: color-mix(in srgb, var(--accent) 55%, transparent); transition: height 1s cubic-bezier(.2,.7,.2,1); }
 .lue-home .mini-bars .mb:nth-child(even) { background: color-mix(in srgb, var(--accent-2) 60%, transparent); }
@@ -353,6 +357,9 @@ html.light .lue-home .nav-logo-dark { display: none; }
 .lue-home .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .lue-home .reveal { opacity: 1; transform: none; transition: none; }
+  /* Quien pide menos movimiento no ve chips flotando, la cinta corriendo ni globos que saltan. */
+  .lue-home .chip-elo, .lue-home .chip-rank, .lue-home .marquee-track,
+  .lue-home .msg, .lue-home .typing i { animation: none; }
 }
 
 /* ============================================================ RESPONSIVE */
