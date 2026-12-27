@@ -145,7 +145,7 @@
     {
         "id": "q32",
         "content": "Determina los puntos críticos de $f(x) = x^{3} - 3x$.",
-        "difficulty": 1150,
+        "difficulty": 950,
         "topic": "Cálculo Diferencial",
         "options": [
             "x=1 y x=-1",
@@ -210,7 +210,7 @@
     {
         "id": "q37",
         "content": "Halla el valor máximo de $f(x) = -x^{2} + 4x$ en el intervalo [0,3].",
-        "difficulty": 1400,
+        "difficulty": 1000,
         "topic": "Cálculo Diferencial",
         "options": [
             "4",
@@ -704,7 +704,7 @@
     {
         "id": "cd_q75",
         "content": "$\\lim_{x \\to 0} \\frac{1 - \\cos(x)}{x^2} =$",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Cálculo Diferencial",
         "options": [
             "$\\frac{1}{2}$",

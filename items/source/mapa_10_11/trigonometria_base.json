@@ -599,7 +599,7 @@
     {
         "id": "trig43",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(x) = \\dfrac{\\sqrt{2}}{2}$.",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Identidades y ecuaciones trigonométricas",
         "subtopic": "ecuaciones trigonométricas",
         "options": [
@@ -754,7 +754,7 @@
     {
         "id": "trig54",
         "content": "Un avión despega con un ángulo de $15°$ y recorre $2000$ m en línea recta. ¿A qué altura se encuentra?",
-        "difficulty": 840,
+        "difficulty": 950,
         "topic": "Triángulo rectángulo",
         "subtopic": "resolución de triángulos rectángulos",
         "options": [
@@ -1051,7 +1051,7 @@
     {
         "id": "trig75",
         "content": "Una escalera de $6$ m está apoyada en una pared a $5$ m de altura. ¿Qué ángulo forma con el suelo?",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Triángulo rectángulo",
         "subtopic": "resolución de triángulos rectángulos",
         "options": [
@@ -1278,7 +1278,7 @@
     {
         "id": "trig91",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(2x) = \\dfrac{1}{2}$.",
-        "difficulty": 880,
+        "difficulty": 1000,
         "topic": "Identidades y ecuaciones trigonométricas",
         "subtopic": "ecuaciones trigonométricas",
         "options": [
@@ -1377,7 +1377,7 @@
     {
         "id": "trig98",
         "content": "Una antena vertical de $12$ m está sujeta por un cable tenso que va desde su punto más alto hasta el suelo y forma un ángulo de $40°$ con la horizontal. ¿Cuál es la longitud del cable?",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Triángulo rectángulo",
         "subtopic": "resolución de triángulos rectángulos",
         "options": [

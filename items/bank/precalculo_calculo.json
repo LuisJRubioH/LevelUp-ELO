@@ -138,7 +138,7 @@
     {
         "id": "PC11-q32",
         "content": "Determina los puntos críticos de $f(x) = x^{3} - 3x$.",
-        "difficulty": 1150,
+        "difficulty": 950,
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
@@ -172,7 +172,7 @@
     {
         "id": "PC11-q37",
         "content": "Halla el valor máximo de $f(x) = -x^{2} + 4x$ en el intervalo [0,3].",
-        "difficulty": 1400,
+        "difficulty": 1000,
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
@@ -784,7 +784,7 @@
     {
         "id": "PC11-cd_q75",
         "content": "$\\lim_{x \\to 0} \\frac{1 - \\cos(x)}{x^2} =$",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
@@ -2800,7 +2800,7 @@
     {
         "id": "PC11-0e464562e9",
         "content": "La derivada de una función $f$ es $f'(x)=(x-1)(x-4)$. ¿En qué valor de $x$ tiene $f$ un máximo local?",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
@@ -2817,7 +2817,7 @@
     {
         "id": "PC11-8225fe10f4",
         "content": "La figura muestra la gráfica de la **derivada** $f'$ de una función $f$; $f'$ corta el eje $x$ en $x=-2$ y en $x=3$, y su punto más bajo está en $x=0{,}5$. ¿Dónde tiene $f$ un mínimo local?",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
@@ -3954,7 +3954,7 @@
     {
         "id": "PC11-509f492a19",
         "content": "Un cultivo de bacterias se duplica cada $3$ horas. Si hoy hay $500$, ¿cuántas habrá dentro de $12$ horas?",
-        "difficulty": 1200,
+        "difficulty": 950,
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
@@ -4743,7 +4743,7 @@
     {
         "id": "PC11-814d72e4e2",
         "content": "¿Cuál es el conjunto solución real de $\\dfrac{x-2}{x+4}<0$?",
-        "difficulty": 1500,
+        "difficulty": 1200,
         "topic": "Números reales y desigualdades",
         "subtopic": "inecuaciones",
         "options": [
@@ -4777,7 +4777,7 @@
     {
         "id": "PC11-2bb86661b2",
         "content": "La tabla contiene puntos de una función f. Para $g(x)=-2f(x-3)+1$, ¿qué punto de g corresponde a la fila donde la entrada de f es 1?",
-        "difficulty": 800,
+        "difficulty": 1000,
         "topic": "Funciones",
         "subtopic": "transformaciones de gráficas",
         "options": [

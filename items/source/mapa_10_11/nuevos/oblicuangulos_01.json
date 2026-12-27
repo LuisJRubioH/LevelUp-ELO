@@ -13,7 +13,7 @@
     "$\\dfrac{10}{\\sin(30^\\circ)}$"
    ],
    "correct_option": "$10\\,\\dfrac{\\sin(80^\\circ)}{\\sin(30^\\circ)}$",
-   "difficulty": 800,
+   "difficulty": 900,
    "demanda": "rutina",
    "distractores": {
     "$10\\,\\dfrac{\\sin(80^\\circ)}{\\sin(70^\\circ)}$": "ley_seno_empareja_lado_con_angulo_no_opuesto",
@@ -175,7 +175,7 @@
     "$7$"
    ],
    "correct_option": "$7$",
-   "difficulty": 750,
+   "difficulty": 900,
    "demanda": "rutina",
    "distractores": {
     "$\\sqrt{129}$": "ley_coseno_signo_del_termino_2ab",

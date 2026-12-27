@@ -13,7 +13,7 @@
         "$36\\pi$ cm²"
       ],
       "correct_option": "$6\\pi$ cm²",
-      "difficulty": 750,
+      "difficulty": 850,
       "demanda": "rutina",
       "distractores": {
         "$2\\pi$ cm²": "arco_confundido_con_area_sector",
@@ -60,7 +60,7 @@
         "$20$ m"
       ],
       "correct_option": "$40\\pi$ m",
-      "difficulty": 1150,
+      "difficulty": 900,
       "demanda": "modelacion",
       "distractores": {
         "$20\\pi$ m": "usa_pi_por_radio_como_perimetro",
@@ -384,7 +384,7 @@
         "$0$ m/min"
       ],
       "correct_option": "$\\frac{8}{3}$ m/min",
-      "difficulty": 800,
+      "difficulty": 950,
       "demanda": "interpretacion",
       "distractores": {
         "$16$ m/min": "no_divide_entre_el_tiempo",
@@ -1396,7 +1396,7 @@
         "$(-8,-15)$"
       ],
       "correct_option": "$(2,2)$",
-      "difficulty": 900,
+      "difficulty": 700,
       "demanda": "rutina",
       "distractores": {
         "$(-6,8)$": "resta_el_vector",

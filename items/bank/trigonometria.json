@@ -725,7 +725,7 @@
     {
         "id": "trig43",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(x) = \\dfrac{\\sqrt{2}}{2}$.",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Identidades y ecuaciones trigonométricas",
         "subtopic": "ecuaciones trigonométricas",
         "options": [
@@ -913,7 +913,7 @@
     {
         "id": "trig54",
         "content": "Un avión despega con un ángulo de $15°$ y recorre $2000$ m en línea recta. ¿A qué altura se encuentra?",
-        "difficulty": 840,
+        "difficulty": 950,
         "topic": "Triángulo rectángulo",
         "subtopic": "resolución de triángulos rectángulos",
         "options": [
@@ -1273,7 +1273,7 @@
     {
         "id": "trig75",
         "content": "Una escalera de $6$ m está apoyada en una pared a $5$ m de altura. ¿Qué ángulo forma con el suelo?",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Triángulo rectángulo",
         "subtopic": "resolución de triángulos rectángulos",
         "options": [
@@ -1548,7 +1548,7 @@
     {
         "id": "trig91",
         "content": "Resuelve para $x$ en $[0, 2\\pi]$: $\\cos(2x) = \\dfrac{1}{2}$.",
-        "difficulty": 880,
+        "difficulty": 1000,
         "topic": "Identidades y ecuaciones trigonométricas",
         "subtopic": "ecuaciones trigonométricas",
         "options": [
@@ -1665,7 +1665,7 @@
     {
         "id": "trig98",
         "content": "Una antena vertical de $12$ m está sujeta por un cable tenso que va desde su punto más alto hasta el suelo y forma un ángulo de $40°$ con la horizontal. ¿Cuál es la longitud del cable?",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Triángulo rectángulo",
         "subtopic": "resolución de triángulos rectángulos",
         "options": [
@@ -2705,7 +2705,7 @@
     {
         "id": "TG10-c81440aedb",
         "content": "Los extremos de un segmento son $A=(-4,2)$ y $B=(8,6)$, con coordenadas en centímetros. ¿Cuáles son las coordenadas de su punto medio al expresarlas en metros?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "distancia y punto medio",
         "options": [
@@ -3609,7 +3609,7 @@
     {
         "id": "TG10-4853d19919",
         "content": "Calcula el valor exacto de $\\cos(165^\\circ)$ usando una suma de ángulos.",
-        "difficulty": 850,
+        "difficulty": 1100,
         "topic": "Identidades y ecuaciones trigonométricas",
         "subtopic": "suma y diferencia de ángulos",
         "options": [
@@ -3696,7 +3696,7 @@
     {
         "id": "TG10-12d8fa57a3",
         "content": "Si $\\sin\\alpha=5/13$ y α es agudo, ¿qué pareja da, en ese orden, $\\sin(2\\alpha)$ y $\\cos(2\\alpha)$?",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Identidades y ecuaciones trigonométricas",
         "subtopic": "ángulo doble y medio",
         "options": [
@@ -3765,7 +3765,7 @@
     {
         "id": "TG10-1f5125fcad",
         "content": "Para valores de x con seno y coseno distintos de 0, ¿cuál de estas igualdades NO es una identidad?",
-        "difficulty": 800,
+        "difficulty": 1000,
         "topic": "Identidades y ecuaciones trigonométricas",
         "subtopic": "verificación de identidades",
         "options": [
@@ -3867,7 +3867,7 @@
     {
         "id": "TG10-b5b434cc5b",
         "content": "En un triángulo, los lados $a$, $b$ y $c$ son opuestos a $A$, $B$ y $C$. Si $A=30^\\circ$, $B=70^\\circ$ y $a=10$, ¿qué expresión da la longitud de $c$?",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Triángulos oblicuángulos",
         "subtopic": "ley del seno",
         "options": [
@@ -3987,7 +3987,7 @@
     {
         "id": "TG10-319d66ecd5",
         "content": "Dos lados de un triángulo miden $5$ y $8$, y el ángulo comprendido entre ellos es $60^\\circ$. ¿Cuánto mide el lado opuesto a ese ángulo?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Triángulos oblicuángulos",
         "subtopic": "ley del coseno",
         "options": [
@@ -4211,7 +4211,7 @@
     {
         "id": "TG10-dcc0142280",
         "content": "Un sector circular tiene radio $6$ cm y ángulo central $\\pi/3$ rad. ¿Cuál es su área?",
-        "difficulty": 750,
+        "difficulty": 850,
         "topic": "Ángulos y su medida",
         "subtopic": "arco y sector",
         "options": [
@@ -4246,7 +4246,7 @@
     {
         "id": "TG10-0ad5ea3e31",
         "content": "Una pista circular tiene radio $50$ m. Un corredor recorre $\\frac{2}{5}$ de vuelta. ¿Cuántos metros recorre?",
-        "difficulty": 1150,
+        "difficulty": 900,
         "topic": "Ángulos y su medida",
         "subtopic": "arco y sector",
         "options": [
@@ -4486,7 +4486,7 @@
     {
         "id": "TG10-4903144552",
         "content": "La altura de una cabina de noria es $h(t)=10-8\\cos\\left(\\frac{\\pi t}{6}\\right)$ m, con $t$ en minutos. ¿Cuál es la razón de cambio media de la altura entre $t=0$ y $t=6$?",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Funciones trigonométricas",
         "subtopic": "razón de cambio",
         "options": [
@@ -5234,7 +5234,7 @@
     {
         "id": "TG10-1100c0bdf3",
         "content": "Se traslada el punto $P=(-2,5)$ con el vector $(4,-3)$. ¿Dónde queda?",
-        "difficulty": 900,
+        "difficulty": 700,
         "topic": "Geometría analítica y cónicas",
         "subtopic": "transformaciones en el plano",
         "options": [
