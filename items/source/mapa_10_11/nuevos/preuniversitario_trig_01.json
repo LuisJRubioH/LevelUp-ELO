@@ -377,7 +377,8 @@
    "difficulty": 1000,
    "demanda": "modelacion",
    "solucion": "$D=\\frac{400}{9{,}8}\\operatorname{sen}60^\\circ\\approx40{,}8\\cdot0{,}866\\approx35{,}3$ m.",
-   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)"
+   "fuente": "adaptada de admisión UNAL (datos y redacción cambiados)",
+   "image": "p2_periodicos_10.png"
   },
   {
    "grade": 10,

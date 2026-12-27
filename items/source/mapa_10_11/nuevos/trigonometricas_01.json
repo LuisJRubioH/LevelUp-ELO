@@ -92,7 +92,8 @@
     "$h(t)=4\\sin(8t)+6$": "confunde_periodo_con_frecuencia_seno"
    },
    "solucion": "La amplitud es $(10-2)/2=4$, el nivel medio 6 y $b=2\\pi/8=\\pi/4$. El seno positivo empieza en la línea media y sube.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p2_periodicos_09.png"
   },
   {
    "grade": 10,
