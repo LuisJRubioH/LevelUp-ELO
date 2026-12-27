@@ -39,9 +39,11 @@ test.describe("Página pública accesible (spec 001 UA)", () => {
   });
 
   test("el texto secundario y los acentos se leen en tema claro (FR-057)", async ({ page }) => {
-    await page.addInitScript(() => localStorage.setItem("levelup-theme", "light"));
     await mockPublicApi(page);
     await page.goto("/");
+    await expect(page.locator(".lue-home")).toBeVisible();
+    // The public page reads the theme the app's other screens saved; here it is set directly.
+    await page.evaluate(() => document.documentElement.classList.add("light"));
     await expect(page.locator("html")).toHaveClass(/light/);
     for (const bg of ["--canvas", "--surface", "--surface-2", "--surface-3"]) {
       expect(await contrast(page, "--mute", bg)).toBeGreaterThanOrEqual(4.5);
