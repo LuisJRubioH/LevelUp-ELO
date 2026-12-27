@@ -267,7 +267,7 @@
         "Un diagrama circular, porque muestra las partes de un total"
       ],
       "correct_option": "Un diagrama circular, porque muestra las partes de un total",
-      "difficulty": 1000,
+      "difficulty": 800,
       "demanda": "interpretacion",
       "distractores": {
         "Un histograma, porque los datos son porcentajes": "grafico_histograma_para_categorias",
@@ -382,7 +382,7 @@
         "El titular es correcto si se encuestó a más de $100$ estudiantes"
       ],
       "correct_option": "El titular generaliza de más: la muestra representa a ese colegio, no a los estudiantes del país",
-      "difficulty": 1200,
+      "difficulty": 1000,
       "demanda": "argumentacion",
       "distractores": {
         "El titular es correcto, porque la muestra fue aleatoria": "aleatorio_dentro_de_otra_poblacion",

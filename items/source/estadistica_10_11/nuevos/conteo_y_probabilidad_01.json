@@ -382,7 +382,7 @@
         "No lo es: las probabilidades suman $1{,}1$, y deben sumar $1$"
       ],
       "correct_option": "No lo es: las probabilidades suman $1{,}1$, y deben sumar $1$",
-      "difficulty": 1200,
+      "difficulty": 1000,
       "demanda": "argumentacion",
       "distractores": {
         "Lo es: todas las probabilidades están entre $0$ y $1$": "distribucion_solo_revisa_rango",

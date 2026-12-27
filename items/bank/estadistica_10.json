@@ -139,7 +139,7 @@
     {
         "id": "ES10-S11-7090ea17db",
         "content": "Los errores de medición de cuatro piezas, en milímetros, son $1$, $1$, $3$ y $3$. Se define la varianza como el promedio de los cuadrados de las diferencias respecto a la media de estos cuatro datos. ¿Cuál es la varianza?",
-        "difficulty": 1300,
+        "difficulty": 1050,
         "topic": "Posición y dispersión",
         "subtopic": "rango, varianza y desviación estándar",
         "options": [
@@ -173,7 +173,7 @@
     {
         "id": "ES10-S11-6b65cb72fb",
         "content": "Para estimar cuántos habitantes de una ciudad usan bicicleta, se encuesta únicamente a quienes llegan a un cicloparqueadero. Se afirma que el porcentaje obtenido representa a toda la ciudad. ¿Cuál es la objeción más pertinente?",
-        "difficulty": 1200,
+        "difficulty": 1000,
         "topic": "Población, muestra y lectura de datos",
         "subtopic": "lectura crítica de estudios y gráficos",
         "options": [
@@ -190,7 +190,7 @@
     {
         "id": "ES10-S11-1f35d7b88a",
         "content": "Cinco trabajadores reciben al día $60$, $60$, $60$, $60$ y $300$ miles de pesos. El empleador afirma: «Como el promedio es $108$ mil, la mayoría recibe al menos $108$ mil». ¿Qué evaluación es correcta?",
-        "difficulty": 1250,
+        "difficulty": 1000,
         "topic": "Medidas de tendencia central",
         "subtopic": "carácter relativo de las medidas",
         "options": [
@@ -207,7 +207,7 @@
     {
         "id": "ES10-S11-a46cd2cb17",
         "content": "Una moneda equilibrada ha caído en cara en cuatro lanzamientos independientes. Una persona dice que la probabilidad de sello en el siguiente es mayor que $\\dfrac{1}{2}$. ¿Cuál razón permite evaluar su afirmación?",
-        "difficulty": 1100,
+        "difficulty": 900,
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "probabilidad frecuencial y simulación",
         "options": [
@@ -380,7 +380,7 @@
     {
         "id": "ES10-S11-20baa5c34a",
         "content": "Un centro cultural registró 100 visitas en marzo y 110 en abril. La gráfica inicia el eje vertical en 90. Un estudiante concluye: «La barra de abril mide el doble, así que las visitas aumentaron $100\\,\\%$». ¿Qué evaluación es correcta?",
-        "difficulty": 1250,
+        "difficulty": 1050,
         "topic": "Población, muestra y lectura de datos",
         "subtopic": "lectura crítica de estudios y gráficos",
         "options": [
@@ -415,7 +415,7 @@
     {
         "id": "ES10-S11-fc31704fba",
         "content": "Una etiqueta lleva una de 26 letras permitidas por el sistema, seguida de dos cifras del 0 al 9. Se permite repetir cifras. Un empleado suma $26+10+10=46$ y afirma que ese es el número de etiquetas. ¿Qué argumento corrige su procedimiento?",
-        "difficulty": 1250,
+        "difficulty": 1050,
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "conteo básico",
         "options": [
@@ -432,7 +432,7 @@
     {
         "id": "ES10-S11-c39a287351",
         "content": "Un taller hizo seis reparaciones con tiempo promedio de 10 min y cuatro con promedio de 25 min. El supervisor dice que el promedio de las diez fue $(10+25)/2=17{,}5$ min. ¿Cuál revisión es correcta?",
-        "difficulty": 1400,
+        "difficulty": 1150,
         "topic": "Medidas de tendencia central",
         "subtopic": "media ponderada y datos agrupados",
         "options": [
@@ -755,7 +755,7 @@
     {
         "id": "ES10-qpb47",
         "content": "La probabilidad de obtener al menos un 6 en 4 lanzamientos de un dado es:",
-        "difficulty": 900,
+        "difficulty": 1050,
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [
@@ -823,7 +823,7 @@
     {
         "id": "ES10-b50d809630",
         "content": "Un estudiante dice que la moda de los datos $2,\\ 3,\\ 3,\\ 5,\\ 5,\\ 7$ es $4$, porque está entre los dos valores más repetidos. ¿Qué es correcto?",
-        "difficulty": 1100,
+        "difficulty": 900,
         "topic": "Medidas de tendencia central",
         "subtopic": "media, mediana y moda",
         "options": [
@@ -891,7 +891,7 @@
     {
         "id": "ES10-616079de77",
         "content": "La nota de Mateo se calcula con el examen al $60\\,\\%$ y el taller al $40\\,\\%$. Dice que le conviene más subir un punto en el taller que en el examen. ¿Qué es correcto?",
-        "difficulty": 1150,
+        "difficulty": 950,
         "topic": "Medidas de tendencia central",
         "subtopic": "media ponderada y datos agrupados",
         "options": [
@@ -925,7 +925,7 @@
     {
         "id": "ES10-208761f512",
         "content": "Una tienda de zapatos quiere decidir de qué talla pedir más pares. ¿Qué medida le sirve?",
-        "difficulty": 1100,
+        "difficulty": 850,
         "topic": "Medidas de tendencia central",
         "subtopic": "carácter relativo de las medidas",
         "options": [
@@ -1673,7 +1673,7 @@
     {
         "id": "ES10-44c00455e0",
         "content": "Un colegio quiere mostrar cómo se reparte su presupuesto entre cinco rubros que suman el $100\\,\\%$. ¿Qué gráfico es el más adecuado?",
-        "difficulty": 1000,
+        "difficulty": 800,
         "topic": "Población, muestra y lectura de datos",
         "subtopic": "tablas de frecuencia y gráficos",
         "options": [
@@ -1758,7 +1758,7 @@
     {
         "id": "ES10-3f22200465",
         "content": "Una encuesta aleatoria entre los estudiantes de un colegio de Medellín encuentra que el $70\\,\\%$ prefiere clases presenciales. Un periódico titula: «El $70\\,\\%$ de los estudiantes colombianos prefiere clases presenciales». ¿Qué es correcto?",
-        "difficulty": 1200,
+        "difficulty": 1000,
         "topic": "Población, muestra y lectura de datos",
         "subtopic": "lectura crítica de estudios y gráficos",
         "options": [
@@ -2336,7 +2336,7 @@
     {
         "id": "ES10-6fe0f0df94",
         "content": "De la casa al parque hay $3$ caminos, y del parque a la biblioteca hay $4$. ¿Cuántas rutas distintas hay de la casa a la biblioteca pasando por el parque?",
-        "difficulty": 900,
+        "difficulty": 700,
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "conteo básico",
         "options": [

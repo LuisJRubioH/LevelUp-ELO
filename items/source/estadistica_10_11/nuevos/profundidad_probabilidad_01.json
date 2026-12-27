@@ -83,7 +83,7 @@
         "$81$"
       ],
       "correct_option": "$12$",
-      "difficulty": 900,
+      "difficulty": 700,
       "demanda": "rutina",
       "distractores": {
         "$7$": "suma_en_vez_de_multiplicar",
