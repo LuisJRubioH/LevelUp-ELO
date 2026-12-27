@@ -74,8 +74,8 @@ const FAQS: { q: Bi; a: Bi }[] = [
   {
     q: { es: "¿Qué materias puedo practicar?", en: "Which subjects can I practice?" },
     a: {
-      es: "Desde colegio (álgebra, aritmética, geometría, trigonometría) hasta universidad (cálculo, álgebra lineal, ecuaciones diferenciales, probabilidad), además de semilleros y preparación para concursos.",
-      en: "From school (algebra, arithmetic, geometry, trigonometry) to university (calculus, linear algebra, differential equations, probability), plus talent programs and contest prep.",
+      es: "Desde colegio (álgebra, aritmética, geometría, trigonometría) hasta universidad (cálculo, álgebra lineal, ecuaciones diferenciales, probabilidad), además de semilleros y olimpiadas.",
+      en: "From school (algebra, arithmetic, geometry, trigonometry) to university (calculus, linear algebra, differential equations, probability), plus talent programs and olympiads.",
     },
   },
   {
@@ -399,9 +399,9 @@ export function Home() {
             <div className="hero-stats">
               <div className="hero-stat">
                 <div className="n">
-                  <span className="a">+1.900</span>
+                  <span className="a">+8.100</span>
                 </div>
-                <div className="l">{t({ es: "preguntas calibradas", en: "calibrated questions" })}</div>
+                <div className="l">{t({ es: "preguntas", en: "questions" })}</div>
               </div>
               <div className="hero-stat">
                 <div className="n">16</div>
@@ -554,7 +554,7 @@ export function Home() {
                 <li><span>{t({ es: "Estudiante, docente y administrador", en: "Student, teacher and admin" })}</span></li>
                 <li><span>{t({ es: "Contraseñas protegidas con Argon2id", en: "Passwords protected with Argon2id" })}</span></li>
                 <li><span>{t({ es: "Mobile-ready y bilingüe ES / EN", en: "Mobile-ready and bilingual ES / EN" })}</span></li>
-                <li><span>{t({ es: "Materias de colegio, universidad y concursos", en: "School, university and contest subjects" })}</span></li>
+                <li><span>{t({ es: "Materias de colegio, universidad y semillero", en: "School, university and talent-program subjects" })}</span></li>
               </ul>
             </div>
           </div>
@@ -859,13 +859,13 @@ export function Home() {
                 <>
                   El resultado: un reto siempre a tu medida, una tutora que respeta tu proceso, y datos que
                   ayudan a docentes a enseñar mejor. Desde el <strong>colegio hasta la universidad</strong>,
-                  pasando por semilleros y concursos.
+                  pasando por los semilleros.
                 </>
               ) : (
                 <>
                   The result: a challenge always tailored to you, a tutor that respects your process, and
                   data that helps teachers teach better. From <strong>school to university</strong>, including
-                  talent programs and contests.
+                  talent programs.
                 </>
               )}
             </p>
