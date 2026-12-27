@@ -13,7 +13,7 @@
         "En $x=1$"
       ],
       "correct_option": "En $x=1$",
-      "difficulty": 800,
+      "difficulty": 950,
       "demanda": "rutina",
       "distractores": {
         "En $x=4$": "maximo_y_minimo_invertidos",
@@ -36,7 +36,7 @@
         "En $x=-2$ y en $x=3$"
       ],
       "correct_option": "En $x=3$",
-      "difficulty": 850,
+      "difficulty": 1000,
       "demanda": "interpretacion",
       "distractores": {
         "En $x=-2$": "maximo_y_minimo_invertidos",
