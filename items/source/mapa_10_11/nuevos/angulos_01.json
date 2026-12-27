@@ -68,7 +68,8 @@
     "$\\frac{3 \\pi}{10}$ m$^2$": "arco_confundido_con_area_sector"
    },
    "solucion": "La zona barrida es un sector de radio $2/5$ m: $A=\\tfrac12(2/5)^2(3\\pi/4)=3\\pi/50$ m².",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_giros_04.png"
   },
   {
    "grade": 10,
@@ -91,7 +92,8 @@
     "$\\pi$ cm$^2$; se usa $\\tfrac12 r\\theta$.": "sector_con_radio_sin_cuadrado"
    },
    "solucion": "El producto $r\\theta$ es longitud de arco. El área es $\\tfrac12\\cdot16\\cdot\\pi/2=4\\pi$ cm².",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_giros_05.png"
   },
   {
    "grade": 10,
@@ -325,7 +327,8 @@
     "$\\frac{3}{5}$ rad/s": "habito_se_detiene_en_un_paso_intermedio"
    },
    "solucion": "La banda comparte rapidez lineal: $v=5(0{,}12)=0{,}6$ m/s. Por tanto $\\omega_2=0{,}6/0{,}30=2$ rad/s; multiplicar v por el segundo radio daría el error 0,18.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_giros_08.png"
   },
   {
    "grade": 10,
@@ -395,7 +398,8 @@
     "$75$ rpm; el engranaje grande gira más rápido porque su borde es más largo.": "velocidad_lineal_divide_por_el_radio"
    },
    "solucion": "Sin deslizamiento $\\omega_1r_1=\\omega_2r_2$. La razón de radios es $4/10$, y la rapidez del grande es $30(4/10)=12$ rpm.",
-   "fuente": "propia"
+   "fuente": "propia",
+   "image": "p1_giros_09.png"
   }
  ]
 }

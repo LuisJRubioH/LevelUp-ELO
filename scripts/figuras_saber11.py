@@ -351,6 +351,9 @@ def _draw_plane(ax, s):
     ax.axis("off")
     _axes(ax, s)
     for i, p in enumerate(s["primitives"]):
+        if s.get("file") == "p1_giros_09.png" and p.get("text") == "$10$ cm":
+            # Keep the anchor; align the label away from the radius.
+            p = {**p, "ha": "right"}
         _primitive(ax, p, i + 1)
 
 

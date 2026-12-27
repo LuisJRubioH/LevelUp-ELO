@@ -461,7 +461,8 @@
         "correct_option": "$\\dfrac{4\\pi}{3}$ cm",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_03.webp"
     },
     {
         "id": "trig28",
@@ -1832,7 +1833,8 @@
         "correct_option": "$\\frac{3 \\pi}{50}$ m$^2$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_04.webp"
     },
     {
         "id": "TG10-a3c408fcca",
@@ -1849,7 +1851,8 @@
         "correct_option": "$4 \\pi$ cm$^2$; debe usar $\\tfrac12 r^2\\theta$, pues calculó una longitud.",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_05.webp"
     },
     {
         "id": "TG10-87fbe523bc",
@@ -2023,7 +2026,8 @@
         "correct_option": "$2$ rad/s",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_08.webp"
     },
     {
         "id": "TG10-c6e1806814",
@@ -2075,7 +2079,8 @@
         "correct_option": "$12$ rpm; los bordes comparten rapidez lineal, no rapidez angular.",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_09.webp"
     },
     {
         "id": "TG10-8b6cf27afb",
@@ -2485,7 +2490,8 @@
         "correct_option": "Se equivoca: el triángulo no es rectángulo; como el ángulo entre esos lados mide más de $90°$, el tercer lado mide más de $\\sqrt{130}$ cm",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_02.webp"
     },
     {
         "id": "TG10-2a211fd059",
@@ -4217,7 +4223,8 @@
         "correct_option": "$6\\pi$ cm²",
         "tags": [
             "Rutina"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_06.webp"
     },
     {
         "id": "TG10-de8f58d5c8",
@@ -4251,7 +4258,8 @@
         "correct_option": "$40\\pi$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_07.webp"
     },
     {
         "id": "TG10-4806238706",
@@ -4404,7 +4412,8 @@
         "correct_option": "Tienen la misma velocidad angular, pero la rapidez lineal de Beto es el doble",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_10.webp"
     },
     {
         "id": "TG10-7b83e91805",
@@ -5662,7 +5671,8 @@
         "correct_option": "$\\frac{\\sqrt{3}}{3}$",
         "tags": [
             "Interpretación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_giros_01.webp"
     },
     {
         "id": "TG10-1f0a24aba3",

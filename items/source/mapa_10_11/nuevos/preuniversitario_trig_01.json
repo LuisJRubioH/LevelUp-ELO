@@ -124,7 +124,8 @@
    "difficulty": 900,
    "demanda": "interpretacion",
    "solucion": "La altura mide $3\\sqrt3$ y el cateto adyacente al ángulo de $60^\\circ$ mide $3$: $\\cot60^\\circ=3/(3\\sqrt3)=\\sqrt3/3$.",
-   "fuente": "adaptada de simulacro de Matemáticas (datos y redacción cambiados)"
+   "fuente": "adaptada de simulacro de Matemáticas (datos y redacción cambiados)",
+   "image": "p1_giros_01.png"
   },
   {
    "grade": 10,

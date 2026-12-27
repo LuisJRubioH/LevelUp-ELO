@@ -380,7 +380,8 @@
             "$\\dfrac{\\pi}{3}$ cm",
             "$\\dfrac{8\\pi}{3}$ cm"
         ],
-        "correct_option": "$\\dfrac{4\\pi}{3}$ cm"
+        "correct_option": "$\\dfrac{4\\pi}{3}$ cm",
+        "image_url": "items/assets/trigonometria/p1_giros_03.webp"
     },
     {
         "id": "trig28",
