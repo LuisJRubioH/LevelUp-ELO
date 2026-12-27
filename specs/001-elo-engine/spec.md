@@ -72,6 +72,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **UG** | The courses and feedback screens (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): a course is named by its name and only the pressed button waits; the feedback screen's error carries its retry | closed |
 | **UL** | What the public page says before class (the team's teacher, 2026-12-26, notes on the page's brief: «vamos a actualizar estas cifras», «vamos a ocultar esto de los concursos temporalmente»): the question count is the bank's on 2026-12-26 without «calibradas», and the public contests (DIAN, SENA) are neither named on the public page nor offered when signing up | closed |
 | **UA** | Contrast and accessibility of the public page, the first round of its redesign (the team's teacher, 2026-12-26, «Preparar la PR», after ranking the course's design principles and finding contrast and accessibility the one the page broke most): secondary text and accents meet 4.5:1 in both themes, no text below 10 px, less motion when asked, and the language switch says which language is chosen | closed |
+| **UJ** | Hierarchy on the public page, the second round of its redesign (the team's teacher, 2026-12-26, «Sigue con las tres»): one accent, the brand's violet #6C63FF; the turquoise and its glow leave | closed |
 | **UC** | The courses screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it opens on the student's enrolments when they have one, and leaving a course asks first and is never offered for the course of their group | closed |
 | **S1** | The rating engine as specified 2026-10-05 … 2026-10-08, with follow-ups F-1 and F-4 | closed |
 | **B5** | Block 5: the diagnostic result shows the current rating (LuisJRubioH/LevelUp-ELO#62) | closed |
@@ -955,6 +956,11 @@ Delivery UA — contrast and accessibility of the public page:
 - **FR-060** [CHANGE]: The public page's language switch shall say which language is chosen
   (`aria-pressed`).
 
+Delivery UJ — one accent on the public page:
+
+- **FR-061** [CHANGE]: The public page shall use one accent, the brand's violet #6C63FF (DESIGN.md),
+  with its light violet for emphasis; the turquoise second accent and its glow shall not be used.
+
 Delivery UE — the diagnostic in class:
 
 - **FR-020f** [CHANGE]: Leaving a diagnostic once a question was answered or passed shall ask first
@@ -1546,6 +1552,7 @@ match the scenarios' text.
 | FR-058 | UA | `frontend/e2e/landing-a11y.spec.ts › ningún texto de la portada queda por debajo de 10 px (FR-058)` |
 | FR-059 | UA | `frontend/e2e/landing-a11y.spec.ts › con menos movimiento, la cinta y los chips quedan quietos (FR-059)` |
 | FR-060 | UA | `frontend/e2e/landing-a11y.spec.ts › el selector de idioma dice cuál está elegido (FR-060)` |
+| FR-061 | UJ | `frontend/e2e/landing-design.spec.ts › el acento es el violeta de la marca y no queda turquesa (FR-061)` |
 | FR-020f | UE | `frontend/e2e/student-functions.spec.ts › salir con el diagnóstico empezado pregunta antes (FR-020f)`<br>`frontend/e2e/student-functions.spec.ts › si la materia no carga, ofrece reintentar o volver (FR-020f)` |
 | FR-020e | UF | `frontend/e2e/screens-fixes.spec.ts › ofrece «No lo sé» y no un «Saltar» que hace lo mismo (FR-020e)` |
 | FR-028y | UC | `frontend/e2e/class-screens.spec.ts › con matrículas abre en «Mis matrículas»; sin ninguna, en «Explorar» (FR-028y)`<br>`frontend/e2e/f1-catalogue.spec.ts › Un curso por invitación solo aparece en Mis matrículas (FR-028l)` |
