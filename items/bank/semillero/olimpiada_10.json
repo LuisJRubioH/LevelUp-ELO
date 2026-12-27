@@ -1668,7 +1668,8 @@
         "correct_option": "$5.77$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_01.webp"
     },
     {
         "id": "OLI10-trig9",
@@ -1838,7 +1839,8 @@
         "correct_option": "$45°$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_02.webp"
     },
     {
         "id": "OLI10-trig19",
@@ -2093,7 +2095,8 @@
         "correct_option": "$500$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_03.webp"
     },
     {
         "id": "OLI10-trig34",
@@ -2195,7 +2198,8 @@
         "correct_option": "$30°$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_04.webp"
     },
     {
         "id": "OLI10-trig40",
@@ -2892,7 +2896,8 @@
         "correct_option": "$53.13°$",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_05.webp"
     },
     {
         "id": "OLI10-trig81",
@@ -2960,7 +2965,8 @@
         "correct_option": "$88.16$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_06.webp"
     },
     {
         "id": "OLI10-trig85",
@@ -3298,7 +3304,8 @@
         "correct_option": "$75.8$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_07.webp"
     },
     {
         "id": "OLI10-TG10-9b83ceeeaa",
@@ -4072,7 +4079,8 @@
         "correct_option": "Se equivoca: el ángulo de $25°$ también está en el auto (son alternos internos), así que $\\tan 25° = \\dfrac{30}{d}$ y $d \\approx 64$ m",
         "tags": [
             "Argumentación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_08.webp"
     },
     {
         "id": "OLI10-TG10-057cdf2f0e",
@@ -4107,7 +4115,8 @@
         "correct_option": "$47{,}5$ m",
         "tags": [
             "Modelación"
-        ]
+        ],
+        "image_url": "items/assets/trigonometria/p1_elevacion_09.webp"
     },
     {
         "id": "OLI10-TG10-c83bf6aebc",

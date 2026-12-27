@@ -4,6 +4,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from PIL import Image
 
@@ -137,3 +138,29 @@ class TestFigurasSaber11(unittest.TestCase):
         self.assertEqual(run(lote, self.root, check=True), 0)
         (self.root / "one.png").write_bytes(b"changed")
         self.assertEqual(run(lote, self.root, check=True), 1)
+
+    def test_relative_image_directory_and_check(self):
+        spec = dict(kind="table", file="one.png", header=["A"], rows=[["B"]])
+        lote = self.root / "lote.json"
+        lote.write_text(json.dumps(dict(figures=[spec], carpeta_img="other/img")))
+        with patch("scripts.figuras_saber11.ROOT", self.root):
+            self.assertEqual(run(lote, self.root / "unused"), 0)
+            self.assertTrue((self.root / "other/img/one.png").is_file())
+            self.assertFalse((self.root / "unused/one.png").exists())
+            self.assertEqual(run(lote, self.root / "unused", check=True), 0)
+            (self.root / "other/img/one.png").write_bytes(b"changed")
+            self.assertEqual(run(lote, self.root / "unused", check=True), 1)
+
+    def test_absolute_image_directory_is_rejected(self):
+        lote = self.root / "lote.json"
+        lote.write_text(json.dumps(dict(figures=[], carpeta_img=str(self.root))))
+        with patch("scripts.figuras_saber11.ROOT", self.root):
+            with self.assertRaisesRegex(ValueError, "carpeta_img"):
+                run(lote)
+
+    def test_image_directory_outside_repository_is_rejected(self):
+        lote = self.root / "lote.json"
+        lote.write_text(json.dumps(dict(figures=[], carpeta_img="../outside")))
+        with patch("scripts.figuras_saber11.ROOT", self.root):
+            with self.assertRaisesRegex(ValueError, "carpeta_img"):
+                run(lote)

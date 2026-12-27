@@ -109,7 +109,8 @@
             "$10$ m",
             "$17.32$ m"
         ],
-        "correct_option": "$5.77$ m"
+        "correct_option": "$5.77$ m",
+        "image_url": "items/assets/trigonometria/p1_elevacion_01.webp"
     },
     {
         "id": "trig9",
@@ -249,7 +250,8 @@
             "$60°$",
             "$75°$"
         ],
-        "correct_option": "$45°$"
+        "correct_option": "$45°$",
+        "image_url": "items/assets/trigonometria/p1_elevacion_02.webp"
     },
     {
         "id": "trig19",
@@ -459,7 +461,8 @@
             "$707$ m",
             "$1000$ m"
         ],
-        "correct_option": "$500$ m"
+        "correct_option": "$500$ m",
+        "image_url": "items/assets/trigonometria/p1_elevacion_03.webp"
     },
     {
         "id": "trig34",
@@ -543,7 +546,8 @@
             "$60°$",
             "$75°$"
         ],
-        "correct_option": "$30°$"
+        "correct_option": "$30°$",
+        "image_url": "items/assets/trigonometria/p1_elevacion_04.webp"
     },
     {
         "id": "trig40",
@@ -1117,7 +1121,8 @@
             "$45°$",
             "$60°$"
         ],
-        "correct_option": "$53.13°$"
+        "correct_option": "$53.13°$",
+        "image_url": "items/assets/trigonometria/p1_elevacion_05.webp"
     },
     {
         "id": "trig81",
@@ -1173,7 +1178,8 @@
             "$86.6$ m",
             "$500$ m"
         ],
-        "correct_option": "$88.16$ m"
+        "correct_option": "$88.16$ m",
+        "image_url": "items/assets/trigonometria/p1_elevacion_06.webp"
     },
     {
         "id": "trig85",
@@ -1454,6 +1460,7 @@
             "$70.0$ m",
             "$36.4$ m"
         ],
-        "correct_option": "$75.8$ m"
+        "correct_option": "$75.8$ m",
+        "image_url": "items/assets/trigonometria/p1_elevacion_07.webp"
     }
 ]
