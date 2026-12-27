@@ -70,6 +70,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **UD** | The groups screen's invitations (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): every unused code is copied at once and a code is revoked only after asking; a group shows its course's name and a new group opens where its invitations are made | closed |
 | **UE** | The diagnostic in class (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): leaving it under way asks first, and a failed load offers to retry or go back | closed |
 | **UG** | The courses and feedback screens (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): a course is named by its name and only the pressed button waits; the feedback screen's error carries its retry | closed |
+| **UL** | What the public page says before class (the team's teacher, 2026-12-26, notes on the page's brief: «vamos a actualizar estas cifras», «vamos a ocultar esto de los concursos temporalmente»): the question count is the bank's on 2026-12-26 without «calibradas», and the public contests (DIAN, SENA) are neither named on the public page nor offered when signing up | closed |
 | **UC** | The courses screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it opens on the student's enrolments when they have one, and leaving a course asks first and is never offered for the course of their group | closed |
 | **S1** | The rating engine as specified 2026-10-05 … 2026-10-08, with follow-ups F-1 and F-4 | closed |
 | **B5** | Block 5: the diagnostic result shows the current rating (LuisJRubioH/LevelUp-ELO#62) | closed |
@@ -933,6 +934,14 @@ Delivery UG — the courses and feedback screens before class:
 - **FR-054** [CHANGE]: When the feedback screen cannot load the student's procedures, its message
   shall carry a «Reintentar» button that asks again.
 
+Delivery UL — what the public page says before class:
+
+- **FR-055** [CHANGE]: The public page and the sign-in screen shall give the bank's question count
+  as of 2026-12-26 without the public contests («+8.100 preguntas»: 8.620 active, 454 of them DIAN
+  and SENA), and shall not call the questions «calibradas» while calibration waits for real use.
+- **FR-056** [CHANGE]: The public page shall not name the public contests (DIAN, SENA), and signing
+  up shall not offer «Concursos» as a level, until the team brings them back.
+
 Delivery UE — the diagnostic in class:
 
 - **FR-020f** [CHANGE]: Leaving a diagnostic once a question was answered or passed shall ask first
@@ -1518,6 +1527,8 @@ match the scenarios' text.
 | FR-052 | UD | `frontend/e2e/teacher-functions.spec.ts › el grupo muestra el nombre del curso y uno nuevo se abre al crearlo (FR-052)` |
 | FR-053 | UG | `frontend/e2e/more-functions.spec.ts › el código activado nombra la materia por su nombre (FR-053)`<br>`frontend/e2e/more-functions.spec.ts › al matricularse, solo espera el botón que se tocó (FR-053)` |
 | FR-054 | UG | `frontend/e2e/more-functions.spec.ts › si no carga, el aviso trae el botón para reintentar (FR-054)` |
+| FR-055 | UL | `frontend/e2e/landing-copy.spec.ts › la portada da la cifra de preguntas de hoy, sin «calibradas» (FR-055)`<br>`frontend/e2e/landing-copy.spec.ts › la entrada da la misma cifra y el registro no ofrece «Concursos» (FR-055, FR-056)` |
+| FR-056 | UL | `frontend/e2e/landing-copy.spec.ts › la portada no ofrece los concursos (FR-056)`<br>`frontend/e2e/landing-copy.spec.ts › la entrada da la misma cifra y el registro no ofrece «Concursos» (FR-055, FR-056)` |
 | FR-020f | UE | `frontend/e2e/student-functions.spec.ts › salir con el diagnóstico empezado pregunta antes (FR-020f)`<br>`frontend/e2e/student-functions.spec.ts › si la materia no carga, ofrece reintentar o volver (FR-020f)` |
 | FR-020e | UF | `frontend/e2e/screens-fixes.spec.ts › ofrece «No lo sé» y no un «Saltar» que hace lo mismo (FR-020e)` |
 | FR-028y | UC | `frontend/e2e/class-screens.spec.ts › con matrículas abre en «Mis matrículas»; sin ninguna, en «Explorar» (FR-028y)`<br>`frontend/e2e/f1-catalogue.spec.ts › Un curso por invitación solo aparece en Mis matrículas (FR-028l)` |

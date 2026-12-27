@@ -34,6 +34,9 @@ type Mode = "login" | "signup";
 type Role = "student" | "teacher";
 /** Nivel del diseño → education_level del backend (secundaria = colegio). */
 type DesignLevel = "secundaria" | "universidad" | "semillero" | "concursos";
+
+/** Spec 001 FR-056: the public contests (DIAN, SENA) are hidden for now; true brings them back. */
+const SHOW_CONTESTS = false;
 type Bi = { es: string; en: string };
 
 const LEVEL_MAP: Record<DesignLevel, "colegio" | "universidad" | "semillero" | "concursos"> = {
@@ -328,7 +331,7 @@ export function Login() {
             <div className="brand-stats">
               <div>
                 <div className="n">
-                  <span className="a">+1.900</span>
+                  <span className="a">+8.100</span>
                 </div>
                 <div className="l">{t({ es: "preguntas", en: "questions" })}</div>
               </div>
@@ -554,11 +557,14 @@ export function Login() {
                             <b>{t({ es: "Semillero", en: "Semillero" })}</b>
                             <span className="d">{t({ es: "Grupo de talento", en: "Talent track" })}</span>
                           </button>
-                          <button type="button" className={level === "concursos" ? "on" : ""} onClick={() => setLevel("concursos")}>
-                            <span className="ico">🏆</span>
-                            <b>{t({ es: "Concursos", en: "Contests" })}</b>
-                            <span className="d">{t({ es: "DIAN, SENA y más", en: "DIAN, SENA & more" })}</span>
-                          </button>
+                          {/* Spec 001 FR-056: DIAN y SENA se ocultan por ahora (la docente del equipo, 2026-12-26). */}
+                          {SHOW_CONTESTS && (
+                            <button type="button" className={level === "concursos" ? "on" : ""} onClick={() => setLevel("concursos")}>
+                              <span className="ico">🏆</span>
+                              <b>{t({ es: "Concursos", en: "Contests" })}</b>
+                              <span className="d">{t({ es: "DIAN, SENA y más", en: "DIAN, SENA & more" })}</span>
+                            </button>
+                          )}
                         </div>
                       </div>
 
