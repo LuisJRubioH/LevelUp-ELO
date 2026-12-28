@@ -11974,10 +11974,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "La elipse $2x^2+3y^2=6$.",
-            "La recta $3x+2y=6$.",
             "La recta $2x+3y=6$.",
-            "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas."
+            "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas.",
+            "La recta $3x+2y=6$.",
+            "La elipse $2x^2+3y^2=6$."
         ],
         "correct_option": "La recta $2x+3y=6$.",
         "tags": [
@@ -12335,10 +12335,10 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
-            "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$",
+            "Ninguno: es una propiedad de los logaritmos",
             "$a=b=0$: los dos lados valen $0$",
             "$a=b=10$: los dos lados valen $2$",
-            "Ninguno: es una propiedad de los logaritmos"
+            "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$"
         ],
         "correct_option": "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$",
         "tags": [
@@ -12405,8 +12405,8 @@
         "options": [
             "Solo el primero, porque su ángulo es menor",
             "Los dos, porque sus ángulos están entre $0$ y $2\\pi$",
-            "Solo el segundo, porque está a $6$ km del faro y $6\\le8$",
-            "Ninguno, porque el segundo está en el tercer cuadrante"
+            "Ninguno, porque el segundo está en el tercer cuadrante",
+            "Solo el segundo, porque está a $6$ km del faro y $6\\le8$"
         ],
         "correct_option": "Solo el segundo, porque está a $6$ km del faro y $6\\le8$",
         "tags": [
@@ -17890,9 +17890,9 @@
         "subtopic": "principio del palomar",
         "options": [
             "Algunos de ellos seguidos en la lista suman un múltiplo de $10$",
+            "Todos juntos suman un múltiplo de 10",
             "Dos de ellos son iguales",
-            "Dos de ellos suman un múltiplo de 10",
-            "Todos juntos suman un múltiplo de 10"
+            "Dos de ellos suman un múltiplo de 10"
         ],
         "correct_option": "Algunos de ellos seguidos en la lista suman un múltiplo de $10$"
     },
@@ -20693,8 +20693,8 @@
         "options": [
             "Los estudiantes del club que no son de grado 11 juegan dominó",
             "Hay estudiantes de grado 11 que juegan dominó",
-            "Los que juegan dominó no son de grado 11",
-            "Todos los de grado 11 del club juegan ajedrez"
+            "Todos los de grado 11 del club juegan ajedrez",
+            "Los que juegan dominó no son de grado 11"
         ],
         "correct_option": "Los estudiantes del club que no son de grado 11 juegan dominó"
     },
@@ -20901,10 +20901,10 @@
         "topic": "Lógica y razonamiento",
         "subtopic": "proposiciones y verdad",
         "options": [
-            "Al menos un invitado llegó a las $8$ o después",
             "Ningún invitado llegó antes de las $8$",
             "Algún invitado llegó antes de las $8$",
-            "Todos los invitados llegaron después de las $8$"
+            "Todos los invitados llegaron después de las $8$",
+            "Al menos un invitado llegó a las $8$ o después"
         ],
         "correct_option": "Al menos un invitado llegó a las $8$ o después"
     },

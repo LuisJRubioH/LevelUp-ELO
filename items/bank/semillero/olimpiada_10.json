@@ -15932,10 +15932,10 @@
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
-            "Dos personas saludaron a la misma cantidad de personas",
-            "Alguien no saludó a nadie",
+            "Todos saludaron a cantidades distintas",
             "Alguien saludó a todos",
-            "Todos saludaron a cantidades distintas"
+            "Alguien no saludó a nadie",
+            "Dos personas saludaron a la misma cantidad de personas"
         ],
         "correct_option": "Dos personas saludaron a la misma cantidad de personas"
     },
@@ -15960,9 +15960,9 @@
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
+            "Alguna suma vale 0",
             "Las ocho sumas son distintas",
             "Hay dos sumas iguales",
-            "Alguna suma vale 0",
             "Todas las sumas son pares"
         ],
         "correct_option": "Hay dos sumas iguales"
@@ -18522,9 +18522,9 @@
         "topic": "Lógica y razonamiento",
         "subtopic": "proposiciones y verdad",
         "options": [
-            "Algún estudiante del grupo reprobó algún examen",
             "Algún estudiante del grupo no aprobó ningún examen",
             "Ningún estudiante del grupo aprobó algún examen",
+            "Algún estudiante del grupo reprobó algún examen",
             "Todos los estudiantes del grupo reprobaron algún examen"
         ],
         "correct_option": "Algún estudiante del grupo no aprobó ningún examen"
@@ -18649,8 +18649,8 @@
         "subtopic": "casos y paridad",
         "options": [
             "El número de personas que dieron una cantidad impar de apretones es par",
-            "El número total de apretones es par",
             "El número de personas que dieron una cantidad par de apretones es par",
+            "El número total de apretones es par",
             "Todas las personas dieron la misma cantidad de apretones"
         ],
         "correct_option": "El número de personas que dieron una cantidad impar de apretones es par"

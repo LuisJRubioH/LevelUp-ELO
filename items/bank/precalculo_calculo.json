@@ -3348,10 +3348,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "La elipse $2x^2+3y^2=6$.",
-            "La recta $3x+2y=6$.",
             "La recta $2x+3y=6$.",
-            "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas."
+            "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas.",
+            "La recta $3x+2y=6$.",
+            "La elipse $2x^2+3y^2=6$."
         ],
         "correct_option": "La recta $2x+3y=6$.",
         "tags": [
@@ -3570,10 +3570,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
+            "Ninguna es exacta: para serlo, alguna medida tendría que dar $9{,}78$ justo.",
             "B es más precisa, porque su promedio queda más cerca del valor real.",
             "A es exacta, porque sus medidas casi no cambian.",
-            "A es precisa pero no exacta; B se acerca más al valor real en promedio, pero es poco precisa.",
-            "Ninguna es exacta: para serlo, alguna medida tendría que dar $9{,}78$ justo."
+            "A es precisa pero no exacta; B se acerca más al valor real en promedio, pero es poco precisa."
         ],
         "correct_option": "A es precisa pero no exacta; B se acerca más al valor real en promedio, pero es poco precisa.",
         "tags": [
@@ -3981,10 +3981,10 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
-            "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$",
+            "Ninguno: es una propiedad de los logaritmos",
             "$a=b=0$: los dos lados valen $0$",
             "$a=b=10$: los dos lados valen $2$",
-            "Ninguno: es una propiedad de los logaritmos"
+            "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$"
         ],
         "correct_option": "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$",
         "tags": [
@@ -4051,8 +4051,8 @@
         "options": [
             "Solo el primero, porque su ángulo es menor",
             "Los dos, porque sus ángulos están entre $0$ y $2\\pi$",
-            "Solo el segundo, porque está a $6$ km del faro y $6\\le8$",
-            "Ninguno, porque el segundo está en el tercer cuadrante"
+            "Ninguno, porque el segundo está en el tercer cuadrante",
+            "Solo el segundo, porque está a $6$ km del faro y $6\\le8$"
         ],
         "correct_option": "Solo el segundo, porque está a $6$ km del faro y $6\\le8$",
         "tags": [

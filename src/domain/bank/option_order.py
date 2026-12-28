@@ -14,7 +14,10 @@ import hashlib
 import re
 
 # An option that only makes sense after the others.
-_LAST = re.compile(r"anteriores|^\s*(Ninguna|Ninguno|Todas|Todos|Ambas|Ambos)\b", re.IGNORECASE)
+# «Ninguno: depende de la mesa» is an answer of its own and moves like the rest.
+_LAST = re.compile(
+    r"anteriores|^\s*(Ambas|Ambos)\b|^\s*(Ninguna|Ninguno|Todas|Todos)\s*\.?\s*$", re.IGNORECASE
+)
 
 
 def _stream(seed: str):
