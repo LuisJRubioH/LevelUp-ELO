@@ -2,7 +2,7 @@
   --n2-surface: color-mix(in srgb, var(--surface, #12121a) 92%, white 8%);
   --n2-line: color-mix(in srgb, var(--text, #f1f5f9) 14%, transparent);
   --n2-accent: var(--accent, #6c63ff);
-  --n2-teal: #2dd4bf;
+  --n2-teal: var(--accent-2, #a78bfa);
 }
 
 .n2-shell {
@@ -28,7 +28,7 @@
 .n2-hero h1 {
   max-width: 12ch;
   margin: 0;
-  font-size: clamp(2rem, 5vw, 4.4rem);
+  font-size: clamp(30px, 5vw, 40px);
   line-height: 1;
   letter-spacing: 0;
 }
@@ -217,7 +217,7 @@
 .n2-story-card h2,
 .n2-basket-demo h2 {
   margin: 0;
-  font-size: clamp(1.35rem, 3vw, 2rem);
+  font-size: clamp(20px, 3vw, 30px);
   line-height: 1.12;
 }
 
@@ -352,7 +352,7 @@
 
 .n2-situation h2 {
   margin: 8px 0 12px;
-  font-size: 1.05rem;
+  font-size: 16px;
   line-height: 1.35;
 }
 
@@ -437,7 +437,7 @@ html.light .n2-situation input {
     color-mix(in srgb, var(--n2-teal) 9%, transparent) 0 8px,
     transparent 8px 16px
   );
-  font: 800 13px/1.3 var(--font-display, "Poppins", sans-serif);
+  font: 800 14px/1.3 var(--font-display, "Poppins", sans-serif);
 }
 
 .n2-image-slot:has(img) {
@@ -465,7 +465,7 @@ html.light .n2-situation input {
   overflow-x: auto;
   border-radius: var(--radius-sm, 12px);
   background: color-mix(in srgb, var(--n2-accent) 13%, transparent);
-  font-size: clamp(18px, 2.6vw, 24px);
+  font-size: clamp(20px, 2.6vw, 24px);
 }
 
 /* Ejemplos resueltos del piloto: dos columnas; la trampa baja a una columna ancha. */
@@ -497,7 +497,7 @@ html.light .n2-situation input {
 }
 .n2-closure-head > span {
   color: var(--n2-teal);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -505,7 +505,7 @@ html.light .n2-situation input {
 .n2-closure-head h2 {
   margin: 8px 0 6px;
   font-family: var(--font-display, "Poppins", sans-serif);
-  font-size: clamp(22px, 3vw, 32px);
+  font-size: clamp(24px, 3vw, 30px);
   line-height: 1.1;
 }
 .n2-closure-head p { margin: 0 0 16px; color: var(--dim, #94a3b8); line-height: 1.6; }
@@ -529,14 +529,14 @@ html.light .n2-situation input {
   justify-self: start;
   padding: 4px 10px;
   border-radius: 999px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   text-transform: uppercase;
 }
 .n2-closure-badge.yes { color: #052e16; background: var(--color-ok, #22c55e); }
 .n2-closure-badge.no { color: #450a0a; background: var(--color-wrong, #ef4444); }
 .n2-closure-badge.partial { color: #422006; background: var(--color-warn, #f59e0b); }
-.n2-closure-latex { overflow-x: auto; font-size: clamp(15px, 2vw, 19px); }
+.n2-closure-latex { overflow-x: auto; font-size: clamp(16px, 2vw, 20px); }
 .n2-closure-note { color: var(--dim, #94a3b8); font-size: 14px; line-height: 1.5; }
 
 @media (max-width: 760px) {

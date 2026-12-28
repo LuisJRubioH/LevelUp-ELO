@@ -15,7 +15,7 @@
  */
 
 import { useEffect, useId, useState } from "react";
-import type { FormEvent } from "react";
+import type { FormEvent, ReactNode } from "react";
 import { useNavigate } from "react-router-dom";
 import { useQueryClient } from "@tanstack/react-query";
 import { authApi } from "../api/auth";
@@ -24,6 +24,7 @@ import { studentApi } from "../api/student";
 import { prepareClientForAccount } from "../lib/accountCleanup";
 import { homeFor, useAuthStore } from "../stores/authStore";
 import type { AuthUser } from "../stores/authStore";
+import { Icon } from "../components/ui/Icon";
 import "./Login.css";
 
 const KATIA_GIF = "/katia/correcto_compressed.webp";
@@ -48,7 +49,7 @@ const LEVEL_MAP: Record<DesignLevel, "colegio" | "universidad" | "semillero" | "
 
 interface FieldProps {
   label: string;
-  lead?: string;
+  lead?: ReactNode;
   type?: string;
   placeholder?: string;
   value: string;
@@ -428,7 +429,7 @@ export function Login() {
                     />
                     <Field
                       label={t({ es: "Contraseña", en: "Password" })}
-                      lead="🔒"
+                      lead={<Icon name="lock" size={18} />}
                       type="password"
                       placeholder="••••••••"
                       value={loginPw}
@@ -464,7 +465,7 @@ export function Login() {
                 <div className="fields">
                   <Field
                     label={t({ es: "Nombre de usuario", en: "Username" })}
-                    lead="👤"
+                    lead={<Icon name="user" size={18} />}
                     placeholder="ada.mateus"
                     value={suName}
                     onChange={setSuName}
@@ -477,7 +478,7 @@ export function Login() {
                   />
                   <Field
                     label={t({ es: "Correo", en: "Email" })}
-                    lead="✉"
+                    lead={<Icon name="mail" size={18} />}
                     type="email"
                     optional={t({ es: "opcional", en: "optional" })}
                     placeholder={t({ es: "tu@correo.com", en: "you@email.com" })}
@@ -493,14 +494,14 @@ export function Login() {
                     <label>{t({ es: "Soy…", en: "I am a…" })}</label>
                     <div className="role-seg">
                       <button type="button" className={role === "student" ? "on" : ""} onClick={() => setRole("student")}>
-                        <span className="ico">🎯</span>
+                        <span className="ico"><Icon name="target" size={22} /></span>
                         <span className="rl">
                           <b>{t({ es: "Estudiante", en: "Student" })}</b>
                           <span>{t({ es: "Quiero subir de rango", en: "I want to rank up" })}</span>
                         </span>
                       </button>
                       <button type="button" className={role === "teacher" ? "on" : ""} onClick={() => setRole("teacher")}>
-                        <span className="ico">🛡️</span>
+                        <span className="ico"><Icon name="shield" size={22} /></span>
                         <span className="rl">
                           <b>{t({ es: "Docente", en: "Teacher" })}</b>
                           <span>{t({ es: "Gestiono un grupo", en: "I manage a group" })}</span>
@@ -511,7 +512,7 @@ export function Login() {
 
                   {role === "teacher" && (
                     <div className="teacher-notice" role="note">
-                      <span className="tn-ico">🛡️</span>
+                      <span className="tn-ico"><Icon name="shield" size={20} /></span>
                       <div className="tn-body">
                         <b>{t({ es: "Las cuentas docentes se verifican", en: "Teacher accounts are verified" })}</b>
                         <p>
@@ -528,7 +529,7 @@ export function Login() {
                     <>
                       <Field
                         label={t({ es: "Tu nombre", en: "Your name" })}
-                        lead="🪪"
+                        lead={<Icon name="badge" size={18} />}
                         placeholder={t({ es: "Como te verán tus compañeros", en: "As classmates will see you" })}
                         value={suDisplay}
                         onChange={setSuDisplay}
@@ -543,24 +544,24 @@ export function Login() {
                         <label>{t({ es: "Nivel educativo", en: "Education level" })}</label>
                         <div className="level-seg">
                           <button type="button" className={level === "secundaria" ? "on" : ""} onClick={() => setLevel("secundaria")}>
-                            <span className="ico">📘</span>
+                            <span className="ico"><Icon name="book" size={20} /></span>
                             <b>{t({ es: "Secundaria", en: "Secondary" })}</b>
                             <span className="d">{t({ es: "Bachillerato", en: "High school" })}</span>
                           </button>
                           <button type="button" className={level === "universidad" ? "on" : ""} onClick={() => setLevel("universidad")}>
-                            <span className="ico">🎓</span>
+                            <span className="ico"><Icon name="student" size={20} /></span>
                             <b>{t({ es: "Universidad", en: "University" })}</b>
                             <span className="d">{t({ es: "Pregrado y más", en: "Undergrad & up" })}</span>
                           </button>
                           <button type="button" className={level === "semillero" ? "on" : ""} onClick={() => setLevel("semillero")}>
-                            <span className="ico">🌱</span>
+                            <span className="ico"><Icon name="sprout" size={20} /></span>
                             <b>{t({ es: "Semillero", en: "Semillero" })}</b>
                             <span className="d">{t({ es: "Grupo de talento", en: "Talent track" })}</span>
                           </button>
                           {/* Spec 001 FR-056: DIAN y SENA se ocultan por ahora (la docente del equipo, 2026-12-26). */}
                           {SHOW_CONTESTS && (
                             <button type="button" className={level === "concursos" ? "on" : ""} onClick={() => setLevel("concursos")}>
-                              <span className="ico">🏆</span>
+                              <span className="ico"><Icon name="trophy" size={20} /></span>
                               <b>{t({ es: "Concursos", en: "Contests" })}</b>
                               <span className="d">{t({ es: "DIAN, SENA y más", en: "DIAN, SENA & more" })}</span>
                             </button>
@@ -598,7 +599,7 @@ export function Login() {
                   <div className="fields two">
                     <Field
                       label={t({ es: "Contraseña", en: "Password" })}
-                      lead="🔒"
+                      lead={<Icon name="lock" size={18} />}
                       type="password"
                       placeholder="••••••••"
                       value={suPw}
@@ -612,7 +613,7 @@ export function Login() {
                     />
                     <Field
                       label={t({ es: "Confirmar contraseña", en: "Confirm password" })}
-                      lead="🔒"
+                      lead={<Icon name="lock" size={18} />}
                       type="password"
                       placeholder="••••••••"
                       value={suPw2}
@@ -658,7 +659,6 @@ export function Login() {
                         ? { es: "Entrar a Oulad", en: "Enter Oulad" }
                         : { es: "Crear mi cuenta", en: "Create my account" }
                     )}
-                <span className="arr">→</span>
               </button>
 
               {/* Spec 004 FR-099: Google and Microsoft sign-in do not exist yet, so the screen offers

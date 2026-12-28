@@ -14,14 +14,15 @@
   --border-strong: rgba(255, 255, 255, 0.15);
   --text: #f3f4f8;
   --dim: #a9b0c0;
-  --mute: #6b7280;
-  --accent: #8b5cf6;
+  --mute: #858d9f;
+  --accent: #6c63ff;
   --accent-soft: #a78bfa;
-  --accent-2: #2dd4bf;
-  --accent-2-soft: #5eead4;
+  --accent-strong: #5b52e6;
+  --accent-2: #a78bfa;
+  --accent-2-soft: #c4b5fd;
   --gold: #ffd700;
-  --glow-a: rgba(139, 92, 246, 0.42);
-  --glow-b: rgba(45, 212, 191, 0.30);
+  --glow-a: rgba(108, 99, 255, 0.42);
+  --glow-b: rgba(167, 139, 250, 0.24);
   --font-body: "Inter", system-ui, sans-serif;
   --font-display: "Poppins", "Inter", sans-serif;
   --font-pixel: "Press Start 2P", monospace;
@@ -37,9 +38,11 @@ html.light .lue-auth {
   --border-strong: rgba(15, 23, 42, 0.17);
   --text: #10162a;
   --dim: #4a5568;
-  --mute: #8a93a6;
-  --glow-a: rgba(139, 92, 246, 0.18);
-  --glow-b: rgba(45, 212, 191, 0.16);
+  --mute: #636b7d;
+  --accent-2: #4f46e5;
+  --accent-2-soft: #6c63ff;
+  --glow-a: rgba(108, 99, 255, 0.18);
+  --glow-b: rgba(167, 139, 250, 0.16);
 }
 
 /* ---- the auth surface ---------------- */
@@ -88,7 +91,7 @@ html.light .lue-auth .auth-logo-dark { display: none; }
   background: none; border: none; color: var(--mute); padding: 8px 10px; cursor: pointer;
   font-family: inherit; transition: background .2s, color .2s;
 }
-.lue-auth .auth-lang button.on { background: var(--accent); color: #fff; }
+.lue-auth .auth-lang button.on { background: var(--accent-strong); color: #fff; }
 
 /* ============================================================ TABS */
 .lue-auth .auth-tabs {
@@ -116,11 +119,11 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 .lue-auth .auth-form > .social-row { margin-top: 11px; }
 .lue-auth .auth-form > .auth-switch { margin-top: 16px; }
 .lue-auth .auth-eyebrow {
-  font-family: var(--font-pixel); font-size: 9px; letter-spacing: .04em;
+  font-family: var(--font-pixel); font-size: 10px; letter-spacing: .04em;
   color: var(--accent-2); display: inline-flex; align-items: center; gap: 9px; margin-bottom: 14px;
 }
 .lue-auth .auth-eyebrow::before { content: ""; width: 18px; height: 2px; background: var(--accent-2); }
-.lue-auth .auth-title { font-family: var(--font-display); font-weight: 700; letter-spacing: -.025em; line-height: 1.05; font-size: 27px; margin: 0 0 8px; }
+.lue-auth .auth-title { font-family: var(--font-display); font-weight: 700; letter-spacing: -.025em; line-height: 1.05; font-size: 30px; margin: 0 0 8px; }
 .lue-auth .auth-title .em { font-style: italic; font-weight: 600; color: var(--accent-2); }
 .lue-auth .auth-sub { color: var(--dim); font-size: 14px; line-height: 1.55; margin: 0 0 22px; max-width: 42ch; }
 
@@ -131,7 +134,7 @@ html.light .lue-auth .auth-logo-dark { display: none; }
   font-size: 12px; font-weight: 600; color: var(--dim);
   display: flex; align-items: center; gap: 7px;
 }
-.lue-auth .field > label .opt { color: var(--mute); font-weight: 500; font-size: 11px; }
+.lue-auth .field > label .opt { color: var(--mute); font-weight: 500; font-size: 12px; }
 .lue-auth .input-wrap { position: relative; display: flex; align-items: center; }
 .lue-auth .input-wrap .lead {
   position: absolute; left: 13px; font-size: 14px; color: var(--mute);
@@ -153,7 +156,7 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 }
 .lue-auth .field .reveal-pw {
   position: absolute; right: 10px; background: none; border: none; cursor: pointer;
-  color: var(--mute); font-size: 11px; font-family: var(--font-body); font-weight: 600;
+  color: var(--mute); font-size: 12px; font-family: var(--font-body); font-weight: 600;
   padding: 5px 7px; border-radius: 6px; transition: color .2s, background .2s;
 }
 .lue-auth .field .reveal-pw:hover { color: var(--text); background: var(--surface-3); }
@@ -165,9 +168,9 @@ html.light .lue-auth .auth-logo-dark { display: none; }
   background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
   padding: 11px 12px; transition: border-color .2s, background .2s, box-shadow .2s;
 }
-.lue-auth .level-seg button .ico { font-size: 17px; margin-bottom: 3px; }
-.lue-auth .level-seg button b { font-family: var(--font-display); font-weight: 600; font-size: 13px; color: var(--text); }
-.lue-auth .level-seg button .d { font-size: 10.5px; color: var(--mute); line-height: 1.2; }
+.lue-auth .level-seg button .ico { display: inline-flex; color: var(--accent-2); margin-bottom: 3px; }
+.lue-auth .level-seg button b { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--text); }
+.lue-auth .level-seg button .d { font-size: 12px; color: var(--mute); line-height: 1.2; }
 .lue-auth .level-seg button.on {
   border-color: var(--accent-2); background: color-mix(in srgb, var(--accent-2) 12%, var(--surface-2));
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent-2) 40%, transparent);
@@ -192,8 +195,8 @@ html.light .lue-auth .auth-logo-dark { display: none; }
   border: 1px solid color-mix(in srgb, var(--gold) 34%, var(--border-strong));
   border-radius: var(--radius-sm); padding: 13px 14px;
 }
-.lue-auth .teacher-notice .tn-ico { font-size: 17px; flex: none; line-height: 1.2; }
-.lue-auth .teacher-notice .tn-body b { display: block; font-family: var(--font-display); font-weight: 600; font-size: 13px; color: var(--gold); margin-bottom: 4px; }
+.lue-auth .teacher-notice .tn-ico { display: inline-flex; flex: none; color: var(--gold); }
+.lue-auth .teacher-notice .tn-body b { display: block; font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--gold); margin-bottom: 4px; }
 .lue-auth .teacher-notice .tn-body p { margin: 0; font-size: 12px; line-height: 1.5; color: var(--dim); }
 
 /* role segmented control */
@@ -203,10 +206,10 @@ html.light .lue-auth .auth-logo-dark { display: none; }
   background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
   padding: 11px 13px; transition: border-color .2s, background .2s, box-shadow .2s;
 }
-.lue-auth .role-seg button .ico { font-size: 18px; flex: none; }
+.lue-auth .role-seg button .ico { display: inline-flex; flex: none; color: var(--accent-2); }
 .lue-auth .role-seg button .rl { display: flex; flex-direction: column; gap: 2px; }
-.lue-auth .role-seg button .rl b { font-family: var(--font-display); font-weight: 600; font-size: 13.5px; color: var(--text); }
-.lue-auth .role-seg button .rl span { font-size: 11px; color: var(--mute); }
+.lue-auth .role-seg button .rl b { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--text); }
+.lue-auth .role-seg button .rl span { font-size: 12px; color: var(--mute); }
 .lue-auth .role-seg button.on {
   border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface-2));
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent);
@@ -214,38 +217,38 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 
 /* helper row: remember + forgot */
 .lue-auth .auth-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 2px; }
-.lue-auth .check { display: inline-flex; align-items: center; gap: 9px; cursor: pointer; font-size: 12.5px; color: var(--dim); user-select: none; }
+.lue-auth .check { display: inline-flex; align-items: center; gap: 9px; cursor: pointer; font-size: 12px; color: var(--dim); user-select: none; }
 .lue-auth .check input { position: absolute; opacity: 0; width: 0; height: 0; }
 .lue-auth .check .box {
   width: 18px; height: 18px; border-radius: 6px; border: 1px solid var(--border-strong);
   background: var(--surface-2); display: grid; place-items: center; flex: none; transition: all .18s;
 }
-.lue-auth .check .box::after { content: "✓"; font-size: 11px; color: #fff; opacity: 0; transform: scale(.6); transition: all .18s; }
+.lue-auth .check .box::after { content: "✓"; font-size: 12px; color: #fff; opacity: 0; transform: scale(.6); transition: all .18s; }
 .lue-auth .check input:checked + .box { background: var(--accent); border-color: var(--accent); }
 .lue-auth .check input:checked + .box::after { opacity: 1; transform: none; }
 .lue-auth .check.terms { font-size: 12px; align-items: flex-start; }
 .lue-auth .check.terms .box { margin-top: 1px; }
 .lue-auth .check a { color: var(--accent-2); font-weight: 600; }
 .lue-auth .check a:hover { text-decoration: underline; }
-.lue-auth .link-forgot { font-size: 12.5px; font-weight: 600; color: var(--accent-2); cursor: pointer; background: none; border: none; padding: 0; font-family: var(--font-body); }
+.lue-auth .link-forgot { font-size: 12px; font-weight: 600; color: var(--accent-2); cursor: pointer; background: none; border: none; padding: 0; font-family: var(--font-body); }
 .lue-auth .link-forgot:hover { text-decoration: underline; }
 
 /* primary submit */
 .lue-auth .auth-submit {
   margin-top: 4px; width: 100%; cursor: pointer;
-  font-family: var(--font-body); font-weight: 700; font-size: 15px; color: #fff;
-  background: var(--accent); border: 1px solid transparent; border-radius: var(--radius-sm);
+  font-family: var(--font-body); font-weight: 700; font-size: 16px; color: #fff;
+  background: var(--accent-strong); border: 1px solid transparent; border-radius: var(--radius-sm);
   padding: 14px 18px; display: inline-flex; align-items: center; justify-content: center; gap: 9px;
   box-shadow: 0 14px 32px -12px var(--glow-a); transition: transform .15s, background .2s, box-shadow .25s;
 }
-.lue-auth .auth-submit:hover { background: var(--accent-soft); transform: translateY(-2px); box-shadow: 0 20px 44px -12px var(--glow-a); }
+.lue-auth .auth-submit:hover { background: #4f46e5; transform: translateY(-2px); box-shadow: 0 20px 44px -12px var(--glow-a); }
 .lue-auth .auth-submit:active { transform: translateY(0); }
 .lue-auth .auth-submit:disabled { opacity: .6; cursor: default; transform: none; box-shadow: none; }
 .lue-auth .auth-submit .arr { transition: transform .2s; }
 .lue-auth .auth-submit:hover .arr { transform: translateX(3px); }
 
 /* feedback message */
-.lue-auth .auth-msg { margin-top: 14px; font-size: 13px; line-height: 1.5; border-radius: var(--radius-sm); padding: 11px 13px; }
+.lue-auth .auth-msg { margin-top: 14px; font-size: 14px; line-height: 1.5; border-radius: var(--radius-sm); padding: 11px 13px; }
 .lue-auth .auth-msg.error { color: #fecaca; background: color-mix(in srgb, #ef4444 14%, transparent); border: 1px solid color-mix(in srgb, #ef4444 40%, transparent); }
 .lue-auth .auth-msg.info { color: var(--accent-2-soft); background: color-mix(in srgb, var(--accent-2) 12%, transparent); border: 1px solid color-mix(in srgb, var(--accent-2) 34%, transparent); }
 
@@ -255,7 +258,7 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 .lue-auth .social-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .lue-auth .social-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 9px; cursor: pointer;
-  font-family: var(--font-body); font-weight: 600; font-size: 13.5px; color: var(--text);
+  font-family: var(--font-body); font-weight: 600; font-size: 14px; color: var(--text);
   background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
   padding: 11px 14px; transition: border-color .2s, background .2s, transform .15s;
 }
@@ -264,10 +267,10 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 .lue-auth .social-btn svg { width: 17px; height: 17px; flex: none; display: block; }
 
 /* footer switch */
-.lue-auth .auth-switch { font-size: 13.5px; color: var(--dim); text-align: center; }
+.lue-auth .auth-switch { font-size: 14px; color: var(--dim); text-align: center; }
 .lue-auth .auth-switch button {
   background: none; border: none; cursor: pointer; padding: 0 0 0 5px;
-  font-family: var(--font-body); font-weight: 700; font-size: 13.5px; color: var(--accent-2);
+  font-family: var(--font-body); font-weight: 700; font-size: 14px; color: var(--accent-2);
 }
 .lue-auth .auth-switch button:hover { text-decoration: underline; }
 
@@ -292,9 +295,9 @@ html.light .lue-auth .auth-logo-dark { display: none; }
   display: flex; align-items: flex-end; justify-content: space-between; gap: 10px;
 }
 .lue-auth .katia-card .nameplate .who { font-family: var(--font-pixel); font-size: 10px; color: #fff; }
-.lue-auth .katia-card .nameplate .who small { display: block; font-family: var(--font-body); font-size: 10.5px; color: var(--accent-2); margin-top: 6px; }
+.lue-auth .katia-card .nameplate .who small { display: block; font-family: var(--font-body); font-size: 12px; color: #c4b5fd; margin-top: 6px; }
 .lue-auth .katia-card .hpbar { width: 116px; }
-.lue-auth .katia-card .hpbar .t { font-family: var(--font-pixel); font-size: 7px; color: var(--gold); margin-bottom: 5px; text-align: right; }
+.lue-auth .katia-card .hpbar .t { font-family: var(--font-pixel); font-size: 8px; color: var(--gold); margin-bottom: 5px; text-align: right; }
 .lue-auth .katia-card .hpbar .bar { height: 7px; border-radius: 4px; background: rgba(255,255,255,.14); overflow: hidden; }
 .lue-auth .katia-card .hpbar .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: 4px; }
 
@@ -316,14 +319,14 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 .lue-auth .brand-h {
   font-family: var(--font-display); font-weight: 700; letter-spacing: -.025em; line-height: 1.08;
   max-width: 34ch;
-  font-size: clamp(25px, 2vw, 32px); margin: clamp(20px, 3vh, 26px) 0 0;
+  font-size: clamp(24px, 2.4vw, 30px); margin: clamp(20px, 3vh, 26px) 0 0;
 }
 .lue-auth .brand-h .em { font-style: italic; font-weight: 600; color: var(--accent-2); }
 .lue-auth .brand-katia { width: min(100%, 760px); margin-top: auto; }
 .lue-auth .brand-stats { display: flex; gap: 26px; margin-top: 26px; }
-.lue-auth .brand-stats .n { font-family: var(--font-display); font-weight: 800; font-size: 22px; }
-.lue-auth .brand-stats .n .a { color: var(--accent); }
-.lue-auth .brand-stats .l { font-size: 11px; color: var(--mute); margin-top: 5px; }
+.lue-auth .brand-stats .n { font-family: var(--font-display); font-weight: 800; font-size: 24px; }
+.lue-auth .brand-stats .n .a { color: var(--accent-2); }
+.lue-auth .brand-stats .l { font-size: 12px; color: var(--mute); margin-top: 5px; }
 .lue-auth .form-panel {
   position: relative;
   display: flex;
@@ -355,7 +358,7 @@ html.light .lue-auth .auth-logo-dark { display: none; }
     padding: 30px 32px;
   }
   .lue-auth .brand-h {
-    font-size: clamp(23px, 2.6vw, 28px);
+    font-size: clamp(24px, 2.6vw, 30px);
   }
   .lue-auth .brand-stats {
     gap: 18px;
@@ -413,9 +416,12 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 .lue-auth :where(h1, h2) { text-wrap: balance; }
 .lue-auth :where(p) { text-wrap: pretty; }
 
+/* Spec 004: every control is at least 44 px tall, on desktop too. */
+.lue-auth :where(button, input, select) { min-height: 44px; }
+.lue-auth .input-wrap .pw-toggle, .lue-auth .input-wrap button { min-width: 44px; }
+
 @media (max-width: 700px) {
   .lue-auth .form-scroll { padding: 28px 20px 40px; }
-  .lue-auth :where(button, input, select) { min-height: 44px; }
   /* QA Q7: at 375 px the Spanish tabs and the language switch share one row. */
   .lue-auth .form-topbar { gap: 8px; }
   .lue-auth .auth-tabs button { padding-inline: 10px; }

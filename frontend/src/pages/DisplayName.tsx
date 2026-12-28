@@ -17,6 +17,7 @@ import { studentApi } from "../api/student";
 import { useAuthStore } from "../stores/authStore";
 import "./Login.css";
 import "./ChangePassword.css";
+import { Icon } from "../components/ui/Icon";
 
 export function DisplayName() {
   const navigate = useNavigate();
@@ -75,7 +76,7 @@ export function DisplayName() {
             <div className="field">
               <label htmlFor={inputId}>Tu nombre</label>
               <div className="input-wrap">
-                <span className="lead">🪪</span>
+                <span className="lead"><Icon name="badge" size={18} /></span>
                 <input
                   id={inputId}
                   value={locked ? (profile?.display_name ?? name) : name}
