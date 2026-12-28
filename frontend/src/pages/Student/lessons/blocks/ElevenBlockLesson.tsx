@@ -292,7 +292,7 @@ export function ElevenBlockLesson({
 
         {/* ── Zona 3 · TRAMPA — bloque 5c. Color e icono reservados ───── */}
         {trap && (
-          <LessonZone zone="trap" label="⚠ Error" ariaLabel="Trampa común">
+          <LessonZone zone="trap" label="⚠︎ Error" ariaLabel="Trampa común">
             <TrapExample example={trap} />
           </LessonZone>
         )}

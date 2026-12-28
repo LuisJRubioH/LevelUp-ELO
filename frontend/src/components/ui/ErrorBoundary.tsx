@@ -31,7 +31,7 @@ export class ErrorBoundary extends Component<Props, State> {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center gap-6 bg-[var(--canvas)] p-8 text-center">
         <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-red-500/10 text-3xl">
-          ⚠
+          ⚠︎
         </div>
         <div className="space-y-2">
           <h1 className="text-xl font-semibold text-[#F1F5F9]">

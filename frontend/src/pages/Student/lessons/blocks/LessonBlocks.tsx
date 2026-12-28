@@ -604,7 +604,7 @@ export function TrapExample({
   return (
     <article className="block-trap">
       <header>
-        <span aria-hidden="true">⚠</span>
+        <span aria-hidden="true">⚠︎</span>
         <div>
           <span>{example.eyebrow ?? "Trampa común"}</span>
           {example.title && <h3><MathText text={example.title} /></h3>}
