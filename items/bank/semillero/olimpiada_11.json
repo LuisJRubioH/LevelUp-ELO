@@ -19433,8 +19433,8 @@
         "correct_option": "$\\frac92(\\pi-\\sqrt3)$"
     },
     {
-        "id": "OLI11-PR-f54a0ab7fc",
-        "content": "Un cuadrado se divide en $16$ cuadrados más pequeños: $15$ de ellos tienen lado $1$ y el otro es más grande. ¿Cuál es el área del cuadrado grande?",
+        "id": "OLI11-PR-692f066fd2",
+        "content": "Un cuadrado se divide en $16$ cuadrados más pequeños: $15$ de ellos tienen lado $1$ y el otro es más grande. ¿Cuál es el área del cuadrado que se dividió?",
         "difficulty": 1400,
         "topic": "Geometría",
         "subtopic": "áreas y perímetros",
@@ -23729,5 +23729,20 @@
             "Ninguno"
         ],
         "correct_option": "$3$"
+    },
+    {
+        "id": "OLI11-PR-f54a0ab7fc",
+        "content": "Un cuadrado se divide en $16$ cuadrados más pequeños: $15$ de ellos tienen lado $1$ y el otro es más grande. ¿Cuál es el área del cuadrado grande?",
+        "difficulty": 1400,
+        "topic": "Geometría",
+        "subtopic": "áreas y perímetros",
+        "options": [
+            "$64$",
+            "$16$",
+            "$49$",
+            "$81$"
+        ],
+        "correct_option": "$64$",
+        "retired": true
     }
 ]
