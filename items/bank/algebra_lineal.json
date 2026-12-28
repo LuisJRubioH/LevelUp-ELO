@@ -5,10 +5,10 @@
         "difficulty": 600,
         "topic": "Álgebra Lineal",
         "options": [
-            "1",
-            "2",
             "3",
-            "4"
+            "4",
+            "2",
+            "1"
         ],
         "correct_option": "3"
     },
@@ -20,8 +20,8 @@
         "options": [
             "Sí",
             "No",
-            "Depende del campo",
-            "No hay suficiente información"
+            "No hay suficiente información",
+            "Depende del campo"
         ],
         "correct_option": "Sí"
     },
@@ -31,9 +31,9 @@
         "difficulty": 700,
         "topic": "Álgebra Lineal",
         "options": [
+            "2",
             "0",
             "1",
-            "2",
             "3"
         ],
         "correct_option": "3"
@@ -44,10 +44,10 @@
         "difficulty": 750,
         "topic": "Álgebra Lineal",
         "options": [
+            "1",
             "6",
             "5",
-            "0",
-            "1"
+            "0"
         ],
         "correct_option": "6"
     },
@@ -59,8 +59,8 @@
         "options": [
             "{(x,y): x=0}",
             "{(x,y): x=1}",
-            "{(x,y): $x^{2}$+$y^{2}$=1}",
-            "{(x,y): x>0}"
+            "{(x,y): x>0}",
+            "{(x,y): $x^{2}$+$y^{2}$=1}"
         ],
         "correct_option": "{(x,y): x=0}"
     },
@@ -84,9 +84,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "0",
-            "1",
             "2",
-            "3"
+            "3",
+            "1"
         ],
         "correct_option": "1"
     },
@@ -97,9 +97,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$\\mathbb{R}^{m}$",
-            "$\\mathbb{R}^{n}$",
+            "$\\mathbb{R}^{mn}$",
             "$\\mathbb{R}^{m+n}$",
-            "$\\mathbb{R}^{mn}$"
+            "$\\mathbb{R}^{n}$"
         ],
         "correct_option": "$\\mathbb{R}^{m}$"
     },
@@ -109,10 +109,10 @@
         "difficulty": 1000,
         "topic": "Álgebra Lineal",
         "options": [
+            "Solo si la dimensión es 3",
             "Sí",
-            "No",
             "Solo si el campo es real",
-            "Solo si la dimensión es 3"
+            "No"
         ],
         "correct_option": "Sí"
     },
@@ -123,9 +123,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$\\lambda^{2} - 5\\lambda + 6$",
-            "$\\lambda^{2} + 5\\lambda + 6$",
             "$\\lambda^{2} - 5\\lambda - 6$",
-            "$\\lambda^{2} + 5\\lambda - 6$"
+            "$\\lambda^{2} + 5\\lambda - 6$",
+            "$\\lambda^{2} + 5\\lambda + 6$"
         ],
         "correct_option": "$\\lambda^{2} - 5\\lambda + 6$"
     },
@@ -135,9 +135,9 @@
         "difficulty": 1100,
         "topic": "Álgebra Lineal",
         "options": [
+            "(x-2)(x-3)^2",
             "(x-2)(x-3)",
             "(x-2)^2(x-3)",
-            "(x-2)(x-3)^2",
             "(x-2)^2(x-3)^2"
         ],
         "correct_option": "(x-2)(x-3)"
@@ -145,13 +145,13 @@
     {
         "id": "q12",
         "content": "Para una matriz ortogonal Q, ¿cuál es el valor de $Q^{T}$ Q?",
-        "difficulty": 1150,
+        "difficulty": 900,
         "topic": "Álgebra Lineal",
         "options": [
+            "0",
             "I",
             "Q",
-            "$Q^{2}$",
-            "0"
+            "$Q^{2}$"
         ],
         "correct_option": "I"
     },
@@ -161,10 +161,10 @@
         "difficulty": 1200,
         "topic": "Álgebra Lineal",
         "options": [
-            "Simétricas",
-            "Cualquier matriz cuadrada",
+            "Diagonalizables",
             "Antisimétricas",
-            "Diagonalizables"
+            "Simétricas",
+            "Cualquier matriz cuadrada"
         ],
         "correct_option": "Simétricas"
     },
@@ -174,17 +174,17 @@
         "difficulty": 1250,
         "topic": "Álgebra Lineal",
         "options": [
-            "3",
-            "6",
+            "0",
             "9",
-            "0"
+            "3",
+            "6"
         ],
         "correct_option": "3"
     },
     {
         "id": "q15",
         "content": "¿Cuál de las siguientes es una transformación lineal?",
-        "difficulty": 1300,
+        "difficulty": 850,
         "topic": "Álgebra Lineal",
         "options": [
             "T(x)=Ax",
@@ -200,17 +200,17 @@
         "difficulty": 1350,
         "topic": "Álgebra Lineal",
         "options": [
-            "$A^{T}$ A",
-            "A $A^{T}$",
+            "$A^{-1}$",
+            "A + $A^{T}$",
             "A",
-            "A^{-1}"
+            "$A^{T}$ A"
         ],
         "correct_option": "$A^{T}$ A"
     },
     {
         "id": "q17",
         "content": "Si $A$ es una matriz $n \\times n$ con valores propios $\\lambda_i$, entonces la traza de $A$ es igual a:",
-        "difficulty": 1400,
+        "difficulty": 1000,
         "topic": "Álgebra Lineal",
         "options": [
             "$\\sum \\lambda_i$",
@@ -223,20 +223,20 @@
     {
         "id": "q18",
         "content": "La dimensión del núcleo (kernel) de una transformación lineal de $\\mathbb{R}^{5}$ a $\\mathbb{R}^{3}$ con rango 2 es:",
-        "difficulty": 1450,
+        "difficulty": 1050,
         "topic": "Álgebra Lineal",
         "options": [
-            "1",
+            "4",
             "2",
-            "3",
-            "4"
+            "1",
+            "3"
         ],
         "correct_option": "3"
     },
     {
         "id": "q19",
         "content": "Para una matriz definida positiva, todos sus valores propios son:",
-        "difficulty": 1500,
+        "difficulty": 1000,
         "topic": "Álgebra Lineal",
         "options": [
             "Positivos",
@@ -252,9 +252,9 @@
         "difficulty": 1550,
         "topic": "Álgebra Lineal",
         "options": [
-            "J2 ⊕ J1",
-            "J1 ⊕ J1 ⊕ J1",
             "J3",
+            "J1 ⊕ J1 ⊕ J1",
+            "J2 ⊕ J1",
             "J2 ⊕ J2"
         ],
         "correct_option": "J2 ⊕ J1"
@@ -265,10 +265,10 @@
         "difficulty": 600,
         "topic": "Álgebra Lineal",
         "options": [
-            "Compatible indeterminado",
+            "Homogéneo",
             "Compatible determinado",
             "Incompatible",
-            "Homogéneo"
+            "Compatible indeterminado"
         ],
         "correct_option": "Compatible indeterminado"
     },
@@ -278,10 +278,10 @@
         "difficulty": 620,
         "topic": "Álgebra Lineal",
         "options": [
-            "Incompatible",
-            "Compatible determinado",
+            "Homogéneo",
             "Compatible indeterminado",
-            "Homogéneo"
+            "Compatible determinado",
+            "Incompatible"
         ],
         "correct_option": "Incompatible"
     },
@@ -291,10 +291,10 @@
         "difficulty": 600,
         "topic": "Álgebra Lineal",
         "options": [
-            "$x=3, y=2$",
             "$x=2, y=3$",
-            "$x=4, y=1$",
-            "$x=1, y=4$"
+            "$x=3, y=2$",
+            "$x=1, y=4$",
+            "$x=4, y=1$"
         ],
         "correct_option": "$x=3, y=2$"
     },
@@ -304,9 +304,9 @@
         "difficulty": 650,
         "topic": "Álgebra Lineal",
         "options": [
+            "Infinitas soluciones",
             "Trivial ($x = 0$)",
             "Única no trivial",
-            "Infinitas soluciones",
             "Ninguna solución"
         ],
         "correct_option": "Trivial ($x = 0$)"
@@ -317,10 +317,10 @@
         "difficulty": 800,
         "topic": "Álgebra Lineal",
         "options": [
-            "Incompatible",
             "Compatible determinado",
-            "Compatible indeterminado",
-            "Homogéneo"
+            "Homogéneo",
+            "Incompatible",
+            "Compatible indeterminado"
         ],
         "correct_option": "Incompatible"
     },
@@ -330,9 +330,9 @@
         "difficulty": 700,
         "topic": "Álgebra Lineal",
         "options": [
+            "Simétrica",
             "Escalonada",
             "Diagonal",
-            "Simétrica",
             "Ortogonal"
         ],
         "correct_option": "Escalonada"
@@ -343,10 +343,10 @@
         "difficulty": 750,
         "topic": "Álgebra Lineal",
         "options": [
-            "Solución única",
             "Infinitas soluciones",
-            "Ninguna solución",
-            "Dos soluciones"
+            "Solución única",
+            "Dos soluciones",
+            "Ninguna solución"
         ],
         "correct_option": "Solución única"
     },
@@ -356,8 +356,8 @@
         "difficulty": 850,
         "topic": "Álgebra Lineal",
         "options": [
-            "Infinitas soluciones no triviales",
             "Solo la solución trivial",
+            "Infinitas soluciones no triviales",
             "Exactamente dos soluciones",
             "Ninguna solución"
         ],
@@ -369,10 +369,10 @@
         "difficulty": 950,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\text{rango}(A) = \\text{rango}([A|b])$",
             "$\\det(A) \\neq 0$",
-            "$\\text{rango}(A) = n$",
-            "$A$ es cuadrada"
+            "$\\text{rango}(A) = \\text{rango}([A|b])$",
+            "$A$ es cuadrada",
+            "$\\text{rango}(A) = n$"
         ],
         "correct_option": "$\\text{rango}(A) = \\text{rango}([A|b])$"
     },
@@ -382,10 +382,10 @@
         "difficulty": 900,
         "topic": "Álgebra Lineal",
         "options": [
-            "$A$ es cuadrada y $\\det(A) \\neq 0$",
             "$A$ es rectangular",
+            "$A$ es simétrica",
             "$\\det(A) = 0$",
-            "$A$ es simétrica"
+            "$A$ es cuadrada y $\\det(A) \\neq 0$"
         ],
         "correct_option": "$A$ es cuadrada y $\\det(A) \\neq 0$"
     },
@@ -397,8 +397,8 @@
         "options": [
             "Reemplazando la columna $i$ de $A$ por $b$",
             "Reemplazando la fila $i$ de $A$ por $b$",
-            "Eliminando la columna $i$",
-            "Eliminando la fila $i$"
+            "Eliminando la fila $i$",
+            "Eliminando la columna $i$"
         ],
         "correct_option": "Reemplazando la columna $i$ de $A$ por $b$"
     },
@@ -408,10 +408,10 @@
         "difficulty": 900,
         "topic": "Álgebra Lineal",
         "options": [
-            "$n - \\text{rango}(A)$",
             "$\\text{rango}(A)$",
             "$n$",
-            "$m - \\text{rango}(A)$"
+            "$m - \\text{rango}(A)$",
+            "$n - \\text{rango}(A)$"
         ],
         "correct_option": "$n - \\text{rango}(A)$"
     },
@@ -434,10 +434,10 @@
         "difficulty": 600,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\begin{pmatrix}6 & 8 \\\\ 10 & 12\\end{pmatrix}$",
             "$\\begin{pmatrix}5 & 12 \\\\ 21 & 32\\end{pmatrix}$",
-            "$\\begin{pmatrix}6 & 6 \\\\ 10 & 10\\end{pmatrix}$",
-            "$\\begin{pmatrix}4 & 4 \\\\ 4 & 4\\end{pmatrix}$"
+            "$\\begin{pmatrix}4 & 4 \\\\ 4 & 4\\end{pmatrix}$",
+            "$\\begin{pmatrix}6 & 8 \\\\ 10 & 12\\end{pmatrix}$",
+            "$\\begin{pmatrix}6 & 6 \\\\ 10 & 10\\end{pmatrix}$"
         ],
         "correct_option": "$\\begin{pmatrix}6 & 8 \\\\ 10 & 12\\end{pmatrix}$"
     },
@@ -448,9 +448,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$\\begin{pmatrix}2 & 4 \\\\ 6 & 8\\end{pmatrix}$",
-            "$\\begin{pmatrix}1 & 4 \\\\ 3 & 8\\end{pmatrix}$",
+            "$\\begin{pmatrix}2 & 2 \\\\ 6 & 4\\end{pmatrix}$",
             "$\\begin{pmatrix}3 & 4 \\\\ 5 & 6\\end{pmatrix}$",
-            "$\\begin{pmatrix}2 & 2 \\\\ 6 & 4\\end{pmatrix}$"
+            "$\\begin{pmatrix}1 & 4 \\\\ 3 & 8\\end{pmatrix}$"
         ],
         "correct_option": "$\\begin{pmatrix}2 & 4 \\\\ 6 & 8\\end{pmatrix}$"
     },
@@ -460,10 +460,10 @@
         "difficulty": 650,
         "topic": "Álgebra Lineal",
         "options": [
-            "El número de columnas de $A$ es igual al número de filas de $B$",
-            "El número de filas de $A$ es igual al de $B$",
+            "$A$ y $B$ tienen la misma dimensión",
             "$A$ y $B$ son cuadradas",
-            "$A$ y $B$ tienen la misma dimensión"
+            "El número de columnas de $A$ es igual al número de filas de $B$",
+            "El número de filas de $A$ es igual al de $B$"
         ],
         "correct_option": "El número de columnas de $A$ es igual al número de filas de $B$"
     },
@@ -473,9 +473,9 @@
         "difficulty": 680,
         "topic": "Álgebra Lineal",
         "options": [
-            "$2 \\times 4$",
-            "$3 \\times 3$",
             "$2 \\times 3$",
+            "$3 \\times 3$",
+            "$2 \\times 4$",
             "$4 \\times 2$"
         ],
         "correct_option": "$2 \\times 4$"
@@ -486,10 +486,10 @@
         "difficulty": 700,
         "topic": "Álgebra Lineal",
         "options": [
-            "No, en general",
-            "Siempre",
+            "Solo si son diagonales",
             "Solo si son simétricas",
-            "Solo si son diagonales"
+            "Siempre",
+            "No, en general"
         ],
         "correct_option": "No, en general"
     },
@@ -499,10 +499,10 @@
         "difficulty": 750,
         "topic": "Álgebra Lineal",
         "options": [
-            "$B^T A^T$",
             "$A^T B^T$",
             "$(AB)$",
-            "$B A^T$"
+            "$B A^T$",
+            "$B^T A^T$"
         ],
         "correct_option": "$B^T A^T$"
     },
@@ -512,10 +512,10 @@
         "difficulty": 720,
         "topic": "Álgebra Lineal",
         "options": [
-            "$A$",
             "$A^T$",
+            "$I$",
             "$A^2$",
-            "$I$"
+            "$A$"
         ],
         "correct_option": "$A$"
     },
@@ -526,8 +526,8 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$B^{-1}A^{-1}$",
-            "$A^{-1}B^{-1}$",
             "$(AB)^T$",
+            "$A^{-1}B^{-1}$",
             "$A^{-1} + B^{-1}$"
         ],
         "correct_option": "$B^{-1}A^{-1}$"
@@ -538,9 +538,9 @@
         "difficulty": 900,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\begin{pmatrix}7 & -2 \\\\ -3 & 1\\end{pmatrix}$",
             "$\\begin{pmatrix}7 & 2 \\\\ 3 & 1\\end{pmatrix}$",
             "$\\begin{pmatrix}1 & -2 \\\\ -3 & 7\\end{pmatrix}$",
+            "$\\begin{pmatrix}7 & -2 \\\\ -3 & 1\\end{pmatrix}$",
             "$\\frac{1}{7}\\begin{pmatrix}7 & -2 \\\\ -3 & 1\\end{pmatrix}$"
         ],
         "correct_option": "$\\begin{pmatrix}7 & -2 \\\\ -3 & 1\\end{pmatrix}$"
@@ -553,8 +553,8 @@
         "options": [
             "$\\det(A) \\neq 0$",
             "$\\det(A) = 0$",
-            "$A$ es simétrica",
-            "$A$ tiene rango 1"
+            "$A$ tiene rango 1",
+            "$A$ es simétrica"
         ],
         "correct_option": "$\\det(A) \\neq 0$"
     },
@@ -564,10 +564,10 @@
         "difficulty": 850,
         "topic": "Álgebra Lineal",
         "options": [
-            "$A^2 = A$",
             "$A^2 = I$",
-            "$A^T = A$",
-            "$A^2 = 0$"
+            "$A^2 = A$",
+            "$A^2 = 0$",
+            "$A^T = A$"
         ],
         "correct_option": "$A^2 = A$"
     },
@@ -577,10 +577,10 @@
         "difficulty": 860,
         "topic": "Álgebra Lineal",
         "options": [
+            "$A^T = A^{-1}$",
             "$A^2 = I$",
             "$A^2 = A$",
-            "$A^2 = 0$",
-            "$A^T = A^{-1}$"
+            "$A^2 = 0$"
         ],
         "correct_option": "$A^2 = I$"
     },
@@ -590,10 +590,10 @@
         "difficulty": 900,
         "topic": "Álgebra Lineal",
         "options": [
-            "$A^k = 0$",
             "$A^k = I$",
+            "$A^k = kA$",
             "$A^k = A$",
-            "$A^k = kA$"
+            "$A^k = 0$"
         ],
         "correct_option": "$A^k = 0$"
     },
@@ -603,10 +603,10 @@
         "difficulty": 650,
         "topic": "Álgebra Lineal",
         "options": [
-            "$15$",
             "$12$",
             "$10$",
-            "$8$"
+            "$8$",
+            "$15$"
         ],
         "correct_option": "$15$"
     },
@@ -617,9 +617,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "Siempre (cuando ambos productos existen)",
-            "Solo si $A$ y $B$ son cuadradas",
+            "Nunca",
             "Solo si $A = B$",
-            "Nunca"
+            "Solo si $A$ y $B$ son cuadradas"
         ],
         "correct_option": "Siempre (cuando ambos productos existen)"
     },
@@ -629,10 +629,10 @@
         "difficulty": 800,
         "topic": "Álgebra Lineal",
         "options": [
-            "Verdadero",
             "Falso",
+            "Solo para matrices invertibles",
             "Solo para matrices cuadradas",
-            "Solo para matrices invertibles"
+            "Verdadero"
         ],
         "correct_option": "Verdadero"
     },
@@ -642,10 +642,10 @@
         "difficulty": 700,
         "topic": "Álgebra Lineal",
         "options": [
-            "$24$",
+            "$30$",
             "$12$",
             "$6$",
-            "$30$"
+            "$24$"
         ],
         "correct_option": "$24$"
     },
@@ -656,9 +656,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "El producto de los elementos de la diagonal",
+            "Siempre 1",
             "La suma de los elementos de la diagonal",
-            "El producto de todos los elementos",
-            "Siempre 1"
+            "El producto de todos los elementos"
         ],
         "correct_option": "El producto de los elementos de la diagonal"
     },
@@ -682,9 +682,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$k$",
+            "$k^n$",
             "$k^2$",
-            "$1/k$",
-            "$k^n$"
+            "$1/k$"
         ],
         "correct_option": "$k$"
     },
@@ -695,9 +695,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$k^n \\det(A)$",
-            "$k \\det(A)$",
             "$k^2 \\det(A)$",
-            "$\\det(A)$"
+            "$\\det(A)$",
+            "$k \\det(A)$"
         ],
         "correct_option": "$k^n \\det(A)$"
     },
@@ -707,8 +707,8 @@
         "difficulty": 800,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\det(A) \\cdot \\det(B)$",
             "$\\det(A) + \\det(B)$",
+            "$\\det(A) \\cdot \\det(B)$",
             "$\\det(A + B)$",
             "$\\det(A) / \\det(B)$"
         ],
@@ -720,10 +720,10 @@
         "difficulty": 720,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\det(A)$",
+            "$\\det(A)^2$",
             "$-\\det(A)$",
             "$1/\\det(A)$",
-            "$\\det(A)^2$"
+            "$\\det(A)$"
         ],
         "correct_option": "$\\det(A)$"
     },
@@ -733,10 +733,10 @@
         "difficulty": 850,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\frac{1}{\\det(A)}$",
-            "$\\det(A)$",
+            "$\\det(A)^2$",
             "$-\\det(A)$",
-            "$\\det(A)^2$"
+            "$\\frac{1}{\\det(A)}$",
+            "$\\det(A)$"
         ],
         "correct_option": "$\\frac{1}{\\det(A)}$"
     },
@@ -746,10 +746,10 @@
         "difficulty": 700,
         "topic": "Álgebra Lineal",
         "options": [
-            "$0$",
+            "Depende de $A$",
             "$1$",
-            "$-1$",
-            "Depende de $A$"
+            "$0$",
+            "$-1$"
         ],
         "correct_option": "$0$"
     },
@@ -759,10 +759,10 @@
         "difficulty": 850,
         "topic": "Álgebra Lineal",
         "options": [
-            "$0$",
-            "$1$",
             "$-6$",
-            "$3$"
+            "$1$",
+            "$3$",
+            "$0$"
         ],
         "correct_option": "$0$"
     },
@@ -785,10 +785,10 @@
         "difficulty": 900,
         "topic": "Álgebra Lineal",
         "options": [
-            "$a_{11}C_{11} + a_{12}C_{12} + a_{13}C_{13}$",
             "$a_{11}a_{22}a_{33}$",
-            "$a_{11}C_{11} - a_{12}C_{12} + a_{13}C_{13}$",
-            "$a_{11} + a_{12} + a_{13}$"
+            "$a_{11}C_{11} + a_{12}C_{12} + a_{13}C_{13}$",
+            "$a_{11} + a_{12} + a_{13}$",
+            "$a_{11}C_{11} - a_{12}C_{12} + a_{13}C_{13}$"
         ],
         "correct_option": "$a_{11}C_{11} + a_{12}C_{12} + a_{13}C_{13}$"
     },
@@ -798,9 +798,9 @@
         "difficulty": 920,
         "topic": "Álgebra Lineal",
         "options": [
-            "$(-1)^{i+j} M_{ij}$",
-            "$M_{ij}$",
             "$(-1)^{ij} M_{ij}$",
+            "$M_{ij}$",
+            "$(-1)^{i+j} M_{ij}$",
             "$(-1)^{i-j} M_{ij}$"
         ],
         "correct_option": "$(-1)^{i+j} M_{ij}$"
@@ -811,9 +811,9 @@
         "difficulty": 700,
         "topic": "Álgebra Lineal",
         "options": [
-            "El conjunto de polinomios de grado $\\leq n$",
-            "El conjunto de polinomios de grado exactamente $n$",
             "El conjunto $\\{(x,y) : x > 0\\}$",
+            "El conjunto de polinomios de grado exactamente $n$",
+            "El conjunto de polinomios de grado $\\leq n$",
             "El conjunto $\\{(x,y) : x + y = 1\\}$"
         ],
         "correct_option": "El conjunto de polinomios de grado $\\leq n$"
@@ -824,10 +824,10 @@
         "difficulty": 650,
         "topic": "Álgebra Lineal",
         "options": [
-            "El vector cero",
-            "Al menos dos vectores",
+            "Una base ortonormal",
             "Un vector unitario",
-            "Una base ortonormal"
+            "El vector cero",
+            "Al menos dos vectores"
         ],
         "correct_option": "El vector cero"
     },
@@ -838,9 +838,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$4$",
-            "$3$",
             "$5$",
-            "$\\infty$"
+            "$\\infty$",
+            "$3$"
         ],
         "correct_option": "$4$"
     },
@@ -850,8 +850,8 @@
         "difficulty": 700,
         "topic": "Álgebra Lineal",
         "options": [
-            "$4$",
             "$2$",
+            "$4$",
             "$3$",
             "$1$"
         ],
@@ -863,9 +863,9 @@
         "difficulty": 1000,
         "topic": "Álgebra Lineal",
         "options": [
+            "$\\frac{n(n-1)}{2}$",
             "$\\frac{n(n+1)}{2}$",
             "$n^2$",
-            "$\\frac{n(n-1)}{2}$",
             "$n$"
         ],
         "correct_option": "$\\frac{n(n+1)}{2}$"
@@ -876,10 +876,10 @@
         "difficulty": 1100,
         "topic": "Álgebra Lineal",
         "options": [
-            "$2$",
-            "$3$",
             "$5$",
-            "$8$"
+            "$3$",
+            "$8$",
+            "$2$"
         ],
         "correct_option": "$2$"
     },
@@ -889,10 +889,10 @@
         "difficulty": 650,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\{(1,0,0), (0,1,0), (0,0,1)\\}$",
             "$\\{(1,1,1), (0,1,0), (0,0,1)\\}$",
             "$\\{(1,0,0), (0,1,0)\\}$",
-            "$\\{(1,0,0), (1,1,0), (1,1,1)\\}$"
+            "$\\{(1,0,0), (1,1,0), (1,1,1)\\}$",
+            "$\\{(1,0,0), (0,1,0), (0,0,1)\\}$"
         ],
         "correct_option": "$\\{(1,0,0), (0,1,0), (0,0,1)\\}$"
     },
@@ -902,9 +902,9 @@
         "difficulty": 750,
         "topic": "Álgebra Lineal",
         "options": [
-            "$1$",
             "$2$",
             "$0$",
+            "$1$",
             "$3$"
         ],
         "correct_option": "$1$"
@@ -928,10 +928,10 @@
         "difficulty": 650,
         "topic": "Álgebra Lineal",
         "options": [
-            "Linealmente dependiente",
-            "Linealmente independiente",
             "Base de $\\mathbb{R}^2$",
-            "Ortogonal"
+            "Linealmente dependiente",
+            "Ortogonal",
+            "Linealmente independiente"
         ],
         "correct_option": "Linealmente dependiente"
     },
@@ -942,8 +942,8 @@
         "topic": "Álgebra Lineal",
         "options": [
             "Existe una combinación lineal no trivial igual a cero",
-            "Todos son el vector cero",
             "Son ortogonales entre sí",
+            "Todos son el vector cero",
             "Generan $\\mathbb{R}^n$"
         ],
         "correct_option": "Existe una combinación lineal no trivial igual a cero"
@@ -954,10 +954,10 @@
         "difficulty": 800,
         "topic": "Álgebra Lineal",
         "options": [
-            "Linealmente dependiente",
-            "Linealmente independiente",
             "Una base",
-            "Ortogonal"
+            "Linealmente independiente",
+            "Ortogonal",
+            "Linealmente dependiente"
         ],
         "correct_option": "Linealmente dependiente"
     },
@@ -967,9 +967,9 @@
         "difficulty": 950,
         "topic": "Álgebra Lineal",
         "options": [
-            "Funciones",
-            "Matrices",
             "Escalares",
+            "Matrices",
+            "Funciones",
             "Polinomios característicos"
         ],
         "correct_option": "Funciones"
@@ -980,9 +980,9 @@
         "difficulty": 800,
         "topic": "Álgebra Lineal",
         "options": [
-            "No",
-            "Sí",
             "Solo dos de ellos lo son",
+            "Sí",
+            "No",
             "Depende del campo"
         ],
         "correct_option": "No"
@@ -993,10 +993,10 @@
         "difficulty": 750,
         "topic": "Álgebra Lineal",
         "options": [
+            "Columnas",
             "Columnas (o filas) linealmente independientes",
             "Elementos no nulos",
-            "Filas",
-            "Columnas"
+            "Filas"
         ],
         "correct_option": "Columnas (o filas) linealmente independientes"
     },
@@ -1006,10 +1006,10 @@
         "difficulty": 1100,
         "topic": "Álgebra Lineal",
         "options": [
-            "Linealmente independientes",
-            "Linealmente dependientes",
+            "Ortogonales",
             "No se puede determinar",
-            "Ortogonales"
+            "Linealmente dependientes",
+            "Linealmente independientes"
         ],
         "correct_option": "Linealmente independientes"
     },
@@ -1021,8 +1021,8 @@
         "options": [
             "Ortonormal",
             "Ortogonal",
-            "Diagonal",
-            "Simétrico"
+            "Simétrico",
+            "Diagonal"
         ],
         "correct_option": "Ortonormal"
     },
@@ -1032,10 +1032,10 @@
         "difficulty": 950,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\frac{u \\cdot v}{v \\cdot v} v$",
-            "$\\frac{u \\cdot v}{\\|u\\|} v$",
+            "$\\frac{v}{\\|v\\|}$",
             "$u \\cdot v$",
-            "$\\frac{v}{\\|v\\|}$"
+            "$\\frac{u \\cdot v}{\\|u\\|} v$",
+            "$\\frac{u \\cdot v}{v \\cdot v} v$"
         ],
         "correct_option": "$\\frac{u \\cdot v}{v \\cdot v} v$"
     },
@@ -1045,10 +1045,10 @@
         "difficulty": 750,
         "topic": "Álgebra Lineal",
         "options": [
+            "Depende del dominio",
             "Sí",
-            "No",
             "Solo para vectores unitarios",
-            "Depende del dominio"
+            "No"
         ],
         "correct_option": "Sí"
     },
@@ -1059,9 +1059,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "No",
-            "Sí",
+            "Solo para escalares positivos",
             "Solo si $y = 0$",
-            "Solo para escalares positivos"
+            "Sí"
         ],
         "correct_option": "No"
     },
@@ -1072,9 +1072,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$0$",
-            "$1$",
             "$-1$",
-            "Depende de $T$"
+            "Depende de $T$",
+            "$1$"
         ],
         "correct_option": "$0$"
     },
@@ -1084,9 +1084,9 @@
         "difficulty": 1000,
         "topic": "Álgebra Lineal",
         "options": [
+            "$\\dim(V) = \\dim(\\ker T) \\cdot \\dim(\\text{Im}\\, T)$",
             "$\\dim(V) = \\dim(\\ker T) + \\dim(\\text{Im}\\, T)$",
             "$\\dim(W) = \\dim(\\ker T) + \\dim(\\text{Im}\\, T)$",
-            "$\\dim(V) = \\dim(\\ker T) \\cdot \\dim(\\text{Im}\\, T)$",
             "$\\dim(V) + \\dim(W) = \\dim(\\ker T)$"
         ],
         "correct_option": "$\\dim(V) = \\dim(\\ker T) + \\dim(\\text{Im}\\, T)$"
@@ -1097,10 +1097,10 @@
         "difficulty": 900,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\ker(T) = \\{0\\}$",
             "$\\text{Im}(T) = W$",
+            "$\\dim(\\ker T) = \\dim V$",
             "$T$ es sobreyectiva",
-            "$\\dim(\\ker T) = \\dim V$"
+            "$\\ker(T) = \\{0\\}$"
         ],
         "correct_option": "$\\ker(T) = \\{0\\}$"
     },
@@ -1110,10 +1110,10 @@
         "difficulty": 1000,
         "topic": "Álgebra Lineal",
         "options": [
-            "$\\begin{pmatrix}\\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta\\end{pmatrix}$",
-            "$\\begin{pmatrix}\\cos\\theta & \\sin\\theta \\\\ \\sin\\theta & \\cos\\theta\\end{pmatrix}$",
             "$\\begin{pmatrix}\\sin\\theta & \\cos\\theta \\\\ -\\cos\\theta & \\sin\\theta\\end{pmatrix}$",
-            "$\\begin{pmatrix}1 & \\theta \\\\ 0 & 1\\end{pmatrix}$"
+            "$\\begin{pmatrix}\\cos\\theta & \\sin\\theta \\\\ \\sin\\theta & \\cos\\theta\\end{pmatrix}$",
+            "$\\begin{pmatrix}1 & \\theta \\\\ 0 & 1\\end{pmatrix}$",
+            "$\\begin{pmatrix}\\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta\\end{pmatrix}$"
         ],
         "correct_option": "$\\begin{pmatrix}\\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta\\end{pmatrix}$"
     },
@@ -1124,9 +1124,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$\\begin{pmatrix}1 & 0 \\\\ 0 & -1\\end{pmatrix}$",
+            "$\\begin{pmatrix}-1 & 0 \\\\ 0 & -1\\end{pmatrix}$",
             "$\\begin{pmatrix}-1 & 0 \\\\ 0 & 1\\end{pmatrix}$",
-            "$\\begin{pmatrix}0 & 1 \\\\ 1 & 0\\end{pmatrix}$",
-            "$\\begin{pmatrix}-1 & 0 \\\\ 0 & -1\\end{pmatrix}$"
+            "$\\begin{pmatrix}0 & 1 \\\\ 1 & 0\\end{pmatrix}$"
         ],
         "correct_option": "$\\begin{pmatrix}1 & 0 \\\\ 0 & -1\\end{pmatrix}$"
     },
@@ -1136,10 +1136,10 @@
         "difficulty": 1150,
         "topic": "Álgebra Lineal",
         "options": [
-            "$P^{-1}AP$",
             "$PAP^{-1}$",
+            "$APA^{-1}$",
             "$P^TAP$",
-            "$APA^{-1}$"
+            "$P^{-1}AP$"
         ],
         "correct_option": "$P^{-1}AP$"
     },
@@ -1149,10 +1149,10 @@
         "difficulty": 1050,
         "topic": "Álgebra Lineal",
         "options": [
-            "$B = P^{-1}AP$",
-            "$B = A + P$",
             "$B = PA$",
-            "$B = A^T P$"
+            "$B = A^T P$",
+            "$B = P^{-1}AP$",
+            "$B = A + P$"
         ],
         "correct_option": "$B = P^{-1}AP$"
     },
@@ -1162,10 +1162,10 @@
         "difficulty": 1050,
         "topic": "Álgebra Lineal",
         "options": [
-            "Los mismos valores propios",
             "Los mismos vectores propios",
             "La misma inversa",
-            "La misma transpuesta"
+            "La misma transpuesta",
+            "Los mismos valores propios"
         ],
         "correct_option": "Los mismos valores propios"
     },
@@ -1176,9 +1176,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$\\det(A - \\lambda I) = 0$",
+            "$\\text{tr}(A) = \\lambda$",
             "$\\det(A + \\lambda I) = 0$",
-            "$\\det(A) = \\lambda$",
-            "$\\text{tr}(A) = \\lambda$"
+            "$\\det(A) = \\lambda$"
         ],
         "correct_option": "$\\det(A - \\lambda I) = 0$"
     },
@@ -1188,10 +1188,10 @@
         "difficulty": 800,
         "topic": "Álgebra Lineal",
         "options": [
-            "$4$ y $3$",
             "$1$ y $0$",
-            "$4$ y $1$",
-            "$3$ y $0$"
+            "$4$ y $3$",
+            "$3$ y $0$",
+            "$4$ y $1$"
         ],
         "correct_option": "$4$ y $3$"
     },
@@ -1201,10 +1201,10 @@
         "difficulty": 950,
         "topic": "Álgebra Lineal",
         "options": [
+            "$\\lambda + 1$",
             "$\\lambda^2$",
-            "$2\\lambda$",
             "$\\lambda$",
-            "$\\lambda + 1$"
+            "$2\\lambda$"
         ],
         "correct_option": "$\\lambda^2$"
     },
@@ -1214,9 +1214,9 @@
         "difficulty": 900,
         "topic": "Álgebra Lineal",
         "options": [
-            "Sí",
             "No",
             "Solo para matrices simétricas",
+            "Sí",
             "Solo para matrices $2 \\times 2$"
         ],
         "correct_option": "Sí"
@@ -1227,10 +1227,10 @@
         "difficulty": 900,
         "topic": "Álgebra Lineal",
         "options": [
-            "Reales",
-            "Positivos",
+            "Complejos",
             "Enteros",
-            "Complejos"
+            "Positivos",
+            "Reales"
         ],
         "correct_option": "Reales"
     },
@@ -1241,8 +1241,8 @@
         "topic": "Álgebra Lineal",
         "options": [
             "Tiene $n$ vectores propios linealmente independientes",
-            "$\\det(A) \\neq 0$",
             "Es simétrica",
+            "$\\det(A) \\neq 0$",
             "Todos sus valores propios son distintos"
         ],
         "correct_option": "Tiene $n$ vectores propios linealmente independientes"
@@ -1267,8 +1267,8 @@
         "topic": "Álgebra Lineal",
         "options": [
             "Ortogonales",
-            "Paralelos",
             "Iguales",
+            "Paralelos",
             "Linealmente dependientes"
         ],
         "correct_option": "Ortogonales"
@@ -1279,9 +1279,9 @@
         "difficulty": 1000,
         "topic": "Álgebra Lineal",
         "options": [
+            "El número de vectores propios",
             "Su multiplicidad como raíz del polinomio característico",
             "La dimensión del espacio propio",
-            "El número de vectores propios",
             "El valor de $\\lambda$"
         ],
         "correct_option": "Su multiplicidad como raíz del polinomio característico"
@@ -1293,9 +1293,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$\\dim(\\ker(A - \\lambda I))$",
+            "$n - \\lambda$",
             "La multiplicidad como raíz del polinomio característico",
-            "$\\text{rango}(A - \\lambda I)$",
-            "$n - \\lambda$"
+            "$\\text{rango}(A - \\lambda I)$"
         ],
         "correct_option": "$\\dim(\\ker(A - \\lambda I))$"
     },
@@ -1305,10 +1305,10 @@
         "difficulty": 1200,
         "topic": "Álgebra Lineal",
         "options": [
-            "Su propio polinomio característico: $p(A) = 0$",
+            "$\\det(A) = \\text{tr}(A)$",
             "$A^n = 0$",
             "$A = A^T$",
-            "$\\det(A) = \\text{tr}(A)$"
+            "Su propio polinomio característico: $p(A) = 0$"
         ],
         "correct_option": "Su propio polinomio característico: $p(A) = 0$"
     },
@@ -1319,9 +1319,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "No",
+            "Depende de la base",
             "Sí",
-            "Solo sobre $\\mathbb{C}$",
-            "Depende de la base"
+            "Solo sobre $\\mathbb{C}$"
         ],
         "correct_option": "No"
     },
@@ -1331,10 +1331,10 @@
         "difficulty": 850,
         "topic": "Álgebra Lineal",
         "options": [
-            "$6$",
             "$5$",
-            "$3$",
-            "$1$"
+            "$6$",
+            "$1$",
+            "$3$"
         ],
         "correct_option": "$6$"
     },
@@ -1344,10 +1344,10 @@
         "difficulty": 850,
         "topic": "Álgebra Lineal",
         "options": [
-            "$6$",
-            "$5$",
             "$3$",
-            "$1$"
+            "$1$",
+            "$5$",
+            "$6$"
         ],
         "correct_option": "$6$"
     },
@@ -1357,10 +1357,10 @@
         "difficulty": 1050,
         "topic": "Álgebra Lineal",
         "options": [
+            "$-A$",
             "$A^{-1}$",
             "$A^T$",
-            "$A^2$",
-            "$-A$"
+            "$A^2$"
         ],
         "correct_option": "$A^{-1}$"
     },
@@ -1370,10 +1370,10 @@
         "difficulty": 1200,
         "topic": "Álgebra Lineal",
         "options": [
-            "$Aq = q$",
             "$Aq = 0$",
             "$A^Tq = 0$",
-            "$Aq = 2q$"
+            "$Aq = 2q$",
+            "$Aq = q$"
         ],
         "correct_option": "$Aq = q$"
     },
@@ -1383,9 +1383,9 @@
         "difficulty": 950,
         "topic": "Álgebra Lineal",
         "options": [
-            "Triangular inferior con unos en la diagonal",
             "Triangular superior",
             "Diagonal",
+            "Triangular inferior con unos en la diagonal",
             "Ortogonal"
         ],
         "correct_option": "Triangular inferior con unos en la diagonal"
@@ -1396,9 +1396,9 @@
         "difficulty": 1150,
         "topic": "Álgebra Lineal",
         "options": [
-            "$A^TAx = A^Tb$",
             "$Ax = b$",
             "$A^Tx = b$",
+            "$A^TAx = A^Tb$",
             "$AA^Tx = b$"
         ],
         "correct_option": "$A^TAx = A^Tb$"
@@ -1409,10 +1409,10 @@
         "difficulty": 1100,
         "topic": "Álgebra Lineal",
         "options": [
+            "Calcular determinantes",
             "Modelar dinámica de poblaciones por grupos etarios",
             "Resolver sistemas de ecuaciones",
-            "Factorizar matrices",
-            "Calcular determinantes"
+            "Factorizar matrices"
         ],
         "correct_option": "Modelar dinámica de poblaciones por grupos etarios"
     },
@@ -1422,8 +1422,8 @@
         "difficulty": 1250,
         "topic": "Álgebra Lineal",
         "options": [
-            "Los $k$ valores singulares más grandes",
             "Todos los valores singulares",
+            "Los $k$ valores singulares más grandes",
             "Solo los valores propios",
             "La inversa de la matriz"
         ],
@@ -1435,9 +1435,9 @@
         "difficulty": 1100,
         "topic": "Álgebra Lineal",
         "options": [
-            "El valor propio dominante",
-            "Todos los valores propios",
             "El determinante",
+            "Todos los valores propios",
+            "El valor propio dominante",
             "La inversa"
         ],
         "correct_option": "El valor propio dominante"
@@ -1449,9 +1449,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "Multiplicación por una matriz invertible módulo 26",
-            "El determinante de la clave",
+            "Valores propios",
             "La traza de la matriz",
-            "Valores propios"
+            "El determinante de la clave"
         ],
         "correct_option": "Multiplicación por una matriz invertible módulo 26"
     },
@@ -1462,9 +1462,9 @@
         "topic": "Álgebra Lineal",
         "options": [
             "$\\sum (y_i - (mx_i + b))^2$",
-            "$\\sum |y_i - (mx_i + b)|$",
+            "$\\sum (y_i + mx_i + b)^2$",
             "$\\max |y_i - (mx_i + b)|$",
-            "$\\sum (y_i + mx_i + b)^2$"
+            "$\\sum |y_i - (mx_i + b)|$"
         ],
         "correct_option": "$\\sum (y_i - (mx_i + b))^2$"
     },
@@ -1474,10 +1474,10 @@
         "difficulty": 1200,
         "topic": "Álgebra Lineal",
         "options": [
-            "Valores y vectores propios de una matriz estocástica",
-            "Determinantes",
+            "Factorización LU",
             "Inversa de matrices",
-            "Factorización LU"
+            "Determinantes",
+            "Valores y vectores propios de una matriz estocástica"
         ],
         "correct_option": "Valores y vectores propios de una matriz estocástica"
     },
@@ -1487,10 +1487,10 @@
         "difficulty": 700,
         "topic": "Álgebra Lineal",
         "options": [
-            "$3$",
-            "$4$",
             "$7$",
-            "$5$"
+            "$5$",
+            "$4$",
+            "$3$"
         ],
         "correct_option": "$3$"
     },
@@ -1502,8 +1502,8 @@
         "options": [
             "Sistemas de ecuaciones lineales",
             "Ecuaciones diferenciales",
-            "Transformada de Laplace",
-            "Series de Fourier"
+            "Series de Fourier",
+            "Transformada de Laplace"
         ],
         "correct_option": "Sistemas de ecuaciones lineales"
     },
@@ -1513,10 +1513,10 @@
         "difficulty": 1250,
         "topic": "Álgebra Lineal",
         "options": [
-            "Los vectores propios de la matriz de covarianza",
+            "Los vectores singulares derechos",
             "Los valores propios de la matriz de datos",
             "Las columnas de la matriz original",
-            "Los vectores singulares derechos"
+            "Los vectores propios de la matriz de covarianza"
         ],
         "correct_option": "Los vectores propios de la matriz de covarianza"
     },
@@ -1526,10 +1526,10 @@
         "difficulty": 650,
         "topic": "Álgebra Lineal",
         "options": [
-            "$5$",
             "$7$",
-            "$\\sqrt{7}$",
-            "$25$"
+            "$5$",
+            "$25$",
+            "$\\sqrt{7}$"
         ],
         "correct_option": "$5$"
     },
@@ -1539,10 +1539,10 @@
         "difficulty": 800,
         "topic": "Álgebra Lineal",
         "options": [
-            "Perpendicular a ambos",
+            "En el plano de $u$ y $v$",
             "Paralelo a $u$",
-            "Paralelo a $v$",
-            "En el plano de $u$ y $v$"
+            "Perpendicular a ambos",
+            "Paralelo a $v$"
         ],
         "correct_option": "Perpendicular a ambos"
     },
@@ -1552,9 +1552,9 @@
         "difficulty": 1050,
         "topic": "Álgebra Lineal",
         "options": [
+            "$2n$",
             "$n$",
             "$n^2$",
-            "$2n$",
             "$\\dim(W)^2$"
         ],
         "correct_option": "$n$"

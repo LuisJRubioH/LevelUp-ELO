@@ -5,10 +5,10 @@
         "difficulty": 600,
         "topic": "Cálculo Integral",
         "options": [
-            "$x + C$",
-            "$0 + C$",
+            "$\\frac{x^2}{2} + C$",
             "$1 + C$",
-            "$\\frac{x^2}{2} + C$"
+            "$x + C$",
+            "$0 + C$"
         ],
         "correct_option": "$x + C$"
     },
@@ -18,10 +18,10 @@
         "difficulty": 650,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{x^2}{2} + C$",
-            "$x^2 + C$",
             "$2x + C$",
-            "$1 + C$"
+            "$1 + C$",
+            "$x^2 + C$",
+            "$\\frac{x^2}{2} + C$"
         ],
         "correct_option": "$\\frac{x^2}{2} + C$"
     },
@@ -32,9 +32,9 @@
         "topic": "Cálculo Integral",
         "options": [
             "$e^x + C$",
-            "$e^x + 1 + C$",
             "$\\ln(x) + C$",
-            "$1 + C$"
+            "$1 + C$",
+            "$e^x + 1 + C$"
         ],
         "correct_option": "$e^x + C$"
     },
@@ -44,10 +44,10 @@
         "difficulty": 750,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\sin(x) + C$",
             "$-\\sin(x) + C$",
-            "$\\cos(x) + C$",
-            "$-\\cos(x) + C$"
+            "$\\sin(x) + C$",
+            "$-\\cos(x) + C$",
+            "$\\cos(x) + C$"
         ],
         "correct_option": "$\\sin(x) + C$"
     },
@@ -57,10 +57,10 @@
         "difficulty": 800,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\ln|x| + C$",
-            "$\\frac{1}{x^2} + C$",
             "$x + C$",
-            "$e^x + C$"
+            "$\\frac{1}{x^2} + C$",
+            "$e^x + C$",
+            "$\\ln|x| + C$"
         ],
         "correct_option": "$\\ln|x| + C$"
     },
@@ -70,10 +70,10 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{3}$",
-            "$\\frac{1}{2}$",
             "1",
-            "0"
+            "0",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{3}$"
         ],
         "correct_option": "$\\frac{1}{3}$"
     },
@@ -83,10 +83,10 @@
         "difficulty": 900,
         "topic": "Cálculo Integral",
         "options": [
-            "$uv - \\int v \\, du$",
-            "$uv + \\int v \\, du$",
+            "$uv - \\int u \\, dv$",
             "$\\int uv - \\int vu$",
-            "$uv - \\int u \\, dv$"
+            "$uv + \\int v \\, du$",
+            "$uv - \\int v \\, du$"
         ],
         "correct_option": "$uv - \\int v \\, du$"
     },
@@ -96,23 +96,23 @@
         "difficulty": 950,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{x}{2} - \\frac{\\sin(2x)}{4} + C$",
-            "$\\frac{x}{2} + \\frac{\\sin(2x)}{4} + C$",
             "$\\cos^{2}(x) + C$",
-            "$-\\frac{\\cos(2x)}{2} + C$"
+            "$-\\frac{\\cos(2x)}{2} + C$",
+            "$\\frac{x}{2} - \\frac{\\sin(2x)}{4} + C$",
+            "$\\frac{x}{2} + \\frac{\\sin(2x)}{4} + C$"
         ],
         "correct_option": "$\\frac{x}{2} - \\frac{\\sin(2x)}{4} + C$"
     },
     {
         "id": "q49",
         "content": "$\\int \\sec^{2}(x) \\, dx$.",
-        "difficulty": 1000,
+        "difficulty": 800,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\tan(x) + C$",
-            "cot(x) + C",
             "$\\sec(x)\\tan(x) + C$",
-            "$\\csc^{2}(x) + C$"
+            "cot(x) + C",
+            "$\\csc^{2}(x) + C$",
+            "$\\tan(x) + C$"
         ],
         "correct_option": "$\\tan(x) + C$"
     },
@@ -122,10 +122,10 @@
         "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
-            "arctan(x) + C",
             "arcsin(x) + C",
-            "$\\ln(1+x^{2})$ + C",
-            "1/x + C"
+            "1/x + C",
+            "arctan(x) + C",
+            "$\\ln(1+x^{2})$ + C"
         ],
         "correct_option": "arctan(x) + C"
     },
@@ -135,10 +135,10 @@
         "difficulty": 1100,
         "topic": "Cálculo Integral",
         "options": [
-            "$e^x(x-1) + C$",
-            "$e^x(x+1) + C$",
+            "$x e^x + C$",
             "$e^x + C$",
-            "$x e^x + C$"
+            "$e^x(x+1) + C$",
+            "$e^x(x-1) + C$"
         ],
         "correct_option": "$e^x(x-1) + C$"
     },
@@ -148,23 +148,23 @@
         "difficulty": 1150,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\arcsin(x) + C$",
             "$\\arctan(x) + C$",
-            "$\\text{arcsec}(x) + C$",
-            "$\\ln|x+\\sqrt{1-x^2}| + C$"
+            "$\\arcsin(x) + C$",
+            "$\\ln|x+\\sqrt{1-x^2}| + C$",
+            "$\\text{arcsec}(x) + C$"
         ],
         "correct_option": "$\\arcsin(x) + C$"
     },
     {
         "id": "q53",
         "content": "$\\int \\frac{dx}{x^2-1}$.",
-        "difficulty": 1200,
+        "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{2} \\ln|\\frac{x-1}{x+1}| + C$",
             "$\\ln|x^2-1| + C$",
-            "$\\text{arctanh}(x) + C$",
-            "$\\frac{1}{2} \\ln|\\frac{x+1}{x-1}| + C$"
+            "$\\frac{1}{2} \\ln|\\frac{x+1}{x-1}| + C$",
+            "$\\frac{1}{2} \\ln|\\frac{x-1}{x+1}| + C$",
+            "$\\text{arctanh}(x) + C$"
         ],
         "correct_option": "$\\frac{1}{2} \\ln|\\frac{x-1}{x+1}| + C$"
     },
@@ -175,21 +175,21 @@
         "topic": "Cálculo Integral",
         "options": [
             "1",
-            "Divergente",
+            "2",
             "0",
-            "2"
+            "Divergente"
         ],
         "correct_option": "1"
     },
     {
         "id": "q55",
         "content": "$\\int \\ln(x) \\, dx$.",
-        "difficulty": 1300,
+        "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
-            "$x \\ln x - x + C$",
             "$x \\ln x + C$",
             "$\\ln x - x + C$",
+            "$x \\ln x - x + C$",
             "$x \\ln x + x + C$"
         ],
         "correct_option": "$x \\ln x - x + C$"
@@ -197,50 +197,50 @@
     {
         "id": "q56",
         "content": "$\\int \\tan(x) \\, dx$.",
-        "difficulty": 1350,
+        "difficulty": 900,
         "topic": "Cálculo Integral",
         "options": [
-            "$-\\ln|\\cos(x)| + C$",
-            "$\\ln|\\sec(x)| + C$",
             "$\\ln|\\sin(x)| + C$",
-            "$-\\ln|\\csc(x)| + C$"
+            "$-\\ln|\\csc(x)| + C$",
+            "$\\ln|\\cos(x)| + C$",
+            "$-\\ln|\\cos(x)| + C$"
         ],
         "correct_option": "$-\\ln|\\cos(x)| + C$"
     },
     {
         "id": "q57",
         "content": "$\\int_0^1 \\sqrt{1-x^2} \\, dx$.",
-        "difficulty": 1400,
+        "difficulty": 1100,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\pi/4$",
-            "$\\pi/2$",
+            "0",
             "1",
-            "0"
+            "$\\pi/4$",
+            "$\\pi/2$"
         ],
         "correct_option": "$\\pi/4$"
     },
     {
         "id": "q58",
         "content": "$\\int \\sin^3(x) \\, dx$.",
-        "difficulty": 1450,
+        "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
             "$-\\cos(x) + \\frac{\\cos^3(x)}{3} + C$",
             "$\\cos(x) - \\frac{\\cos^3(x)}{3} + C$",
-            "$-\\sin(x) + \\frac{\\sin^3(x)}{3} + C$",
-            "$\\sin(x) - \\frac{\\sin^3(x)}{3} + C$"
+            "$\\sin(x) - \\frac{\\sin^3(x)}{3} + C$",
+            "$-\\sin(x) + \\frac{\\sin^3(x)}{3} + C$"
         ],
         "correct_option": "$-\\cos(x) + \\frac{\\cos^3(x)}{3} + C$"
     },
     {
         "id": "q59",
         "content": "$\\int e^x \\sin(x) \\, dx$.",
-        "difficulty": 1500,
+        "difficulty": 1250,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{e^x(\\sin x - \\cos x)}{2} + C$",
             "$\\frac{e^x(\\sin x + \\cos x)}{2} + C$",
+            "$\\frac{e^x(\\sin x - \\cos x)}{2} + C$",
             "$e^x \\cos x + C$",
             "$e^x \\sin x + C$"
         ],
@@ -253,9 +253,9 @@
         "topic": "Cálculo Integral",
         "options": [
             "n!",
-            "nΓ(n)",
-            "(n-1)!",
-            "n"
+            "n",
+            "(n+1)!",
+            "(n-1)!"
         ],
         "correct_option": "n!"
     },
@@ -265,10 +265,10 @@
         "difficulty": 600,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{x^5}{5} + C$",
-            "$4x^3 + C$",
             "$\\frac{x^4}{4} + C$",
-            "$x^5 + C$"
+            "$x^5 + C$",
+            "$\\frac{x^5}{5} + C$",
+            "$4x^3 + C$"
         ],
         "correct_option": "$\\frac{x^5}{5} + C$"
     },
@@ -278,10 +278,10 @@
         "difficulty": 650,
         "topic": "Cálculo Integral",
         "options": [
-            "$-\\frac{1}{x} + C$",
             "$\\frac{1}{x} + C$",
-            "$\\ln(x^2) + C$",
-            "$-\\frac{2}{x^3} + C$"
+            "$-\\frac{1}{x} + C$",
+            "$-\\frac{2}{x^3} + C$",
+            "$\\ln(x^2) + C$"
         ],
         "correct_option": "$-\\frac{1}{x} + C$"
     },
@@ -292,8 +292,8 @@
         "topic": "Cálculo Integral",
         "options": [
             "Una constante",
-            "Cero",
             "Otra antiderivada de $f$",
+            "Cero",
             "Una función lineal"
         ],
         "correct_option": "Una constante"
@@ -304,10 +304,10 @@
         "difficulty": 620,
         "topic": "Cálculo Integral",
         "options": [
+            "$3x^3 + x^2 + C$",
             "$x^3 + x^2 + C$",
             "$6x + 2 + C$",
-            "$x^3 + 2x + C$",
-            "$3x^3 + x^2 + C$"
+            "$x^3 + 2x + C$"
         ],
         "correct_option": "$x^3 + x^2 + C$"
     },
@@ -317,9 +317,9 @@
         "difficulty": 720,
         "topic": "Cálculo Integral",
         "options": [
-            "$2\\sqrt{x} + C$",
             "$\\frac{\\sqrt{x}}{2} + C$",
             "$-\\frac{1}{2}x^{-3/2} + C$",
+            "$2\\sqrt{x} + C$",
             "$\\ln(\\sqrt{x}) + C$"
         ],
         "correct_option": "$2\\sqrt{x} + C$"
@@ -330,8 +330,8 @@
         "difficulty": 650,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{x^4}{4} + x^2 + C$",
             "$3x^2 + 2 + C$",
+            "$\\frac{x^4}{4} + x^2 + C$",
             "$\\frac{x^3}{3} + x^2 + C$",
             "$x^4 + x^2 + C$"
         ],
@@ -343,9 +343,9 @@
         "difficulty": 750,
         "topic": "Cálculo Integral",
         "options": [
+            "$3\\sin(x) - 2\\cos(x) + C$",
             "$3\\sin(x) + 2\\cos(x) + C$",
             "$-3\\sin(x) + 2\\cos(x) + C$",
-            "$3\\sin(x) - 2\\cos(x) + C$",
             "$-3\\cos(x) - 2\\sin(x) + C$"
         ],
         "correct_option": "$3\\sin(x) + 2\\cos(x) + C$"
@@ -356,10 +356,10 @@
         "difficulty": 780,
         "topic": "Cálculo Integral",
         "options": [
-            "$e^x + \\ln|x| + C$",
-            "$e^x + \\frac{1}{x^2} + C$",
             "$xe^x + \\ln|x| + C$",
-            "$e^x - \\ln|x| + C$"
+            "$e^x + \\ln|x| + C$",
+            "$e^x - \\ln|x| + C$",
+            "$e^x + \\frac{1}{x^2} + C$"
         ],
         "correct_option": "$e^x + \\ln|x| + C$"
     },
@@ -370,9 +370,9 @@
         "topic": "Cálculo Integral",
         "options": [
             "$\\frac{2}{5}x^{5/2} + C$",
-            "$\\frac{3}{2}x^{1/2} + C$",
+            "$\\frac{2}{3}x^{3/2} + C$",
             "$\\frac{5}{2}x^{5/2} + C$",
-            "$\\frac{2}{3}x^{3/2} + C$"
+            "$\\frac{3}{2}x^{1/2} + C$"
         ],
         "correct_option": "$\\frac{2}{5}x^{5/2} + C$"
     },
@@ -382,10 +382,10 @@
         "difficulty": 800,
         "topic": "Cálculo Integral",
         "options": [
+            "$\\sec^2(x) + C$",
             "$\\sec(x) + C$",
-            "$\\tan(x) + C$",
             "$-\\sec(x) + C$",
-            "$\\sec^2(x) + C$"
+            "$\\tan(x) + C$"
         ],
         "correct_option": "$\\sec(x) + C$"
     },
@@ -395,10 +395,10 @@
         "difficulty": 800,
         "topic": "Cálculo Integral",
         "options": [
+            "$-\\tan(x) + C$",
             "$-\\cot(x) + C$",
             "$\\cot(x) + C$",
-            "$\\csc(x) + C$",
-            "$-\\tan(x) + C$"
+            "$\\csc(x) + C$"
         ],
         "correct_option": "$-\\cot(x) + C$"
     },
@@ -408,10 +408,10 @@
         "difficulty": 820,
         "topic": "Cálculo Integral",
         "options": [
-            "$-\\csc(x) + C$",
-            "$\\csc(x) + C$",
+            "$\\sec(x) + C$",
             "$-\\cot(x) + C$",
-            "$\\sec(x) + C$"
+            "$-\\csc(x) + C$",
+            "$\\csc(x) + C$"
         ],
         "correct_option": "$-\\csc(x) + C$"
     },
@@ -421,9 +421,9 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
+            "$\\frac{5^{x+1}}{x+1} + C$",
             "$\\frac{5^x}{\\ln(5)} + C$",
             "$5^x \\ln(5) + C$",
-            "$\\frac{5^{x+1}}{x+1} + C$",
             "$5^x + C$"
         ],
         "correct_option": "$\\frac{5^x}{\\ln(5)} + C$"
@@ -434,10 +434,10 @@
         "difficulty": 700,
         "topic": "Cálculo Integral",
         "options": [
-            "$2$",
-            "$0$",
             "$1$",
-            "$\\pi$"
+            "$\\pi$",
+            "$2$",
+            "$0$"
         ],
         "correct_option": "$2$"
     },
@@ -447,10 +447,10 @@
         "difficulty": 750,
         "topic": "Cálculo Integral",
         "options": [
-            "$1$",
             "$e$",
-            "$e - 1$",
-            "$\\ln(e-1)$"
+            "$1$",
+            "$\\ln(e-1)$",
+            "$e - 1$"
         ],
         "correct_option": "$1$"
     },
@@ -460,9 +460,9 @@
         "difficulty": 780,
         "topic": "Cálculo Integral",
         "options": [
-            "$0$",
-            "$1$",
             "$\\frac{1}{3}$",
+            "$1$",
+            "$0$",
             "$-\\frac{1}{3}$"
         ],
         "correct_option": "$0$"
@@ -473,10 +473,10 @@
         "difficulty": 750,
         "topic": "Cálculo Integral",
         "options": [
-            "$0$",
-            "$\\frac{1}{2}$",
             "$2$",
-            "$\\frac{1}{4}$"
+            "$\\frac{1}{4}$",
+            "$0$",
+            "$\\frac{1}{2}$"
         ],
         "correct_option": "$0$"
     },
@@ -486,8 +486,8 @@
         "difficulty": 700,
         "topic": "Cálculo Integral",
         "options": [
-            "$1$",
             "$0$",
+            "$1$",
             "$\\frac{\\pi}{2}$",
             "$-1$"
         ],
@@ -499,10 +499,10 @@
         "difficulty": 900,
         "topic": "Cálculo Integral",
         "options": [
-            "$1$",
             "$2$",
-            "$0$",
-            "$\\frac{1}{2}$"
+            "$1$",
+            "$\\frac{1}{2}$",
+            "$0$"
         ],
         "correct_option": "$1$"
     },
@@ -512,10 +512,10 @@
         "difficulty": 720,
         "topic": "Cálculo Integral",
         "options": [
-            "$e - 1$",
+            "$e + 1$",
             "$e$",
-            "$1$",
-            "$e + 1$"
+            "$e - 1$",
+            "$1$"
         ],
         "correct_option": "$e - 1$"
     },
@@ -525,9 +525,9 @@
         "difficulty": 700,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\int_a^c f(x) \\, dx$",
-            "$\\int_b^c f(x) \\, dx$",
             "$2\\int_a^c f(x) \\, dx$",
+            "$\\int_b^c f(x) \\, dx$",
+            "$\\int_a^c f(x) \\, dx$",
             "$\\int_a^b f(x) \\, dx$"
         ],
         "correct_option": "$\\int_a^c f(x) \\, dx$"
@@ -538,9 +538,9 @@
         "difficulty": 800,
         "topic": "Cálculo Integral",
         "options": [
-            "El desplazamiento neto",
-            "La distancia total recorrida",
             "La aceleración promedio",
+            "La distancia total recorrida",
+            "El desplazamiento neto",
             "La velocidad promedio"
         ],
         "correct_option": "El desplazamiento neto"
@@ -551,9 +551,9 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
-            "$f(b) - f(a)$",
-            "$f'(b) - f'(a)$",
             "$f(a) - f(b)$",
+            "$f'(b) - f'(a)$",
+            "$f(b) - f(a)$",
             "$f(b) + f(a)$"
         ],
         "correct_option": "$f(b) - f(a)$"
@@ -564,10 +564,10 @@
         "difficulty": 900,
         "topic": "Cálculo Integral",
         "options": [
-            "$24$ L",
-            "$12$ L",
             "$48$ L",
-            "$6$ L"
+            "$12$ L",
+            "$6$ L",
+            "$24$ L"
         ],
         "correct_option": "$24$ L"
     },
@@ -577,10 +577,10 @@
         "difficulty": 900,
         "topic": "Cálculo Integral",
         "options": [
-            "$f(x)$",
             "$f(a)$",
             "$\\int_a^x f'(t) \\, dt$",
-            "$f(x) - f(a)$"
+            "$f(x) - f(a)$",
+            "$f(x)$"
         ],
         "correct_option": "$f(x)$"
     },
@@ -590,9 +590,9 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
+            "$f(b) - f(a)$",
             "$F(b) - F(a)$",
             "$F(a) - F(b)$",
-            "$f(b) - f(a)$",
             "$F'(b) - F'(a)$"
         ],
         "correct_option": "$F(b) - F(a)$"
@@ -604,9 +604,9 @@
         "topic": "Cálculo Integral",
         "options": [
             "$e^{x^2}$",
-            "$2xe^{x^2}$",
+            "$\\int_0^x 2te^{t^2} \\, dt$",
             "$e^{x^2} - 1$",
-            "$\\int_0^x 2te^{t^2} \\, dt$"
+            "$2xe^{x^2}$"
         ],
         "correct_option": "$e^{x^2}$"
     },
@@ -616,10 +616,10 @@
         "difficulty": 1100,
         "topic": "Cálculo Integral",
         "options": [
-            "$2x\\sin(x^2)$",
-            "$\\sin(x^2)$",
             "$2x\\cos(x^2)$",
-            "$\\cos(x^2)$"
+            "$\\cos(x^2)$",
+            "$2x\\sin(x^2)$",
+            "$\\sin(x^2)$"
         ],
         "correct_option": "$2x\\sin(x^2)$"
     },
@@ -629,10 +629,10 @@
         "difficulty": 1250,
         "topic": "Cálculo Integral",
         "options": [
-            "$2x^7 - x^3$",
-            "$x^6 - x^3$",
             "$2x^7 + x^3$",
-            "$x^7 - x^3$"
+            "$x^7 - x^3$",
+            "$2x^7 - x^3$",
+            "$x^6 - x^3$"
         ],
         "correct_option": "$2x^7 - x^3$"
     },
@@ -642,10 +642,10 @@
         "difficulty": 800,
         "topic": "Cálculo Integral",
         "options": [
-            "$e^{x^2} + C$",
             "$x^2 e^{x^2} + C$",
+            "$\\frac{e^{x^2}}{2} + C$",
             "$2e^{x^2} + C$",
-            "$\\frac{e^{x^2}}{2} + C$"
+            "$e^{x^2} + C$"
         ],
         "correct_option": "$e^{x^2} + C$"
     },
@@ -655,10 +655,10 @@
         "difficulty": 750,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{\\sin(3x)}{3} + C$",
-            "$3\\sin(3x) + C$",
             "$-\\frac{\\sin(3x)}{3} + C$",
-            "$\\sin(3x) + C$"
+            "$\\frac{\\sin(3x)}{3} + C$",
+            "$\\sin(3x) + C$",
+            "$3\\sin(3x) + C$"
         ],
         "correct_option": "$\\frac{\\sin(3x)}{3} + C$"
     },
@@ -668,10 +668,10 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
+            "$\\frac{x^2}{2(x^2+1)} + C$",
             "$\\frac{1}{2}\\ln(x^2+1) + C$",
-            "$\\ln(x^2+1) + C$",
             "$\\arctan(x) + C$",
-            "$\\frac{x^2}{2(x^2+1)} + C$"
+            "$\\ln(x^2+1) + C$"
         ],
         "correct_option": "$\\frac{1}{2}\\ln(x^2+1) + C$"
     },
@@ -681,10 +681,10 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{\\sin^2(x)}{2} + C$",
             "$-\\cos^2(x) + C$",
-            "$\\sin^2(x) + C$",
-            "$\\frac{\\cos^2(x)}{2} + C$"
+            "$\\frac{\\cos^2(x)}{2} + C$",
+            "$\\frac{\\sin^2(x)}{2} + C$",
+            "$\\sin^2(x) + C$"
         ],
         "correct_option": "$\\frac{\\sin^2(x)}{2} + C$"
     },
@@ -694,10 +694,10 @@
         "difficulty": 700,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{e^{2x}}{2} + C$",
             "$e^{2x} + C$",
             "$2e^{2x} + C$",
-            "$\\frac{e^{2x+1}}{2x+1} + C$"
+            "$\\frac{e^{2x+1}}{2x+1} + C$",
+            "$\\frac{e^{2x}}{2} + C$"
         ],
         "correct_option": "$\\frac{e^{2x}}{2} + C$"
     },
@@ -733,10 +733,10 @@
         "difficulty": 780,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{2}\\ln|2x+3| + C$",
+            "$2\\ln|2x+3| + C$",
             "$\\ln|2x+3| + C$",
             "$\\frac{2}{(2x+3)^2} + C$",
-            "$2\\ln|2x+3| + C$"
+            "$\\frac{1}{2}\\ln|2x+3| + C$"
         ],
         "correct_option": "$\\frac{1}{2}\\ln|2x+3| + C$"
     },
@@ -746,10 +746,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$-x\\cos(x) + \\sin(x) + C$",
-            "$x\\cos(x) - \\sin(x) + C$",
             "$-x\\cos(x) - \\sin(x) + C$",
-            "$x\\sin(x) + \\cos(x) + C$"
+            "$x\\sin(x) + \\cos(x) + C$",
+            "$x\\cos(x) - \\sin(x) + C$",
+            "$-x\\cos(x) + \\sin(x) + C$"
         ],
         "correct_option": "$-x\\cos(x) + \\sin(x) + C$"
     },
@@ -759,9 +759,9 @@
         "difficulty": 1150,
         "topic": "Cálculo Integral",
         "options": [
-            "$e^x(x^2 - 2x + 2) + C$",
-            "$e^x(x^2 + 2x + 2) + C$",
             "$x^2 e^x - 2xe^x + C$",
+            "$e^x(x^2 + 2x + 2) + C$",
+            "$e^x(x^2 - 2x + 2) + C$",
             "$e^x(x^2 - 2x) + C$"
         ],
         "correct_option": "$e^x(x^2 - 2x + 2) + C$"
@@ -772,9 +772,9 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
+            "$-x\\sin(x) + \\cos(x) + C$",
             "$x\\sin(x) + \\cos(x) + C$",
             "$x\\sin(x) - \\cos(x) + C$",
-            "$-x\\sin(x) + \\cos(x) + C$",
             "$x\\cos(x) + \\sin(x) + C$"
         ],
         "correct_option": "$x\\sin(x) + \\cos(x) + C$"
@@ -785,10 +785,10 @@
         "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{x^2}{2}\\ln(x) - \\frac{x^2}{4} + C$",
-            "$\\frac{x^2}{2}\\ln(x) + \\frac{x^2}{4} + C$",
             "$x\\ln(x) - x + C$",
-            "$\\frac{x^2 \\ln(x)}{2} + C$"
+            "$\\frac{x^2}{2}\\ln(x) + \\frac{x^2}{4} + C$",
+            "$\\frac{x^2 \\ln(x)}{2} + C$",
+            "$\\frac{x^2}{2}\\ln(x) - \\frac{x^2}{4} + C$"
         ],
         "correct_option": "$\\frac{x^2}{2}\\ln(x) - \\frac{x^2}{4} + C$"
     },
@@ -798,10 +798,10 @@
         "difficulty": 1150,
         "topic": "Cálculo Integral",
         "options": [
-            "$x\\arctan(x) - \\frac{1}{2}\\ln(1+x^2) + C$",
-            "$x\\arctan(x) + \\frac{1}{2}\\ln(1+x^2) + C$",
+            "$\\frac{x}{1+x^2} + C$",
             "$\\frac{\\arctan^2(x)}{2} + C$",
-            "$\\frac{x}{1+x^2} + C$"
+            "$x\\arctan(x) + \\frac{1}{2}\\ln(1+x^2) + C$",
+            "$x\\arctan(x) - \\frac{1}{2}\\ln(1+x^2) + C$"
         ],
         "correct_option": "$x\\arctan(x) - \\frac{1}{2}\\ln(1+x^2) + C$"
     },
@@ -811,10 +811,10 @@
         "difficulty": 1250,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{e^x(\\sin x + \\cos x)}{2} + C$",
+            "$e^x(\\cos x + \\sin x) + C$",
             "$\\frac{e^x(\\sin x - \\cos x)}{2} + C$",
-            "$e^x \\cos(x) + C$",
-            "$e^x(\\cos x + \\sin x) + C$"
+            "$\\frac{e^x(\\sin x + \\cos x)}{2} + C$",
+            "$e^x \\cos(x) + C$"
         ],
         "correct_option": "$\\frac{e^x(\\sin x + \\cos x)}{2} + C$"
     },
@@ -824,10 +824,10 @@
         "difficulty": 1100,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\arcsin\\left(\\frac{x}{2}\\right) + C$",
             "$\\arctan\\left(\\frac{x}{2}\\right) + C$",
-            "$\\frac{1}{2}\\arcsin(x) + C$",
-            "$\\ln|x + \\sqrt{4-x^2}| + C$"
+            "$\\ln|x + \\sqrt{4-x^2}| + C$",
+            "$\\arcsin\\left(\\frac{x}{2}\\right) + C$",
+            "$\\frac{1}{2}\\arcsin(x) + C$"
         ],
         "correct_option": "$\\arcsin\\left(\\frac{x}{2}\\right) + C$"
     },
@@ -837,10 +837,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{3}\\arctan\\left(\\frac{x}{3}\\right) + C$",
             "$\\arctan\\left(\\frac{x}{3}\\right) + C$",
-            "$\\frac{1}{9}\\arctan(x) + C$",
-            "$\\ln(x^2+9) + C$"
+            "$\\ln(x^2+9) + C$",
+            "$\\frac{1}{3}\\arctan\\left(\\frac{x}{3}\\right) + C$",
+            "$\\frac{1}{9}\\arctan(x) + C$"
         ],
         "correct_option": "$\\frac{1}{3}\\arctan\\left(\\frac{x}{3}\\right) + C$"
     },
@@ -850,10 +850,10 @@
         "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
-            "$x = 2\\tan(\\theta)$",
-            "$x = 2\\sin(\\theta)$",
             "$x = 2\\sec(\\theta)$",
-            "$x = 4\\sin(\\theta)$"
+            "$x = 2\\sin(\\theta)$",
+            "$x = 4\\sin(\\theta)$",
+            "$x = 2\\tan(\\theta)$"
         ],
         "correct_option": "$x = 2\\tan(\\theta)$"
     },
@@ -865,8 +865,8 @@
         "options": [
             "$x = 3\\sec(\\theta)$",
             "$x = 3\\sin(\\theta)$",
-            "$x = 3\\tan(\\theta)$",
-            "$x = 9\\sec(\\theta)$"
+            "$x = 9\\sec(\\theta)$",
+            "$x = 3\\tan(\\theta)$"
         ],
         "correct_option": "$x = 3\\sec(\\theta)$"
     },
@@ -876,10 +876,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$x = a\\sin(\\theta)$",
+            "$x = a\\cos(\\theta)$",
             "$x = a\\tan(\\theta)$",
-            "$x = a\\sec(\\theta)$",
-            "$x = a\\cos(\\theta)$"
+            "$x = a\\sin(\\theta)$",
+            "$x = a\\sec(\\theta)$"
         ],
         "correct_option": "$x = a\\sin(\\theta)$"
     },
@@ -902,10 +902,10 @@
         "difficulty": 900,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{x}{2} + \\frac{\\sin(2x)}{4} + C$",
             "$\\frac{x}{2} - \\frac{\\sin(2x)}{4} + C$",
             "$\\cos(x)\\sin(x) + C$",
-            "$\\frac{\\cos^3(x)}{3} + C$"
+            "$\\frac{\\cos^3(x)}{3} + C$",
+            "$\\frac{x}{2} + \\frac{\\sin(2x)}{4} + C$"
         ],
         "correct_option": "$\\frac{x}{2} + \\frac{\\sin(2x)}{4} + C$"
     },
@@ -915,10 +915,10 @@
         "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\sin(x) - \\frac{\\sin^3(x)}{3} + C$",
-            "$\\frac{\\cos^4(x)}{4} + C$",
+            "$\\sin(x) + \\frac{\\sin^3(x)}{3} + C$",
             "$3\\cos^2(x)\\sin(x) + C$",
-            "$\\sin(x) + \\frac{\\sin^3(x)}{3} + C$"
+            "$\\frac{\\cos^4(x)}{4} + C$",
+            "$\\sin(x) - \\frac{\\sin^3(x)}{3} + C$"
         ],
         "correct_option": "$\\sin(x) - \\frac{\\sin^3(x)}{3} + C$"
     },
@@ -928,9 +928,9 @@
         "difficulty": 950,
         "topic": "Cálculo Integral",
         "options": [
+            "Reservar un factor $\\sin(x)$ y usar $\\sin^2(x) = 1 - \\cos^2(x)$",
             "Reservar un factor $\\cos(x)$ y usar $\\cos^2(x) = 1 - \\sin^2(x)$",
             "Usar identidades de ángulo doble",
-            "Reservar un factor $\\sin(x)$ y usar $\\sin^2(x) = 1 - \\cos^2(x)$",
             "Aplicar integración por partes"
         ],
         "correct_option": "Reservar un factor $\\cos(x)$ y usar $\\cos^2(x) = 1 - \\sin^2(x)$"
@@ -941,10 +941,10 @@
         "difficulty": 950,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\tan(x) - x + C$",
+            "$-\\tan(x) + x + C$",
             "$\\frac{\\tan^3(x)}{3} + C$",
             "$\\sec^2(x) + C$",
-            "$-\\tan(x) + x + C$"
+            "$\\tan(x) - x + C$"
         ],
         "correct_option": "$\\tan(x) - x + C$"
     },
@@ -954,10 +954,10 @@
         "difficulty": 1350,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{2}[\\sec(x)\\tan(x) + \\ln|\\sec(x)+\\tan(x)|] + C$",
-            "$\\frac{\\sec^2(x)\\tan(x)}{2} + C$",
+            "$\\frac{\\sec^4(x)}{4} + C$",
             "$\\sec(x)\\tan(x) + C$",
-            "$\\frac{\\sec^4(x)}{4} + C$"
+            "$\\frac{1}{2}[\\sec(x)\\tan(x) + \\ln|\\sec(x)+\\tan(x)|] + C$",
+            "$\\frac{\\sec^2(x)\\tan(x)}{2} + C$"
         ],
         "correct_option": "$\\frac{1}{2}[\\sec(x)\\tan(x) + \\ln|\\sec(x)+\\tan(x)|] + C$"
     },
@@ -967,10 +967,10 @@
         "difficulty": 950,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\ln\\left|\\frac{x}{x+1}\\right| + C$",
-            "$\\ln|x(x+1)| + C$",
             "$\\frac{1}{x+1} + C$",
-            "$\\ln|x+1| - \\ln|x| + C$"
+            "$\\ln|x+1| - \\ln|x| + C$",
+            "$\\ln\\left|\\frac{x}{x+1}\\right| + C$",
+            "$\\ln|x(x+1)| + C$"
         ],
         "correct_option": "$\\ln\\left|\\frac{x}{x+1}\\right| + C$"
     },
@@ -980,10 +980,10 @@
         "difficulty": 1100,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\ln|x+1| + \\ln|x+2| + C$",
-            "$2\\ln|x+1| + \\ln|x+2| + C$",
             "$\\ln\\left|\\frac{x+1}{x+2}\\right| + C$",
-            "$\\frac{2x+3}{x^2+3x+2} + C$"
+            "$\\ln|x+1| + \\ln|x+2| + C$",
+            "$\\frac{2x+3}{x^2+3x+2} + C$",
+            "$2\\ln|x+1| + \\ln|x+2| + C$"
         ],
         "correct_option": "$\\ln|x+1| + \\ln|x+2| + C$"
     },
@@ -993,10 +993,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{2}\\cdot\\frac{1}{x-1} - \\frac{1}{2}\\cdot\\frac{1}{x+1}$",
+            "$\\frac{1}{2}\\cdot\\frac{1}{x-1} + \\frac{1}{2}\\cdot\\frac{1}{x+1}$",
             "$\\frac{1}{x-1} + \\frac{1}{x+1}$",
-            "$\\frac{1}{x-1} - \\frac{1}{x+1}$",
-            "$\\frac{1}{2}\\cdot\\frac{1}{x-1} + \\frac{1}{2}\\cdot\\frac{1}{x+1}$"
+            "$\\frac{1}{2}\\cdot\\frac{1}{x-1} - \\frac{1}{2}\\cdot\\frac{1}{x+1}$",
+            "$\\frac{1}{x-1} - \\frac{1}{x+1}$"
         ],
         "correct_option": "$\\frac{1}{2}\\cdot\\frac{1}{x-1} - \\frac{1}{2}\\cdot\\frac{1}{x+1}$"
     },
@@ -1006,9 +1006,9 @@
         "difficulty": 1100,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{A}{x} + \\frac{B}{x^2} + \\frac{C}{x-1}$",
             "$\\frac{A}{x} + \\frac{B}{x-1}$",
             "$\\frac{Ax+B}{x^2} + \\frac{C}{x-1}$",
+            "$\\frac{A}{x} + \\frac{B}{x^2} + \\frac{C}{x-1}$",
             "$\\frac{A}{x^2} + \\frac{B}{x-1}$"
         ],
         "correct_option": "$\\frac{A}{x} + \\frac{B}{x^2} + \\frac{C}{x-1}$"
@@ -1019,10 +1019,10 @@
         "difficulty": 1100,
         "topic": "Cálculo Integral",
         "options": [
-            "$2\\ln|x+1| + \\ln|x+2| + C$",
             "$\\ln|x+1| + 2\\ln|x+2| + C$",
+            "$\\ln|(x+1)(x+2)| + C$",
             "$3\\ln|x+1| + \\ln|x+2| + C$",
-            "$\\ln|(x+1)(x+2)| + C$"
+            "$2\\ln|x+1| + \\ln|x+2| + C$"
         ],
         "correct_option": "$2\\ln|x+1| + \\ln|x+2| + C$"
     },
@@ -1032,10 +1032,10 @@
         "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{Ax+B}{ax^2+bx+c}$",
             "$\\frac{A}{ax^2+bx+c}$",
+            "$\\frac{Ax^2+B}{ax^2+bx+c}$",
             "$\\frac{A}{ax+b} + \\frac{B}{c}$",
-            "$\\frac{Ax^2+B}{ax^2+bx+c}$"
+            "$\\frac{Ax+B}{ax^2+bx+c}$"
         ],
         "correct_option": "$\\frac{Ax+B}{ax^2+bx+c}$"
     },
@@ -1046,8 +1046,8 @@
         "topic": "Cálculo Integral",
         "options": [
             "$\\frac{8}{3}$",
-            "$4$",
             "$2$",
+            "$4$",
             "$\\frac{4}{3}$"
         ],
         "correct_option": "$\\frac{8}{3}$"
@@ -1058,9 +1058,9 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{6}$",
             "$\\frac{1}{3}$",
             "$\\frac{1}{2}$",
+            "$\\frac{1}{6}$",
             "$\\frac{1}{4}$"
         ],
         "correct_option": "$\\frac{1}{6}$"
@@ -1071,10 +1071,10 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
-            "$2$",
-            "$\\pi$",
             "$1$",
-            "$0$"
+            "$\\pi$",
+            "$0$",
+            "$2$"
         ],
         "correct_option": "$2$"
     },
@@ -1084,10 +1084,10 @@
         "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{3}$",
-            "$\\frac{1}{6}$",
             "$\\frac{1}{2}$",
-            "$\\frac{2}{3}$"
+            "$\\frac{1}{6}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{1}{3}$"
         ],
         "correct_option": "$\\frac{1}{3}$"
     },
@@ -1097,10 +1097,10 @@
         "difficulty": 750,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\int_a^b [f(x) - g(x)] \\, dx$",
-            "$\\int_a^b [f(x) + g(x)] \\, dx$",
             "$\\int_a^b f(x) \\, dx - \\int_a^b g(x) \\, dx$",
-            "$\\int_a^b |f(x) \\cdot g(x)| \\, dx$"
+            "$\\int_a^b |f(x) \\cdot g(x)| \\, dx$",
+            "$\\int_a^b [f(x) - g(x)] \\, dx$",
+            "$\\int_a^b [f(x) + g(x)] \\, dx$"
         ],
         "correct_option": "$\\int_a^b [f(x) - g(x)] \\, dx$"
     },
@@ -1110,10 +1110,10 @@
         "difficulty": 900,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{32}{3}$",
             "$16$",
+            "$\\frac{16}{3}$",
             "$8$",
-            "$\\frac{16}{3}$"
+            "$\\frac{32}{3}$"
         ],
         "correct_option": "$\\frac{32}{3}$"
     },
@@ -1123,10 +1123,10 @@
         "difficulty": 800,
         "topic": "Cálculo Integral",
         "options": [
-            "$e - 1$",
-            "$e$",
             "$1$",
-            "$e + 1$"
+            "$e + 1$",
+            "$e$",
+            "$e - 1$"
         ],
         "correct_option": "$e - 1$"
     },
@@ -1136,10 +1136,10 @@
         "difficulty": 1100,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{2}$",
-            "$1$",
+            "$0$",
             "$\\frac{1}{4}$",
-            "$0$"
+            "$1$",
+            "$\\frac{1}{2}$"
         ],
         "correct_option": "$\\frac{1}{2}$"
     },
@@ -1149,10 +1149,10 @@
         "difficulty": 900,
         "topic": "Cálculo Integral",
         "options": [
-            "$V = \\pi \\int_a^b [f(x)]^2 \\, dx$",
+            "$V = 2\\pi \\int_a^b [f(x)]^2 \\, dx$",
             "$V = 2\\pi \\int_a^b x f(x) \\, dx$",
-            "$V = \\pi \\int_a^b f(x) \\, dx$",
-            "$V = 2\\pi \\int_a^b [f(x)]^2 \\, dx$"
+            "$V = \\pi \\int_a^b [f(x)]^2 \\, dx$",
+            "$V = \\pi \\int_a^b f(x) \\, dx$"
         ],
         "correct_option": "$V = \\pi \\int_a^b [f(x)]^2 \\, dx$"
     },
@@ -1162,10 +1162,10 @@
         "difficulty": 950,
         "topic": "Cálculo Integral",
         "options": [
-            "$V = \\pi \\int_a^b ([R(x)]^2 - [r(x)]^2) \\, dx$",
             "$V = \\pi \\int_a^b [R(x) - r(x)]^2 \\, dx$",
+            "$V = \\pi \\int_a^b [R(x)]^2 + [r(x)]^2 \\, dx$",
             "$V = 2\\pi \\int_a^b (R(x) - r(x)) \\, dx$",
-            "$V = \\pi \\int_a^b [R(x)]^2 + [r(x)]^2 \\, dx$"
+            "$V = \\pi \\int_a^b ([R(x)]^2 - [r(x)]^2) \\, dx$"
         ],
         "correct_option": "$V = \\pi \\int_a^b ([R(x)]^2 - [r(x)]^2) \\, dx$"
     },
@@ -1175,10 +1175,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{8\\pi}{3}$",
-            "$4\\pi$",
+            "$8\\pi$",
             "$2\\pi$",
-            "$8\\pi$"
+            "$4\\pi$",
+            "$\\frac{8\\pi}{3}$"
         ],
         "correct_option": "$\\frac{8\\pi}{3}$"
     },
@@ -1188,10 +1188,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$8\\pi$",
             "$4\\pi$",
+            "$2\\pi$",
             "$16\\pi$",
-            "$2\\pi$"
+            "$8\\pi$"
         ],
         "correct_option": "$8\\pi$"
     },
@@ -1201,10 +1201,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$V = 2\\pi \\int_a^b x \\cdot f(x) \\, dx$",
+            "$V = \\pi \\int_a^b x \\cdot f(x) \\, dx$",
             "$V = \\pi \\int_a^b [f(x)]^2 \\, dx$",
-            "$V = 2\\pi \\int_a^b [f(x)]^2 \\, dx$",
-            "$V = \\pi \\int_a^b x \\cdot f(x) \\, dx$"
+            "$V = 2\\pi \\int_a^b x \\cdot f(x) \\, dx$",
+            "$V = 2\\pi \\int_a^b [f(x)]^2 \\, dx$"
         ],
         "correct_option": "$V = 2\\pi \\int_a^b x \\cdot f(x) \\, dx$"
     },
@@ -1214,10 +1214,10 @@
         "difficulty": 1100,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{\\pi}{2}$",
-            "$\\pi$",
+            "$2\\pi$",
             "$\\frac{\\pi}{4}$",
-            "$2\\pi$"
+            "$\\pi$",
+            "$\\frac{\\pi}{2}$"
         ],
         "correct_option": "$\\frac{\\pi}{2}$"
     },
@@ -1227,9 +1227,9 @@
         "difficulty": 1150,
         "topic": "Cálculo Integral",
         "options": [
+            "$\\pi R^3$",
             "$\\frac{4}{3}\\pi R^3$",
             "$\\frac{2}{3}\\pi R^3$",
-            "$\\pi R^3$",
             "$4\\pi R^2$"
         ],
         "correct_option": "$\\frac{4}{3}\\pi R^3$"
@@ -1240,10 +1240,10 @@
         "difficulty": 1300,
         "topic": "Cálculo Integral",
         "options": [
+            "$2\\pi$",
             "$\\pi$",
             "$\\infty$",
-            "$1$",
-            "$2\\pi$"
+            "$1$"
         ],
         "correct_option": "$\\pi$"
     },
@@ -1253,10 +1253,10 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
-            "$W = \\int_a^b F(x) \\, dx$",
             "$W = F \\cdot (b - a)$",
-            "$W = \\int_a^b F'(x) \\, dx$",
-            "$W = F(b) - F(a)$"
+            "$W = \\int_a^b F(x) \\, dx$",
+            "$W = F(b) - F(a)$",
+            "$W = \\int_a^b F'(x) \\, dx$"
         ],
         "correct_option": "$W = \\int_a^b F(x) \\, dx$"
     },
@@ -1266,10 +1266,10 @@
         "difficulty": 950,
         "topic": "Cálculo Integral",
         "options": [
+            "$0.5$ J",
             "$1.25$ J",
             "$5$ J",
-            "$2.5$ J",
-            "$0.5$ J"
+            "$2.5$ J"
         ],
         "correct_option": "$1.25$ J"
     },
@@ -1280,8 +1280,8 @@
         "topic": "Cálculo Integral",
         "options": [
             "$\\frac{1}{2}ka^2$",
-            "$ka$",
             "$ka^2$",
+            "$ka$",
             "$\\frac{ka}{2}$"
         ],
         "correct_option": "$\\frac{1}{2}ka^2$"
@@ -1292,10 +1292,10 @@
         "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
-            "$1000$ J",
             "$500$ J",
+            "$2000$ J",
             "$100$ J",
-            "$2000$ J"
+            "$1000$ J"
         ],
         "correct_option": "$1000$ J"
     },
@@ -1306,9 +1306,9 @@
         "topic": "Cálculo Integral",
         "options": [
             "$L = \\int_a^b \\sqrt{1 + [f'(x)]^2} \\, dx$",
-            "$L = \\int_a^b |f'(x)| \\, dx$",
+            "$L = \\int_a^b (1 + [f'(x)]^2) \\, dx$",
             "$L = \\int_a^b \\sqrt{[f(x)]^2 + [f'(x)]^2} \\, dx$",
-            "$L = \\int_a^b (1 + [f'(x)]^2) \\, dx$"
+            "$L = \\int_a^b |f'(x)| \\, dx$"
         ],
         "correct_option": "$L = \\int_a^b \\sqrt{1 + [f'(x)]^2} \\, dx$"
     },
@@ -1318,10 +1318,10 @@
         "difficulty": 1150,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{14}{3}$",
+            "$\\frac{10}{3}$",
             "$\\frac{8}{3}$",
-            "$6$",
-            "$\\frac{10}{3}$"
+            "$\\frac{14}{3}$",
+            "$6$"
         ],
         "correct_option": "$\\frac{14}{3}$"
     },
@@ -1332,9 +1332,9 @@
         "topic": "Cálculo Integral",
         "options": [
             "$\\ln(\\sqrt{2} + 1)$",
-            "$\\frac{\\pi}{4}$",
             "$\\sqrt{2}$",
-            "$1$"
+            "$1$",
+            "$\\frac{\\pi}{4}$"
         ],
         "correct_option": "$\\ln(\\sqrt{2} + 1)$"
     },
@@ -1344,10 +1344,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$L = \\int_a^b \\sqrt{[f'(t)]^2 + [g'(t)]^2} \\, dt$",
-            "$L = \\int_a^b (f'(t) + g'(t)) \\, dt$",
             "$L = \\int_a^b |f'(t) \\cdot g'(t)| \\, dt$",
-            "$L = \\int_a^b \\sqrt{f(t)^2 + g(t)^2} \\, dt$"
+            "$L = \\int_a^b \\sqrt{[f'(t)]^2 + [g'(t)]^2} \\, dt$",
+            "$L = \\int_a^b \\sqrt{f(t)^2 + g(t)^2} \\, dt$",
+            "$L = \\int_a^b (f'(t) + g'(t)) \\, dt$"
         ],
         "correct_option": "$L = \\int_a^b \\sqrt{[f'(t)]^2 + [g'(t)]^2} \\, dt$"
     },
@@ -1358,8 +1358,8 @@
         "topic": "Cálculo Integral",
         "options": [
             "Un círculo de radio 1",
-            "Una elipse",
             "Una parábola",
+            "Una elipse",
             "Una recta"
         ],
         "correct_option": "Un círculo de radio 1"
@@ -1370,10 +1370,10 @@
         "difficulty": 950,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{3t}{2}$",
-            "$\\frac{3t^2}{2t}$",
+            "$3t^2$",
+            "$\\frac{t}{2}$",
             "$\\frac{2t}{3t^2}$",
-            "$\\frac{t}{2}$"
+            "$\\frac{3t}{2}$"
         ],
         "correct_option": "$\\frac{3t}{2}$"
     },
@@ -1383,10 +1383,10 @@
         "difficulty": 1050,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\pi$",
+            "$4\\pi$",
             "$2\\pi$",
             "$\\frac{\\pi}{2}$",
-            "$4\\pi$"
+            "$\\pi$"
         ],
         "correct_option": "$\\pi$"
     },
@@ -1398,8 +1398,8 @@
         "options": [
             "$6\\pi$",
             "$3\\pi$",
-            "$9\\pi$",
-            "$2\\pi$"
+            "$2\\pi$",
+            "$9\\pi$"
         ],
         "correct_option": "$6\\pi$"
     },
@@ -1410,9 +1410,9 @@
         "topic": "Cálculo Integral",
         "options": [
             "$A = \\frac{1}{2}\\int_{\\alpha}^{\\beta} r^2 \\, d\\theta$",
+            "$A = \\int_{\\alpha}^{\\beta} r^2 \\, d\\theta$",
             "$A = \\int_{\\alpha}^{\\beta} r \\, d\\theta$",
-            "$A = \\pi \\int_{\\alpha}^{\\beta} r^2 \\, d\\theta$",
-            "$A = \\int_{\\alpha}^{\\beta} r^2 \\, d\\theta$"
+            "$A = \\pi \\int_{\\alpha}^{\\beta} r^2 \\, d\\theta$"
         ],
         "correct_option": "$A = \\frac{1}{2}\\int_{\\alpha}^{\\beta} r^2 \\, d\\theta$"
     },
@@ -1422,10 +1422,10 @@
         "difficulty": 800,
         "topic": "Cálculo Integral",
         "options": [
-            "$4\\pi$",
             "$2\\pi$",
             "$\\pi$",
-            "$8\\pi$"
+            "$8\\pi$",
+            "$4\\pi$"
         ],
         "correct_option": "$4\\pi$"
     },
@@ -1435,10 +1435,10 @@
         "difficulty": 1200,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{\\pi}{8}$",
             "$\\frac{\\pi}{4}$",
             "$\\frac{\\pi}{2}$",
-            "$\\pi$"
+            "$\\pi$",
+            "$\\frac{\\pi}{8}$"
         ],
         "correct_option": "$\\frac{\\pi}{8}$"
     },
@@ -1449,9 +1449,9 @@
         "topic": "Cálculo Integral",
         "options": [
             "$L = \\int_{\\alpha}^{\\beta} \\sqrt{r^2 + \\left(\\frac{dr}{d\\theta}\\right)^2} \\, d\\theta$",
-            "$L = \\int_{\\alpha}^{\\beta} r \\, d\\theta$",
+            "$L = \\int_{\\alpha}^{\\beta} |r'(\\theta)| \\, d\\theta$",
             "$L = \\int_{\\alpha}^{\\beta} \\sqrt{r^2 + r'^2} \\cdot r \\, d\\theta$",
-            "$L = \\int_{\\alpha}^{\\beta} |r'(\\theta)| \\, d\\theta$"
+            "$L = \\int_{\\alpha}^{\\beta} r \\, d\\theta$"
         ],
         "correct_option": "$L = \\int_{\\alpha}^{\\beta} \\sqrt{r^2 + \\left(\\frac{dr}{d\\theta}\\right)^2} \\, d\\theta$"
     },
@@ -1461,10 +1461,10 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
+            "$\\frac{1}{2}$",
             "Divergente",
-            "$1$",
-            "$\\infty$",
-            "$0$"
+            "$0$",
+            "$1$"
         ],
         "correct_option": "Divergente"
     },
@@ -1475,9 +1475,9 @@
         "topic": "Cálculo Integral",
         "options": [
             "$2$",
-            "Divergente",
+            "$\\frac{1}{2}$",
             "$1$",
-            "$\\frac{1}{2}$"
+            "Divergente"
         ],
         "correct_option": "$2$"
     },
@@ -1487,10 +1487,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$p > 1$",
+            "$p > 0$",
             "$p \\geq 1$",
-            "$p < 1$",
-            "$p > 0$"
+            "$p > 1$",
+            "$p < 1$"
         ],
         "correct_option": "$p > 1$"
     },
@@ -1500,9 +1500,9 @@
         "difficulty": 600,
         "topic": "Cálculo Integral",
         "options": [
+            "$\\infty$",
             "$0$",
             "$1$",
-            "$\\infty$",
             "No converge"
         ],
         "correct_option": "$0$"
@@ -1513,10 +1513,10 @@
         "difficulty": 800,
         "topic": "Cálculo Integral",
         "options": [
-            "$|r| < 1$",
-            "$|r| \\leq 1$",
             "$r < 1$",
-            "$r > 0$"
+            "$|r| \\leq 1$",
+            "$r > 0$",
+            "$|r| < 1$"
         ],
         "correct_option": "$|r| < 1$"
     },
@@ -1526,10 +1526,10 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\frac{1}{1-r}$",
             "$\\frac{1}{1+r}$",
-            "$\\frac{r}{1-r}$",
-            "$\\frac{1}{r}$"
+            "$\\frac{1}{1-r}$",
+            "$\\frac{1}{r}$",
+            "$\\frac{r}{1-r}$"
         ],
         "correct_option": "$\\frac{1}{1-r}$"
     },
@@ -1539,10 +1539,10 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "Converge absolutamente",
-            "Diverge",
             "Converge condicionalmente",
-            "No se puede determinar"
+            "Diverge",
+            "No se puede determinar",
+            "Converge absolutamente"
         ],
         "correct_option": "Converge absolutamente"
     },
@@ -1552,10 +1552,10 @@
         "difficulty": 850,
         "topic": "Cálculo Integral",
         "options": [
-            "Divergente",
             "Convergente",
             "Condicionalmente convergente",
-            "Absolutamente convergente"
+            "Absolutamente convergente",
+            "Divergente"
         ],
         "correct_option": "Divergente"
     }

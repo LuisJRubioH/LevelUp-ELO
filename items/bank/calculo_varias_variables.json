@@ -5,10 +5,10 @@
         "difficulty": 600,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "2x",
-            "2y",
             "$x^{2}$",
-            "$y^{2}$"
+            "$y^{2}$",
+            "2x",
+            "2y"
         ],
         "correct_option": "2x"
     },
@@ -19,9 +19,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$(2xy, x^{2})$",
-            "$(2x, y)$",
             "$(x^{2}, 2xy)$",
-            "$(2xy, y^{2})$"
+            "$(2xy, y^{2})$",
+            "$(2x, y)$"
         ],
         "correct_option": "$(2xy, x^{2})$"
     },
@@ -31,36 +31,36 @@
         "difficulty": 700,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "1",
             "√2",
             "0",
+            "1",
             "2"
         ],
         "correct_option": "1"
     },
     {
         "id": "q64",
-        "content": "Determina el gradiente de $f(x,y) = x^{2} + y^{2}$.",
+        "content": "Determina el gradiente de $f(x,y) = x^{2} + y^{2}$ en el punto $(0,0)$.",
         "difficulty": 750,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "(0,0)",
-            "(1,1)",
             "(0,1)",
-            "(1,0)"
+            "(0,0)",
+            "(1,0)",
+            "(1,1)"
         ],
         "correct_option": "(0,0)"
     },
     {
         "id": "q65",
-        "content": "Halla los puntos críticos de $f(x,y) = x^{2} - y^{2}$.",
+        "content": "Clasifica el punto crítico $(0,0)$ de $f(x,y) = x^{2} - y^{2}$.",
         "difficulty": 800,
         "topic": "Cálculo de Varias Variables",
         "options": [
             "Punto silla",
             "Mínimo local",
-            "Máximo local",
-            "No es punto crítico"
+            "No es punto crítico",
+            "Máximo local"
         ],
         "correct_option": "Punto silla"
     },
@@ -70,10 +70,10 @@
         "difficulty": 850,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Mínimo local",
             "Máximo local",
             "Punto silla",
-            "Inconcluso"
+            "Inconcluso",
+            "Mínimo local"
         ],
         "correct_option": "Mínimo local"
     },
@@ -84,9 +84,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\frac{\\partial z}{\\partial x} \\frac{dx}{dt} + \\frac{\\partial z}{\\partial y} \\frac{dy}{dt}$",
-            "$\\frac{\\partial z}{\\partial x} + \\frac{\\partial z}{\\partial y}$",
+            "$\\frac{\\partial z}{\\partial x} \\frac{dt}{dx} + \\frac{\\partial z}{\\partial y} \\frac{dt}{dy}$",
             "$\\frac{dz}{dx} \\frac{dx}{dt} + \\frac{dz}{dy} \\frac{dy}{dt}$",
-            "$\\frac{\\partial z}{\\partial x} \\frac{dt}{dx} + \\frac{\\partial z}{\\partial y} \\frac{dt}{dy}$"
+            "$\\frac{\\partial z}{\\partial x} + \\frac{\\partial z}{\\partial y}$"
         ],
         "correct_option": "$\\frac{\\partial z}{\\partial x} \\frac{dx}{dt} + \\frac{\\partial z}{\\partial y} \\frac{dy}{dt}$"
     },
@@ -96,23 +96,23 @@
         "difficulty": 950,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "2",
-            "1",
+            "3",
             "0",
-            "3"
+            "2",
+            "1"
         ],
         "correct_option": "2"
     },
     {
         "id": "q69",
         "content": "$\\iint_R x \\, dA$ sobre el rectángulo $[0,1] \\times [0,1]$.",
-        "difficulty": 1000,
+        "difficulty": 750,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{1}{2}$",
-            "$\\frac{1}{3}$",
+            "0",
             "1",
-            "0"
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{3}$"
         ],
         "correct_option": "$\\frac{1}{2}$"
     },
@@ -122,17 +122,17 @@
         "difficulty": 1050,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\int_{0}^{1} \\int_{y}^{1} f(x,y) \\, dx \\, dy$",
+            "$\\int_{0}^{1} \\int_{0}^{x} f(x,y) \\, dx \\, dy$",
             "$\\int_{0}^{1} \\int_{0}^{y} f(x,y) \\, dx \\, dy$",
             "$\\int_{0}^{1} \\int_{x}^{1} f(x,y) \\, dy \\, dx$",
-            "$\\int_{0}^{1} \\int_{0}^{x} f(x,y) \\, dx \\, dy$"
+            "$\\int_{0}^{1} \\int_{y}^{1} f(x,y) \\, dx \\, dy$"
         ],
         "correct_option": "$\\int_{0}^{1} \\int_{y}^{1} f(x,y) \\, dx \\, dy$"
     },
     {
         "id": "q71",
         "content": "Divergencia del campo vectorial F = (x, y, z).",
-        "difficulty": 1100,
+        "difficulty": 850,
         "topic": "Cálculo de Varias Variables",
         "options": [
             "3",
@@ -148,9 +148,9 @@
         "difficulty": 1150,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "(0,0,-2)",
-            "(0,0,2)",
             "(0,0,0)",
+            "(0,0,2)",
+            "(0,0,-2)",
             "(1,1,0)"
         ],
         "correct_option": "(0,0,-2)"
@@ -161,10 +161,10 @@
         "difficulty": 1200,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}$",
-            "$\\frac{\\partial P}{\\partial x} - \\frac{\\partial Q}{\\partial y}$",
             "$\\frac{\\partial Q}{\\partial y} - \\frac{\\partial P}{\\partial x}$",
-            "$\\frac{\\partial P}{\\partial y} - \\frac{\\partial Q}{\\partial x}$"
+            "$\\frac{\\partial P}{\\partial x} - \\frac{\\partial Q}{\\partial y}$",
+            "$\\frac{\\partial P}{\\partial y} - \\frac{\\partial Q}{\\partial x}$",
+            "$\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}$"
         ],
         "correct_option": "$\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}$"
     },
@@ -175,87 +175,87 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\iint_R \\sqrt{1 + f_x^{2} + f_y^{2}} \\, dA$",
+            "$\\iint_R (f_x + f_y) \\, dA$",
             "$\\iint_R \\sqrt{f_x^{2} + f_y^{2}} \\, dA$",
-            "$\\iint_R (1 + f_x^{2} + f_y^{2}) \\, dA$",
-            "$\\iint_R (f_x + f_y) \\, dA$"
+            "$\\iint_R (1 + f_x^{2} + f_y^{2}) \\, dA$"
         ],
         "correct_option": "$\\iint_R \\sqrt{1 + f_x^{2} + f_y^{2}} \\, dA$"
     },
     {
         "id": "q75",
         "content": "Volumen de una esfera de radio R.",
-        "difficulty": 1300,
+        "difficulty": 800,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{4}{3}\\pi R^{3}$",
-            "$2\\pi R^{3}$",
             "$\\pi R^{3}$",
-            "$4\\pi R^{2}$"
+            "$4\\pi R^{2}$",
+            "$2\\pi R^{3}$",
+            "$\\frac{4}{3}\\pi R^{3}$"
         ],
         "correct_option": "$\\frac{4}{3}\\pi R^{3}$"
     },
     {
         "id": "q76",
         "content": "Jacobiano de la transformación a coordenadas polares: x = r cos θ, y = r sin θ.",
-        "difficulty": 1350,
+        "difficulty": 850,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "1",
             "r",
-            "$r^{2}$",
             "1/r",
-            "1"
+            "$r^{2}$"
         ],
         "correct_option": "r"
     },
     {
         "id": "q77",
         "content": "Multiplicadores de Lagrange: maximizar f(x,y)=xy sujeto a x+y=1.",
-        "difficulty": 1400,
+        "difficulty": 1050,
         "topic": "Cálculo de Varias Variables",
         "options": [
             "($\\frac{1}{2}$,$\\frac{1}{2}$)",
-            "(0,1)",
             "(1,0)",
-            "($\\frac{1}{4}$,$\\frac{3}{4}$)"
+            "($\\frac{1}{4}$,$\\frac{3}{4}$)",
+            "(0,1)"
         ],
         "correct_option": "($\\frac{1}{2}$,$\\frac{1}{2}$)"
     },
     {
         "id": "q78",
         "content": "Teorema de la divergencia: ∫∫∫_V div F dV = ?",
-        "difficulty": 1450,
+        "difficulty": 1100,
         "topic": "Cálculo de Varias Variables",
         "options": [
             "∮_S F·n dS",
             "∮_C F·dr",
-            "∫∫_S F·dS",
-            "∮_S F·dS"
+            "∫∫∫_V F dV",
+            "∫∫_S (∇×F)·dS"
         ],
         "correct_option": "∮_S F·n dS"
     },
     {
         "id": "q79",
         "content": "Teorema de Stokes: ∫∫_S (∇×F)·dS = ?",
-        "difficulty": 1500,
+        "difficulty": 1100,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "∮_C F·dr",
             "∮_C F·n ds",
             "∫∫_S F·dS",
+            "∮_C F·dr",
             "∫∫∫_V div F dV"
         ],
         "correct_option": "∮_C F·dr"
     },
     {
         "id": "q80",
-        "content": "Halla la matriz Hessiana de $f(x,y) = x^{2} + 2xy + y^{2}$.",
-        "difficulty": 1550,
+        "content": "Halla el determinante de la matriz Hessiana de $f(x,y) = x^{2} + 2xy + y^{2}$.",
+        "difficulty": 950,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "-2",
             "0",
-            "2",
             "4",
-            "-2"
+            "2"
         ],
         "correct_option": "0"
     },
@@ -265,10 +265,10 @@
         "difficulty": 600,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$3x^2 + 3y^2$",
+            "$3x^2$",
             "$6xy + 3y^2$",
-            "$6xy$",
-            "$3x^2$"
+            "$3x^2 + 3y^2$",
+            "$6xy$"
         ],
         "correct_option": "$3x^2 + 3y^2$"
     },
@@ -278,10 +278,10 @@
         "difficulty": 620,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$3x^2 y^2 - 4y$",
-            "$2x^3 y - 4x$",
             "$3x^2 y^2 - 4x$",
-            "$6xy^2 - 4$"
+            "$6xy^2 - 4$",
+            "$3x^2 y^2 - 4y$",
+            "$2x^3 y - 4x$"
         ],
         "correct_option": "$3x^2 y^2 - 4y$"
     },
@@ -291,10 +291,10 @@
         "difficulty": 700,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$y\\cos(xy)$",
-            "$x\\cos(xy)$",
             "$\\cos(xy)$",
-            "$-y\\sin(xy)$"
+            "$x\\cos(xy)$",
+            "$-y\\sin(xy)$",
+            "$y\\cos(xy)$"
         ],
         "correct_option": "$y\\cos(xy)$"
     },
@@ -304,10 +304,10 @@
         "difficulty": 720,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$e^{x^2 + y}$",
+            "$ye^{x^2 + y}$",
             "$2xe^{x^2 + y}$",
-            "$(x^2 + 1)e^{x^2 + y}$",
-            "$ye^{x^2 + y}$"
+            "$e^{x^2 + y}$",
+            "$(x^2 + 1)e^{x^2 + y}$"
         ],
         "correct_option": "$e^{x^2 + y}$"
     },
@@ -317,10 +317,10 @@
         "difficulty": 800,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "$\\frac{-y}{(x+y)^2}$",
             "$\\frac{y}{(x+y)^2}$",
-            "$\\frac{1}{x+y}$",
             "$\\frac{x}{(x+y)^2}$",
-            "$\\frac{-y}{(x+y)^2}$"
+            "$\\frac{1}{x+y}$"
         ],
         "correct_option": "$\\frac{y}{(x+y)^2}$"
     },
@@ -330,10 +330,10 @@
         "difficulty": 820,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$2x$",
-            "$2xy + e^y$",
             "$x^2 + e^y$",
-            "$2y$"
+            "$2y$",
+            "$2xy + e^y$",
+            "$2x$"
         ],
         "correct_option": "$2x$"
     },
@@ -343,10 +343,10 @@
         "difficulty": 780,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$f_{yx}$",
             "$f_{xx}$",
+            "$f_{xx} + f_{yy}$",
             "$f_{yy}$",
-            "$f_{xx} + f_{yy}$"
+            "$f_{yx}$"
         ],
         "correct_option": "$f_{yx}$"
     },
@@ -356,10 +356,10 @@
         "difficulty": 700,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$xy + 2z$",
             "$xz + yz$",
+            "$yz + 2z$",
             "$xyz$",
-            "$yz + 2z$"
+            "$xy + 2z$"
         ],
         "correct_option": "$xy + 2z$"
     },
@@ -369,9 +369,9 @@
         "difficulty": 750,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$6xy - 4$",
             "$3x^2 y - 4x$",
             "$6x - 4$",
+            "$6xy - 4$",
             "$6y - 4$"
         ],
         "correct_option": "$6xy - 4$"
@@ -382,10 +382,10 @@
         "difficulty": 800,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "$\\frac{x}{x^2 + y^2}$",
             "$\\frac{2x}{x^2 + y^2}$",
             "$\\frac{1}{x^2 + y^2}$",
-            "$\\frac{2y}{x^2 + y^2}$",
-            "$\\frac{x}{x^2 + y^2}$"
+            "$\\frac{2y}{x^2 + y^2}$"
         ],
         "correct_option": "$\\frac{2x}{x^2 + y^2}$"
     },
@@ -396,9 +396,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$z = 2x + 2y - 2$",
+            "$z = 2x + 2y + 2$",
             "$z = 2x + 2y$",
-            "$z = x + y$",
-            "$z = 2x + 2y + 2$"
+            "$z = x + y$"
         ],
         "correct_option": "$z = 2x + 2y - 2$"
     },
@@ -408,10 +408,10 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$f(a,b) + f_x(a,b)(x-a) + f_y(a,b)(y-b)$",
+            "$f(x,y) + f_x + f_y$",
             "$f_x(a,b) + f_y(a,b)$",
-            "$f(a,b) + f_x(a,b) + f_y(a,b)$",
-            "$f(x,y) + f_x + f_y$"
+            "$f(a,b) + f_x(a,b)(x-a) + f_y(a,b)(y-b)$",
+            "$f(a,b) + f_x(a,b) + f_y(a,b)$"
         ],
         "correct_option": "$f(a,b) + f_x(a,b)(x-a) + f_y(a,b)(y-b)$"
     },
@@ -421,10 +421,10 @@
         "difficulty": 950,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$f_x \\cos\\theta + f_y \\sin\\theta$",
-            "$f_x \\sin\\theta + f_y \\cos\\theta$",
             "$-f_x r\\sin\\theta + f_y r\\cos\\theta$",
-            "$f_x + f_y$"
+            "$f_x \\sin\\theta + f_y \\cos\\theta$",
+            "$f_x + f_y$",
+            "$f_x \\cos\\theta + f_y \\sin\\theta$"
         ],
         "correct_option": "$f_x \\cos\\theta + f_y \\sin\\theta$"
     },
@@ -436,8 +436,8 @@
         "options": [
             "$f_x + f_y$",
             "$f_x - f_y$",
-            "$f_x \\cdot f_y$",
-            "$2f_x$"
+            "$2f_x$",
+            "$f_x \\cdot f_y$"
         ],
         "correct_option": "$f_x + f_y$"
     },
@@ -448,9 +448,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$f_x - f_y$",
-            "$f_x + f_y$",
+            "$2f_y$",
             "$-f_x + f_y$",
-            "$2f_y$"
+            "$f_x + f_y$"
         ],
         "correct_option": "$f_x - f_y$"
     },
@@ -460,10 +460,10 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$7$",
             "$5$",
-            "$4$",
-            "$6$"
+            "$7$",
+            "$6$",
+            "$4$"
         ],
         "correct_option": "$7$"
     },
@@ -473,10 +473,10 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$-\\frac{F_x}{F_y}$",
             "$\\frac{F_x}{F_y}$",
             "$-\\frac{F_y}{F_x}$",
-            "$\\frac{F_y}{F_x}$"
+            "$\\frac{F_y}{F_x}$",
+            "$-\\frac{F_x}{F_y}$"
         ],
         "correct_option": "$-\\frac{F_x}{F_y}$"
     },
@@ -486,10 +486,10 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{\\partial z}{\\partial x}\\frac{\\partial x}{\\partial s} + \\frac{\\partial z}{\\partial y}\\frac{\\partial y}{\\partial s}$",
-            "$\\frac{\\partial z}{\\partial x}\\frac{\\partial x}{\\partial t} + \\frac{\\partial z}{\\partial y}\\frac{\\partial y}{\\partial t}$",
+            "$\\frac{\\partial z}{\\partial x} + \\frac{\\partial z}{\\partial y}$",
             "$\\frac{\\partial z}{\\partial s}\\frac{\\partial s}{\\partial x}$",
-            "$\\frac{\\partial z}{\\partial x} + \\frac{\\partial z}{\\partial y}$"
+            "$\\frac{\\partial z}{\\partial x}\\frac{\\partial x}{\\partial s} + \\frac{\\partial z}{\\partial y}\\frac{\\partial y}{\\partial s}$",
+            "$\\frac{\\partial z}{\\partial x}\\frac{\\partial x}{\\partial t} + \\frac{\\partial z}{\\partial y}\\frac{\\partial y}{\\partial t}$"
         ],
         "correct_option": "$\\frac{\\partial z}{\\partial x}\\frac{\\partial x}{\\partial s} + \\frac{\\partial z}{\\partial y}\\frac{\\partial y}{\\partial s}$"
     },
@@ -500,9 +500,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$(2x + 3y,\\; 3x - 2y)$",
-            "$(2x, -2y)$",
+            "$(3y, 3x)$",
             "$(2x + 3y,\\; 3x + 2y)$",
-            "$(3y, 3x)$"
+            "$(2x, -2y)$"
         ],
         "correct_option": "$(2x + 3y,\\; 3x - 2y)$"
     },
@@ -514,8 +514,8 @@
         "options": [
             "Máximo crecimiento de $f$",
             "Máximo decrecimiento de $f$",
-            "Tangente a la curva de nivel",
-            "La normal al plano $xy$"
+            "La normal al plano $xy$",
+            "Tangente a la curva de nivel"
         ],
         "correct_option": "Máximo crecimiento de $f$"
     },
@@ -525,10 +525,10 @@
         "difficulty": 800,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "La derivada parcial respecto a $x$",
             "La tasa máxima de cambio de $f$ en $(a,b)$",
             "El valor de $f$ en $(a,b)$",
-            "La curvatura de $f$",
-            "La derivada parcial respecto a $x$"
+            "La curvatura de $f$"
         ],
         "correct_option": "La tasa máxima de cambio de $f$ en $(a,b)$"
     },
@@ -539,9 +539,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "Las curvas de nivel de $f$",
-            "El eje $x$",
+            "El plano tangente",
             "El eje $y$",
-            "El plano tangente"
+            "El eje $x$"
         ],
         "correct_option": "Las curvas de nivel de $f$"
     },
@@ -551,10 +551,10 @@
         "difficulty": 680,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$(2x, 2y, 2z)$",
             "$(x^2, y^2, z^2)$",
+            "$(x, y, z)$",
             "$(2, 2, 2)$",
-            "$(x, y, z)$"
+            "$(2x, 2y, 2z)$"
         ],
         "correct_option": "$(2x, 2y, 2z)$"
     },
@@ -564,10 +564,10 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\nabla F(x_0, y_0, z_0)$",
-            "$(x_0, y_0, z_0)$",
+            "$(1, 1, 1)$",
             "$(F_x, 0, 0)$",
-            "$(1, 1, 1)$"
+            "$(x_0, y_0, z_0)$",
+            "$\\nabla F(x_0, y_0, z_0)$"
         ],
         "correct_option": "$\\nabla F(x_0, y_0, z_0)$"
     },
@@ -577,10 +577,10 @@
         "difficulty": 750,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Un vector unitario",
             "Cualquier vector",
+            "Un vector nulo",
             "El vector gradiente",
-            "Un vector nulo"
+            "Un vector unitario"
         ],
         "correct_option": "Un vector unitario"
     },
@@ -592,8 +592,8 @@
         "options": [
             "$2\\sqrt{2}$",
             "$\\sqrt{2}$",
-            "$4$",
-            "$2$"
+            "$2$",
+            "$4$"
         ],
         "correct_option": "$2\\sqrt{2}$"
     },
@@ -603,9 +603,9 @@
         "difficulty": 850,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$-\\|\\nabla f\\|$",
             "$\\|\\nabla f\\|$",
             "$0$",
+            "$-\\|\\nabla f\\|$",
             "$1$"
         ],
         "correct_option": "$-\\|\\nabla f\\|$"
@@ -616,10 +616,10 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{11}{5}$",
-            "$\\frac{7}{5}$",
             "$3$",
-            "$\\frac{3}{5}$"
+            "$\\frac{3}{5}$",
+            "$\\frac{7}{5}$",
+            "$\\frac{11}{5}$"
         ],
         "correct_option": "$\\frac{11}{5}$"
     },
@@ -630,9 +630,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$f_x(a,b) = 0$ y $f_y(a,b) = 0$",
-            "$f(a,b) = 0$",
             "$f_{xx}(a,b) > 0$",
-            "$D(a,b) > 0$"
+            "$D(a,b) > 0$",
+            "$f(a,b) = 0$"
         ],
         "correct_option": "$f_x(a,b) = 0$ y $f_y(a,b) = 0$"
     },
@@ -642,9 +642,9 @@
         "difficulty": 850,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Punto silla",
-            "Mínimo local",
             "Máximo local",
+            "Mínimo local",
+            "Punto silla",
             "No es punto crítico"
         ],
         "correct_option": "Punto silla"
@@ -668,10 +668,10 @@
         "difficulty": 800,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Inconcluso",
-            "Mínimo",
             "Máximo",
-            "Punto silla"
+            "Inconcluso",
+            "Punto silla",
+            "Mínimo"
         ],
         "correct_option": "Inconcluso"
     },
@@ -681,9 +681,9 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "$(1, 1)$",
             "$(2, -1)$",
             "$(0, 0)$",
-            "$(1, 1)$",
             "$(3, 0)$"
         ],
         "correct_option": "$(2, -1)$"
@@ -694,10 +694,10 @@
         "difficulty": 950,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$3$",
+            "$8$",
             "$0$",
-            "$5$",
-            "$8$"
+            "$3$",
+            "$5$"
         ],
         "correct_option": "$3$"
     },
@@ -708,9 +708,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\nabla f = \\lambda \\nabla g$",
-            "$\\nabla f = 0$",
+            "$f = \\lambda g$",
             "$\\nabla g = 0$",
-            "$f = \\lambda g$"
+            "$\\nabla f = 0$"
         ],
         "correct_option": "$\\nabla f = \\lambda \\nabla g$"
     },
@@ -720,10 +720,10 @@
         "difficulty": 1300,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "$1$",
             "$2$",
-            "$3$",
             "$\\sqrt{3}$",
-            "$1$"
+            "$3$"
         ],
         "correct_option": "$2$"
     },
@@ -734,9 +734,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$(1, 2, 2)$",
-            "$(3, 3, 0)$",
             "$(9, 0, 0)$",
-            "$(0, 0, \\frac{9}{2})$"
+            "$(0, 0, \\frac{9}{2})$",
+            "$(3, 3, 0)$"
         ],
         "correct_option": "$(1, 2, 2)$"
     },
@@ -746,10 +746,10 @@
         "difficulty": 1200,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$3$",
+            "$1$",
             "$9$",
             "$\\frac{9}{\\sqrt{5}}$",
-            "$1$"
+            "$3$"
         ],
         "correct_option": "$3$"
     },
@@ -759,9 +759,9 @@
         "difficulty": 1400,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\nabla f = \\lambda_1 \\nabla g_1 + \\lambda_2 \\nabla g_2$",
-            "$\\nabla f = \\lambda_1 \\nabla g_1$",
             "$\\nabla g_1 = \\nabla g_2$",
+            "$\\nabla f = \\lambda_1 \\nabla g_1$",
+            "$\\nabla f = \\lambda_1 \\nabla g_1 + \\lambda_2 \\nabla g_2$",
             "$f = \\lambda_1 g_1 + \\lambda_2 g_2$"
         ],
         "correct_option": "$\\nabla f = \\lambda_1 \\nabla g_1 + \\lambda_2 \\nabla g_2$"
@@ -772,10 +772,10 @@
         "difficulty": 1500,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{2}{\\sqrt{3}}$ en cada dimensión",
-            "$1$ en cada dimensión",
+            "$\\sqrt{2}$ en cada dimensión",
             "$\\frac{1}{\\sqrt{3}}$ en cada dimensión",
-            "$\\sqrt{2}$ en cada dimensión"
+            "$1$ en cada dimensión",
+            "$\\frac{2}{\\sqrt{3}}$ en cada dimensión"
         ],
         "correct_option": "$\\frac{2}{\\sqrt{3}}$ en cada dimensión"
     },
@@ -785,9 +785,9 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "Solo la frontera",
             "Los puntos críticos interiores y los puntos de la frontera",
             "Solo los puntos críticos",
-            "Solo la frontera",
             "Los puntos donde $\\nabla f = \\nabla g$"
         ],
         "correct_option": "Los puntos críticos interiores y los puntos de la frontera"
@@ -799,9 +799,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$3$",
+            "$1$",
             "$2$",
-            "$4$",
-            "$1$"
+            "$4$"
         ],
         "correct_option": "$3$"
     },
@@ -811,10 +811,10 @@
         "difficulty": 750,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{1}{4}$",
             "$\\frac{1}{2}$",
-            "$1$",
-            "$\\frac{1}{3}$"
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{3}$",
+            "$1$"
         ],
         "correct_option": "$\\frac{1}{4}$"
     },
@@ -825,9 +825,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\frac{\\pi}{2}$",
+            "$2\\pi$",
             "$\\pi$",
-            "$\\frac{1}{2}$",
-            "$2\\pi$"
+            "$\\frac{1}{2}$"
         ],
         "correct_option": "$\\frac{\\pi}{2}$"
     },
@@ -837,10 +837,10 @@
         "difficulty": 700,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\iint_R 1 \\, dA$",
             "$\\iint_R f(x,y) \\, dA$",
-            "$\\int_a^b f(x) \\, dx$",
-            "$\\iint_R (x+y) \\, dA$"
+            "$\\iint_R (x+y) \\, dA$",
+            "$\\iint_R 1 \\, dA$",
+            "$\\int_a^b f(x) \\, dx$"
         ],
         "correct_option": "$\\iint_R 1 \\, dA$"
     },
@@ -850,8 +850,8 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$4\\pi$",
             "$2\\pi$",
+            "$4\\pi$",
             "$\\pi$",
             "$8\\pi$"
         ],
@@ -863,10 +863,10 @@
         "difficulty": 800,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$r \\, dr \\, d\\theta$",
-            "$dr \\, d\\theta$",
             "$r^2 \\, dr \\, d\\theta$",
-            "$\\frac{1}{r} \\, dr \\, d\\theta$"
+            "$dr \\, d\\theta$",
+            "$\\frac{1}{r} \\, dr \\, d\\theta$",
+            "$r \\, dr \\, d\\theta$"
         ],
         "correct_option": "$r \\, dr \\, d\\theta$"
     },
@@ -877,9 +877,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\pi$",
+            "$1$",
             "$2\\pi$",
-            "$\\frac{\\pi}{2}$",
-            "$1$"
+            "$\\frac{\\pi}{2}$"
         ],
         "correct_option": "$\\pi$"
     },
@@ -889,10 +889,10 @@
         "difficulty": 1050,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\int_0^1 \\int_{y^2}^{1} f(x,y) \\, dx \\, dy$",
-            "$\\int_0^1 \\int_0^{y^2} f(x,y) \\, dx \\, dy$",
+            "$\\int_0^1 \\int_0^{\\sqrt{y}} f(x,y) \\, dx \\, dy$",
             "$\\int_0^1 \\int_{\\sqrt{y}}^{1} f(x,y) \\, dx \\, dy$",
-            "$\\int_0^1 \\int_0^{\\sqrt{y}} f(x,y) \\, dx \\, dy$"
+            "$\\int_0^1 \\int_{y^2}^{1} f(x,y) \\, dx \\, dy$",
+            "$\\int_0^1 \\int_0^{y^2} f(x,y) \\, dx \\, dy$"
         ],
         "correct_option": "$\\int_0^1 \\int_{y^2}^{1} f(x,y) \\, dx \\, dy$"
     },
@@ -902,10 +902,10 @@
         "difficulty": 850,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\iint_R \\rho(x,y) \\, dA$",
             "$\\iint_R (x+y) \\, dA$",
             "$\\int_a^b \\rho(x) \\, dx$",
-            "$\\rho \\cdot \\text{Área}(R)$"
+            "$\\rho \\cdot \\text{Área}(R)$",
+            "$\\iint_R \\rho(x,y) \\, dA$"
         ],
         "correct_option": "$\\iint_R \\rho(x,y) \\, dA$"
     },
@@ -915,10 +915,10 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{1}{A}\\iint_R x \\, dA$",
-            "$\\frac{\\iint_R x^2 \\, dA}{\\iint_R x \\, dA}$",
             "$\\iint_R x \\, dA$",
-            "$\\frac{1}{A}\\iint_R y \\, dA$"
+            "$\\frac{\\iint_R x^2 \\, dA}{\\iint_R x \\, dA}$",
+            "$\\frac{1}{A}\\iint_R y \\, dA$",
+            "$\\frac{1}{A}\\iint_R x \\, dA$"
         ],
         "correct_option": "$\\frac{1}{A}\\iint_R x \\, dA$"
     },
@@ -928,10 +928,10 @@
         "difficulty": 1050,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\iint_R y^2 \\rho(x,y) \\, dA$",
-            "$\\iint_R x^2 \\rho(x,y) \\, dA$",
+            "$\\iint_R xy \\, \\rho \\, dA$",
             "$\\iint_R (x^2+y^2) \\rho \\, dA$",
-            "$\\iint_R xy \\, \\rho \\, dA$"
+            "$\\iint_R x^2 \\rho(x,y) \\, dA$",
+            "$\\iint_R y^2 \\rho(x,y) \\, dA$"
         ],
         "correct_option": "$\\iint_R y^2 \\rho(x,y) \\, dA$"
     },
@@ -941,10 +941,10 @@
         "difficulty": 1100,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\iint_R f(x,y) \\, dA$",
             "$\\int_a^b f(x) \\, dx$",
-            "$f(x) \\cdot f(y)$",
-            "$\\iint_R (x+y) \\, dA$"
+            "$\\iint_R (x+y) \\, dA$",
+            "$\\iint_R f(x,y) \\, dA$",
+            "$f(x) \\cdot f(y)$"
         ],
         "correct_option": "$\\iint_R f(x,y) \\, dA$"
     },
@@ -954,9 +954,9 @@
         "difficulty": 800,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\iint_R f(x,y) \\, dA$",
             "$\\iint_R 1 \\, dA$",
             "$\\iiint f \\, dV$",
+            "$\\iint_R f(x,y) \\, dA$",
             "$\\int_a^b f(x) \\, dx$"
         ],
         "correct_option": "$\\iint_R f(x,y) \\, dA$"
@@ -968,9 +968,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\frac{1}{6}$",
+            "$1$",
             "$\\frac{1}{3}$",
-            "$\\frac{1}{2}$",
-            "$1$"
+            "$\\frac{1}{2}$"
         ],
         "correct_option": "$\\frac{1}{6}$"
     },
@@ -980,10 +980,10 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{1}{8}$",
             "$\\frac{1}{6}$",
+            "$\\frac{1}{3}$",
             "$\\frac{1}{4}$",
-            "$\\frac{1}{3}$"
+            "$\\frac{1}{8}$"
         ],
         "correct_option": "$\\frac{1}{8}$"
     },
@@ -993,10 +993,10 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{4}{3}\\pi R^3$",
             "$\\frac{2}{3}\\pi R^3$",
+            "$\\pi R^3$",
             "$4\\pi R^2$",
-            "$\\pi R^3$"
+            "$\\frac{4}{3}\\pi R^3$"
         ],
         "correct_option": "$\\frac{4}{3}\\pi R^3$"
     },
@@ -1006,10 +1006,10 @@
         "difficulty": 950,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\pi a^2 h$",
-            "$2\\pi a h$",
             "$\\frac{1}{3}\\pi a^2 h$",
-            "$2\\pi a^2 h$"
+            "$2\\pi a^2 h$",
+            "$2\\pi a h$",
+            "$\\pi a^2 h$"
         ],
         "correct_option": "$\\pi a^2 h$"
     },
@@ -1019,10 +1019,10 @@
         "difficulty": 850,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\iiint_E \\rho(x,y,z) \\, dV$",
+            "$\\rho \\cdot V$",
             "$\\iint_E \\rho \\, dA$",
             "$\\iiint_E 1 \\, dV$",
-            "$\\rho \\cdot V$"
+            "$\\iiint_E \\rho(x,y,z) \\, dV$"
         ],
         "correct_option": "$\\iiint_E \\rho(x,y,z) \\, dV$"
     },
@@ -1032,10 +1032,10 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "Se requiere coordenadas polares",
             "Se puede cambiar el orden de integración",
             "La integral doble no existe",
-            "Solo se integra respecto a $x$",
-            "Se requiere coordenadas polares"
+            "Solo se integra respecto a $x$"
         ],
         "correct_option": "Se puede cambiar el orden de integración"
     },
@@ -1045,10 +1045,10 @@
         "difficulty": 700,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$r\\cos\\theta$",
-            "$r\\sin\\theta$",
             "$\\rho\\sin\\phi\\cos\\theta$",
-            "$r$"
+            "$r$",
+            "$r\\cos\\theta$",
+            "$r\\sin\\theta$"
         ],
         "correct_option": "$r\\cos\\theta$"
     },
@@ -1059,9 +1059,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$r \\, dr \\, d\\theta \\, dz$",
-            "$dr \\, d\\theta \\, dz$",
+            "$r \\sin\\theta \\, dr \\, d\\theta \\, dz$",
             "$r^2 \\, dr \\, d\\theta \\, dz$",
-            "$r \\sin\\theta \\, dr \\, d\\theta \\, dz$"
+            "$dr \\, d\\theta \\, dz$"
         ],
         "correct_option": "$r \\, dr \\, d\\theta \\, dz$"
     },
@@ -1071,10 +1071,10 @@
         "difficulty": 850,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\rho \\sin\\phi \\cos\\theta$",
             "$\\rho \\cos\\phi$",
-            "$\\rho \\sin\\phi \\sin\\theta$",
-            "$\\rho \\cos\\theta$"
+            "$\\rho \\sin\\phi \\cos\\theta$",
+            "$\\rho \\cos\\theta$",
+            "$\\rho \\sin\\phi \\sin\\theta$"
         ],
         "correct_option": "$\\rho \\sin\\phi \\cos\\theta$"
     },
@@ -1084,10 +1084,10 @@
         "difficulty": 820,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\rho \\cos\\phi$",
-            "$\\rho \\sin\\phi$",
+            "$\\rho$",
             "$\\rho \\sin\\phi \\cos\\theta$",
-            "$\\rho$"
+            "$\\rho \\sin\\phi$",
+            "$\\rho \\cos\\phi$"
         ],
         "correct_option": "$\\rho \\cos\\phi$"
     },
@@ -1097,10 +1097,10 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\rho^2 \\sin\\phi \\, d\\rho \\, d\\phi \\, d\\theta$",
-            "$\\rho^2 \\, d\\rho \\, d\\phi \\, d\\theta$",
+            "$\\rho^2 \\cos\\phi \\, d\\rho \\, d\\phi \\, d\\theta$",
             "$\\rho \\sin\\phi \\, d\\rho \\, d\\phi \\, d\\theta$",
-            "$\\rho^2 \\cos\\phi \\, d\\rho \\, d\\phi \\, d\\theta$"
+            "$\\rho^2 \\, d\\rho \\, d\\phi \\, d\\theta$",
+            "$\\rho^2 \\sin\\phi \\, d\\rho \\, d\\phi \\, d\\theta$"
         ],
         "correct_option": "$\\rho^2 \\sin\\phi \\, d\\rho \\, d\\phi \\, d\\theta$"
     },
@@ -1110,10 +1110,10 @@
         "difficulty": 800,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$0 \\leq \\phi \\leq \\pi$",
             "$0 \\leq \\phi \\leq 2\\pi$",
-            "$0 \\leq \\phi \\leq \\frac{\\pi}{2}$",
-            "$-\\pi \\leq \\phi \\leq \\pi$"
+            "$-\\pi \\leq \\phi \\leq \\pi$",
+            "$0 \\leq \\phi \\leq \\pi$",
+            "$0 \\leq \\phi \\leq \\frac{\\pi}{2}$"
         ],
         "correct_option": "$0 \\leq \\phi \\leq \\pi$"
     },
@@ -1123,9 +1123,9 @@
         "difficulty": 750,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$0 \\leq \\theta \\leq 2\\pi$",
             "$0 \\leq \\theta \\leq \\pi$",
             "$0 \\leq \\theta \\leq \\frac{\\pi}{2}$",
+            "$0 \\leq \\theta \\leq 2\\pi$",
             "$-\\pi \\leq \\theta \\leq \\pi$"
         ],
         "correct_option": "$0 \\leq \\theta \\leq 2\\pi$"
@@ -1136,10 +1136,10 @@
         "difficulty": 950,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\rho^2 \\sin\\phi$",
             "$\\rho^2$",
-            "$\\rho \\sin\\phi$",
-            "$\\rho^2 \\cos\\phi$"
+            "$\\rho^2 \\cos\\phi$",
+            "$\\rho^2 \\sin\\phi$",
+            "$\\rho \\sin\\phi$"
         ],
         "correct_option": "$\\rho^2 \\sin\\phi$"
     },
@@ -1149,10 +1149,10 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Cilíndricas",
+            "Polares",
             "Cartesianas",
-            "Esféricas",
-            "Polares"
+            "Cilíndricas",
+            "Esféricas"
         ],
         "correct_option": "Cilíndricas"
     },
@@ -1162,10 +1162,10 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Esféricas",
             "Cilíndricas",
+            "Polares",
             "Cartesianas",
-            "Polares"
+            "Esféricas"
         ],
         "correct_option": "Esféricas"
     },
@@ -1176,9 +1176,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\frac{1}{3}\\pi h^3$",
-            "$\\pi h^3$",
             "$\\frac{2}{3}\\pi h^3$",
-            "$\\frac{1}{2}\\pi h^3$"
+            "$\\frac{1}{2}\\pi h^3$",
+            "$\\pi h^3$"
         ],
         "correct_option": "$\\frac{1}{3}\\pi h^3$"
     },
@@ -1188,9 +1188,9 @@
         "difficulty": 950,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Un cilindro de radio $a$ y altura $h$",
             "Una esfera de radio $a$",
             "Un cono de radio $a$",
+            "Un cilindro de radio $a$ y altura $h$",
             "Un hemisferio"
         ],
         "correct_option": "Un cilindro de radio $a$ y altura $h$"
@@ -1201,10 +1201,10 @@
         "difficulty": 1050,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\frac{4}{3}\\pi R^3$",
-            "$\\frac{2}{3}\\pi R^3$",
+            "$2\\pi R^3$",
             "$4\\pi R^2$",
-            "$2\\pi R^3$"
+            "$\\frac{2}{3}\\pi R^3$",
+            "$\\frac{4}{3}\\pi R^3$"
         ],
         "correct_option": "$\\frac{4}{3}\\pi R^3$"
     },
@@ -1215,8 +1215,8 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\frac{2}{3}\\pi R^3$",
-            "$\\frac{4}{3}\\pi R^3$",
             "$\\frac{1}{3}\\pi R^3$",
+            "$\\frac{4}{3}\\pi R^3$",
             "$2\\pi R^2$"
         ],
         "correct_option": "$\\frac{2}{3}\\pi R^3$"
@@ -1229,8 +1229,8 @@
         "options": [
             "$8\\pi$",
             "$4\\pi$",
-            "$16\\pi$",
-            "$2\\pi$"
+            "$2\\pi$",
+            "$16\\pi$"
         ],
         "correct_option": "$8\\pi$"
     },
@@ -1240,10 +1240,10 @@
         "difficulty": 1100,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "El origen",
             "El eje $z$",
-            "El eje $x$",
             "El eje $y$",
-            "El origen"
+            "El eje $x$"
         ],
         "correct_option": "El eje $z$"
     },
@@ -1254,8 +1254,8 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\frac{\\iiint_E z\\rho \\, dV}{\\iiint_E \\rho \\, dV}$",
-            "$\\frac{\\iiint_E \\rho \\, dV}{\\iiint_E z \\, dV}$",
             "$\\iiint_E z \\, dV$",
+            "$\\frac{\\iiint_E \\rho \\, dV}{\\iiint_E z \\, dV}$",
             "$\\frac{\\iiint_E z^2 \\rho \\, dV}{M}$"
         ],
         "correct_option": "$\\frac{\\iiint_E z\\rho \\, dV}{\\iiint_E \\rho \\, dV}$"
@@ -1267,9 +1267,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$\\frac{1}{V(E)}\\iiint_E T \\, dV$",
-            "$\\iiint_E T \\, dV$",
             "$\\frac{\\iiint_E T^2 \\, dV}{V(E)}$",
-            "$T(\\bar{x},\\bar{y},\\bar{z})$"
+            "$T(\\bar{x},\\bar{y},\\bar{z})$",
+            "$\\iiint_E T \\, dV$"
         ],
         "correct_option": "$\\frac{1}{V(E)}\\iiint_E T \\, dV$"
     },
@@ -1279,9 +1279,9 @@
         "difficulty": 1200,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$f_{xx} + f_{yy} = 0$",
-            "$f_{xx} - f_{yy} = 0$",
             "$f_{xx} \\cdot f_{yy} = 0$",
+            "$f_{xx} - f_{yy} = 0$",
+            "$f_{xx} + f_{yy} = 0$",
             "$f_{xy} = 0$"
         ],
         "correct_option": "$f_{xx} + f_{yy} = 0$"
@@ -1294,8 +1294,8 @@
         "options": [
             "Armónica",
             "Analítica",
-            "Holomorfa",
-            "Periódica"
+            "Periódica",
+            "Holomorfa"
         ],
         "correct_option": "Armónica"
     },
@@ -1305,9 +1305,9 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Sí",
             "No",
             "Solo en el origen",
+            "Sí",
             "Solo para $x = y$"
         ],
         "correct_option": "Sí"
@@ -1318,10 +1318,10 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\mathbf{F} = \\nabla f$",
-            "$\\nabla \\cdot \\mathbf{F} = 0$",
             "$\\nabla \\times \\mathbf{F} = \\mathbf{F}$",
-            "$\\mathbf{F} = \\nabla \\times f$"
+            "$\\mathbf{F} = \\nabla \\times f$",
+            "$\\nabla \\cdot \\mathbf{F} = 0$",
+            "$\\mathbf{F} = \\nabla f$"
         ],
         "correct_option": "$\\mathbf{F} = \\nabla f$"
     },
@@ -1331,9 +1331,9 @@
         "difficulty": 1050,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\mathbf{0}$",
-            "$\\nabla f$",
             "$\\mathbf{F}$",
+            "$\\nabla f$",
+            "$\\mathbf{0}$",
             "$\\nabla \\cdot \\mathbf{F}$"
         ],
         "correct_option": "$\\mathbf{0}$"
@@ -1344,10 +1344,10 @@
         "difficulty": 1050,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Los puntos inicial y final",
-            "La trayectoria $C$",
             "La longitud de $C$",
-            "La parametrización"
+            "Los puntos inicial y final",
+            "La parametrización",
+            "La trayectoria $C$"
         ],
         "correct_option": "Los puntos inicial y final"
     },
@@ -1357,10 +1357,10 @@
         "difficulty": 850,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$2x + 2y + 2z$",
-            "$x^2 + y^2 + z^2$",
+            "$6$",
             "$(2x, 2y, 2z)$",
-            "$6$"
+            "$x^2 + y^2 + z^2$",
+            "$2x + 2y + 2z$"
         ],
         "correct_option": "$2x + 2y + 2z$"
     },
@@ -1370,9 +1370,9 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$0$",
             "$2(x+y+z)$",
             "$xyz$",
+            "$0$",
             "$3$"
         ],
         "correct_option": "$0$"
@@ -1397,8 +1397,8 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$0$",
-            "$\\nabla^2 \\mathbf{F}$",
             "$\\|\\mathbf{F}\\|$",
+            "$\\nabla^2 \\mathbf{F}$",
             "$\\nabla \\mathbf{F}$"
         ],
         "correct_option": "$0$"
@@ -1409,10 +1409,10 @@
         "difficulty": 1150,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\mathbf{0}$",
-            "$\\nabla^2 f$",
+            "$f$",
             "$\\nabla f$",
-            "$f$"
+            "$\\nabla^2 f$",
+            "$\\mathbf{0}$"
         ],
         "correct_option": "$\\mathbf{0}$"
     },
@@ -1422,10 +1422,10 @@
         "difficulty": 900,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$6$",
             "$2$",
+            "$2(x+y+z)$",
             "$0$",
-            "$2(x+y+z)$"
+            "$6$"
         ],
         "correct_option": "$6$"
     },
@@ -1436,9 +1436,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$1$",
-            "$0$",
+            "$\\frac{1}{2}$",
             "$2$",
-            "$\\frac{1}{2}$"
+            "$0$"
         ],
         "correct_option": "$1$"
     },
@@ -1448,9 +1448,9 @@
         "difficulty": 1000,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "$f(A) + f(B)$",
             "$f(B) - f(A)$",
             "$f(A) - f(B)$",
-            "$f(A) + f(B)$",
             "$0$"
         ],
         "correct_option": "$f(B) - f(A)$"
@@ -1461,10 +1461,10 @@
         "difficulty": 1200,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$2\\pi$",
-            "$\\pi$",
+            "$4\\pi$",
             "$0$",
-            "$4\\pi$"
+            "$\\pi$",
+            "$2\\pi$"
         ],
         "correct_option": "$2\\pi$"
     },
@@ -1474,10 +1474,10 @@
         "difficulty": 1300,
         "topic": "Cálculo de Varias Variables",
         "options": [
+            "$x = 30, y = 25$",
             "$x = 40, y = 20$",
             "$x = 50, y = 40$",
-            "$x = 100, y = 80$",
-            "$x = 30, y = 25$"
+            "$x = 100, y = 80$"
         ],
         "correct_option": "$x = 40, y = 20$"
     },
@@ -1487,10 +1487,10 @@
         "difficulty": 1250,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "En la frontera de la región",
-            "En un punto crítico interior",
+            "No existe máximo",
             "En el centro de la placa",
-            "No existe máximo"
+            "En un punto crítico interior",
+            "En la frontera de la región"
         ],
         "correct_option": "En la frontera de la región"
     },
@@ -1500,10 +1500,10 @@
         "difficulty": 1200,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\sum (z_i - ax_i - by_i - c)^2$",
+            "$\\max|z_i - ax_i - by_i - c|$",
             "$\\sum |z_i - ax_i - by_i - c|$",
             "$\\sum (ax_i + by_i + c)$",
-            "$\\max|z_i - ax_i - by_i - c|$"
+            "$\\sum (z_i - ax_i - by_i - c)^2$"
         ],
         "correct_option": "$\\sum (z_i - ax_i - by_i - c)^2$"
     },
@@ -1513,10 +1513,10 @@
         "difficulty": 1150,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "Conservativo",
-            "No conservativo",
             "Solenoidal en todo punto",
-            "Rotacional no nulo"
+            "Rotacional no nulo",
+            "Conservativo",
+            "No conservativo"
         ],
         "correct_option": "Conservativo"
     },
@@ -1526,10 +1526,10 @@
         "difficulty": 1100,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$\\oiint_S \\mathbf{F} \\cdot d\\mathbf{S}$",
-            "$\\oint_C \\mathbf{F} \\cdot d\\mathbf{r}$",
             "$\\iiint_V \\mathbf{F} \\, dV$",
-            "$\\iint_S \\|\\mathbf{F}\\| \\, dA$"
+            "$\\oint_C \\mathbf{F} \\cdot d\\mathbf{r}$",
+            "$\\iint_S \\|\\mathbf{F}\\| \\, dA$",
+            "$\\oiint_S \\mathbf{F} \\cdot d\\mathbf{S}$"
         ],
         "correct_option": "$\\oiint_S \\mathbf{F} \\cdot d\\mathbf{S}$"
     },
@@ -1540,9 +1540,9 @@
         "topic": "Cálculo de Varias Variables",
         "options": [
             "$4\\pi$",
-            "$\\frac{4}{3}\\pi$",
+            "$0$",
             "$3$",
-            "$0$"
+            "$\\frac{4}{3}\\pi$"
         ],
         "correct_option": "$4\\pi$"
     },
@@ -1552,10 +1552,10 @@
         "difficulty": 1050,
         "topic": "Cálculo de Varias Variables",
         "options": [
-            "$-2$",
             "$2$",
             "$1$",
-            "$0$"
+            "$0$",
+            "$-2$"
         ],
         "correct_option": "$-2$"
     }

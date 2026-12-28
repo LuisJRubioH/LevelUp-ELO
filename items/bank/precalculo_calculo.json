@@ -6,10 +6,10 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
-            "$3x^2$",
-            "$x^2$",
             "$3x$",
-            "$0$"
+            "$x^2$",
+            "$0$",
+            "$3x^2$"
         ],
         "correct_option": "$3x^2$",
         "tags": [
@@ -40,10 +40,10 @@
         "topic": "La derivada",
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
-            "$e^x$",
-            "$e^x+1$",
             "$x e^{x-1}$",
-            "$\\ln(x)$"
+            "$e^x+1$",
+            "$\\ln(x)$",
+            "$e^x$"
         ],
         "correct_option": "$e^x$",
         "tags": [
@@ -57,9 +57,9 @@
         "topic": "La derivada",
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
-            "$\\frac{1}{x}$",
-            "$\\ln(x)$",
             "$\\frac{1}{x^2}$",
+            "$\\ln(x)$",
+            "$\\frac{1}{x}$",
             "$x$"
         ],
         "correct_option": "$\\frac{1}{x}$",
@@ -74,9 +74,9 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
-            "$f' g + f g'$",
             "$f' g'$",
             "$f' g - f g'$",
+            "$f' g + f g'$",
             "$f''(x) g(x) + f(x) g''(x)$"
         ],
         "correct_option": "$f' g + f g'$",
@@ -91,10 +91,10 @@
         "topic": "La derivada",
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
-            "$\\sec^2(x)$",
             "$\\csc^2(x)$",
-            "$\\sec(x)\\tan(x)$",
-            "$\\sec(x)$"
+            "$\\sec(x)$",
+            "$\\sec^2(x)$",
+            "$\\sec(x)\\tan(x)$"
         ],
         "correct_option": "$\\sec^2(x)$",
         "tags": [
@@ -108,9 +108,9 @@
         "topic": "La derivada",
         "subtopic": "definición y recta tangente",
         "options": [
+            "$2a+h$",
             "$2a$",
             "$a^2$",
-            "$2a+h$",
             "$a$"
         ],
         "correct_option": "$2a$",
@@ -126,8 +126,8 @@
         "subtopic": "definición y recta tangente",
         "options": [
             "$y=2x-1$",
-            "$y=2x+1$",
             "$y=x-1$",
+            "$y=2x+1$",
             "$y=2x$"
         ],
         "correct_option": "$y=2x-1$",
@@ -142,9 +142,9 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "x=1 y x=-1",
-            "x=0 y x=1",
             "x=0 y x=-1",
+            "x=0 y x=1",
+            "x=1 y x=-1",
             "$x=\\sqrt{3}$ y $x=-\\sqrt{3}$"
         ],
         "correct_option": "x=1 y x=-1",
@@ -160,9 +160,9 @@
         "subtopic": "reglas de derivación",
         "options": [
             "2",
-            "2x",
             "0",
-            "1"
+            "1",
+            "2x"
         ],
         "correct_option": "2",
         "tags": [
@@ -176,9 +176,9 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "4",
-            "3",
             "0",
+            "3",
+            "4",
             "5"
         ],
         "correct_option": "4",
@@ -194,9 +194,9 @@
         "subtopic": "definición y recta tangente",
         "options": [
             "No",
+            "Solo la derivada por la derecha existe",
             "Sí",
-            "Solo la derivada por la izquierda existe",
-            "Solo la derivada por la derecha existe"
+            "Solo la derivada por la izquierda existe"
         ],
         "correct_option": "No",
         "tags": [
@@ -211,9 +211,9 @@
         "subtopic": "clasificación y propiedades",
         "options": [
             "$f(x) = x^2$",
-            "$f(x) = x^3$",
             "$f(x) = x$",
-            "$f(x) = \\sin(x)$"
+            "$f(x) = \\sin(x)$",
+            "$f(x) = x^3$"
         ],
         "correct_option": "$f(x) = x^2$",
         "tags": [
@@ -227,10 +227,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
-            "$f(x) = x^3$",
-            "$f(x) = x^2$",
             "$f(x) = |x|$",
-            "$f(x) = \\cos(x)$"
+            "$f(x) = x^3$",
+            "$f(x) = \\cos(x)$",
+            "$f(x) = x^2$"
         ],
         "correct_option": "$f(x) = x^3$",
         "tags": [
@@ -244,10 +244,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$2x^2 + 1$",
-            "$(2x+1)^2$",
+            "$4x^2 + 1$",
             "$2x^2$",
-            "$4x^2 + 1$"
+            "$(2x+1)^2$",
+            "$2x^2 + 1$"
         ],
         "correct_option": "$2x^2 + 1$",
         "tags": [
@@ -261,10 +261,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
+            "$2x^2$",
             "$(2x+1)^2$",
-            "$2x^2 + 1$",
             "$4x^2 + 1$",
-            "$2x^2$"
+            "$2x^2 + 1$"
         ],
         "correct_option": "$(2x+1)^2$",
         "tags": [
@@ -278,10 +278,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
-            "Algebraica irracional",
             "Trascendente",
-            "Polinómica",
-            "Racional"
+            "Algebraica irracional",
+            "Racional",
+            "Polinómica"
         ],
         "correct_option": "Algebraica irracional",
         "tags": [
@@ -295,10 +295,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$f^{-1}(x) = \\frac{x+2}{3}$",
-            "$f^{-1}(x) = \\frac{x-2}{3}$",
             "$f^{-1}(x) = 3x + 2$",
-            "$f^{-1}(x) = \\frac{x}{3} + 2$"
+            "$f^{-1}(x) = \\frac{x-2}{3}$",
+            "$f^{-1}(x) = \\frac{x}{3} + 2$",
+            "$f^{-1}(x) = \\frac{x+2}{3}$"
         ],
         "correct_option": "$f^{-1}(x) = \\frac{x+2}{3}$",
         "tags": [
@@ -313,9 +313,9 @@
         "subtopic": "límites al infinito y asíntotas",
         "options": [
             "$x = 2$",
+            "No tiene",
             "$x = 0$",
-            "$x = -2$",
-            "No tiene"
+            "$x = -2$"
         ],
         "correct_option": "$x = 2$",
         "tags": [
@@ -329,10 +329,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
-            "Exponencial",
+            "Polinómica",
             "Logarítmica",
             "Potencia",
-            "Polinómica"
+            "Exponencial"
         ],
         "correct_option": "Exponencial",
         "tags": [
@@ -346,10 +346,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$4$",
             "$3$",
             "$5$",
-            "$8$"
+            "$8$",
+            "$4$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -364,9 +364,9 @@
         "subtopic": "clasificación y propiedades",
         "options": [
             "Escalonada",
+            "Biyectiva",
             "Continua",
-            "Inyectiva",
-            "Biyectiva"
+            "Inyectiva"
         ],
         "correct_option": "Escalonada",
         "tags": [
@@ -380,10 +380,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$x$",
-            "$e^{x}$",
             "$\\ln(x) \\cdot e^x$",
-            "$e^x + \\ln(x)$"
+            "$e^x + \\ln(x)$",
+            "$x$",
+            "$e^{x}$"
         ],
         "correct_option": "$x$",
         "tags": [
@@ -397,10 +397,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
+            "$f$ es continua",
             "$f(a) = f(b) \\Rightarrow a = b$",
             "$a = b \\Rightarrow f(a) = f(b)$",
-            "Toda recta horizontal corta la gráfica al menos una vez",
-            "$f$ es continua"
+            "Toda recta horizontal corta la gráfica al menos una vez"
         ],
         "correct_option": "$f(a) = f(b) \\Rightarrow a = b$",
         "tags": [
@@ -415,8 +415,8 @@
         "subtopic": "transformaciones de gráficas",
         "options": [
             "$(3, 1)$",
-            "$(1, 3)$",
             "$(-3, 1)$",
+            "$(1, 3)$",
             "$(3, -1)$"
         ],
         "correct_option": "$(3, 1)$",
@@ -432,9 +432,9 @@
         "subtopic": "límites al infinito y asíntotas",
         "options": [
             "$y = 2$",
+            "No tiene",
             "$y = 1$",
-            "$y = 0$",
-            "No tiene"
+            "$y = 0$"
         ],
         "correct_option": "$y = 2$",
         "tags": [
@@ -448,10 +448,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
-            "$x + 1$",
-            "$x - 1$",
+            "$1$",
             "$x^2$",
-            "$1$"
+            "$x + 1$",
+            "$x - 1$"
         ],
         "correct_option": "$x + 1$",
         "tags": [
@@ -465,10 +465,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$[3, \\infty)$",
-            "$(3, \\infty)$",
             "$(-\\infty, 3]$",
-            "$\\mathbb{R}$"
+            "$\\mathbb{R}$",
+            "$(3, \\infty)$",
+            "$[3, \\infty)$"
         ],
         "correct_option": "$[3, \\infty)$",
         "tags": [
@@ -482,10 +482,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$(1, \\infty)$",
-            "$[1, \\infty)$",
+            "$\\mathbb{R}$",
             "$(0, \\infty)$",
-            "$\\mathbb{R}$"
+            "$(1, \\infty)$",
+            "$[1, \\infty)$"
         ],
         "correct_option": "$(1, \\infty)$",
         "tags": [
@@ -500,8 +500,8 @@
         "subtopic": "dominio y rango",
         "options": [
             "$[0, \\infty)$",
-            "$\\mathbb{R}$",
             "$(0, \\infty)$",
+            "$\\mathbb{R}$",
             "$(-\\infty, 0]$"
         ],
         "correct_option": "$[0, \\infty)$",
@@ -516,10 +516,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
+            "$(-2, 2)$",
             "$\\mathbb{R} \\setminus \\{-2, 2\\}$",
             "$\\mathbb{R} \\setminus \\{2\\}$",
-            "$\\mathbb{R}$",
-            "$(-2, 2)$"
+            "$\\mathbb{R}$"
         ],
         "correct_option": "$\\mathbb{R} \\setminus \\{-2, 2\\}$",
         "tags": [
@@ -533,9 +533,9 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$(0, \\infty)$",
-            "$\\mathbb{R}$",
             "$[0, \\infty)$",
+            "$\\mathbb{R}$",
+            "$(0, \\infty)$",
             "$[1, \\infty)$"
         ],
         "correct_option": "$(0, \\infty)$",
@@ -551,9 +551,9 @@
         "subtopic": "dominio y rango",
         "options": [
             "$[-2, 2]$",
-            "$(-2, 2)$",
+            "$\\mathbb{R}$",
             "$[0, 2]$",
-            "$\\mathbb{R}$"
+            "$(-2, 2)$"
         ],
         "correct_option": "$[-2, 2]$",
         "tags": [
@@ -567,10 +567,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
+            "$(-1, 1)$",
             "$[-1, 1]$",
             "$[0, 1]$",
-            "$\\mathbb{R}$",
-            "$(-1, 1)$"
+            "$\\mathbb{R}$"
         ],
         "correct_option": "$[-1, 1]$",
         "tags": [
@@ -584,9 +584,9 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$[-1, 1]$",
-            "$\\mathbb{R}$",
             "$[0, \\pi]$",
+            "$\\mathbb{R}$",
+            "$[-1, 1]$",
             "$(-\\infty, 1]$"
         ],
         "correct_option": "$[-1, 1]$",
@@ -601,10 +601,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
+            "$[0, \\pi]$",
             "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$",
-            "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
             "$\\mathbb{R}$",
-            "$[0, \\pi]$"
+            "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$"
         ],
         "correct_option": "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$",
         "tags": [
@@ -618,9 +618,9 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$[0, 1) \\cup (1, \\infty)$",
-            "$(0, \\infty)$",
             "$[0, \\infty)$",
+            "$(0, \\infty)$",
+            "$[0, 1) \\cup (1, \\infty)$",
             "$\\mathbb{R} \\setminus \\{1\\}$"
         ],
         "correct_option": "$[0, 1) \\cup (1, \\infty)$",
@@ -635,10 +635,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$[3, \\infty)$",
             "$[2, \\infty)$",
-            "$\\mathbb{R}$",
-            "$(3, \\infty)$"
+            "$[3, \\infty)$",
+            "$(3, \\infty)$",
+            "$\\mathbb{R}$"
         ],
         "correct_option": "$[3, \\infty)$",
         "tags": [
@@ -652,10 +652,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
+            "$\\mathbb{R} \\setminus \\{-3, 3\\}$",
             "$(-\\infty, -3) \\cup (3, \\infty)$",
             "$(-3, 3)$",
-            "$(3, \\infty)$",
-            "$\\mathbb{R} \\setminus \\{-3, 3\\}$"
+            "$(3, \\infty)$"
         ],
         "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$",
         "tags": [
@@ -669,8 +669,8 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "$7$",
             "$6$",
+            "$7$",
             "$5$",
             "$8$"
         ],
@@ -687,9 +687,9 @@
         "subtopic": "cálculo de límites",
         "options": [
             "$1$",
+            "No existe",
             "$0$",
-            "$\\infty$",
-            "No existe"
+            "$\\infty$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -703,9 +703,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "límites al infinito y asíntotas",
         "options": [
-            "$3$",
             "$1$",
             "$\\infty$",
+            "$3$",
             "$0$"
         ],
         "correct_option": "$3$",
@@ -721,9 +721,9 @@
         "subtopic": "cálculo de límites",
         "options": [
             "$1$",
-            "$0$",
+            "No existe",
             "$\\infty$",
-            "No existe"
+            "$0$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -737,9 +737,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "límites al infinito y asíntotas",
         "options": [
-            "$e$",
             "$1$",
             "$\\infty$",
+            "$e$",
             "$0$"
         ],
         "correct_option": "$e$",
@@ -755,8 +755,8 @@
         "subtopic": "cálculo de límites",
         "options": [
             "$-\\infty$",
-            "$0$",
             "$1$",
+            "$0$",
             "$\\infty$"
         ],
         "correct_option": "$-\\infty$",
@@ -773,8 +773,8 @@
         "options": [
             "$1$",
             "$e$",
-            "$0$",
-            "$\\infty$"
+            "$\\infty$",
+            "$0$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -789,9 +789,9 @@
         "subtopic": "cálculo de límites",
         "options": [
             "$\\frac{1}{2}$",
-            "$1$",
             "$0$",
-            "$\\infty$"
+            "$\\infty$",
+            "$1$"
         ],
         "correct_option": "$\\frac{1}{2}$",
         "tags": [
@@ -805,10 +805,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "$6$",
             "$3$",
             "$0$",
-            "$9$"
+            "$9$",
+            "$6$"
         ],
         "correct_option": "$6$",
         "tags": [
@@ -823,9 +823,9 @@
         "subtopic": "límites al infinito y asíntotas",
         "options": [
             "$\\frac{5}{2}$",
-            "$5$",
+            "$0$",
             "$\\infty$",
-            "$0$"
+            "$5$"
         ],
         "correct_option": "$\\frac{5}{2}$",
         "tags": [
@@ -839,10 +839,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "$3$",
-            "$1$",
             "$0$",
-            "$\\frac{1}{3}$"
+            "$3$",
+            "$\\frac{1}{3}$",
+            "$1$"
         ],
         "correct_option": "$3$",
         "tags": [
@@ -856,9 +856,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
+            "$L - M$",
             "$\\frac{L}{M}$",
             "$L \\cdot M$",
-            "$L - M$",
             "$\\frac{M}{L}$"
         ],
         "correct_option": "$\\frac{L}{M}$",
@@ -873,10 +873,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "No existe",
-            "$1$",
+            "$0$",
             "$-1$",
-            "$0$"
+            "No existe",
+            "$1$"
         ],
         "correct_option": "No existe",
         "tags": [
@@ -890,10 +890,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "límites al infinito y asíntotas",
         "options": [
-            "$0$",
-            "$2$",
             "$\\infty$",
-            "$1$"
+            "$2$",
+            "$1$",
+            "$0$"
         ],
         "correct_option": "$0$",
         "tags": [
@@ -907,10 +907,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "continuidad",
         "options": [
-            "$\\lim_{x \\to a} f(x) = f(a)$",
             "$f(a) = 0$",
-            "La gráfica de $f$ no tiene esquinas en $x = a$",
-            "$f(a) > 0$"
+            "$f(a) > 0$",
+            "$\\lim_{x \\to a} f(x) = f(a)$",
+            "La gráfica de $f$ no tiene esquinas en $x = a$"
         ],
         "correct_option": "$\\lim_{x \\to a} f(x) = f(a)$",
         "tags": [
@@ -925,9 +925,9 @@
         "subtopic": "continuidad",
         "options": [
             "Evitable (removible)",
-            "De salto",
+            "No tiene discontinuidad",
             "Esencial",
-            "No tiene discontinuidad"
+            "De salto"
         ],
         "correct_option": "Evitable (removible)",
         "tags": [
@@ -941,10 +941,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "continuidad",
         "options": [
-            "Existe $c \\in (a,b)$ tal que $f(c) = N$",
-            "Existe $c \\in (a,b)$ tal que $f'(c) = N$",
             "$f$ tiene un máximo en $(a,b)$",
-            "$f$ es diferenciable en $(a,b)$"
+            "Existe $c \\in (a,b)$ tal que $f(c) = N$",
+            "$f$ es diferenciable en $(a,b)$",
+            "Existe $c \\in (a,b)$ tal que $f'(c) = N$"
         ],
         "correct_option": "Existe $c \\in (a,b)$ tal que $f(c) = N$",
         "tags": [
@@ -959,9 +959,9 @@
         "subtopic": "continuidad",
         "options": [
             "Sí",
+            "Solo por la derecha",
             "No",
-            "Solo por la izquierda",
-            "Solo por la derecha"
+            "Solo por la izquierda"
         ],
         "correct_option": "Sí",
         "tags": [
@@ -975,10 +975,10 @@
         "topic": "La derivada",
         "subtopic": "definición y recta tangente",
         "options": [
-            "Continua en ese punto",
-            "Creciente en ese punto",
             "Acotada globalmente",
-            "Derivable de todo orden"
+            "Derivable de todo orden",
+            "Creciente en ese punto",
+            "Continua en ese punto"
         ],
         "correct_option": "Continua en ese punto",
         "tags": [
@@ -992,9 +992,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "continuidad",
         "options": [
-            "No",
-            "Sí",
             "Solo para polinomios",
+            "Sí",
+            "No",
             "Solo en intervalos abiertos"
         ],
         "correct_option": "No",
@@ -1010,9 +1010,9 @@
         "subtopic": "continuidad",
         "options": [
             "$\\mathbb{R} \\setminus \\{0\\}$",
-            "$\\mathbb{R}$",
             "$(0, \\infty)$",
-            "Ningún punto"
+            "Ningún punto",
+            "$\\mathbb{R}$"
         ],
         "correct_option": "$\\mathbb{R} \\setminus \\{0\\}$",
         "tags": [
@@ -1026,10 +1026,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "continuidad",
         "options": [
-            "Continua en $x = a$",
             "Diferenciable en $x = a$",
-            "Discontinua en $x = a$",
-            "No se puede determinar"
+            "Continua en $x = a$",
+            "No se puede determinar",
+            "Discontinua en $x = a$"
         ],
         "correct_option": "Continua en $x = a$",
         "tags": [
@@ -1043,9 +1043,9 @@
         "topic": "La derivada",
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
+            "$-\\cos(x)$",
             "$-\\sin(x)$",
             "$\\sin(x)$",
-            "$-\\cos(x)$",
             "$\\sec^2(x)$"
         ],
         "correct_option": "$-\\sin(x)$",
@@ -1060,10 +1060,10 @@
         "topic": "La derivada",
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
+            "$\\tan^2(x)$",
             "$-\\csc^2(x)$",
-            "$\\csc^2(x)$",
             "$-\\sec^2(x)$",
-            "$\\tan^2(x)$"
+            "$\\csc^2(x)$"
         ],
         "correct_option": "$-\\csc^2(x)$",
         "tags": [
@@ -1077,10 +1077,10 @@
         "topic": "La derivada",
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
-            "$\\sec(x)\\tan(x)$",
+            "$\\tan(x)$",
             "$\\sec^2(x)$",
             "$-\\csc(x)\\cot(x)$",
-            "$\\tan(x)$"
+            "$\\sec(x)\\tan(x)$"
         ],
         "correct_option": "$\\sec(x)\\tan(x)$",
         "tags": [
@@ -1095,8 +1095,8 @@
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
             "$-\\csc(x)\\cot(x)$",
-            "$\\csc(x)\\cot(x)$",
             "$-\\sec(x)\\tan(x)$",
+            "$\\csc(x)\\cot(x)$",
             "$\\csc^2(x)$"
         ],
         "correct_option": "$-\\csc(x)\\cot(x)$",
@@ -1111,10 +1111,10 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
+            "$\\frac{fg' - f'g}{g^2}$",
             "$\\frac{f'g - fg'}{g^2}$",
             "$\\frac{f'g + fg'}{g^2}$",
-            "$\\frac{f'}{g'}$",
-            "$\\frac{fg' - f'g}{g^2}$"
+            "$\\frac{f'}{g'}$"
         ],
         "correct_option": "$\\frac{f'g - fg'}{g^2}$",
         "tags": [
@@ -1128,10 +1128,10 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "$6x\\cos(3x^2)$",
-            "$\\cos(3x^2)$",
             "$3x^2\\cos(3x^2)$",
-            "$6x\\sin(3x^2)$"
+            "$6x\\sin(3x^2)$",
+            "$\\cos(3x^2)$",
+            "$6x\\cos(3x^2)$"
         ],
         "correct_option": "$6x\\cos(3x^2)$",
         "tags": [
@@ -1146,9 +1146,9 @@
         "subtopic": "regla de la cadena",
         "options": [
             "$5e^{5x}$",
+            "$e^{5x+1}$",
             "$e^{5x}$",
-            "$5xe^{5x}$",
-            "$e^{5x+1}$"
+            "$5xe^{5x}$"
         ],
         "correct_option": "$5e^{5x}$",
         "tags": [
@@ -1179,9 +1179,9 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
+            "$10x(2x+1)^4$",
             "$10(2x+1)^4$",
             "$5(2x+1)^4$",
-            "$10x(2x+1)^4$",
             "$(2x+1)^4$"
         ],
         "correct_option": "$10(2x+1)^4$",
@@ -1196,10 +1196,10 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "$\\frac{x}{\\sqrt{x^2+4}}$",
             "$\\frac{1}{2\\sqrt{x^2+4}}$",
-            "$\\frac{2x}{\\sqrt{x^2+4}}$",
-            "$\\sqrt{2x}$"
+            "$\\frac{x}{\\sqrt{x^2+4}}$",
+            "$\\sqrt{2x}$",
+            "$\\frac{2x}{\\sqrt{x^2+4}}$"
         ],
         "correct_option": "$\\frac{x}{\\sqrt{x^2+4}}$",
         "tags": [
@@ -1213,10 +1213,10 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
-            "$(1+x)e^x$",
             "$xe^x$",
             "$e^x$",
-            "$(x-1)e^x$"
+            "$(x-1)e^x$",
+            "$(1+x)e^x$"
         ],
         "correct_option": "$(1+x)e^x$",
         "tags": [
@@ -1231,8 +1231,8 @@
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
             "$\\frac{1}{x \\ln(10)}$",
-            "$\\frac{1}{x}$",
             "$\\frac{\\ln(10)}{x}$",
+            "$\\frac{1}{x}$",
             "$\\frac{10}{x}$"
         ],
         "correct_option": "$\\frac{1}{x \\ln(10)}$",
@@ -1247,8 +1247,8 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
-            "$24x$",
             "$12x^2$",
+            "$24x$",
             "$4x^3$",
             "$24$"
         ],
@@ -1264,10 +1264,10 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
-            "$\\frac{x\\cos(x) - \\sin(x)}{x^2}$",
-            "$\\frac{\\cos(x)}{x}$",
+            "$\\cos(x) \\cdot \\ln(x)$",
             "$\\frac{\\cos(x) - \\sin(x)}{x}$",
-            "$\\cos(x) \\cdot \\ln(x)$"
+            "$\\frac{x\\cos(x) - \\sin(x)}{x^2}$",
+            "$\\frac{\\cos(x)}{x}$"
         ],
         "correct_option": "$\\frac{x\\cos(x) - \\sin(x)}{x^2}$",
         "tags": [
@@ -1281,10 +1281,10 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "$2xe^{x^2}$",
             "$e^{x^2}$",
-            "$x^2 e^{x^2}$",
-            "$2e^{x^2}$"
+            "$2e^{x^2}$",
+            "$2xe^{x^2}$",
+            "$x^2 e^{x^2}$"
         ],
         "correct_option": "$2xe^{x^2}$",
         "tags": [
@@ -1298,10 +1298,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "movimiento y razón de cambio",
         "options": [
-            "$\\frac{1}{10\\pi}$ cm/s",
             "$\\frac{10}{\\pi}$ cm/s",
-            "$\\frac{2}{5\\pi}$ cm/s",
-            "$\\frac{1}{5\\pi}$ cm/s"
+            "$\\frac{1}{10\\pi}$ cm/s",
+            "$\\frac{1}{5\\pi}$ cm/s",
+            "$\\frac{2}{5\\pi}$ cm/s"
         ],
         "correct_option": "$\\frac{1}{10\\pi}$ cm/s",
         "tags": [
@@ -1316,8 +1316,8 @@
         "subtopic": "movimiento y razón de cambio",
         "options": [
             "$10$",
-            "$12$",
             "$8$",
+            "$12$",
             "$9$"
         ],
         "correct_option": "$10$",
@@ -1332,10 +1332,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "movimiento y razón de cambio",
         "options": [
+            "$3t - 6$",
             "$6t - 12$",
             "$3t^2 - 12t + 9$",
-            "$6t$",
-            "$3t - 6$"
+            "$6t$"
         ],
         "correct_option": "$6t - 12$",
         "tags": [
@@ -1350,9 +1350,9 @@
         "subtopic": "movimiento y razón de cambio",
         "options": [
             "$-\\frac{3}{4}$ m/s",
-            "$-\\frac{4}{3}$ m/s",
             "$-1$ m/s",
-            "$-\\frac{3}{5}$ m/s"
+            "$-\\frac{3}{5}$ m/s",
+            "$-\\frac{4}{3}$ m/s"
         ],
         "correct_option": "$-\\frac{3}{4}$ m/s",
         "tags": [
@@ -1367,9 +1367,9 @@
         "subtopic": "movimiento y razón de cambio",
         "options": [
             "$\\frac{1}{\\pi}$ cm/s",
-            "$\\frac{3}{\\pi}$ cm/s",
             "$\\frac{6}{\\pi}$ cm/s",
-            "$\\pi$ cm/s"
+            "$\\pi$ cm/s",
+            "$\\frac{3}{\\pi}$ cm/s"
         ],
         "correct_option": "$\\frac{1}{\\pi}$ cm/s",
         "tags": [
@@ -1384,9 +1384,9 @@
         "subtopic": "tasa media e instantánea",
         "options": [
             "$13$",
-            "$9$",
+            "$27$",
             "$26$",
-            "$27$"
+            "$9$"
         ],
         "correct_option": "$13$",
         "tags": [
@@ -1400,10 +1400,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "movimiento y razón de cambio",
         "options": [
-            "$\\frac{5}{4\\pi}$ cm/s",
+            "$\\frac{1}{4\\pi}$ cm/s",
             "$\\frac{15}{4\\pi}$ cm/s",
             "$\\frac{5}{\\pi}$ cm/s",
-            "$\\frac{1}{4\\pi}$ cm/s"
+            "$\\frac{5}{4\\pi}$ cm/s"
         ],
         "correct_option": "$\\frac{5}{4\\pi}$ cm/s",
         "tags": [
@@ -1418,9 +1418,9 @@
         "subtopic": "movimiento y razón de cambio",
         "options": [
             "$12$",
+            "$20$",
             "$10$",
-            "$500$",
-            "$20$"
+            "$500$"
         ],
         "correct_option": "$12$",
         "tags": [
@@ -1434,10 +1434,10 @@
         "topic": "La derivada",
         "subtopic": "definición y recta tangente",
         "options": [
-            "La pendiente de la recta tangente a la curva",
             "El área bajo la curva",
             "La longitud de arco",
-            "La concavidad"
+            "La concavidad",
+            "La pendiente de la recta tangente a la curva"
         ],
         "correct_option": "La pendiente de la recta tangente a la curva",
         "tags": [
@@ -1451,10 +1451,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "movimiento y razón de cambio",
         "options": [
-            "$100$ km/h",
+            "$70$ km/h",
             "$140$ km/h",
             "$200$ km/h",
-            "$70$ km/h"
+            "$100$ km/h"
         ],
         "correct_option": "$100$ km/h",
         "tags": [
@@ -1468,10 +1468,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "movimiento y razón de cambio",
         "options": [
-            "$0$",
             "$\\pi$",
             "$1$",
-            "$-\\pi$"
+            "$-\\pi$",
+            "$0$"
         ],
         "correct_option": "$0$",
         "tags": [
@@ -1485,8 +1485,8 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "$10$ y $10$",
             "$5$ y $15$",
+            "$10$ y $10$",
             "$1$ y $19$",
             "$8$ y $12$"
         ],
@@ -1502,10 +1502,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "$10 \\times 10$",
             "$5 \\times 15$",
-            "$8 \\times 12$",
-            "$20 \\times 0$"
+            "$10 \\times 10$",
+            "$20 \\times 0$",
+            "$8 \\times 12$"
         ],
         "correct_option": "$10 \\times 10$",
         "tags": [
@@ -1520,8 +1520,8 @@
         "subtopic": "extremos y optimización",
         "options": [
             "$\\left(\\frac{5}{2}, \\sqrt{\\frac{5}{2}}\\right)$",
-            "$(1, 1)$",
             "$(4, 2)$",
+            "$(1, 1)$",
             "$(3, \\sqrt{3})$"
         ],
         "correct_option": "$\\left(\\frac{5}{2}, \\sqrt{\\frac{5}{2}}\\right)$",
@@ -1536,10 +1536,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "Un mínimo local",
             "Un máximo local",
-            "Un punto de inflexión",
-            "No se puede determinar"
+            "No se puede determinar",
+            "Un mínimo local",
+            "Un punto de inflexión"
         ],
         "correct_option": "Un mínimo local",
         "tags": [
@@ -1553,10 +1553,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "$4$",
-            "$2$",
+            "$6$",
             "$0$",
-            "$6$"
+            "$4$",
+            "$2$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -1570,10 +1570,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "$50 \\times 100$",
             "$100 \\times 100$",
+            "$40 \\times 120$",
             "$25 \\times 150$",
-            "$40 \\times 120$"
+            "$50 \\times 100$"
         ],
         "correct_option": "$50 \\times 100$",
         "tags": [
@@ -1588,9 +1588,9 @@
         "subtopic": "crecimiento y concavidad",
         "options": [
             "$f$ cambia de concavidad",
+            "$f$ es discontinua",
             "$f'(x) = 0$",
-            "$f$ alcanza un extremo",
-            "$f$ es discontinua"
+            "$f$ alcanza un extremo"
         ],
         "correct_option": "$f$ cambia de concavidad",
         "tags": [
@@ -1605,8 +1605,8 @@
         "subtopic": "crecimiento y concavidad",
         "options": [
             "En $x = 1$",
-            "En $x = 0$ y en $x = 2$",
             "En $x = 0$",
+            "En $x = 0$ y en $x = 2$",
             "En $x = 2$"
         ],
         "correct_option": "En $x = 1$",
@@ -1621,10 +1621,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "$2$",
-            "$3$",
             "$4$",
-            "$1$"
+            "$1$",
+            "$3$",
+            "$2$"
         ],
         "correct_option": "$2$",
         "tags": [
@@ -1638,10 +1638,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "crecimiento y concavidad",
         "options": [
-            "Creciente en ese intervalo",
-            "Decreciente en ese intervalo",
             "Constante",
-            "Cóncava hacia arriba"
+            "Decreciente en ese intervalo",
+            "Cóncava hacia arriba",
+            "Creciente en ese intervalo"
         ],
         "correct_option": "Creciente en ese intervalo",
         "tags": [
@@ -1655,9 +1655,9 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "crecimiento y concavidad",
         "options": [
-            "Cóncava hacia abajo",
-            "Cóncava hacia arriba",
             "Creciente",
+            "Cóncava hacia arriba",
+            "Cóncava hacia abajo",
             "Decreciente"
         ],
         "correct_option": "Cóncava hacia abajo",
@@ -1672,10 +1672,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "$\\left(\\frac{500}{\\pi}\\right)^{1/3}$ cm",
             "$\\left(\\frac{1000}{\\pi}\\right)^{1/3}$ cm",
+            "$\\frac{10}{\\pi}$ cm",
             "$10$ cm",
-            "$\\frac{10}{\\pi}$ cm"
+            "$\\left(\\frac{500}{\\pi}\\right)^{1/3}$ cm"
         ],
         "correct_option": "$\\left(\\frac{500}{\\pi}\\right)^{1/3}$ cm",
         "tags": [
@@ -1690,9 +1690,9 @@
         "subtopic": "crecimiento y concavidad",
         "options": [
             "$(-\\infty, -2)$ y $(2, \\infty)$",
-            "$(-2, 2)$",
             "$(0, \\infty)$",
-            "$(-\\infty, 0)$"
+            "$(-\\infty, 0)$",
+            "$(-2, 2)$"
         ],
         "correct_option": "$(-\\infty, -2)$ y $(2, \\infty)$",
         "tags": [
@@ -1706,10 +1706,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
-            "$4$",
-            "$2$",
             "$5$",
-            "$8$"
+            "$4$",
+            "$8$",
+            "$2$"
         ],
         "correct_option": "$4$",
         "tags": [
