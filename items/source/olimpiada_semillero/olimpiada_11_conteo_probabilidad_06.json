@@ -412,6 +412,7 @@
       ],
       "correct_option": "$5$",
       "difficulty": 1450,
+      "retired": true,
       "distractores": {
         "$4$": "Da el número de tipos de paridad",
         "$3$": "Usa solo la paridad de una coordenada",

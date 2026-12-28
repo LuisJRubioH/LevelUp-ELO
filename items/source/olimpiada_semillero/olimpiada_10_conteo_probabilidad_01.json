@@ -517,6 +517,7 @@
       ],
       "correct_option": "$\\frac{1}{3}$",
       "difficulty": 1500,
+      "retired": true,
       "distractores": {
         "$\\frac{1}{4}$": "Olvida que el uno es un cuadrado perfecto",
         "$\\frac{1}{18}$": "Divide entre setenta y dos en vez de los divisores",

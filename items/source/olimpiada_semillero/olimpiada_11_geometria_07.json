@@ -97,6 +97,7 @@
       ],
       "correct_option": "$12$",
       "difficulty": 1500,
+      "retired": true,
       "distractores": {
         "$13$": "Da la distancia entre los centros",
         "$5$": "Da solo la resta de los radios",
@@ -328,6 +329,7 @@
       ],
       "correct_option": "$\\dfrac14$",
       "difficulty": 1350,
+      "retired": true,
       "distractores": {
         "$\\dfrac12$": "Olvida dividir entre 2",
         "$\\dfrac{\\sqrt3}4$": "Usa el seno de 60",

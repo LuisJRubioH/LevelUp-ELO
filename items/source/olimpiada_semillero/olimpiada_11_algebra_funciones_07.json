@@ -517,6 +517,7 @@
       ],
       "correct_option": "$2+\\sqrt3$",
       "difficulty": 1400,
+      "retired": true,
       "distractores": {
         "$\\sqrt7+2\\sqrt[4]3$": "Saca la raíz de cada sumando",
         "$1+\\sqrt3$": "No revisa el cuadrado",

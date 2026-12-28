@@ -349,6 +349,7 @@
       ],
       "correct_option": "$35$",
       "difficulty": 1550,
+      "retired": true,
       "distractores": {
         "$12$": "Cuenta solo los divisores de 72",
         "$18$": "Cuenta pares sin orden",
