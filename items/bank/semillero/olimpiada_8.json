@@ -74,7 +74,7 @@
     {
         "id": "OLI8-as_8_05",
         "content": "Si $x^2 + xy + y^2 = 84$ y $x - \\sqrt{xy} + y = 6$, encuentre el valor de $xy$.",
-        "difficulty": 750,
+        "difficulty": 1200,
         "topic": "Identidades algebraicas",
         "options": [
             "12",
@@ -128,7 +128,7 @@
     {
         "id": "OLI8-as_8_08",
         "content": "Sean $a$, $b$ y $c$ números reales tales que $a+b+c = 5$ y $\\frac{1}{b+c} + \\frac{1}{c+a} + \\frac{1}{a+b} = 6$. ¿Cuál es el valor de $\\frac{a}{b+c} + \\frac{b}{c+a} + \\frac{c}{a+b}$?",
-        "difficulty": 850,
+        "difficulty": 1100,
         "topic": "Identidades algebraicas",
         "options": [
             "15",
@@ -305,7 +305,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Modelación Algebraica]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_18",
@@ -455,7 +456,7 @@
     {
         "id": "OLI8-as_8_26",
         "content": "Determina el valor de $k$ para que la ecuación $\\frac{x}{x-2} + \\frac{k}{x+2} = \\frac{8}{x^2 - 4}$ no tenga solución.",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Ecuaciones racionales",
         "options": [
             "$k = -4$",
@@ -541,7 +542,8 @@
             "[Enfoque: Saber]",
             "[Específica: Teoría de Números]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_31",
@@ -600,7 +602,7 @@
     {
         "id": "OLI8-as_8_34",
         "content": "Diana comenzó a bajar una escalera de 30 escalones en el mismo instante en que Sandra comenzó a subirla. Diana había bajado $\\frac{3}{4}$ de la escalera cuando se encontró con Sandra. En el momento en que Diana acabe de bajar, ¿cuántos escalones le restan por subir a Sandra?",
-        "difficulty": 850,
+        "difficulty": 1050,
         "topic": "Álgebra aplicada",
         "options": [
             "2",
@@ -730,7 +732,7 @@
     {
         "id": "OLI8-as_8_41",
         "content": "Si $x + \\frac{1}{x} = 5$, ¿cuál es el valor de $x^3 + \\frac{1}{x^3}$?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Identidades algebraicas",
         "options": [
             "$100$",
@@ -748,7 +750,7 @@
     {
         "id": "OLI8-as_8_42",
         "content": "Si $xy = 4$ y $x^2 - y^2 = 9$, ¿cuál es el valor de $\\frac{2x}{y} - \\frac{2y}{x}$?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Identidades algebraicas",
         "options": [
             "$\\frac{7}{2}$",
@@ -784,7 +786,7 @@
     {
         "id": "OLI8-as_8_44",
         "content": "Supongamos que $a, b, c$ y $d$ son enteros positivos tales que $a^5 = b^4$, $c^3 = d^2$ y $c - a = 19$. Determine $d - b$.",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Potencias y raíces",
         "options": [
             "657",
@@ -815,12 +817,13 @@
             "[Enfoque: Hacer]",
             "[Específica: Operatoria de Polinomios]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_46",
         "content": "Supongamos que $x$ y $y$ son dos números reales tales que $xy = 6$ y $x^2y + xy^2 + x + y = 63$. Encuentra $x^2 + y^2$.",
-        "difficulty": 700,
+        "difficulty": 900,
         "topic": "Identidades algebraicas",
         "options": [
             "65",
@@ -838,7 +841,7 @@
     {
         "id": "OLI8-as_8_47",
         "content": "Si $x, y, z$ son enteros positivos tales que $xy = 24$, $xz = 48$ y $yz = 72$, encuentra el valor de $x + y + z$.",
-        "difficulty": 700,
+        "difficulty": 950,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "18",
@@ -856,7 +859,7 @@
     {
         "id": "OLI8-as_8_48",
         "content": "Determina las parejas $(x, y)$ de números reales que satisfacen $x + xy + y = -9$ y $x^2 + y^2 = 17$.",
-        "difficulty": 850,
+        "difficulty": 1050,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "$\\left(\\frac{-1 \\pm \\sqrt{33}}{2},\\ \\frac{-1 \\mp \\sqrt{33}}{2}\\right)$",
@@ -874,7 +877,7 @@
     {
         "id": "OLI8-as_8_49",
         "content": "Si $x$ y $y$ son enteros tales que $x^2y + xy^2 = 70$ y $xy + x + y = 17$, encuentra el valor de $x^2 + y^2$.",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "25",
@@ -892,7 +895,7 @@
     {
         "id": "OLI8-as_8_50",
         "content": "Sea $a + 1 = b + 2 = c + 3 = d + 4 = a + b + c + d + 5$. Encuentra el valor de $a + b + c + d$.",
-        "difficulty": 800,
+        "difficulty": 1000,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "$-\\frac{10}{3}$",
@@ -910,7 +913,7 @@
     {
         "id": "OLI8-as_8_51",
         "content": "Si $\\frac{a + 3b}{a - 3b} = 7$, entonces el valor de $\\frac{a + 2b}{a - 2b}$ es:",
-        "difficulty": 650,
+        "difficulty": 800,
         "topic": "Razones y proporciones",
         "options": [
             "$1$",
@@ -928,7 +931,7 @@
     {
         "id": "OLI8-as_8_52",
         "content": "Sean $a$ y $b$ números reales distintos que satisfacen $\\frac{a}{b} + \\frac{a + 3b}{b + 3a} = 2$. Encuentra $\\frac{a}{b}$.",
-        "difficulty": 750,
+        "difficulty": 950,
         "topic": "Razones y proporciones",
         "options": [
             "$\\frac{1}{4}$",
@@ -946,7 +949,7 @@
     {
         "id": "OLI8-as_8_53",
         "content": "Resolver el sistema: $\\begin{cases} x^2 + y = \\frac{3}{4} \\\\ x + y^2 = \\frac{3}{4} \\end{cases}$",
-        "difficulty": 800,
+        "difficulty": 1050,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "$(1, 1)$ y $(-1, -1)$",
@@ -977,7 +980,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_55",
@@ -996,7 +1000,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Modelación Algebraica]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_56",
@@ -1015,7 +1020,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Modelación Algebraica]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_57",
@@ -1034,7 +1040,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_58",
@@ -1052,7 +1059,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_59",
@@ -1070,7 +1078,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_60",
@@ -1088,7 +1097,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_61",
@@ -1106,7 +1116,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_62",
@@ -1124,7 +1135,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_63",
@@ -1142,7 +1154,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_64",
@@ -1161,7 +1174,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Teoría de Números]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_65",
@@ -1180,7 +1194,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_66",
@@ -1198,7 +1213,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-as_8_67",
@@ -1216,7 +1232,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-Octavo_Algebra_2012_F1_Q11",
@@ -1253,7 +1270,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-Octavo_Algebra_2013_F1_Q3",
@@ -1308,7 +1326,8 @@
             "[Enfoque: Saber]",
             "[Específica: Teoría de Números]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-Octavo_Algebra_2013_F1_Q13",
@@ -1326,7 +1345,8 @@
             "[Enfoque: Saber]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-Octavo_Algebra_2013_F1_Q15",
@@ -1344,7 +1364,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-Octavo_Algebra_2013_F1_Q20",
@@ -1403,7 +1424,7 @@
     {
         "id": "OLI8-Octavo_Algebra_2013_F2_Q10",
         "content": "Si $f(x)$ es un polinomio que satisface que $f(x^2 + 1) = x^4 + 5x^2 + 3$, calcule $f(x^2 - 1)$.",
-        "difficulty": 950,
+        "difficulty": 1150,
         "topic": "Álgebra",
         "options": [
             "$x^4 - 2x^2 + 3$",
@@ -1439,8 +1460,8 @@
     },
     {
         "id": "OLI8-Taller2014_Nivel2_Algebra_Q4",
-        "content": "¿Cuál es el valor de la expresión $20142014^2 + 20142006 - 16 \\times 20142010$?",
-        "difficulty": 1150,
+        "content": "¿Cuál es el valor de la expresión $20142014^2 + 20142006^2 - 16 \\times 20142010$?",
+        "difficulty": 1250,
         "topic": "Álgebra",
         "options": [
             "$2 \\times 20142010^2$",
@@ -1505,7 +1526,7 @@
             "$a \\triangle b = b \\triangle a$",
             "$a \\triangle 1 = 1 \\triangle a$"
         ],
-        "correct_option": "$a \\triangle 1 = 1 \\triangle a$",
+        "correct_option": "$a \\triangle \\frac{1}{a} = \\frac{1}{\\frac{1}{a} \\triangle a}$",
         "tags": [
             "[Enfoque: Hacer]",
             "[General: Inferencia y Deducción Lógica]",
@@ -1590,7 +1611,7 @@
     {
         "id": "OLI8-ars_8_06",
         "content": "La suma de los 50 primeros dígitos de la expansión decimal de $\\frac{1}{7}$ es:",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Fracciones decimales",
         "options": [
             "221",
@@ -1608,7 +1629,7 @@
     {
         "id": "OLI8-ars_8_07",
         "content": "Encuentre el menor primo $p$ tal que $71p + 1$ es un cuadrado perfecto.",
-        "difficulty": 900,
+        "difficulty": 1100,
         "topic": "Números primos",
         "options": [
             "61",
@@ -1698,7 +1719,7 @@
     {
         "id": "OLI8-ars_8_12",
         "content": "Encuentre los dos últimos dígitos de $11^{11^{11}}$.",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Potencias y últimos dígitos",
         "options": [
             "01",
@@ -1716,7 +1737,7 @@
     {
         "id": "OLI8-ars_8_13",
         "content": "Encuentre el residuo de dividir $25^9 + 5^{9^2} + 9^{25}$ por 11.",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Aritmética modular",
         "options": [
             "0",
@@ -1734,7 +1755,7 @@
     {
         "id": "OLI8-ars_8_14",
         "content": "¿Cuál es el menor entero positivo con exactamente 14 divisores positivos?",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Divisores",
         "options": [
             "96",
@@ -1770,7 +1791,7 @@
     {
         "id": "OLI8-ars_8_16",
         "content": "¿Cuántos enteros positivos diferentes son divisores de $10^{12}$?",
-        "difficulty": 700,
+        "difficulty": 850,
         "topic": "Divisores",
         "options": [
             "144",
@@ -1788,7 +1809,7 @@
     {
         "id": "OLI8-ars_8_17",
         "content": "¿Cuántos divisores tiene el número $7200$?",
-        "difficulty": 650,
+        "difficulty": 850,
         "topic": "Divisores",
         "options": [
             "48",
@@ -1806,7 +1827,7 @@
     {
         "id": "OLI8-ars_8_18",
         "content": "¿Cuántos cuadrados perfectos dividen a $3600$?",
-        "difficulty": 750,
+        "difficulty": 950,
         "topic": "Divisores",
         "options": [
             "8",
@@ -1842,7 +1863,7 @@
     {
         "id": "OLI8-ars_8_20",
         "content": "¿Cuántos divisores enteros positivos tiene $12!$?",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Factoriales",
         "options": [
             "720",
@@ -1878,7 +1899,7 @@
     {
         "id": "OLI8-ars_8_22",
         "content": "Si $A$ es la suma de los divisores de $500$. ¿Cuál es la suma de los divisores primos de $A$?",
-        "difficulty": 900,
+        "difficulty": 1050,
         "topic": "Divisores",
         "options": [
             "23",
@@ -1932,7 +1953,7 @@
     {
         "id": "OLI8-ars_8_25",
         "content": "¿Cuál es el mayor valor de $x$ tal que $x^2$ divida a $(24)(35)(46)(57)$?",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Divisores",
         "options": [
             "6",
@@ -1986,7 +2007,7 @@
     {
         "id": "OLI8-ars_8_28",
         "content": "¿Para cuántos enteros $n$ entre 1 y 100 es el máximo común divisor entre $n$ y $15$ igual a $3$?",
-        "difficulty": 700,
+        "difficulty": 850,
         "topic": "MCD y MCM",
         "options": [
             "24",
@@ -2022,7 +2043,7 @@
     {
         "id": "OLI8-ars_8_30",
         "content": "Dado que $a$ es un múltiplo impar de $7767$. Encuentre el máximo común divisor entre $6a^2 + 49a + 108$ y $2a + 9$.",
-        "difficulty": 1100,
+        "difficulty": 1350,
         "topic": "MCD y MCM",
         "options": [
             "3",
@@ -2058,7 +2079,7 @@
     {
         "id": "OLI8-ars_8_32",
         "content": "Determine el menor entero $n$ tal que $\\frac{100!}{50^n}$ no es un entero.",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Factoriales",
         "options": [
             "11",
@@ -2076,7 +2097,7 @@
     {
         "id": "OLI8-ars_8_33",
         "content": "¿Para cuántos valores $n$ es $72 \\times \\left(\\frac{3}{2}\\right)^n$ igual a un entero?",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Potencias y últimos dígitos",
         "options": [
             "4",
@@ -2094,7 +2115,7 @@
     {
         "id": "OLI8-ars_8_34",
         "content": "Si $a679b$ es un número de cinco dígitos en base 10 el cual es divisible por 72, determinar $a$ y $b$.",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Criterios de divisibilidad",
         "options": [
             "$a=3, b=2$",
@@ -2112,7 +2133,7 @@
     {
         "id": "OLI8-ars_8_35",
         "content": "Sea $n$ un número de tres dígitos tal que su cifra de las centenas es 3, el de las decenas es $x$ y el de las unidades es 7, así $n = 3x7$; similarmente tenemos al número $m = 26y$. ¿Cuántos pares $(x,y)$ de dígitos existen tal que $33$ divide a la suma $n + m$?",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Criterios de divisibilidad",
         "options": [
             "1",
@@ -2184,7 +2205,7 @@
     {
         "id": "OLI8-ars_8_39",
         "content": "Encuentre el mayor número entero de siete dígitos que es divisible por 132 y cuyos dígitos en orden son $2, 0, x, y, 1, 2, z$, donde $x$, $y$ y $z$ son dígitos simples.",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Criterios de divisibilidad",
         "options": [
             "2093124",
@@ -2202,7 +2223,7 @@
     {
         "id": "OLI8-ars_8_40",
         "content": "Si $a, b, c$ y $d$ son enteros positivos diferentes tales que $a \\times b = 60$, $c \\times d = 60$ y $a - b = c + d$, ¿cuál es el valor de $a$?",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Aritmética aplicada",
         "options": [
             "3",
@@ -2256,7 +2277,7 @@
     {
         "id": "OLI8-ars_8_43",
         "content": "Para $a$ y $b$ enteros positivos, definimos $a \\triangle b = a + b + ab$. Sea $A = \\{1, 2, 3, \\ldots, 100\\}$. ¿Cuántas parejas $(a, b)$ de elementos de $A$ satisfacen que $a \\triangle b$ es par?",
-        "difficulty": 750,
+        "difficulty": 950,
         "topic": "Operaciones definidas",
         "options": [
             "$100^2$",
@@ -2288,7 +2309,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Operaciones con Racionales]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-ars_8_45",
@@ -2349,7 +2371,7 @@
     {
         "id": "OLI8-ars_8_48",
         "content": "En una tienda de dulces hay 200 paletas. El 90% son de chocolate y el resto de fresa. Pilar compró algunas paletas de chocolate y ahora el porcentaje de paletas de chocolate en la tienda es del 80%. ¿Cuántas paletas compró Pilar?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Porcentajes",
         "options": [
             "80",
@@ -2399,7 +2421,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-ars_8_51",
@@ -2441,7 +2464,7 @@
     {
         "id": "OLI8-ars_8_53",
         "content": "Al realizar el producto $11111111 \\times 11111115$, el número que forman los últimos cuatro dígitos es:",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Conteo y dígitos",
         "options": [
             "1150",
@@ -2782,7 +2805,7 @@
             "3",
             "2",
             "4",
-            "$\\frac{9}{3}$"
+            "$\\frac{9}{10}$"
         ],
         "correct_option": "3",
         "tags": [
@@ -3024,7 +3047,7 @@
     },
     {
         "id": "OLI8-ars_8_85",
-        "content": "Escriba en notación científica: Una gota de agua contiene más de 33 trillones de moléculas.",
+        "content": "Escriba en notación científica: Una gota de agua contiene más de 33 billones de moléculas.",
         "difficulty": 600,
         "topic": "Aritmética aplicada",
         "options": [
@@ -3279,7 +3302,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Operaciones con Racionales]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-ars_8_99",
@@ -3297,7 +3321,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Operaciones con Racionales]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-ars_8_100",
@@ -3315,7 +3340,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Operaciones con Racionales]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-ars_8_101",
@@ -3353,7 +3379,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Proporcionalidad y Porcentajes]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-ars_8_103",
@@ -3372,7 +3399,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Medidas de Tendencia y Dispersión]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-ars_8_104",
@@ -3390,7 +3418,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Proporcionalidad y Porcentajes]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-ars_8_105",
@@ -3409,7 +3438,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Medidas de Tendencia y Dispersión]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-Octavo_Aritmetica_2012_F1_Q10",
@@ -3537,7 +3567,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Conteo y Combinatoria]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-ccs_8_04",
@@ -3617,7 +3648,7 @@
     {
         "id": "OLI8-Octavo_Conteo_2013_F1_Q16",
         "content": "Un número se llama 'Cuatreado' si al multiplicar sus cifras el resultado es un número que es múltiplo de 4. La cantidad de números de dos cifras que NO son 'cuatreados' es:",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Conteo y combinatoria",
         "options": [
             "35",
@@ -3625,7 +3656,7 @@
             "50",
             "45"
         ],
-        "correct_option": "55",
+        "correct_option": "45",
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Conteo y Combinatoria]"
@@ -3909,7 +3940,7 @@
     {
         "id": "OLI8-ls_8_01",
         "content": "Alejandra, Sara y Tatiana tienen diferentes edades. Exactamente una de las siguientes afirmaciones es verdadera: 1) Sara es la mayor. 2) Alejandra no es la mayor. 3) Tatiana no es la más joven. ¿Quién es la menor?",
-        "difficulty": 1000,
+        "difficulty": 1150,
         "topic": "Lógica proposicional",
         "options": [
             "Alejandra",
@@ -3928,7 +3959,7 @@
     {
         "id": "OLI8-ls_8_02",
         "content": "Se tiene un objeto del cual sabemos que: si es verde, entonces es plano; si es triangular, entonces es negro; el objeto es verde o blanco; si es blanco entonces es triangular; de su forma, es triangular o plano. Esto significa:",
-        "difficulty": 1050,
+        "difficulty": 1200,
         "topic": "Lógica proposicional",
         "options": [
             "Es blanco y triangular",
@@ -3936,7 +3967,7 @@
             "Es verde y plano",
             "Es blanco y plano"
         ],
-        "correct_option": "Es negro y plano",
+        "correct_option": "Es verde y plano",
         "tags": [
             "[Enfoque: Saber]",
             "[General: Inferencia y Deducción Lógica]"
@@ -3946,7 +3977,7 @@
     {
         "id": "OLI8-ls_8_03",
         "content": "Alejandro, Benjamín y Carlos son atletas de velocidad a velocidad constante pero diferente. Cuando Alejandro ha recorrido 100 metros, está 20 m al frente de Benjamín y 50 m al frente de Carlos. Cuando Benjamín haya recorrido 100 metros, ¿cuántos metros de diferencia le llevará a Carlos?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Razonamiento proporcional",
         "options": [
             "20 m",
@@ -4189,7 +4220,7 @@
     {
         "id": "OLI8-Octavo_Estadistica_2013_F1_Q19",
         "content": "De mil televidentes encuestados se obtiene la siguiente información: 391 ven programas deportivos, 230 cómicos, 545 mundo animal, 98 cómicos y deportivos, 152 cómicos y mundo animal, 88 deportivos y mundo animal, 90 no ven ninguno de estos tres programas. El número de entrevistados que ven los tres tipos de programas es:",
-        "difficulty": 850,
+        "difficulty": 1050,
         "topic": "Estadística",
         "options": [
             "41",
@@ -4197,7 +4228,7 @@
             "82",
             "100"
         ],
-        "correct_option": "76",
+        "correct_option": "82",
         "tags": [
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",

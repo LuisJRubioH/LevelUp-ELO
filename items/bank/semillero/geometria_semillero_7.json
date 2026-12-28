@@ -21,7 +21,7 @@
     {
         "id": "gs_7_02",
         "content": "Camilo posee dos terrenos cuadrados. Aunque aumentara 2 km a cada lado del de Bello, el de Caldas tendría $44 \\text{ km}^2$ más. Cercó ambos terrenos gastando 80 km de malla. ¿Cuántos $\\text{km}^2$ posee Camilo en total?",
-        "difficulty": 1050,
+        "difficulty": 1250,
         "topic": "Ecuaciones y áreas",
         "options": [
             "$200 \\text{ km}^2$",
@@ -29,7 +29,7 @@
             "$320 \\text{ km}^2$",
             "$4200 \\text{ km}^2$"
         ],
-        "correct_option": "$320 \\text{ km}^2$",
+        "correct_option": "$208 \\text{ km}^2$",
         "tags": [
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",

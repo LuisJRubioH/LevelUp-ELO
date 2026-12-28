@@ -10,7 +10,7 @@
             "12",
             "15"
         ],
-        "correct_option": "12",
+        "correct_option": "15",
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Conteo y Combinatoria]"
@@ -33,7 +33,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Operaciones con Racionales]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "ars_45_02",
@@ -51,7 +52,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Operaciones con Racionales]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "ars_45_03",
@@ -69,7 +71,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "ars_45_04",
@@ -126,7 +129,8 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Operaciones con Racionales]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "ars_45_07",
@@ -150,7 +154,7 @@
     {
         "id": "ars_p_01",
         "content": "Pedro piensa un número de dos dígitos. Al 100 le suma el número pensado y como puede dividir por 2 el resultado, lo hace. ¿Cuál es el mayor número que Pedro puede obtener?",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Operaciones y optimización",
         "options": [
             "99",
@@ -186,7 +190,7 @@
     {
         "id": "ars_p_03",
         "content": "El ganador de una elección con 6 candidatos recibió la mitad de 200 votos. El candidato con menos votos recibió 9. Si cada candidato recibió votos diferentes, ¿cuál es el máximo de votos que pudo recibir el segundo lugar?",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Optimización con restricciones",
         "options": [
             "64",
@@ -205,7 +209,7 @@
     {
         "id": "Sexto_Aritmetica_2012_F1_Q2",
         "content": "Juliana va a visitar a Luisa que vive a medio kilómetro de su casa. Si Juliana da pasos de 40 cm, entonces la cantidad de pasos que da Juliana para llegar a la casa de Luisa es:",
-        "difficulty": 600,
+        "difficulty": 750,
         "topic": "Aritmética",
         "options": [
             "1000",
@@ -300,7 +304,7 @@
     {
         "id": "Sexto_Aritmetica_2013_F1_Q5",
         "content": "En cierta escuela cada clase dura 45 minutos y cada descanso dura 20 minutos. Si las clases empezaron a las 6:45am, han pasado dos descansos y está comenzando la séptima clase, la hora actual es:",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Aritmética",
         "options": [
             "10:30am",
@@ -319,7 +323,7 @@
     {
         "id": "Sexto_Aritmetica_2013_F1_Q7",
         "content": "Las edades de Ana, Luis y Jaime suman 32 años, la suma de sus edades dentro de 3 años será:",
-        "difficulty": 550,
+        "difficulty": 700,
         "topic": "Aritmética",
         "options": [
             "41",

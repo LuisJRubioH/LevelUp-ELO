@@ -10,7 +10,7 @@
             "$\\frac{3}{5}$",
             "1"
         ],
-        "correct_option": "1",
+        "correct_option": "-2",
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Operatoria de Polinomios]"
@@ -66,7 +66,7 @@
             "1919",
             "2222"
         ],
-        "correct_option": "2020",
+        "correct_option": "1919",
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Familias de Funciones]"
@@ -145,7 +145,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Noveno_Algebra_2013_F1_Q3",
@@ -200,7 +201,8 @@
         "tags": [
             "[Enfoque: Saber]",
             "[Específica: Teoría de Números]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Noveno_Algebra_2013_F1_Q13",
@@ -218,7 +220,8 @@
         "tags": [
             "[Enfoque: Saber]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Noveno_Algebra_2013_F1_Q15",
@@ -236,7 +239,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Noveno_Algebra_2013_F1_Q20",
@@ -295,7 +299,7 @@
     {
         "id": "Noveno_Algebra_2013_F2_Q10",
         "content": "Si $f(x)$ es un polinomio que satisface que $f(x^2 + 1) = x^4 + 5x^2 + 3$, calcule $f(x^2 - 1)$.",
-        "difficulty": 950,
+        "difficulty": 1150,
         "topic": "Álgebra",
         "options": [
             "$x^4 - 2x^2 + 3$",
@@ -313,7 +317,7 @@
     {
         "id": "Taller2014_Nivel2_Algebra_Q1_9",
         "content": "Un número de 3 cifras es 629 veces menor que la suma de todos los otros números de 3 cifras. Este número es:",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Álgebra",
         "options": [
             "450",
@@ -370,7 +374,7 @@
     },
     {
         "id": "Taller2014_Nivel2_Algebra_Q4_9",
-        "content": "¿Cuál es el valor de la expresión $20142014^2 + 20142006 - 16 \\times 20142010$?",
+        "content": "¿Cuál es el valor de la expresión $20142014^2 + 20142006^2 - 16 \\times 20142010$?",
         "difficulty": 850,
         "topic": "Álgebra",
         "options": [

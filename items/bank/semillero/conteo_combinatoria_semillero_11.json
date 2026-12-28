@@ -15,7 +15,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "ccs_11_02",
@@ -46,7 +47,7 @@
             "180",
             "105"
         ],
-        "correct_option": "60",
+        "correct_option": "105",
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Conteo y Combinatoria]"
