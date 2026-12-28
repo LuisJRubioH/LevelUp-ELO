@@ -21,7 +21,7 @@
     {
         "id": "ls_7_02",
         "content": "Miguel compró una bolsa con 2005 caramelos de 5 colores: 390 blancos, 396 amarillos, 402 rojos, 409 verdes y 408 cafés. Sin mirar, sacaba tres caramelos: si los tres eran del mismo color, se los comía; si no, los regresaba. Continuó hasta que quedó un caramelo. ¿De qué color era?",
-        "difficulty": 1100,
+        "difficulty": 1300,
         "topic": "Invariantes",
         "options": [
             "Amarillo",
@@ -29,7 +29,7 @@
             "Café",
             "Rojo"
         ],
-        "correct_option": "Rojo",
+        "correct_option": "Verde",
         "tags": [
             "[Enfoque: Saber]",
             "[General: Inferencia y Deducción Lógica]",
@@ -40,7 +40,7 @@
     {
         "id": "ls_7_03",
         "content": "Camilo tiene una chocolatina de 18 cm. La marcó para repartir entre 6 amigos en partes iguales. Como a 2 no les gusta el chocolate, remarcó en pedazos de 4 cm, dejando un pedazo de 2 cm para él. Si por error la partió en todos los pedazos marcados, la longitud que más se repitió fue:",
-        "difficulty": 950,
+        "difficulty": 1050,
         "topic": "Razonamiento lógico",
         "options": [
             "La de 1 cm",
@@ -48,7 +48,7 @@
             "La de 3 cm",
             "La misma cantidad por cada longitud"
         ],
-        "correct_option": "La de 1 cm",
+        "correct_option": "La misma cantidad por cada longitud",
         "tags": [
             "[Enfoque: Hacer]",
             "[General: Inferencia y Deducción Lógica]"
@@ -58,7 +58,7 @@
     {
         "id": "Septimo_Logica_2012_F1_Q1",
         "content": "El mes de diciembre de cierto año tiene 5 días miércoles y tres de ellos corresponden a números pares. El día 24 de ese mes es:",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Lógica",
         "options": [
             "Lunes",
@@ -66,7 +66,7 @@
             "Jueves",
             "Viernes"
         ],
-        "correct_option": "Lunes",
+        "correct_option": "Jueves",
         "image_url": "",
         "tags": [
             "[Enfoque: Saber]",
@@ -239,7 +239,7 @@
     {
         "id": "Septimo_Logica_2013_F1_Q15",
         "content": "Un reloj digital marca las 18:32. La mínima cantidad de minutos que deben pasar, para que en el reloj aparezcan los mismos cuatro dígitos, es:",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Lógica",
         "options": [
             "180",
@@ -275,7 +275,7 @@
     {
         "id": "Septimo_Logica_2013_F1_Q19",
         "content": "En un concurso de televisión tres concursantes intentan adivinar un número. Uno dice 260, otro 274 y otro 234. Si se sabe que un concursante se equivocó en 9, otro en 17 y otro en 31, entonces el número correcto es:",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Lógica",
         "options": [
             "225",

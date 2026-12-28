@@ -2,7 +2,7 @@
     {
         "id": "as_6_01",
         "content": "La suma de tres números es 98. El primero es $\\frac{2}{3}$ del segundo, y el segundo es $\\frac{5}{8}$ del tercero. ¿Cuál es el segundo número?",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Ecuaciones lineales",
         "options": [
             "20",
@@ -38,7 +38,7 @@
     {
         "id": "as_6_03",
         "content": "Un virus informático borra el disco duro. El primer día borra $\\frac{1}{2}$ de la memoria. El segundo día $\\frac{1}{3}$ de la restante. El tercer día $\\frac{1}{4}$ de la restante. El cuarto día $\\frac{1}{5}$ de lo que queda. ¿Qué fracción de la memoria inicial queda sin borrar?",
-        "difficulty": 950,
+        "difficulty": 1050,
         "topic": "Fracciones y productos",
         "options": [
             "$\\frac{1}{2}$",
@@ -56,7 +56,7 @@
     {
         "id": "as_6_04",
         "content": "Al resolver $\\left(1-\\frac{1}{2}\\right)\\left(1-\\frac{1}{3}\\right)\\left(1-\\frac{1}{4}\\right)\\cdots\\left(1-\\frac{1}{2019}\\right)$ se obtiene:",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Productos telescópicos",
         "options": [
             "$\\frac{1}{2019}$",
@@ -75,7 +75,7 @@
     {
         "id": "as_p_01",
         "content": "Si $\\frac{a}{b}=\\frac{1}{2}$, entonces el valor de $b\\left(\\frac{1}{2a}-\\frac{1}{b}\\right)$ es:",
-        "difficulty": 900,
+        "difficulty": 1000,
         "topic": "Fracciones algebraicas",
         "options": [
             "1",
@@ -93,7 +93,7 @@
     {
         "id": "as_p_02",
         "content": "El valor de $2019-2017+2015-2013+2011-\\cdots-5+3-1$ es igual a:",
-        "difficulty": 900,
+        "difficulty": 1050,
         "topic": "Sumas alternantes",
         "options": [
             "1008",
@@ -125,7 +125,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Sexto_Algebra_2013_F1_Q1",
@@ -168,7 +169,7 @@
     {
         "id": "Sexto_Algebra_2013_F1_Q20",
         "content": "Si △ ⊕ ◯ = 4, △ ⊕ △ = 6, ◯ ⊕ □ = 7 y □ ⊕ □ = ★, entonces el valor de ★ es:",
-        "difficulty": 800,
+        "difficulty": 900,
         "topic": "Lógica",
         "options": [
             "12",
@@ -205,7 +206,7 @@
     {
         "id": "Taller2014_Nivel1_Algebra_Q1_6",
         "content": "Si $a=2^{40}$, $b=3^{20}$ y $c=7^{10}$ entonces se tiene:",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Álgebra",
         "options": [
             "$a>b>c$",

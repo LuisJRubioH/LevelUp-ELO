@@ -74,7 +74,7 @@
     {
         "id": "as_8_05",
         "content": "Si $x^2 + xy + y^2 = 84$ y $x - \\sqrt{xy} + y = 6$, encuentre el valor de $xy$.",
-        "difficulty": 750,
+        "difficulty": 1200,
         "topic": "Identidades algebraicas",
         "options": [
             "12",
@@ -128,7 +128,7 @@
     {
         "id": "as_8_08",
         "content": "Sean $a$, $b$ y $c$ números reales tales que $a+b+c = 5$ y $\\frac{1}{b+c} + \\frac{1}{c+a} + \\frac{1}{a+b} = 6$. ¿Cuál es el valor de $\\frac{a}{b+c} + \\frac{b}{c+a} + \\frac{c}{a+b}$?",
-        "difficulty": 850,
+        "difficulty": 1100,
         "topic": "Identidades algebraicas",
         "options": [
             "15",
@@ -305,7 +305,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Modelación Algebraica]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_18",
@@ -455,7 +456,7 @@
     {
         "id": "as_8_26",
         "content": "Determina el valor de $k$ para que la ecuación $\\frac{x}{x-2} + \\frac{k}{x+2} = \\frac{8}{x^2 - 4}$ no tenga solución.",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Ecuaciones racionales",
         "options": [
             "$k = -4$",
@@ -541,7 +542,8 @@
         "tags": [
             "[Enfoque: Saber]",
             "[Específica: Teoría de Números]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_31",
@@ -600,7 +602,7 @@
     {
         "id": "as_8_34",
         "content": "Diana comenzó a bajar una escalera de 30 escalones en el mismo instante en que Sandra comenzó a subirla. Diana había bajado $\\frac{3}{4}$ de la escalera cuando se encontró con Sandra. En el momento en que Diana acabe de bajar, ¿cuántos escalones le restan por subir a Sandra?",
-        "difficulty": 850,
+        "difficulty": 1050,
         "topic": "Álgebra aplicada",
         "options": [
             "2",
@@ -730,7 +732,7 @@
     {
         "id": "as_8_41",
         "content": "Si $x + \\frac{1}{x} = 5$, ¿cuál es el valor de $x^3 + \\frac{1}{x^3}$?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Identidades algebraicas",
         "options": [
             "$100$",
@@ -748,7 +750,7 @@
     {
         "id": "as_8_42",
         "content": "Si $xy = 4$ y $x^2 - y^2 = 9$, ¿cuál es el valor de $\\frac{2x}{y} - \\frac{2y}{x}$?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Identidades algebraicas",
         "options": [
             "$\\frac{7}{2}$",
@@ -784,7 +786,7 @@
     {
         "id": "as_8_44",
         "content": "Supongamos que $a, b, c$ y $d$ son enteros positivos tales que $a^5 = b^4$, $c^3 = d^2$ y $c - a = 19$. Determine $d - b$.",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Potencias y raíces",
         "options": [
             "657",
@@ -815,12 +817,13 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Operatoria de Polinomios]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_46",
         "content": "Supongamos que $x$ y $y$ son dos números reales tales que $xy = 6$ y $x^2y + xy^2 + x + y = 63$. Encuentra $x^2 + y^2$.",
-        "difficulty": 700,
+        "difficulty": 900,
         "topic": "Identidades algebraicas",
         "options": [
             "65",
@@ -838,7 +841,7 @@
     {
         "id": "as_8_47",
         "content": "Si $x, y, z$ son enteros positivos tales que $xy = 24$, $xz = 48$ y $yz = 72$, encuentra el valor de $x + y + z$.",
-        "difficulty": 700,
+        "difficulty": 950,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "18",
@@ -856,7 +859,7 @@
     {
         "id": "as_8_48",
         "content": "Determina las parejas $(x, y)$ de números reales que satisfacen $x + xy + y = -9$ y $x^2 + y^2 = 17$.",
-        "difficulty": 850,
+        "difficulty": 1050,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "$\\left(\\frac{-1 \\pm \\sqrt{33}}{2},\\ \\frac{-1 \\mp \\sqrt{33}}{2}\\right)$",
@@ -874,7 +877,7 @@
     {
         "id": "as_8_49",
         "content": "Si $x$ y $y$ son enteros tales que $x^2y + xy^2 = 70$ y $xy + x + y = 17$, encuentra el valor de $x^2 + y^2$.",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "25",
@@ -892,7 +895,7 @@
     {
         "id": "as_8_50",
         "content": "Sea $a + 1 = b + 2 = c + 3 = d + 4 = a + b + c + d + 5$. Encuentra el valor de $a + b + c + d$.",
-        "difficulty": 800,
+        "difficulty": 1000,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "$-\\frac{10}{3}$",
@@ -910,7 +913,7 @@
     {
         "id": "as_8_51",
         "content": "Si $\\frac{a + 3b}{a - 3b} = 7$, entonces el valor de $\\frac{a + 2b}{a - 2b}$ es:",
-        "difficulty": 650,
+        "difficulty": 800,
         "topic": "Razones y proporciones",
         "options": [
             "$1$",
@@ -928,7 +931,7 @@
     {
         "id": "as_8_52",
         "content": "Sean $a$ y $b$ números reales distintos que satisfacen $\\frac{a}{b} + \\frac{a + 3b}{b + 3a} = 2$. Encuentra $\\frac{a}{b}$.",
-        "difficulty": 750,
+        "difficulty": 950,
         "topic": "Razones y proporciones",
         "options": [
             "$\\frac{1}{4}$",
@@ -946,7 +949,7 @@
     {
         "id": "as_8_53",
         "content": "Resolver el sistema: $\\begin{cases} x^2 + y = \\frac{3}{4} \\\\ x + y^2 = \\frac{3}{4} \\end{cases}$",
-        "difficulty": 800,
+        "difficulty": 1050,
         "topic": "Sistemas de ecuaciones",
         "options": [
             "$(1, 1)$ y $(-1, -1)$",
@@ -977,7 +980,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_55",
@@ -996,7 +1000,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Modelación Algebraica]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_56",
@@ -1015,7 +1020,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Modelación Algebraica]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_57",
@@ -1034,7 +1040,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_58",
@@ -1052,7 +1059,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_59",
@@ -1070,7 +1078,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_60",
@@ -1088,7 +1097,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_61",
@@ -1106,7 +1116,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_62",
@@ -1124,7 +1135,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_63",
@@ -1142,7 +1154,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_64",
@@ -1161,7 +1174,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Teoría de Números]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_65",
@@ -1180,7 +1194,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_66",
@@ -1198,7 +1213,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "as_8_67",
@@ -1216,7 +1232,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Octavo_Algebra_2012_F1_Q11",
@@ -1253,7 +1270,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Octavo_Algebra_2013_F1_Q3",
@@ -1308,7 +1326,8 @@
         "tags": [
             "[Enfoque: Saber]",
             "[Específica: Teoría de Números]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Octavo_Algebra_2013_F1_Q13",
@@ -1326,7 +1345,8 @@
         "tags": [
             "[Enfoque: Saber]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Octavo_Algebra_2013_F1_Q15",
@@ -1344,7 +1364,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Octavo_Algebra_2013_F1_Q20",
@@ -1403,7 +1424,7 @@
     {
         "id": "Octavo_Algebra_2013_F2_Q10",
         "content": "Si $f(x)$ es un polinomio que satisface que $f(x^2 + 1) = x^4 + 5x^2 + 3$, calcule $f(x^2 - 1)$.",
-        "difficulty": 950,
+        "difficulty": 1150,
         "topic": "Álgebra",
         "options": [
             "$x^4 - 2x^2 + 3$",
@@ -1439,8 +1460,8 @@
     },
     {
         "id": "Taller2014_Nivel2_Algebra_Q4",
-        "content": "¿Cuál es el valor de la expresión $20142014^2 + 20142006 - 16 \\times 20142010$?",
-        "difficulty": 1150,
+        "content": "¿Cuál es el valor de la expresión $20142014^2 + 20142006^2 - 16 \\times 20142010$?",
+        "difficulty": 1250,
         "topic": "Álgebra",
         "options": [
             "$2 \\times 20142010^2$",

@@ -10,7 +10,7 @@
             "$a \\triangle b = b \\triangle a$",
             "$a \\triangle 1 = 1 \\triangle a$"
         ],
-        "correct_option": "$a \\triangle 1 = 1 \\triangle a$",
+        "correct_option": "$a \\triangle \\frac{1}{a} = \\frac{1}{\\frac{1}{a} \\triangle a}$",
         "tags": [
             "[Enfoque: Hacer]",
             "[General: Inferencia y Deducción Lógica]",
@@ -95,7 +95,7 @@
     {
         "id": "ars_8_06",
         "content": "La suma de los 50 primeros dígitos de la expansión decimal de $\\frac{1}{7}$ es:",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Fracciones decimales",
         "options": [
             "221",
@@ -113,7 +113,7 @@
     {
         "id": "ars_8_07",
         "content": "Encuentre el menor primo $p$ tal que $71p + 1$ es un cuadrado perfecto.",
-        "difficulty": 900,
+        "difficulty": 1100,
         "topic": "Números primos",
         "options": [
             "61",
@@ -203,7 +203,7 @@
     {
         "id": "ars_8_12",
         "content": "Encuentre los dos últimos dígitos de $11^{11^{11}}$.",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Potencias y últimos dígitos",
         "options": [
             "01",
@@ -221,7 +221,7 @@
     {
         "id": "ars_8_13",
         "content": "Encuentre el residuo de dividir $25^9 + 5^{9^2} + 9^{25}$ por 11.",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Aritmética modular",
         "options": [
             "0",
@@ -239,7 +239,7 @@
     {
         "id": "ars_8_14",
         "content": "¿Cuál es el menor entero positivo con exactamente 14 divisores positivos?",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Divisores",
         "options": [
             "96",
@@ -275,7 +275,7 @@
     {
         "id": "ars_8_16",
         "content": "¿Cuántos enteros positivos diferentes son divisores de $10^{12}$?",
-        "difficulty": 700,
+        "difficulty": 850,
         "topic": "Divisores",
         "options": [
             "144",
@@ -293,7 +293,7 @@
     {
         "id": "ars_8_17",
         "content": "¿Cuántos divisores tiene el número $7200$?",
-        "difficulty": 650,
+        "difficulty": 850,
         "topic": "Divisores",
         "options": [
             "48",
@@ -311,7 +311,7 @@
     {
         "id": "ars_8_18",
         "content": "¿Cuántos cuadrados perfectos dividen a $3600$?",
-        "difficulty": 750,
+        "difficulty": 950,
         "topic": "Divisores",
         "options": [
             "8",
@@ -347,7 +347,7 @@
     {
         "id": "ars_8_20",
         "content": "¿Cuántos divisores enteros positivos tiene $12!$?",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Factoriales",
         "options": [
             "720",
@@ -383,7 +383,7 @@
     {
         "id": "ars_8_22",
         "content": "Si $A$ es la suma de los divisores de $500$. ¿Cuál es la suma de los divisores primos de $A$?",
-        "difficulty": 900,
+        "difficulty": 1050,
         "topic": "Divisores",
         "options": [
             "23",
@@ -437,7 +437,7 @@
     {
         "id": "ars_8_25",
         "content": "¿Cuál es el mayor valor de $x$ tal que $x^2$ divida a $(24)(35)(46)(57)$?",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Divisores",
         "options": [
             "6",
@@ -491,7 +491,7 @@
     {
         "id": "ars_8_28",
         "content": "¿Para cuántos enteros $n$ entre 1 y 100 es el máximo común divisor entre $n$ y $15$ igual a $3$?",
-        "difficulty": 700,
+        "difficulty": 850,
         "topic": "MCD y MCM",
         "options": [
             "24",
@@ -527,7 +527,7 @@
     {
         "id": "ars_8_30",
         "content": "Dado que $a$ es un múltiplo impar de $7767$. Encuentre el máximo común divisor entre $6a^2 + 49a + 108$ y $2a + 9$.",
-        "difficulty": 1100,
+        "difficulty": 1350,
         "topic": "MCD y MCM",
         "options": [
             "3",
@@ -563,7 +563,7 @@
     {
         "id": "ars_8_32",
         "content": "Determine el menor entero $n$ tal que $\\frac{100!}{50^n}$ no es un entero.",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Factoriales",
         "options": [
             "11",
@@ -581,7 +581,7 @@
     {
         "id": "ars_8_33",
         "content": "¿Para cuántos valores $n$ es $72 \\times \\left(\\frac{3}{2}\\right)^n$ igual a un entero?",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Potencias y últimos dígitos",
         "options": [
             "4",
@@ -599,7 +599,7 @@
     {
         "id": "ars_8_34",
         "content": "Si $a679b$ es un número de cinco dígitos en base 10 el cual es divisible por 72, determinar $a$ y $b$.",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Criterios de divisibilidad",
         "options": [
             "$a=3, b=2$",
@@ -617,7 +617,7 @@
     {
         "id": "ars_8_35",
         "content": "Sea $n$ un número de tres dígitos tal que su cifra de las centenas es 3, el de las decenas es $x$ y el de las unidades es 7, así $n = 3x7$; similarmente tenemos al número $m = 26y$. ¿Cuántos pares $(x,y)$ de dígitos existen tal que $33$ divide a la suma $n + m$?",
-        "difficulty": 950,
+        "difficulty": 1100,
         "topic": "Criterios de divisibilidad",
         "options": [
             "1",
@@ -689,7 +689,7 @@
     {
         "id": "ars_8_39",
         "content": "Encuentre el mayor número entero de siete dígitos que es divisible por 132 y cuyos dígitos en orden son $2, 0, x, y, 1, 2, z$, donde $x$, $y$ y $z$ son dígitos simples.",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Criterios de divisibilidad",
         "options": [
             "2093124",
@@ -707,7 +707,7 @@
     {
         "id": "ars_8_40",
         "content": "Si $a, b, c$ y $d$ son enteros positivos diferentes tales que $a \\times b = 60$, $c \\times d = 60$ y $a - b = c + d$, ¿cuál es el valor de $a$?",
-        "difficulty": 800,
+        "difficulty": 950,
         "topic": "Aritmética aplicada",
         "options": [
             "3",
@@ -761,7 +761,7 @@
     {
         "id": "ars_8_43",
         "content": "Para $a$ y $b$ enteros positivos, definimos $a \\triangle b = a + b + ab$. Sea $A = \\{1, 2, 3, \\ldots, 100\\}$. ¿Cuántas parejas $(a, b)$ de elementos de $A$ satisfacen que $a \\triangle b$ es par?",
-        "difficulty": 750,
+        "difficulty": 950,
         "topic": "Operaciones definidas",
         "options": [
             "$100^2$",
@@ -793,7 +793,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Operaciones con Racionales]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "ars_8_45",
@@ -854,7 +855,7 @@
     {
         "id": "ars_8_48",
         "content": "En una tienda de dulces hay 200 paletas. El 90% son de chocolate y el resto de fresa. Pilar compró algunas paletas de chocolate y ahora el porcentaje de paletas de chocolate en la tienda es del 80%. ¿Cuántas paletas compró Pilar?",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Porcentajes",
         "options": [
             "80",
@@ -904,7 +905,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Teoría de Números]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "ars_8_51",
@@ -946,7 +948,7 @@
     {
         "id": "ars_8_53",
         "content": "Al realizar el producto $11111111 \\times 11111115$, el número que forman los últimos cuatro dígitos es:",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Conteo y dígitos",
         "options": [
             "1150",
@@ -1287,7 +1289,7 @@
             "3",
             "2",
             "4",
-            "$\\frac{9}{3}$"
+            "$\\frac{9}{10}$"
         ],
         "correct_option": "3",
         "image_url": "",
@@ -1529,7 +1531,7 @@
     },
     {
         "id": "ars_8_85",
-        "content": "Escriba en notación científica: Una gota de agua contiene más de 33 trillones de moléculas.",
+        "content": "Escriba en notación científica: Una gota de agua contiene más de 33 billones de moléculas.",
         "difficulty": 600,
         "topic": "Aritmética aplicada",
         "options": [
@@ -1784,7 +1786,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Operaciones con Racionales]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "ars_8_99",
@@ -1802,7 +1805,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Operaciones con Racionales]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "ars_8_100",
@@ -1820,7 +1824,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Operaciones con Racionales]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "ars_8_101",
@@ -1858,7 +1863,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Proporcionalidad y Porcentajes]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "ars_8_103",
@@ -1877,7 +1883,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Medidas de Tendencia y Dispersión]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "ars_8_104",
@@ -1895,7 +1902,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Proporcionalidad y Porcentajes]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "ars_8_105",
@@ -1914,7 +1922,8 @@
             "[Enfoque: Hacer]",
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Medidas de Tendencia y Dispersión]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Octavo_Aritmetica_2012_F1_Q10",

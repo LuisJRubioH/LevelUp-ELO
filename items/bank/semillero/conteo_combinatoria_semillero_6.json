@@ -20,7 +20,7 @@
     {
         "id": "ccs_6_02",
         "content": "Sandra visita un restaurante cada 2 días; Carlos cada 3; Andrés cada 4; Felipe cada 5; Óscar cada 6 y Tatiana cada 7. Hoy están todos. ¿Cuántos días pasarán hasta la próxima vez que se encuentren todos?",
-        "difficulty": 900,
+        "difficulty": 1000,
         "topic": "MCM",
         "options": [
             "21",
@@ -114,7 +114,7 @@
     {
         "id": "Sexto_Conteo_2013_F1_Q10",
         "content": "Un equipo de fútbol jugó 7 partidos y en todos marcó un número impar de goles. De las siguientes, una posible cantidad de goles marcados en total por el equipo es:",
-        "difficulty": 700,
+        "difficulty": 850,
         "topic": "Conteo y Combinatoria",
         "options": [
             "20",
@@ -171,7 +171,7 @@
     {
         "id": "Taller2014_Nivel1_Conteo_Q1_6",
         "content": "¿Cuántos números naturales menores que 30 tienen exactamente 4 divisores positivos?",
-        "difficulty": 800,
+        "difficulty": 1000,
         "topic": "Conteo y Combinatoria",
         "options": [
             "13",
@@ -191,7 +191,7 @@
     {
         "id": "Taller2014_Nivel1_Conteo_Q3_6",
         "content": "Un número natural A de 3 cifras domina a otro número natural B de 3 cifras si cada cifra de A es mayor que cada cifra correspondiente de B. Por ejemplo, 786 domina a 453, pero 615 no domina a 524 ya que 1 < 2. ¿Cuántos números de 3 cifras dominan a 314?",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Conteo y Combinatoria",
         "options": [
             "120",

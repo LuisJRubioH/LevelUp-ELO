@@ -2,7 +2,7 @@
     {
         "id": "ars_7_01",
         "content": "Sara escribía en un tablero 95×95 los múltiplos positivos de 4 en orden ascendente (primera fila: 4, 8, ..., 380; segunda fila inversa: 760, 756, ..., 384; etc.). El número en la posición $U$ (última fila, última columna) es:",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Patrones numéricos",
         "options": [
             "35192",
@@ -39,7 +39,7 @@
     {
         "id": "Septimo_Aritmetica_2012_F1_Q4",
         "content": "La cantidad de números del 1 al 2012 que son simultáneamente divisibles por 2, 3 y 5 es:",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Aritmética",
         "options": [
             "380",
@@ -57,7 +57,7 @@
     {
         "id": "Septimo_Aritmetica_2013_F1_Q5",
         "content": "En cierta escuela cada clase dura 45 minutos y cada descanso dura 20 minutos. Si las clases empezaron a las 6:45am, han pasado dos descansos y está comenzando la séptima clase, la hora actual es:",
-        "difficulty": 750,
+        "difficulty": 900,
         "topic": "Aritmética",
         "options": [
             "10:30am",
@@ -76,7 +76,7 @@
     {
         "id": "Septimo_Aritmetica_2013_F1_Q7",
         "content": "Las edades de Ana, Luis y Jaime suman 32 años, la suma de sus edades dentro de 3 años será:",
-        "difficulty": 550,
+        "difficulty": 700,
         "topic": "Aritmética",
         "options": [
             "41",

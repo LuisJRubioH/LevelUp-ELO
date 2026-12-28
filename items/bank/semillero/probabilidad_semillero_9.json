@@ -10,7 +10,7 @@
             "$\\frac{20}{80}$",
             "$\\frac{5}{36}$"
         ],
-        "correct_option": "$\\frac{28}{84}$",
+        "correct_option": "$\\frac{1}{11}$",
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Probabilidad]"
@@ -57,7 +57,7 @@
     {
         "id": "Noveno_Estadistica_2013_F1_Q19",
         "content": "De mil televidentes encuestados se obtiene la siguiente información: 391 ven programas deportivos, 230 cómicos, 545 mundo animal, 98 cómicos y deportivos, 152 cómicos y mundo animal, 88 deportivos y mundo animal, 90 no ven ninguno de estos tres programas. El número de entrevistados que ven los tres tipos de programas es:",
-        "difficulty": 850,
+        "difficulty": 1050,
         "topic": "Estadística",
         "options": [
             "41",
@@ -65,7 +65,7 @@
             "82",
             "100"
         ],
-        "correct_option": "76",
+        "correct_option": "82",
         "image_url": "",
         "tags": [
             "[Enfoque: Hacer]",

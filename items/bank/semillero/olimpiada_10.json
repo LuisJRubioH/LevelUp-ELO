@@ -10,7 +10,7 @@
             "7",
             "4"
         ],
-        "correct_option": "7",
+        "correct_option": "4",
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
@@ -751,7 +751,7 @@
             "$12:5$",
             "$1:2$"
         ],
-        "correct_option": "$1:2$",
+        "correct_option": "$5:9$",
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Semejanza y Congruencia]"
@@ -1295,7 +1295,7 @@
     },
     {
         "id": "OLI10-ps_10_01",
-        "content": "Un diagrama de barras muestra los resultados de un examen calificado de 0 a 5. Las frecuencias son: nota 1→2 estudiantes, nota 2→4, nota 3→7, nota 4→5, nota 5→2. ¿Cuál fue la nota promedio?",
+        "content": "Un diagrama de barras muestra los resultados de un examen calificado de 0 a 5. Las frecuencias son: nota 1→2 estudiantes, nota 2→4, nota 3→8, nota 4→4, nota 5→2. ¿Cuál fue la nota promedio?",
         "difficulty": 1200,
         "topic": "Media ponderada",
         "options": [
@@ -1319,11 +1319,11 @@
         "topic": "Principio del palomar",
         "options": [
             "37",
-            "40",
+            "38",
             "46",
             "50"
         ],
-        "correct_option": "46",
+        "correct_option": "38",
         "tags": [
             "[Enfoque: Hacer]",
             "[General: Pensamiento Lateral]"
