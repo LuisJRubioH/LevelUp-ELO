@@ -79,7 +79,7 @@ export function ConcoursEntry({
               </div>
 
               <button className="dx-link cx-all" onClick={handleAll}>
-                Practicar todo el temario →
+                Practicar todo el temario
               </button>
             </>
           )}

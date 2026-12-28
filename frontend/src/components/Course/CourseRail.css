@@ -66,10 +66,10 @@ html.light .course-drawer {
 .course-drawer .rc-ic { flex: none; width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; color: #fff; background: linear-gradient(160deg, var(--accent-soft), var(--accent)); }
 .course-drawer .rc-ic svg { width: 23px; height: 23px; }
 .course-drawer .rc-meta { min-width: 0; }
-.course-drawer .rc-st { display: block; font-family: var(--font-pixel); font-size: 7.5px; color: var(--accent-soft); letter-spacing: .04em; margin-bottom: 6px; }
+.course-drawer .rc-st { display: block; font-family: var(--font-pixel); font-size: 8px; color: var(--accent-soft); letter-spacing: .04em; margin-bottom: 6px; }
 .course-drawer .rc-name { font-family: var(--font-display); font-weight: 700; font-size: 16px; letter-spacing: -.01em; line-height: 1.15; }
 .course-drawer .rail-btn {
-  width: 100%; cursor: pointer; font-family: var(--font-body); font-weight: 700; font-size: 15px; color: #fff;
+  width: 100%; cursor: pointer; font-family: var(--font-body); font-weight: 700; font-size: 16px; color: #fff;
   background: var(--accent-strong); border: 1px solid transparent; border-radius: 12px; padding: 14px;
   display: inline-flex; align-items: center; justify-content: center; gap: 9px;
   box-shadow: 0 14px 30px -12px var(--glow-a); transition: transform .14s, background .2s;
@@ -88,7 +88,7 @@ html.light .course-drawer {
 .course-drawer .katia-av img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
 .course-drawer .rail-katia .katia-icon { flex: none; border-radius: 12px; }
 .course-drawer .rk-bubble { font-size: 12px; line-height: 1.5; color: var(--dim); }
-.course-drawer .rk-bubble .nm { display: block; font-family: var(--font-pixel); font-size: 7.5px; color: var(--accent-2); margin-bottom: 6px; }
+.course-drawer .rk-bubble .nm { display: block; font-family: var(--font-pixel); font-size: 8px; color: var(--accent-2); margin-bottom: 6px; }
 .course-drawer .rk-cta { display: block; margin-top: 8px; font-family: var(--font-display); font-weight: 700; font-size: 12px; color: var(--accent-soft); }
 
 /* ---------- Chat de KatIA ---------- */
@@ -98,11 +98,11 @@ html.light .course-drawer {
 .course-drawer .rch-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-2) 28%, transparent); }
 .course-drawer .rail-chat-close {
   width: 28px; height: 28px; flex: none; border-radius: 8px; cursor: pointer;
-  border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--mute); font-size: 13px;
+  border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--mute); font-size: 14px;
   transition: color .15s, border-color .15s;
 }
 .course-drawer .rail-chat-close:hover { color: var(--text); border-color: var(--accent); }
-.course-drawer .rail-chat-loading { font-size: 12.5px; color: var(--dim); line-height: 1.5; padding: 16px 4px; text-align: center; }
+.course-drawer .rail-chat-loading { font-size: 12px; color: var(--dim); line-height: 1.5; padding: 16px 4px; text-align: center; }
 
 /* ---------- Lista de lecciones ---------- */
 .course-drawer .rail-units { display: flex; flex-direction: column; gap: 4px; }
@@ -119,12 +119,12 @@ html.light .course-drawer {
 .course-drawer .ru-item.completed .ru-badge { background: linear-gradient(150deg, var(--accent-2-soft), var(--accent-2)); }
 .course-drawer .ru-item.current .ru-badge { background: linear-gradient(150deg, var(--accent-soft), var(--accent)); }
 .course-drawer .ru-item.current .ru-dot { background: #fff; box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent); }
-.course-drawer .ru-name { flex: 1; min-width: 0; font-family: var(--font-display); font-weight: 600; font-size: 12.5px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.course-drawer .ru-name { flex: 1; min-width: 0; font-family: var(--font-display); font-weight: 600; font-size: 12px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .course-drawer .ru-item.current .ru-name { color: var(--text); }
 .course-drawer .ru-item.completed .ru-name { color: var(--accent-2); }
 .course-drawer .ru-item.blocked { cursor: not-allowed; opacity: .52; }
 .course-drawer .ru-item.blocked:hover { background: none; }
-.course-drawer .ru-prog { flex: none; font-family: var(--font-pixel); font-size: 7px; color: var(--mute); }
+.course-drawer .ru-prog { flex: none; font-family: var(--font-pixel); font-size: 8px; color: var(--mute); }
 
 @media (prefers-reduced-motion: reduce) { .course-drawer { transition: none; } }
 /* móvil: el cajón fijo estorbaría sobre la nav inferior → se oculta */

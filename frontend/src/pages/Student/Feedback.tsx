@@ -81,7 +81,7 @@ export function ValidatedCard({ row, t }: { row: ProcedureSubmissionRow; t: TFun
         <div className="flex-1 min-w-0 space-y-2">
           <header className="flex items-start justify-between gap-3">
             <div className="min-w-0">
-              <p className="sp-mute text-[11px] uppercase tracking-wider">
+              <p className="sp-mute text-xs uppercase tracking-wider">
                 {t("feedback.exerciseLabel")} · {row.item_id}
               </p>
               <p className="text-sm truncate" style={{ color: "var(--dim)" }}>
@@ -93,7 +93,7 @@ export function ValidatedCard({ row, t }: { row: ProcedureSubmissionRow; t: TFun
           <p className="text-sm leading-relaxed" style={{ color: "var(--dim)" }}>{katia.message}</p>
           {row.teacher_feedback && (
             <blockquote className="text-sm rounded-lg px-3 py-2" style={{ color: "var(--dim)", background: "var(--surface-2)" }}>
-              <span className="sp-mute block text-[11px] uppercase tracking-wider mb-0.5">
+              <span className="sp-mute block text-xs uppercase tracking-wider mb-0.5">
                 {t("feedback.teacherComment")}
               </span>
               {row.teacher_feedback}
@@ -112,7 +112,7 @@ export function ValidatedCard({ row, t }: { row: ProcedureSubmissionRow; t: TFun
               )}
             </span>
             {row.is_copy && (
-              <span className="text-[11px] px-2 py-0.5 rounded-full bg-rose-900/40 text-rose-300">
+              <span className="text-xs px-2 py-0.5 rounded-full bg-rose-900/40 text-rose-300">
                 {t("feedback.copyBadge")}
               </span>
             )}
@@ -141,7 +141,7 @@ export function PendingCard({
         ⌛
       </div>
       <div className="flex-1 min-w-0">
-        <p className="sp-mute text-[11px] uppercase tracking-wider">
+        <p className="sp-mute text-xs uppercase tracking-wider">
           {t("feedback.exerciseLabel")} · {row.item_id}
         </p>
         <p className="text-sm truncate" style={{ color: "var(--dim)" }}>
@@ -159,7 +159,7 @@ export function PendingCard({
           )}
         </p>
       </div>
-      <span className={`text-[11px] px-2 py-1 rounded-full ${STATUS_TONE[kind]}`}>
+      <span className={`text-xs px-2 py-1 rounded-full ${STATUS_TONE[kind]}`}>
         {t(STATUS_LABEL_KEY[kind])}
       </span>
     </article>

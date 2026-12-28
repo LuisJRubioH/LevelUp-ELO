@@ -45,7 +45,7 @@ test("el estudiante ve el código que escribe en su hoja", async ({ page }) => {
 
   await page.goto("/student/exam?course=calculo&n=1&t=15");
   await page.getByRole("button", { name: "A", exact: true }).click();
-  await page.getByRole("button", { name: "Siguiente →" }).click();
+  await page.getByRole("button", { name: "Siguiente", exact: true }).click();
 
   await expect(page.getByText("Escribe en tu hoja este código")).toBeVisible();
   await expect(page.getByLabel("Código para tu hoja: R-000072")).toHaveText("R-000072");

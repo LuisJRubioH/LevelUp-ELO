@@ -60,7 +60,7 @@ export function QuestionCard({
         <div className="flex items-center gap-2 shrink-0">
           <span className="text-xs text-slate-500">#{questionNumber}</span>
           <span
-            className="text-lg font-bold text-amber-400"
+            className="text-xl font-bold text-amber-400"
             style={{ fontVariantNumeric: "tabular-nums" }}
           >
             {timerFormatted}

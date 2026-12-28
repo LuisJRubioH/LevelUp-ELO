@@ -121,7 +121,7 @@ function Diagnostic({
             </div>
             {error && <p style={{ color: "#f87171" }}>{error}</p>}
             <button className="dx-btn" style={{ margin: "0 auto" }} onClick={() => setPhase("quiz")}>
-              Comenzar →
+              Comenzar
             </button>
           </div>
         </div>
@@ -175,7 +175,7 @@ function Diagnostic({
             </button>
             <span className="dx-grow" />
             <button className="dx-btn" onClick={advance} disabled={!selected || submitting}>
-              {submitting ? "Enviando…" : index + 1 >= total ? "Ver resultado" : "Siguiente"} →
+              {submitting ? "Enviando…" : index + 1 >= total ? "Ver resultado" : "Siguiente"}
             </button>
           </div>
         </div>
@@ -229,7 +229,7 @@ function CourseHub({
     <div className="lue-dx">
       <div className="dx-body" style={{ alignItems: "flex-start", paddingTop: 36 }}>
         <div className="dx-hub">
-          <span className="dx-eyebrow">Diagnóstico completado · {courseName}</span>
+          <span className="dx-eyebrow">Diagnóstico de {courseName} completado</span>
           <div className="dx-result-head" style={{ marginTop: 12 }}>
             <div className="dx-elo">
               <div className="ev">
@@ -282,13 +282,13 @@ function CourseHub({
               <span className="ci">🎯</span>
               <h4>Practicar</h4>
               <p>Preguntas de toda la materia a tu nivel, una a la vez.</p>
-              <span className="cgo">Ir a practicar →</span>
+              <span className="cgo">Ir a practicar</span>
             </button>
             <button className="dx-choice alt" onClick={() => navigate(`/student/course/${courseId}/map`)}>
               <span className="ci">🗺️</span>
               <h4>Mapa de contenido</h4>
               <p>Recorre la materia tema por tema, con lecciones y práctica guiada.</p>
-              <span className="cgo">Ir al mapa →</span>
+              <span className="cgo">Ir al mapa</span>
             </button>
           </div>
 

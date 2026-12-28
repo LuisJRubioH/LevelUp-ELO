@@ -183,12 +183,12 @@ export function SocraticChat({
           <span className="text-violet-300 font-semibold text-sm leading-tight">
             KatIA
           </span>
-          <span className="text-[10px] text-slate-500 leading-tight">
+          <span className="text-xs text-slate-500 leading-tight">
             {t("socratic.subtitle")}
           </span>
         </div>
         {sending && (
-          <span className="ml-auto text-[10px] text-violet-400 animate-pulse">
+          <span className="ml-auto text-xs text-violet-400 animate-pulse">
             {t("socratic.thinking")}
           </span>
         )}

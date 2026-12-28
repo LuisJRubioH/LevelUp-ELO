@@ -5,14 +5,14 @@
 .lue-dx .cx-title {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(26px, 4vw, 38px);
+  font-size: clamp(24px, 4vw, 40px);
   letter-spacing: -0.025em;
   line-height: 1.1;
   margin: 0 0 8px;
 }
 .lue-dx .cx-sub {
   color: var(--dim);
-  font-size: 14.5px;
+  font-size: 14px;
   margin: 0 0 28px;
 }
 .lue-dx .cx-sub b { color: var(--text); font-weight: 600; }
@@ -60,7 +60,7 @@
 
 .lue-dx .cx-block-main { grid-column: 2; }
 .lue-dx .cx-block-name {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--text);
 }

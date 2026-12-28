@@ -93,7 +93,7 @@ test.describe("Examen — retomar un examen iniciado", () => {
     // A draft opens the setup first; the student starts the exam from there.
     await page.goto("/student/exam");
     await page.locator("select").first().selectOption("calculo");
-    await page.getByRole("button", { name: "Iniciar examen →" }).click();
+    await page.getByRole("button", { name: "Iniciar examen" }).click();
 
     await expect(page.getByText("Pregunta uno")).toBeVisible();
     await expect(page.getByRole("status").filter({ hasText: "Retomaste este examen" })).toBeVisible();

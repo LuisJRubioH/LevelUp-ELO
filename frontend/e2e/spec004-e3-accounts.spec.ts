@@ -188,7 +188,7 @@ test.describe("Spec 004 · estudiantes creados uno a uno y último día de acces
     await injectAuth(page);
     await page.goto("/student/league");
     await page.locator("select.pv-select").selectOption("calculo");
-    await page.getByRole("button", { name: "Buscar rival →" }).click();
+    await page.getByRole("button", { name: "Buscar rival" }).click();
 
     await expect(page.getByRole("heading", { name: "Partida cancelada" })).toBeVisible();
     await expect(page.getByRole("status").filter({ hasText: "período de acceso" })).toContainText(

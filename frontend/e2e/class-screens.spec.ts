@@ -162,7 +162,7 @@ test.describe("Pantallas para la clase — estudiante (spec 008 UC)", () => {
     await page.locator("article").filter({ hasText: "Trigonometría" }).getByRole("button", { name: /Practicar/ }).click();
 
     await expect(page).toHaveURL("/student/course/trigonometria/map");
-    await expect(page.getByText("Diagnóstico completado")).toHaveCount(0);
+    await expect(page.getByText(/Diagnóstico de .* completado/)).toHaveCount(0);
   });
 });
 
