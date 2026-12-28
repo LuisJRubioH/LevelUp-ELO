@@ -335,7 +335,7 @@ export function Home() {
               {t({ es: "Iniciar sesión", en: "Log in" })}
             </Link>
             <Link className="btn btn-primary" to="/login">
-              {t({ es: "Empezar gratis", en: "Start free" })}
+              {t({ es: "Crear cuenta", en: "Create account" })}
             </Link>
             <button
               className="nav-burger"
@@ -390,7 +390,7 @@ export function Home() {
             </p>
             <div className="hero-cta">
               <Link className="btn btn-primary btn-lg" to="/login">
-                {t({ es: "Crear mi cuenta", en: "Create my account" })}
+                {t({ es: "Crear cuenta", en: "Create account" })}
               </Link>
               <a className="btn btn-ghost btn-lg" href="#engine">
                 {t({ es: "Ver cómo funciona", en: "See how it works" })}
@@ -963,7 +963,7 @@ export function Home() {
             </p>
             <div className="hero-cta">
               <Link className="btn btn-primary btn-lg" to="/login">
-                {t({ es: "Crear mi cuenta", en: "Create my account" })}
+                {t({ es: "Crear cuenta", en: "Create account" })}
               </Link>
               <a className="btn btn-ghost btn-lg" href="#katia">
                 {t({ es: "Conocer a KatIA", en: "Meet KatIA" })}
@@ -1012,7 +1012,7 @@ export function Home() {
               <h5>{t({ es: "Cuenta", en: "Account" })}</h5>
               <ul>
                 <li><Link to="/login">{t({ es: "Iniciar sesión", en: "Log in" })}</Link></li>
-                <li><Link to="/login">{t({ es: "Crear cuenta", en: "Sign up" })}</Link></li>
+                <li><Link to="/login">{t({ es: "Crear cuenta", en: "Create account" })}</Link></li>
               </ul>
             </div>
           </div>
