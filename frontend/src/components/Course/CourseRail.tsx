@@ -18,6 +18,7 @@ import { studentApi, type MapNode } from "../../api/student";
 import { usePracticeStore } from "../../stores/practiceStore";
 import { useSettingsStore } from "../../stores/settingsStore";
 import { SocraticChat } from "../KatIA/SocraticChat";
+import { KatIAIcon } from "../KatIA/KatIAIcon";
 import "./CourseRail.css";
 
 const Check = () => (
@@ -149,9 +150,8 @@ export function CourseRail({ courseId, currentNodeId }: { courseId: string; curr
 
         {!chatOpen ? (
           <button className="rail-katia" onClick={openKatia}>
-            <div className="katia-av small">
-              <img src="/katia/katIA.webp" alt="KatIA" />
-            </div>
+            {/* Spec 008 FR-149: el botón para hablar con KatIA lleva su ícono, la gata simplificada. */}
+            <KatIAIcon size={46} />
             <div className="rk-bubble">
               <span className="nm">KatIA</span>
               {katiaMsg}

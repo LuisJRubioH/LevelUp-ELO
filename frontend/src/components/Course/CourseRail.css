@@ -7,9 +7,11 @@
 .course-drawer {
   --canvas: #0a0a0f; --surface: #12121a; --surface-2: #16161f; --surface-3: #1d1d29;
   --border: rgba(255,255,255,.08); --border-strong: rgba(255,255,255,.15);
-  --text: #f3f4f8; --dim: #a9b0c0; --mute: #6b7280;
-  --accent: #8b5cf6; --accent-soft: #a78bfa; --accent-2: #2dd4bf; --accent-2-soft: #7eead8;
-  --glow-a: rgba(139,92,246,.42);
+  /* Spec 008 FR-145: el cajón va con los colores del mapa, un solo acento violeta. */
+  --text: #f3f4f8; --dim: #a9b0c0; --mute: #858d9f;
+  --accent: #6c63ff; --accent-soft: #a78bfa; --accent-2: #a78bfa; --accent-2-soft: #c4b5fd;
+  --accent-strong: #5b52e6;
+  --glow-a: rgba(108,99,255,.42);
   --font-body: "Inter", system-ui, sans-serif;
   --font-display: "Poppins", "Inter", sans-serif;
   --font-pixel: "Press Start 2P", monospace;
@@ -26,7 +28,8 @@
 html.light .course-drawer {
   --canvas: #f4f6fb; --surface: #ffffff; --surface-2: #f7f9fc; --surface-3: #eef1f8;
   --border: rgba(15,23,42,.10); --border-strong: rgba(15,23,42,.17);
-  --text: #10162a; --dim: #4a5568; --mute: #8a93a6; --glow-a: rgba(139,92,246,.18);
+  --text: #10162a; --dim: #4a5568; --mute: #636b7d; --glow-a: rgba(108,99,255,.18);
+  --accent-2: #4f46e5; --accent-2-soft: #6c63ff;
 }
 
 /* tirador: única parte visible cuando el cajón está oculto */
@@ -67,12 +70,12 @@ html.light .course-drawer {
 .course-drawer .rc-name { font-family: var(--font-display); font-weight: 700; font-size: 16px; letter-spacing: -.01em; line-height: 1.15; }
 .course-drawer .rail-btn {
   width: 100%; cursor: pointer; font-family: var(--font-body); font-weight: 700; font-size: 15px; color: #fff;
-  background: var(--accent); border: 1px solid transparent; border-radius: 12px; padding: 14px;
+  background: var(--accent-strong); border: 1px solid transparent; border-radius: 12px; padding: 14px;
   display: inline-flex; align-items: center; justify-content: center; gap: 9px;
   box-shadow: 0 14px 30px -12px var(--glow-a); transition: transform .14s, background .2s;
 }
 .course-drawer .rail-btn svg { width: 18px; height: 18px; }
-.course-drawer .rail-btn:hover { background: var(--accent-soft); transform: translateY(-2px); }
+.course-drawer .rail-btn:hover { background: #4f46e5; transform: translateY(-2px); }
 
 /* ---------- KatIA ---------- */
 .course-drawer .rail-katia {
@@ -83,6 +86,7 @@ html.light .course-drawer {
 .course-drawer .rail-katia:hover { border-color: var(--accent); transform: translateY(-1px); }
 .course-drawer .katia-av { position: relative; width: 46px; height: 46px; flex: none; border-radius: 12px; overflow: hidden; border: 2px solid var(--border-strong); background: #0c0c14; }
 .course-drawer .katia-av img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+.course-drawer .rail-katia .katia-icon { flex: none; border-radius: 12px; }
 .course-drawer .rk-bubble { font-size: 12px; line-height: 1.5; color: var(--dim); }
 .course-drawer .rk-bubble .nm { display: block; font-family: var(--font-pixel); font-size: 7.5px; color: var(--accent-2); margin-bottom: 6px; }
 .course-drawer .rk-cta { display: block; margin-top: 8px; font-family: var(--font-display); font-weight: 700; font-size: 12px; color: var(--accent-soft); }

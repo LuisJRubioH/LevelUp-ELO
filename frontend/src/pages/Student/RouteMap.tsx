@@ -8,6 +8,11 @@
  * («¡Aquí!») y la hoja de cada paso nombra sus prerrequisitos como consejo. Un subtema abre su
  * hoja (objetivo, respuestas, «Practicar», «Leer la ficha»); una lección abre su pantalla. El
  * cartel de una unidad abre su escena (UnitScene.tsx, FR-119).
+ *
+ * Delivery UR (la docente del equipo, 2026-12-27, «Pasarlo al código», tras el boceto de la ruta):
+ * el tramo recorrido va en violeta sólido y el resto punteado (FR-145); «Continuar mi ruta» queda
+ * abajo y lleva al paso actual (FR-146); un índice de las unidades lleva a cada cartel (FR-147); en
+ * una pantalla ancha la hoja de un paso se abre al lado del paso (FR-148).
  */
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -33,6 +38,38 @@ const BOTTOM = 120;
 // El paso se completa con estas respuestas (spec 008 FR-094) o con 4 aciertos en 5 seguidas
 // (FR-128, texto por FR-133); el servidor decide el estado.
 const DONE_ANSWERS = 5;
+// FR-148: desde este ancho la hoja de un paso se abre al lado del paso, no encima del mapa.
+const SIDE_SHEET_MIN = 1100;
+const SIDE_W = 340;
+
+type Anchor = { left: number; top: number };
+
+/**
+ * FR-148: dónde va la hoja, a la derecha del mapa y a la altura del paso, dentro de la ventana.
+ * Sin sitio a la derecha (o en pantalla angosta) la hoja se abre como siempre, centrada.
+ */
+function sideAnchor(node: HTMLElement): Anchor | null {
+  if (typeof window === "undefined" || window.innerWidth < SIDE_SHEET_MIN) return null;
+  const canvas = node.closest(".lm-canvas")?.getBoundingClientRect();
+  if (!canvas) return null;
+  const left = canvas.right + 20;
+  if (left + SIDE_W > window.innerWidth - 16) return null;
+  const rect = node.getBoundingClientRect();
+  const top = Math.min(
+    Math.max(80, rect.top + rect.height / 2 - 150),
+    Math.max(80, window.innerHeight - 16 - 440),
+  );
+  return { left, top };
+}
+
+/** Lleva a un elemento del mapa; sin animación si la persona pidió menos movimiento. */
+function goTo(el: Element | null | undefined) {
+  if (!el) return;
+  const still =
+    typeof window !== "undefined" &&
+    window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  el.scrollIntoView?.({ block: "center", behavior: still ? "auto" : "smooth" });
+}
 
 type Slot =
   | { kind: "unit"; y: number; unit: string; title: string; n: number }
@@ -114,6 +151,8 @@ export function RouteMap({
   const navigate = useNavigate();
   const startSession = usePracticeStore((s) => s.startSession);
   const [open, setOpen] = useState<RouteStep | null>(null);
+  // FR-148: en pantalla ancha, la hoja va al lado del nodo que la abrió.
+  const [anchor, setAnchor] = useState<Anchor | null>(null);
   // La escena abierta: la unidad (N1 … N4), su número en la ruta y su título.
   const [scene, setScene] = useState<{ unit: string; n: number; title: string } | null>(
     null,
@@ -140,7 +179,7 @@ export function RouteMap({
     return () => window.removeEventListener("keydown", onKey);
   }, [open, scene]);
 
-  const { slots, height, bands, segments } = useMemo(() => {
+  const { slots, units, height, bands, segments } = useMemo(() => {
     const out: Slot[] = [];
     let slot = 0;
     let unit = "";
@@ -185,6 +224,7 @@ export function RouteMap({
     const h = TOP + Math.max(0, slot - 1) * GAP + BOTTOM;
     return {
       slots: out,
+      units: out.filter((s): s is Extract<Slot, { kind: "unit" }> => s.kind === "unit"),
       height: h,
       bands: mapBands(
         out.map((s) => ({
@@ -198,9 +238,22 @@ export function RouteMap({
     };
   }, [steps, courseId]);
 
-  const openStep = (step: RouteStep) => {
+  // El paso en que va el estudiante y su unidad (FR-146, FR-147).
+  const current = steps.find((s) => s.state === "current") ?? null;
+
+  const goToCurrent = () => {
+    const here = document.querySelector<HTMLElement>('.node-anchor[data-current="true"]');
+    goTo(here);
+    here?.querySelector<HTMLButtonElement>("button.node")?.focus({ preventScroll: true });
+  };
+
+  const goToUnit = (unit: string) =>
+    goTo(document.querySelector(`button.lm-unit[data-unit="${CSS.escape(unit)}"]`));
+
+  const openStep = (step: RouteStep, from?: HTMLElement) => {
     if (step.state === "blocked") return; // FR-117: se abre al completar el anterior
     setScene(null);
+    setAnchor(from ? sideAnchor(from) : null);
     if (step.kind === "lesson" && step.lesson) {
       navigate(
         `/student/course/${courseId}/leccion/${encodeURIComponent(step.lesson.id)}`,
@@ -225,6 +278,32 @@ export function RouteMap({
           </figure>
         )}
         <p className="lm-route-note">{t("courseMap.route.free")}</p>
+        <div className="lm-route-body">
+        {/* FR-147: las unidades del curso, siempre a la vista; la del paso actual dice su nombre. */}
+        <nav className="lm-units" aria-label={t("courseMap.route.unitsAria")}>
+          <span className="lm-units-k">{t("courseMap.route.units")}</span>
+          {units.map((u) => {
+            const isHere = current?.unit === u.unit;
+            return (
+              <button
+                key={"i" + u.unit}
+                type="button"
+                className={"lm-uidx" + (isHere ? " here" : "")}
+                onClick={() => goToUnit(u.unit)}
+                aria-current={isHere ? "step" : undefined}
+                aria-label={`${t("courseMap.route.unit", { n: u.n })}: ${u.title}`}
+                title={u.title}
+              >
+                <span className="lm-uidx-n" aria-hidden="true">
+                  {u.unit}
+                </span>
+                <span className="lm-uidx-t" aria-hidden="true">
+                  {u.title}
+                </span>
+              </button>
+            );
+          })}
+        </nav>
         <div className="lm-canvas" style={{ height }}>
           {/* fondo de cada unidad: el lugar donde está KatIA en ella */}
           <MapBands bands={bands} />
@@ -256,6 +335,7 @@ export function RouteMap({
                 <button
                   key={"u" + slot.unit}
                   className="lm-unit"
+                  data-unit={slot.unit}
                   style={{ top: slot.y }}
                   onClick={() =>
                     setScene({ unit: slot.unit, n: slot.n, title: slot.title })
@@ -277,7 +357,7 @@ export function RouteMap({
                 >
                   <button
                     className={`node ${slot.step.state}${slot.step.kind === "lesson" ? " lesson" : ""}`}
-                    onClick={() => openStep(slot.step)}
+                    onClick={(e) => openStep(slot.step, e.currentTarget)}
                     disabled={slot.step.state === "blocked"}
                     aria-label={`${slot.step.title}: ${t(`courseMap.state.${slot.step.state}`)}`}
                     title={slot.step.title}
@@ -323,6 +403,18 @@ export function RouteMap({
             )}
           </div>
         </div>
+        </div>
+        {/* FR-146: «Continuar mi ruta» queda abajo mientras haya un paso actual. */}
+        {current && (
+          <div className="lm-continue">
+            <button type="button" className="lm-continue-btn" onClick={goToCurrent}>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M8 5.5v13l11-6.5z" fill="currentColor" />
+              </svg>
+              {t("courseMap.route.continue")}
+            </button>
+          </div>
+        )}
       </div>
 
       {/* La hoja va en un portal sobre la barra inferior del celular (z-index 50). */}
@@ -362,14 +454,15 @@ export function RouteMap({
             )}
             {open && (
               <motion.div
-                className="lm-sheet-scrim"
+                className={"lm-sheet-scrim" + (anchor ? " side" : "")}
                 onClick={() => setOpen(null)}
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
               >
                 <motion.section
-                  className="lm-sheet"
+                  className={"lm-sheet" + (anchor ? " side" : "")}
+                  style={anchor ? { left: anchor.left, top: anchor.top, width: SIDE_W } : undefined}
                   role="dialog"
                   aria-modal="true"
                   aria-label={t("courseMap.route.sheetAria")}
