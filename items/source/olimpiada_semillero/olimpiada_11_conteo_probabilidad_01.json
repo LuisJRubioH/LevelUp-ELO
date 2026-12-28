@@ -181,6 +181,7 @@
       ],
       "correct_option": "$56$",
       "difficulty": 1500,
+      "retired": true,
       "distractores": {
         "$120$": "Olvida la condición de no ser consecutivos",
         "$64$": "Cuenta los que sí tienen dos consecutivos",

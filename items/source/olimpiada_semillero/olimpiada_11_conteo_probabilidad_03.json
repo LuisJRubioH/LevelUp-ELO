@@ -391,6 +391,7 @@
       ],
       "correct_option": "$16$",
       "difficulty": 1350,
+      "retired": true,
       "distractores": {
         "$15$": "Cuenta las parejas que suman 31 y no agrega uno más",
         "$31$": "Toma la suma como la cantidad de números",

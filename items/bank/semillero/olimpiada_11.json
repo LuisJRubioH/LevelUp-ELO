@@ -15538,7 +15538,8 @@
             "$1+\\sqrt3$",
             "$3+\\sqrt3$"
         ],
-        "correct_option": "$2+\\sqrt3$"
+        "correct_option": "$2+\\sqrt3$",
+        "retired": true
     },
     {
         "id": "OLI11-PR-c624196073",
@@ -15664,7 +15665,8 @@
             "$64$",
             "$84$"
         ],
-        "correct_option": "$56$"
+        "correct_option": "$56$",
+        "retired": true
     },
     {
         "id": "OLI11-PR-131249b5d3",
@@ -16504,7 +16506,8 @@
             "$31$",
             "$29$"
         ],
-        "correct_option": "$16$"
+        "correct_option": "$16$",
+        "retired": true
     },
     {
         "id": "OLI11-PR-1d76556dc2",
@@ -17568,7 +17571,8 @@
             "$3$",
             "$9$"
         ],
-        "correct_option": "$5$"
+        "correct_option": "$5$",
+        "retired": true
     },
     {
         "id": "OLI11-PR-9a78ed8d32",
@@ -20158,7 +20162,8 @@
             "$5$",
             "$\\sqrt{97}$"
         ],
-        "correct_option": "$12$"
+        "correct_option": "$12$",
+        "retired": true
     },
     {
         "id": "OLI11-PR-4851a7e68f",
@@ -20312,7 +20317,8 @@
             "$\\dfrac{\\sqrt3}4$",
             "$\\dfrac{\\sqrt2}4$"
         ],
-        "correct_option": "$\\dfrac14$"
+        "correct_option": "$\\dfrac14$",
+        "retired": true
     },
     {
         "id": "OLI11-PR-665a82b555",
@@ -21866,7 +21872,8 @@
             "$18$",
             "$144$"
         ],
-        "correct_option": "$35$"
+        "correct_option": "$35$",
+        "retired": true
     },
     {
         "id": "OLI11-PR-2accd3d4e9",
@@ -22174,7 +22181,8 @@
             "$3$",
             "$6$"
         ],
-        "correct_option": "$4$"
+        "correct_option": "$4$",
+        "retired": true
     },
     {
         "id": "OLI11-PR-e3c5fe8bd1",
@@ -23602,7 +23610,8 @@
             "$72$",
             "$12$"
         ],
-        "correct_option": "$3$"
+        "correct_option": "$3$",
+        "retired": true
     },
     {
         "id": "OLI11-PR-2e1225c73b",

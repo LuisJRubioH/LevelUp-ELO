@@ -328,6 +328,7 @@
       ],
       "correct_option": "$3$",
       "difficulty": 1250,
+      "retired": true,
       "distractores": {
         "$2$": "Da las vueltas del grande",
         "$72$": "Da el número de dientes que pasan",

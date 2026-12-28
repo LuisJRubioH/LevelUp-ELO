@@ -286,6 +286,7 @@
       ],
       "correct_option": "$4$",
       "difficulty": 1450,
+      "retired": true,
       "distractores": {
         "$8$": "Cuenta también las parejas con a mayor que b",
         "$3$": "Olvida la pareja 12 y 360",
