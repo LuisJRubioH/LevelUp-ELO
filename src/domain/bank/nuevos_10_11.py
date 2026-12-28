@@ -15,6 +15,7 @@ import unicodedata
 from dataclasses import dataclass
 
 from src.domain.bank.mapa_10_11 import PRECALCULO, TRIGONOMETRIA, map_problem
+from src.domain.bank.option_order import shown_order
 from src.domain.bank.rules import difficulty_problem
 
 
@@ -27,10 +28,14 @@ class MapCourse:
     grade: str
     prefix: str
     assets: str
+    # Shuffle the options by id when the source tends to write the answer first (option_order).
+    shuffle_options: bool = False
 
 
 TRIGONOMETRIA_COURSE = MapCourse(TRIGONOMETRIA, "10", "TG10-", "items/assets/trigonometria")
-PRECALCULO_COURSE = MapCourse(PRECALCULO, "11", "PC11-", "items/assets/precalculo")
+PRECALCULO_COURSE = MapCourse(
+    PRECALCULO, "11", "PC11-", "items/assets/precalculo", shuffle_options=True
+)
 
 # A new question's demand (MALLAS § 6), as a readable tag.
 DEMAND_TAGS = {
@@ -124,13 +129,14 @@ def project(course: MapCourse, raw: dict) -> dict:
     """A valid source question in the bank's format."""
     topic, content = raw["topic"].strip(), raw["content"].strip()
     options = [o.strip() for o in raw["options"]]
+    item_id = new_id(course, topic, content, options)
     item = {
-        "id": new_id(course, topic, content, options),
+        "id": item_id,
         "content": content,
         "difficulty": raw["difficulty"],
         "topic": topic,
         "subtopic": raw["subtopic"].strip(),
-        "options": options,
+        "options": shown_order(item_id, options) if course.shuffle_options else options,
         "correct_option": raw["correct_option"].strip(),
         "tags": [DEMAND_TAGS[raw["demanda"]]],
     }
