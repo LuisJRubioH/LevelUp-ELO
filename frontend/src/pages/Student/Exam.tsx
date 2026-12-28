@@ -18,6 +18,7 @@ import { MathText } from "../../components/Math/MathContent";
 import { displayFractions } from "../../components/Math/displayFractions";
 import { PageHeader } from "../../components/ui/PageHeader";
 import "./StudentContent.css";
+import { Icon } from "../../components/ui/Icon";
 
 // ── Tipos ─────────────────────────────────────────────────────────────────────
 
@@ -991,7 +992,7 @@ export function Exam() {
     return (
       <div className="flex items-center justify-center h-full">
         <div className="text-center max-w-sm px-4">
-          <div className="text-4xl mb-3">⚠️</div>
+          <div className="mb-3 flex justify-center text-amber-400"><Icon name="alert" size={40} /></div>
           <p className="text-slate-300 mb-4 text-sm">{error}</p>
           <button
             onClick={() => { setPhase("setup"); setAnswers({}); setItems([]); setCurrentIdx(0); }}
@@ -1007,7 +1008,7 @@ export function Exam() {
   // ── Render: resultados ─────────────────────────────────────────────────────
 
   if (phase === "results") {
-    const emoji = score.pct >= 80 ? "🏆" : score.pct >= 60 ? "🎯" : "📚";
+    const resultIcon = score.pct >= 80 ? "trophy" : score.pct >= 60 ? "practice" : "book";
     const label =
       score.pct >= 80 ? t("exam.excellent") : score.pct >= 60 ? t("exam.goodResult") : t("exam.keepPracticing");
 
@@ -1015,8 +1016,8 @@ export function Exam() {
       <div className="max-w-2xl mx-auto p-6">
         {/* Encabezado de resultados */}
         <div className="text-center mb-8">
-          <div className="text-5xl mb-3">{emoji}</div>
-          <h1 className="sp-title" style={{ fontSize: 26, marginBottom: 16 }}>{label}</h1>
+          <div className="mb-3 flex justify-center text-violet-300"><Icon name={resultIcon} size={48} /></div>
+          <h1 className="sp-title" style={{ fontSize: 24, marginBottom: 16 }}>{label}</h1>
           <div className="flex items-center justify-center gap-6">
             <div className="text-center">
               <p className="text-3xl font-bold text-slate-100 tabular-nums">{score.pct}%</p>
@@ -1095,7 +1096,13 @@ export function Exam() {
                 ].join(" ")}
               >
                 <span className="text-base shrink-0 mt-0.5">
-                  {r.graded === false ? "—" : r.is_correct ? "✅" : "❌"}
+                  {r.graded === false ? (
+                    "—"
+                  ) : (
+                    <span className={r.is_correct ? "text-green-400" : "text-red-400"}>
+                      <Icon name={r.is_correct ? "check" : "x"} size={18} label={r.is_correct ? t("exam.correct") : t("exam.incorrect")} />
+                    </span>
+                  )}
                 </span>
                 <div className="flex-1 min-w-0">
                   <p className="text-xs text-slate-500 mb-0.5 uppercase tracking-wide">

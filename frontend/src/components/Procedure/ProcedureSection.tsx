@@ -15,6 +15,7 @@ import { Button } from "../ui/Button";
 import { studentApi, type ProcedureReview, type ProcedureSubmitResult } from "../../api/student";
 import { apiClient } from "../../api/client";
 import { GROQ_ONLY, isGroqKey, useSettingsStore } from "../../stores/settingsStore";
+import { Icon } from "../ui/Icon";
 
 const ALLOWED_TYPES = ["image/jpeg", "image/png", "image/webp", "application/pdf"];
 const MAX_SIZE_MB = 10;
@@ -168,7 +169,7 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
         onClick={() => setExpanded((v) => !v)}
         className="w-full flex items-center gap-3 px-4 py-3 hover:bg-slate-800/40 transition-colors text-left"
       >
-        <span className="text-xl">📸</span>
+        <span className="text-violet-300"><Icon name="camera" size={22} /></span>
         <div className="flex-1">
           <span className="text-sm font-medium text-slate-200">
             {t("procedureSection.toggleTitle")}

@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { Icon } from "./Icon";
 
 export function LanguageToggle() {
   const { i18n, t } = useTranslation();
@@ -15,7 +16,7 @@ export function LanguageToggle() {
       title={isEs ? "Switch to English" : "Cambiar a Español"}
       className="flex items-center gap-1.5 text-xs text-slate-400 hover:text-slate-200 transition-colors w-full text-left"
     >
-      <span aria-hidden="true" className="text-sm">🌐</span>
+      <Icon name="globe" size={16} />
       <span>{t("lang.toggle")}</span>
     </button>
   );

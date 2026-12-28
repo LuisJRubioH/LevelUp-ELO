@@ -19,6 +19,7 @@ import { ActivityHeatmap } from "../../components/ui/ActivityHeatmap";
 import { PageHeader } from "../../components/ui/PageHeader";
 import { apiClient } from "../../api/client";
 import "./StudentContent.css";
+import { Icon } from "../../components/ui/Icon";
 
 interface Achievement {
   badge_id: string;
@@ -262,8 +263,14 @@ export function Stats() {
             {ranking.slice(0, 10).map((r) => {
               const isMe = r.user_id === stats.user_id;
               // Competition rank from the API: ties share it; pending rows have none.
-              const medal =
-                r.rank === 1 ? "🥇" : r.rank === 2 ? "🥈" : r.rank === 3 ? "🥉" : null;
+              const medalColor =
+                r.rank === 1 ? "#ffd700" : r.rank === 2 ? "#c0c7d1" : r.rank === 3 ? "#cd7f32" : null;
+              const medal = medalColor ? (
+                <span className="inline-flex items-center gap-1" style={{ color: medalColor }}>
+                  <Icon name="medal" size={16} />
+                  {r.rank}
+                </span>
+              ) : null;
               return (
                 <div key={r.user_id} className={`sp-row${isMe ? " me" : ""}`}>
                   <span className="pos">{medal ?? (r.rank === null ? "—" : `#${r.rank}`)}</span>

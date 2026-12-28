@@ -22,6 +22,7 @@ import { resetClientAccountState } from "../../lib/accountCleanup";
 import { useSideDrawer } from "../../hooks/useSideDrawer";
 import { MobileBar } from "../../components/Layout/MobileBar";
 import { NavIcon, type NavIconName } from "../../components/Layout/NavIcon";
+import { Icon } from "../../components/ui/Icon";
 import "../Teacher/TeacherConsole.css";
 import "./StudentShell.css";
 
@@ -137,10 +138,12 @@ export function StudentLayout({ children }: { children: ReactNode }) {
           </div>
           <div className="tc-toggles">
             <button className="tc-tog" onClick={toggleTheme}>
+              <Icon name={theme === "light" ? "moon" : "sun"} size={16} />
               {theme === "light" ? t("shell.darkMode") : t("shell.lightMode")}
             </button>
             <button className="tc-tog" onClick={() => i18n.changeLanguage(lang === "es" ? "en" : "es")}>
-              🌐 {lang.toUpperCase()}
+              <Icon name="globe" size={16} />
+              {lang.toUpperCase()}
             </button>
           </div>
           {/* Spec 004 FR-025: el estudiante cambia su nombre visible. */}

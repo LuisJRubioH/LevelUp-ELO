@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { useThemeStore } from "../../stores/themeStore";
+import { Icon } from "./Icon";
 
 export function ThemeToggle() {
   const { theme, toggleTheme } = useThemeStore();
@@ -13,7 +14,7 @@ export function ThemeToggle() {
       title={isLight ? t("theme.dark") : t("theme.light")}
       className="flex items-center gap-1.5 text-xs text-slate-400 hover:text-slate-200 transition-colors w-full text-left"
     >
-      <span aria-hidden="true" className="text-sm">{isLight ? "🌙" : "☀️"}</span>
+      <Icon name={isLight ? "moon" : "sun"} size={16} />
       <span>{isLight ? t("theme.dark") : t("theme.light")}</span>
     </button>
   );

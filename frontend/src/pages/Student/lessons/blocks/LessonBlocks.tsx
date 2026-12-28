@@ -16,6 +16,7 @@ import { InteractiveGraph, type GraphSpec } from "../../../../components/Graph/I
 import { initialValues } from "../../../../components/Graph/plane";
 import { formatAnswer, parseAnswer } from "../../../../components/Graph/answer";
 import "./lessonBlocks.css";
+import { Icon } from "../../../../components/ui/Icon";
 
 // ─── Zonas de color ────────────────────────────────────────────────────────
 // Cinco zonas funcionales en UNA sola ventana. El riel de color es el único
@@ -653,11 +654,11 @@ export function TrapExample({
           {showContrast && example.correct_version && (
             <div className="block-trap-contrast">
               <div className="wrong">
-                <span>❌ Lo que escribió</span>
+                <span className="inline-flex items-center gap-1.5"><Icon name="x" size={16} /> Lo que escribió</span>
                 <MathFormula math={example.correct_version.wrong_latex} display />
               </div>
               <div className="right">
-                <span>✅ Lo correcto</span>
+                <span className="inline-flex items-center gap-1.5"><Icon name="check" size={16} /> Lo correcto</span>
                 <MathFormula math={example.correct_version.right_latex} display />
               </div>
               <ul>
