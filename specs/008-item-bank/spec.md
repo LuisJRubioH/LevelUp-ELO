@@ -1108,6 +1108,8 @@ Delivery UR — the route as in the sketch:
 - **FR-145** [CHANGE]: The route map shall use the one brand accent (violet #6C63FF and its light
   tone); the travelled stretch of the trail shall be a solid line in that violet and the stretch
   still to walk a dotted one; the primary button of a step's sheet shall be violet with white text.
+  The map's small text (labels, step numbers, «¡Aquí!») shall read at 4.5:1 or more on its surface,
+  and the sheet's buttons shall be at least 44 px tall.
 - **FR-146** [NEW]: While the route has a current step, a «Continuar mi ruta» button shall stay at
   the bottom of the screen (above the phone's bottom bar) and take the student to the current step,
   moving focus to it; with no current step the button shall not show.

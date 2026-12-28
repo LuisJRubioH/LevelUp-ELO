@@ -7,7 +7,9 @@
 .lue-map {
   --canvas: #0a0a0f; --surface: #12121a; --surface-2: #16161f; --surface-3: #1d1d29;
   --border: rgba(255,255,255,.08); --border-strong: rgba(255,255,255,.15);
-  --text: #f3f4f8; --dim: #a9b0c0; --mute: #6b7280;
+  /* --mute se lee a 4,5:1 o más sobre las superficies del mapa (revisión medida, 2026-12-27);
+     --trail-mute guarda el gris de antes para los puntos del sendero, que no son texto. */
+  --text: #f3f4f8; --dim: #a9b0c0; --mute: #858d9f; --trail-mute: #6b7280;
   /* Spec 008 FR-145: un solo acento, el violeta de la marca (#6C63FF, DESIGN.md), como la página
      pública; el turquesa que hacía de segundo acento pasa al violeta claro del mismo tono. */
   --accent: #6c63ff; --accent-soft: #a78bfa; --accent-2: #a78bfa; --accent-2-soft: #c4b5fd; --gold: #ffd700;
@@ -32,7 +34,7 @@
 html.light .lue-map {
   --canvas: #f4f6fb; --surface: #ffffff; --surface-2: #f7f9fc; --surface-3: #eef1f8;
   --border: rgba(15,23,42,.10); --border-strong: rgba(15,23,42,.17);
-  --text: #10162a; --dim: #4a5568; --mute: #8a93a6; --glow-a: rgba(108,99,255,.18);
+  --text: #10162a; --dim: #4a5568; --mute: #636b7d; --trail-mute: #8a93a6; --glow-a: rgba(108,99,255,.18);
   /* sobre fondo claro, el violeta del acento en su tono oscuro, para que el texto se lea */
   --accent-2: #4f46e5; --accent-2-soft: #6c63ff;
 }
@@ -115,9 +117,9 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
    La trama de "piedras" es un dash muy corto (0.5) con gran separación: cada
    tramo se ve como una hilera de perlas. Las recorridas brillan en teal. */
 .lue-map .lm-trail { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
-.lue-map .trail-ribbon { fill: none; stroke: color-mix(in srgb, var(--mute) 24%, transparent); stroke-width: 16; stroke-linecap: round; }
+.lue-map .trail-ribbon { fill: none; stroke: color-mix(in srgb, var(--trail-mute) 24%, transparent); stroke-width: 16; stroke-linecap: round; }
 .lue-map .trail-stones { fill: none; stroke-linecap: round; stroke-dasharray: 0.5 26; stroke-width: 13; }
-.lue-map .trail-stones.upcoming { stroke: color-mix(in srgb, var(--mute) 50%, transparent); }
+.lue-map .trail-stones.upcoming { stroke: color-mix(in srgb, var(--trail-mute) 50%, transparent); }
 /* FR-145: el tramo recorrido es una línea violeta sólida; lo que falta sigue punteado. */
 .lue-map .trail-stones.traveled { stroke: var(--accent-2); stroke-dasharray: none; stroke-width: 7; filter: drop-shadow(0 0 5px color-mix(in srgb, var(--accent-2) 55%, transparent)); }
 
@@ -184,7 +186,13 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 }
 .lue-map .node-anchor.lbl-right .node-label { left: calc(50% + var(--node-current) / 2 + 14px); text-align: left; }
 .lue-map .node-anchor.lbl-left  .node-label { right: calc(50% + var(--node-current) / 2 + 14px); text-align: right; }
-.lue-map .node-label .nl-idx { display: block; font-family: var(--font-pixel); font-size: 7px; color: var(--mute); margin-bottom: 4px; letter-spacing: .04em; }
+.lue-map .node-label .nl-idx { display: block; font-family: var(--font-pixel); font-size: 8px; color: var(--dim); margin-bottom: 4px; letter-spacing: .04em; }
+/* sobre el fondo claro del mapa, un halo blanco para que la etiqueta se lea sobre el dibujo */
+html.light .lue-map .node-label { text-shadow: 0 0 3px #fff, 0 0 6px #fff, 0 0 10px rgba(255,255,255,.8); }
+html.light .lue-map .node-label .here-tag { text-shadow: none; }
+/* en oscuro, una sombra oscura hace lo mismo con el número del paso */
+.lue-map .node-label .nl-idx { text-shadow: 0 1px 2px rgba(0,0,0,.85), 0 0 6px rgba(0,0,0,.6); }
+html.light .lue-map .node-label .nl-idx { text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
 /* Spec 008 FR-143: what opens a locked step. */
 .lue-map .node-label .nl-lock { display: block; margin-top: 3px; font-family: var(--font-body, inherit); font-weight: 500; font-size: 11px; color: var(--dim); }
 
@@ -266,7 +274,7 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 .lue-map .here-tag {
   display: inline-block; margin-bottom: 6px; padding: 5px 8px; border-radius: 7px;
   font-family: var(--font-pixel); font-size: 8px; letter-spacing: .02em; color: #fff;
-  background: var(--accent); box-shadow: 0 8px 18px -8px var(--glow-a);
+  background: var(--accent-strong); box-shadow: 0 8px 18px -8px var(--glow-a);
 }
 /* una lección de entrada se distingue por su disco teal aunque esté disponible */
 .lue-map .node.lesson.available .disc { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent-2) 55%, transparent); }
@@ -303,7 +311,7 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 }
 .lue-map .lm-sheet-btn svg { width: 18px; height: 18px; }
 .lue-map .lm-sheet-btn.primary { background: var(--accent-strong); color: #fff; border-color: transparent; }
-.lue-map .lm-sheet-btn.ghost { flex-basis: 100%; background: transparent; border-color: transparent; color: var(--dim); min-height: 38px; }
+.lue-map .lm-sheet-btn.ghost { flex-basis: 100%; background: transparent; border-color: transparent; color: var(--dim); min-height: 44px; }
 .lue-map .lm-sheet-btn:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 
 /* ============================================================ RESPONSIVE */
@@ -398,7 +406,7 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
   display: flex; gap: 8px; overflow-x: auto; padding: 4px 16px 12px; margin-bottom: 4px;
   scrollbar-width: thin;
 }
-.lue-map .lm-units-k { display: none; font-size: 12px; font-weight: 600; color: var(--mute); padding-left: 4px; }
+.lue-map .lm-units-k { display: none; font-size: 12px; font-weight: 600; color: var(--mute); }
 .lue-map .lm-uidx {
   flex: none; display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 6px 10px 6px 6px;
   border-radius: 14px; border: 1px solid var(--border); background: color-mix(in srgb, var(--surface) 88%, transparent);
@@ -415,9 +423,9 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 .lue-map .lm-uidx.here .lm-uidx-n { background: var(--accent-strong); color: #fff; }
 .lue-map .lm-uidx.here .lm-uidx-t { display: block; max-width: 220px; }
 @media (min-width: 1100px) {
-  .lue-map .lm-route-body { display: grid; grid-template-columns: 240px minmax(0, 1fr); align-items: start; }
+  .lue-map .lm-route-body { display: grid; grid-template-columns: 260px minmax(0, 1fr); align-items: start; }
   .lue-map .lm-units {
-    position: sticky; top: 96px; flex-direction: column; overflow: visible; padding: 8px 16px; margin: 0;
+    position: sticky; top: 96px; flex-direction: column; overflow: visible; padding: 8px 12px 8px 40px; margin: 0;
   }
   .lue-map .lm-units-k { display: block; }
   .lue-map .lm-uidx { width: 100%; }
@@ -427,14 +435,14 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
   .lue-map .lm-uidx.here .lm-uidx-t { color: var(--text); max-width: 168px; }
   /* el fondo general, el brillo, la portada y la nota siguen al mapa, en la misma columna */
   .lue-map .lm-stage::before {
-    background-position: 264px top;
-    -webkit-mask-image: linear-gradient(90deg, transparent 260px, #000 297px, #000 633px, transparent 670px);
-            mask-image: linear-gradient(90deg, transparent 260px, #000 297px, #000 633px, transparent 670px);
+    background-position: 284px top;
+    -webkit-mask-image: linear-gradient(90deg, transparent 280px, #000 317px, #000 653px, transparent 690px);
+            mask-image: linear-gradient(90deg, transparent 280px, #000 317px, #000 653px, transparent 690px);
   }
-  .lue-map .lm-stage::after { left: 465px; }
-  .lue-map .lm-cover { max-width: 434px; margin-inline: 248px auto; }
-  .lue-map .lm-route-note { margin-inline: 295px auto; }
-  .lue-map .lm-stage .lm-continue { justify-content: flex-start; padding-left: 465px; }
+  .lue-map .lm-stage::after { left: 485px; }
+  .lue-map .lm-cover { max-width: 434px; margin-inline: 268px auto; }
+  .lue-map .lm-route-note { margin-inline: 315px auto; }
+  .lue-map .lm-stage .lm-continue { justify-content: flex-start; padding-left: 485px; }
   .lue-map .lm-stage .lm-continue-btn { transform: translateX(-50%); }
 }
 

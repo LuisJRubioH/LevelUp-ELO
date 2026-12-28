@@ -72,6 +72,10 @@ test.describe("Ruta del mapa — el boceto aprobado (spec 008 UR)", () => {
     const practice = page.getByRole("dialog").getByRole("button", { name: "Practicar" });
     await expect(practice).toHaveCSS("background-color", "rgb(91, 82, 230)");
     await expect(practice).toHaveCSS("color", "rgb(255, 255, 255)");
+    // the sheet's small labels read at 4.5:1 or more, and «Cerrar» is a 44 px target
+    await expect(page.getByRole("dialog").getByText("Lo que vas a lograr")).toHaveCSS("color", "rgb(133, 141, 159)");
+    const close = await page.getByRole("dialog").getByRole("button", { name: "Cerrar" }).boundingBox();
+    expect(close!.height).toBeGreaterThanOrEqual(44);
   });
 
   test("«Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)", async ({ page }) => {
