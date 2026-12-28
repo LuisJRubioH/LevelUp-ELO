@@ -269,7 +269,7 @@
         "$500$"
       ],
       "correct_option": "$460$",
-      "difficulty": 1450,
+      "difficulty": 1250,
       "competencia": "formulacion",
       "contexto": "comunitario",
       "generico": true,
@@ -305,7 +305,7 @@
         "$20\\,\\%$ fue el aumento, porque la barra pasó de altura 10 a altura 20."
       ],
       "correct_option": "$10\\,\\%$ fue el aumento real; comparar longitudes desde un eje recortado no equivale a comparar las cantidades.",
-      "difficulty": 1250,
+      "difficulty": 1050,
       "competencia": "argumentacion",
       "contexto": "comunitario",
       "generico": true,
@@ -342,7 +342,7 @@
         "$46$ etiquetas: como son tres tipos de símbolos se suman sus cantidades."
       ],
       "correct_option": "$2600$ etiquetas: las tres elecciones se combinan y deben multiplicarse como $26\\cdot10\\cdot10$.",
-      "difficulty": 1250,
+      "difficulty": 1050,
       "competencia": "argumentacion",
       "contexto": "laboral",
       "generico": true,
@@ -378,7 +378,7 @@
         "$19$ min: se debe ponderar el promedio 10 por cuatro y el promedio 25 por seis."
       ],
       "correct_option": "$16$ min: se deben ponderar los dos promedios por seis y cuatro reparaciones.",
-      "difficulty": 1400,
+      "difficulty": 1150,
       "competencia": "argumentacion",
       "contexto": "laboral",
       "generico": true,

@@ -85,7 +85,7 @@
     "Del $52\\,\\%$ al $55\\,\\%$."
    ],
    "correct_option": "Del $49\\,\\%$ al $55\\,\\%$.",
-   "difficulty": 1100,
+   "difficulty": 850,
    "competencia": "interpretacion",
    "contexto": "comunitario",
    "generico": false,
@@ -230,7 +230,7 @@
     "$30$"
    ],
    "correct_option": "$10$",
-   "difficulty": 1100,
+   "difficulty": 900,
    "competencia": "formulacion",
    "contexto": "comunitario",
    "generico": true,
@@ -248,7 +248,7 @@
     "$4$ mm$^2$"
    ],
    "correct_option": "$1$ mm$^2$",
-   "difficulty": 1300,
+   "difficulty": 1050,
    "competencia": "formulacion",
    "contexto": "laboral",
    "generico": false,
@@ -302,7 +302,7 @@
     "Todo porcentaje calculado con datos reales representa a la población."
    ],
    "correct_option": "La selección favorece a usuarios de bicicleta y puede sesgar la estimación.",
-   "difficulty": 1200,
+   "difficulty": 1000,
    "competencia": "argumentacion",
    "contexto": "comunitario",
    "generico": true,
@@ -320,7 +320,7 @@
     "La causalidad se demuestra siempre con dos variables que aumentan."
    ],
    "correct_option": "La asociación puede explicarse por la temperatura y no demuestra causalidad.",
-   "difficulty": 1250,
+   "difficulty": 1050,
    "competencia": "argumentacion",
    "contexto": "comunitario",
    "generico": false,
@@ -338,7 +338,7 @@
     "Es verdadera: el promedio siempre coincide con el pago más frecuente."
    ],
    "correct_option": "Es falsa: cuatro de los cinco pagos están por debajo del promedio.",
-   "difficulty": 1250,
+   "difficulty": 1000,
    "competencia": "argumentacion",
    "contexto": "laboral",
    "generico": true,
@@ -356,7 +356,7 @@
     "Es falsa: la independencia mantiene la probabilidad de sello en $\\dfrac{1}{2}$."
    ],
    "correct_option": "Es falsa: la independencia mantiene la probabilidad de sello en $\\dfrac{1}{2}$.",
-   "difficulty": 1100,
+   "difficulty": 900,
    "competencia": "argumentacion",
    "contexto": "matematico",
    "generico": true,
@@ -374,7 +374,7 @@
     "El segundo sondeo prueba que exactamente el $51\\,\\%$ de la población apoya la propuesta."
    ],
    "correct_option": "Los intervalos de $45\\,\\%$ a $51\\,\\%$ y de $48\\,\\%$ a $54\\,\\%$ se superponen; los valores centrales no bastan para probar el aumento.",
-   "difficulty": 1500,
+   "difficulty": 1250,
    "competencia": "argumentacion",
    "contexto": "comunitario",
    "generico": false,
