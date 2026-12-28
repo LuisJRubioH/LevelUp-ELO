@@ -54,7 +54,7 @@
         "$4$"
       ],
       "correct_option": "$7$",
-      "difficulty": 1100,
+      "difficulty": 1250,
       "distractores": {
         "$3$": "Resta los de francés al total",
         "$9$": "Suma los de inglés y los de francés",
@@ -369,7 +369,7 @@
         "$21$"
       ],
       "correct_option": "$9$",
-      "difficulty": 1000,
+      "difficulty": 1200,
       "distractores": {
         "$8$": "Cree que con dos de cada palo ya hay tres iguales",
         "$12$": "Saca tres de cada palo",

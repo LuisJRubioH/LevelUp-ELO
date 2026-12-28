@@ -348,7 +348,7 @@
         "$27$"
       ],
       "correct_option": "$9$",
-      "difficulty": 1100,
+      "difficulty": 1200,
       "distractores": {
         "$8$": "Olvida la carta que rompe el empate",
         "$12$": "Multiplica 3 por 4",
@@ -369,7 +369,7 @@
         "$2$"
       ],
       "correct_option": "$3$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$4$": "Redondea hacia arriba un estudiante de más",
         "$10$": "Confunde el número de notas con el de estudiantes",

@@ -117,7 +117,7 @@
         "$840$"
       ],
       "correct_option": "$420$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$5040$": "No descuenta las letras repetidas de la palabra",
         "$2520$": "Solo descuenta la repetición de la letra C",
@@ -369,7 +369,7 @@
         "$15$"
       ],
       "correct_option": "$8$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$7$": "Toma el número de residuos como respuesta",
         "$14$": "Busca dos enteros por cada residuo posible",

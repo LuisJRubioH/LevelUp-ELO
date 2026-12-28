@@ -96,7 +96,7 @@
         "$16$"
       ],
       "correct_option": "$32$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$17$": "Cuenta una arista por cara",
         "$34$": "Cuenta dos aristas por cara",
@@ -117,7 +117,7 @@
         "Multiplicarlo por $4$"
       ],
       "correct_option": "Dividirlo entre $4$",
-      "difficulty": 1050,
+      "difficulty": 1200,
       "distractores": {
         "Dividirlo entre $2$": "Cree que el volumen crece igual que el radio",
         "Dividirlo entre $8$": "Usa la cuenta de la esfera",

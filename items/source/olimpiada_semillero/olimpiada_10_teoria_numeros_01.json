@@ -12,7 +12,7 @@
         "$29$"
       ],
       "correct_option": "$59$",
-      "difficulty": 1100,
+      "difficulty": 1250,
       "distractores": {
         "$60$": "Entrega el MCM de los divisores sin restarle una unidad.",
         "$119$": "Usa el segundo múltiplo común y no el primero admisible.",
@@ -33,7 +33,7 @@
         "$11$"
       ],
       "correct_option": "$8$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$5$": "Conserva solo el mayor divisor posible y pierde los otros valores.",
         "$11$": "Suma los divisores de 6 mayores que 1 en vez de restarles 1.",

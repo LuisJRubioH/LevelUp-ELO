@@ -250,7 +250,9 @@ def test_spec008_op_the_committed_banks_hold_every_reviewed_question():
         practice, problems, _ = practice_items(grade, batches, images)
         assert problems == []
         held = _committed_practice(grade)
-        assert [i for i in held if not i.get("retired")] == practice
+        assert [i for i in held if not i.get("retired")] == [
+            i for i in practice if not i.get("retired")
+        ]
         lists = dict(PRACTICE_TOPICS.values())
         assert all(i["subtopic"] in lists[i["topic"]] for i in held)
         assert not any(i.get("reserved") for i in held)

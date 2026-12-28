@@ -369,7 +369,7 @@
         "$400$"
       ],
       "correct_option": "$420$",
-      "difficulty": 1050,
+      "difficulty": 1150,
       "distractores": {
         "$861$": "Suma las tiras de todos los sobres",
         "$441$": "Suma las de los sobres impares",
@@ -454,6 +454,7 @@
       ],
       "correct_option": "$4\\,000$",
       "difficulty": 1100,
+      "retired": true,
       "distractores": {
         "$4$": "Resta las bases y eleva al cuadrado",
         "$2\\,000$": "Olvida multiplicar por la diferencia",

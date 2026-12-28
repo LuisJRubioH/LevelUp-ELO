@@ -75,7 +75,7 @@
         "$12$"
       ],
       "correct_option": "$17$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$15$": "Suma 10 a la media de los otros cinco",
         "$16$": "Divide entre 5 en vez de entre 6",
@@ -495,7 +495,7 @@
         "$2$"
       ],
       "correct_option": "$1$",
-      "difficulty": 1050,
+      "difficulty": 1200,
       "distractores": {
         "$-1$": "Cambia el signo de la diferencia",
         "$0$": "Cree que los dos productos son iguales",

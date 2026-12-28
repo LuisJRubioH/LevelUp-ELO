@@ -348,7 +348,7 @@
         "$7$"
       ],
       "correct_option": "$19$",
-      "difficulty": 1150,
+      "difficulty": 1200,
       "distractores": {
         "$18$": "Olvida el lanzamiento que fuerza la coincidencia",
         "$24$": "Multiplica 4 por 6",
@@ -411,7 +411,7 @@
         "$20$"
       ],
       "correct_option": "$11$",
-      "difficulty": 1050,
+      "difficulty": 1200,
       "distractores": {
         "$10$": "Olvida el número que fuerza la coincidencia",
         "$9$": "Excluye el 0 como última cifra",

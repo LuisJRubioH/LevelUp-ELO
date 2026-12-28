@@ -11376,7 +11376,7 @@
     {
         "id": "OLI10-PR-2e4a550d62",
         "content": "¿Cuánto vale la suma $1-2+3-4+5-6+\\cdots+99-100$?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Álgebra y funciones",
         "subtopic": "sucesiones y patrones",
         "options": [
@@ -11446,7 +11446,7 @@
     {
         "id": "OLI10-PR-7c5fba3b0b",
         "content": "¿Cuánto vale $1001^2-999^2$?",
-        "difficulty": 1050,
+        "difficulty": 1200,
         "topic": "Álgebra y funciones",
         "subtopic": "expresiones y factorización",
         "options": [
@@ -11544,7 +11544,7 @@
     {
         "id": "OLI10-PR-e2162621c9",
         "content": "Andrés es el mayor de un grupo de $6$ niños. La edad media de los otros $5$ es de $5$ años, y Andrés tiene $10$ años más que la edad media de los $6$. ¿Cuántos años tiene Andrés?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Álgebra y funciones",
         "subtopic": "ecuaciones y sistemas",
         "options": [
@@ -11824,7 +11824,7 @@
     {
         "id": "OLI10-PR-28fc5f5753",
         "content": "¿Cuánto vale $2027^2-2026\\cdot2028$?",
-        "difficulty": 1050,
+        "difficulty": 1200,
         "topic": "Álgebra y funciones",
         "subtopic": "expresiones y factorización",
         "options": [
@@ -12160,7 +12160,7 @@
     {
         "id": "OLI10-PR-2239130760",
         "content": "¿Cuánto vale el producto $\\left(1-\\frac15\\right)\\left(1-\\frac16\\right)\\left(1-\\frac17\\right)\\cdots\\left(1-\\frac1{60}\\right)$?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Álgebra y funciones",
         "subtopic": "expresiones y factorización",
         "options": [
@@ -12188,7 +12188,7 @@
     {
         "id": "OLI10-PR-cf3ff25d64",
         "content": "¿Cuánto vale $\\dfrac{2026^2-1}{2025}$?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Álgebra y funciones",
         "subtopic": "expresiones y factorización",
         "options": [
@@ -12440,7 +12440,7 @@
     {
         "id": "OLI10-PR-9194e7fc00",
         "content": "Hay $41$ sobres numerados del $1$ al $41$, y cada uno tiene tantas tiras de papel como su número. ¿Cuántas tiras hay en total en los sobres de número par?",
-        "difficulty": 1050,
+        "difficulty": 1150,
         "topic": "Álgebra y funciones",
         "subtopic": "sucesiones y patrones",
         "options": [
@@ -12505,7 +12505,8 @@
             "$2\\,000$",
             "$2$"
         ],
-        "correct_option": "$4\\,000$"
+        "correct_option": "$4\\,000$",
+        "retired": true
     },
     {
         "id": "OLI10-PR-b15aa1027a",
@@ -13224,7 +13225,7 @@
     {
         "id": "OLI10-PR-4a0ab63e4a",
         "content": "¿A qué es igual $4^{2014}+4^{2014}+4^{2014}+4^{2014}$?",
-        "difficulty": 1000,
+        "difficulty": 1150,
         "topic": "Álgebra y funciones",
         "subtopic": "expresiones y factorización",
         "options": [
@@ -13308,7 +13309,7 @@
     {
         "id": "OLI10-PR-83ce3d6c28",
         "content": "La caja X tiene pelotas con los números $1, 2, 6, 7, 10, 11, 12$ y la caja Y tiene $3, 4, 5, 8, 9$. ¿Qué pelota hay que pasar de X a Y para que el promedio de cada caja aumente?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Álgebra y funciones",
         "subtopic": "ecuaciones y sistemas",
         "options": [
@@ -13672,7 +13673,7 @@
     {
         "id": "OLI10-PR-1c4fb2a29f",
         "content": "¿Cuántas palabras distintas, con o sin sentido, se forman reordenando todas las letras de CARACAS?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Conteo y probabilidad",
         "subtopic": "permutaciones y combinaciones",
         "options": [
@@ -13840,7 +13841,7 @@
     {
         "id": "OLI10-PR-0184655212",
         "content": "¿Cuál es la menor cantidad de enteros que hay que elegir para asegurar que la diferencia de dos de ellos sea divisible por $7$?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -13980,7 +13981,7 @@
     {
         "id": "OLI10-PR-56ae36579b",
         "content": "¿Cuántos números de tres cifras tienen cifras cuyo producto es $12$?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio de la suma y del producto",
         "options": [
@@ -14064,7 +14065,7 @@
     {
         "id": "OLI10-PR-36947819f2",
         "content": "¿Cuántas diagonales tiene un polígono convexo de $20$ lados?",
-        "difficulty": 1000,
+        "difficulty": 1150,
         "topic": "Conteo y probabilidad",
         "subtopic": "permutaciones y combinaciones",
         "options": [
@@ -14134,7 +14135,7 @@
     {
         "id": "OLI10-PR-56abccf9c3",
         "content": "¿Cuántos números de tres cifras tienen al menos una cifra $5$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Conteo y probabilidad",
         "subtopic": "complemento y conteo por casos",
         "options": [
@@ -14162,7 +14163,7 @@
     {
         "id": "OLI10-PR-47a32a3101",
         "content": "En una cesta hay $20$ manzanas, de las cuales $6$ son rojas. ¿Cuántas hay que sacar, como mínimo y sin mirar, para asegurar que salgan al menos $3$ rojas?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -14190,7 +14191,7 @@
     {
         "id": "OLI10-PR-f2a646815e",
         "content": "¿Cuál es el menor número de personas que asegura que al menos $3$ de ellas cumplen años en el mismo mes?",
-        "difficulty": 1000,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -14218,7 +14219,7 @@
     {
         "id": "OLI10-PR-866bcb119d",
         "content": "Cada uno de $50$ estudiantes resolvió entre $0$ y $7$ problemas. ¿Cuál es el mayor número que se puede asegurar de estudiantes que resolvieron la misma cantidad?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -14344,7 +14345,7 @@
     {
         "id": "OLI10-PR-60659f65d5",
         "content": "¿Cuántos divisores positivos tiene $720$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio de la suma y del producto",
         "options": [
@@ -14512,7 +14513,7 @@
     {
         "id": "OLI10-PR-08c7bcdbdb",
         "content": "En un salón hay $35$ estudiantes. ¿Cuál es el mayor número $k$ para el que se puede asegurar que al menos $k$ de ellos cumplen años el mismo mes?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -14554,7 +14555,7 @@
     {
         "id": "OLI10-PR-5cfdedda68",
         "content": "Una bolsa tiene $5$ bolas rojas, $7$ azules y $9$ verdes. Sacando sin mirar, ¿cuántas bolas hay que sacar para asegurar dos de colores distintos?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -14876,7 +14877,7 @@
     {
         "id": "OLI10-PR-ee1e7d0850",
         "content": "De una baraja de $52$ cartas con $4$ palos de $13$ cartas, ¿cuántas hay que sacar a ciegas para asegurar $3$ cartas del mismo palo?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -14890,7 +14891,7 @@
     {
         "id": "OLI10-PR-e7e4760fd6",
         "content": "En una clase de $30$ estudiantes cada uno sacó una nota entera del $1$ al $10$. ¿Cuál es el mayor número que se puede asegurar de estudiantes con la misma nota?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -15226,7 +15227,7 @@
     {
         "id": "OLI10-PR-0037023ae6",
         "content": "¿Cuántas veces hay que lanzar un dado como mínimo para asegurar que algún resultado salga $4$ veces?",
-        "difficulty": 1150,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -15268,7 +15269,7 @@
     {
         "id": "OLI10-PR-3c5144b121",
         "content": "Se eligen enteros cualesquiera. ¿Cuántos hay que elegir como mínimo para asegurar que dos de ellos tengan la misma última cifra?",
-        "difficulty": 1050,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -15380,7 +15381,7 @@
     {
         "id": "OLI10-PR-d4988426e0",
         "content": "En un grupo de $8$ estudiantes, cada uno habla exactamente dos de estos idiomas: español, inglés y francés. Si $4$ hablan inglés y $5$ hablan francés, ¿cuántos hablan español?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio de la suma y del producto",
         "options": [
@@ -15590,7 +15591,7 @@
     {
         "id": "OLI10-PR-6a3c302165",
         "content": "De una baraja de $40$ cartas con $4$ palos de $10$ cartas cada uno se sacan cartas sin mirar. ¿Cuántas hay que sacar como mínimo para asegurar $3$ cartas del mismo palo?",
-        "difficulty": 1000,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -15842,7 +15843,7 @@
     {
         "id": "OLI10-PR-0231a6bd0c",
         "content": "Cada habitante de un planeta tiene al menos dos orejas. Imi, Dimi y Trimi están juntos y ninguno ve sus propias orejas. Imi dice: «Veo $8$ orejas». Dimi: «Veo $7$». Trimi: «Solo veo $5$». ¿Cuántas orejas tiene Trimi?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Conteo y probabilidad",
         "subtopic": "complemento y conteo por casos",
         "options": [
@@ -15968,7 +15969,7 @@
     {
         "id": "OLI10-PR-48ed449ea5",
         "content": "Se lanzan dos dados una y otra vez y se anota la suma. ¿Cuántos lanzamientos hacen falta como mínimo para asegurar que alguna suma salga $3$ veces?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -16080,7 +16081,7 @@
     {
         "id": "OLI10-PR-d5738c4b62",
         "content": "En un rectángulo $ABCD$ de lados $AB=8$ y $BC=6$ se elige un punto $P$ cualquiera en su interior. ¿Cuánto suman las áreas de los triángulos $PAB$ y $PCD$?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Geometría",
         "subtopic": "áreas y perímetros",
         "options": [
@@ -16794,7 +16795,7 @@
     {
         "id": "OLI10-PR-b494d32a08",
         "content": "En un cuadrado se inscribe un círculo, y en ese círculo se inscribe otro cuadrado. ¿Cuántas veces cabe el área del cuadrado pequeño en la del grande?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Geometría",
         "subtopic": "áreas y perímetros",
         "options": [
@@ -17802,7 +17803,7 @@
     {
         "id": "OLI10-PR-fb4a09dd5c",
         "content": "Tres caras de una caja con forma de prisma rectangular tienen áreas de $6$, $10$ y $15$ m$^2$. ¿Cuál es el volumen de la caja?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Geometría",
         "subtopic": "áreas y perímetros",
         "options": [
@@ -17970,7 +17971,7 @@
     {
         "id": "OLI10-PR-dd4fd38ed9",
         "content": "Un ángulo de un pentágono convexo es igual al promedio de los otros cuatro. ¿Cuánto mide ese ángulo?",
-        "difficulty": 1000,
+        "difficulty": 1150,
         "topic": "Geometría",
         "subtopic": "ángulos en la circunferencia",
         "options": [
@@ -18306,7 +18307,7 @@
     {
         "id": "OLI10-PR-ef77500d5b",
         "content": "Se corta una hoja cuadrada con un solo corte recto. ¿Cuál de estas figuras no puede salir como una de las dos partes?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Geometría",
         "subtopic": "ángulos en la circunferencia",
         "options": [
@@ -19342,7 +19343,7 @@
     {
         "id": "OLI10-PR-a5d26d73d3",
         "content": "¿Cuál es el menor entero positivo $n$ tal que $n-1$ es divisible por $2$, $n-2$ por $3$, $n-3$ por $4$, $n-4$ por $5$ y $n-5$ por $6$?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "divisibilidad y criterios",
         "options": [
@@ -19356,7 +19357,7 @@
     {
         "id": "OLI10-PR-75dc00f966",
         "content": "Sea $n$ un entero positivo. ¿Cuánto suman todos los valores de $n$ para los cuales $n+1$ divide exactamente a $n+7$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "divisibilidad y criterios",
         "options": [
@@ -19832,7 +19833,7 @@
     {
         "id": "OLI10-PR-42e0227b0e",
         "content": "Cuatro hermanos tienen edades distintas, todas menores de $10$ años, y el producto de sus edades es $1680$. ¿Cuánto suman sus edades?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "primos y factorización",
         "options": [
@@ -20140,7 +20141,7 @@
     {
         "id": "OLI10-PR-27b60a3abd",
         "content": "Hace tres días pensé: «Dentro de cinco días será martes». ¿Qué día es mañana?",
-        "difficulty": 1050,
+        "difficulty": 1200,
         "topic": "Teoría de números",
         "subtopic": "residuos y congruencias",
         "options": [
@@ -21232,7 +21233,7 @@
     {
         "id": "OLI10-PR-62bb2ae0f2",
         "content": "¿Cuál de estos números es un contraejemplo de la afirmación «si $n$ es primo, entonces exactamente uno de los números $n-2$ y $n+2$ es primo»?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "primos y factorización",
         "options": [
@@ -21274,7 +21275,7 @@
     {
         "id": "OLI10-PR-dfcb3b8a8a",
         "content": "Un número de dos cifras se llama sin potencia si ninguna de sus cifras es una potencia de un entero con exponente mayor que $1$. Por ejemplo, $53$ lo es, pero $54$ no, porque $4=2^2$. ¿Cuál es el máximo común divisor del menor y el mayor número sin potencia?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Teoría de números",
         "subtopic": "MCD y MCM",
         "options": [
@@ -21344,7 +21345,7 @@
     {
         "id": "OLI10-PR-6f758bc4ad",
         "content": "¿Cuántos números de dos cifras se convierten en su sexta parte cuando se borra la cifra de las decenas?",
-        "difficulty": 1000,
+        "difficulty": 1150,
         "topic": "Teoría de números",
         "subtopic": "cifras y sistemas de numeración",
         "options": [
@@ -21680,7 +21681,7 @@
     {
         "id": "OLI10-PR-7f5a4a0c25",
         "content": "El nombre de algunos números tiene tantas letras como el número que nombra; por ejemplo, CINCO tiene $5$ letras. ¿Cuántos números entre $0$ y $2\\,017$ cumplen esto?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "cifras y sistemas de numeración",
         "options": [
@@ -21694,7 +21695,7 @@
     {
         "id": "OLI10-PR-2688b2bb44",
         "content": "De pequeño, Erdős escribía los negativos contando hacia atrás así: $\\dots, 3, 2, 1, 0, 00, 000, 0000,\\dots$ ¿Cómo escribiría el resultado de $000+0000$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "cifras y sistemas de numeración",
         "options": [
@@ -21750,7 +21751,7 @@
     {
         "id": "OLI10-PR-2ef2d1c3d0",
         "content": "María tiene $10$ trozos de papel, unos cuadrados y otros triangulares. Corta $3$ cuadrados por la diagonal y obtiene $13$ trozos con $42$ vértices en total. ¿Cuántos triángulos tenía antes de cortar?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "ecuaciones en enteros",
         "options": [

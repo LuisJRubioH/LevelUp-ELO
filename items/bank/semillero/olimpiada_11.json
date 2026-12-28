@@ -13721,7 +13721,7 @@
     {
         "id": "OLI11-PR-05b9123b53",
         "content": "Si $x^2-5x+1=0$, ¿cuánto vale $x^2+\\dfrac1{x^2}$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Álgebra y funciones",
         "subtopic": "expresiones y factorización",
         "options": [
@@ -14113,7 +14113,7 @@
     {
         "id": "OLI11-PR-8dbc3a509d",
         "content": "¿Cuál es el valor de $\\dfrac{1013^2+2026^2+3039^2}{2026}$?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Álgebra y funciones",
         "subtopic": "expresiones y factorización",
         "options": [
@@ -14127,7 +14127,7 @@
     {
         "id": "OLI11-PR-f0de1c8830",
         "content": "¿Cuánto vale $2027+2027+(2027-2027)+2027\\cdot2027+2027:2027$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Álgebra y funciones",
         "subtopic": "expresiones y factorización",
         "options": [
@@ -14169,7 +14169,7 @@
     {
         "id": "OLI11-PR-bb603478e3",
         "content": "Keila tenía $5$ veces más helado que su hermana Kima. Le dio a Kima la mitad de su helado. ¿Cuántas veces el helado de Keila tiene ahora Kima?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Álgebra y funciones",
         "subtopic": "ecuaciones y sistemas",
         "options": [
@@ -14351,7 +14351,7 @@
     {
         "id": "OLI11-PR-0a704b7365",
         "content": "La suma de $7$ enteros consecutivos es $7^{2027}$. ¿Cuál es el número del medio?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Álgebra y funciones",
         "subtopic": "sucesiones y patrones",
         "options": [
@@ -14393,7 +14393,7 @@
     {
         "id": "OLI11-PR-6c5b4c56b8",
         "content": "La sucesión cumple $a_1=1$ y $a_{n+1}=a_n+n$. ¿Cuánto vale $a_{20}$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Álgebra y funciones",
         "subtopic": "sucesiones y patrones",
         "options": [
@@ -14827,7 +14827,7 @@
     {
         "id": "OLI11-PR-f7c1ed3eb0",
         "content": "Si $D$ camellos pesan $K$ kilos y $E$ elefantes pesan lo mismo que $M$ camellos, ¿cuántos kilos pesa un elefante? Todos los animales de la misma especie pesan lo mismo.",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Álgebra y funciones",
         "subtopic": "expresiones y factorización",
         "options": [
@@ -15065,7 +15065,7 @@
     {
         "id": "OLI11-PR-4c56fab6f3",
         "content": "Hoy cumplen años tres hermanos y sus edades suman $37$. ¿Cuál será la suma de sus edades la próxima vez que sea un número de dos cifras iguales?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Álgebra y funciones",
         "subtopic": "sucesiones y patrones",
         "options": [
@@ -15541,7 +15541,7 @@
     {
         "id": "OLI11-PR-c624196073",
         "content": "¿Cuántas funciones $f:\\{1,2,3,4\\}\\to\\{1,2,3\\}$ cumplen $f(1)\\ne f(2)$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio de la suma y del producto",
         "options": [
@@ -16031,7 +16031,7 @@
     {
         "id": "OLI11-PR-0abb773811",
         "content": "¿Cuántos números de tres cifras tienen al menos una cifra par?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Conteo y probabilidad",
         "subtopic": "complemento y conteo por casos",
         "options": [
@@ -16073,7 +16073,7 @@
     {
         "id": "OLI11-PR-14fcd1cfaf",
         "content": "Julia lanza seis dados comunes y obtiene $22$ puntos en total. ¿Cuál es el mayor número de seises que pudo sacar?",
-        "difficulty": 1050,
+        "difficulty": 1150,
         "topic": "Conteo y probabilidad",
         "subtopic": "complemento y conteo por casos",
         "options": [
@@ -16101,7 +16101,7 @@
     {
         "id": "OLI11-PR-54f17587bb",
         "content": "En una caja hay $150$ fichas rojas, $90$ blancas y $12$ azules. ¿Cuántas fichas hay que sacar, como mínimo y sin mirar, para estar seguros de tener $4$ del mismo color?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -16157,7 +16157,7 @@
     {
         "id": "OLI11-PR-8f2c19228e",
         "content": "En un salón hay $37$ estudiantes. ¿Cuál es el mayor número $k$ para el que se puede asegurar que al menos $k$ de ellos cumplen años el mismo mes?",
-        "difficulty": 1100,
+        "difficulty": 1300,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -16479,7 +16479,7 @@
     {
         "id": "OLI11-PR-88581708ba",
         "content": "¿Cuántas personas debe haber, como mínimo, en un grupo para asegurar que al menos $5$ de ellas nacieron el mismo día de la semana?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -16815,7 +16815,7 @@
     {
         "id": "OLI11-PR-639995e5d1",
         "content": "En un grupo de $50$ personas, ¿cuál es el mayor número $k$ para el que se puede asegurar que al menos $k$ tienen el mismo signo del zodiaco ($12$ signos)?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -17207,7 +17207,7 @@
     {
         "id": "OLI11-PR-59d5541c05",
         "content": "En un cajón hay $12$ medias rojas, $9$ azules y $7$ verdes. A oscuras, ¿cuántas hay que sacar como mínimo para garantizar $5$ del mismo color?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio del palomar",
         "options": [
@@ -17291,7 +17291,7 @@
     {
         "id": "OLI11-PR-95097c0f3f",
         "content": "En un torneo eliminatorio, quien pierde un partido sale, y al final queda un campeón. Si se jugaron $47$ partidos, ¿cuántos equipos participaron?",
-        "difficulty": 1050,
+        "difficulty": 1150,
         "topic": "Conteo y probabilidad",
         "subtopic": "principio de la suma y del producto",
         "options": [
@@ -18355,7 +18355,7 @@
     {
         "id": "OLI11-PR-835706a2a5",
         "content": "Un campo rectangular se cerca con $60$ m de valla, y las medidas de sus lados en metros son números primos. ¿Cuál es el área máxima posible del campo?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Geometría",
         "subtopic": "áreas y perímetros",
         "options": [
@@ -18453,7 +18453,7 @@
     {
         "id": "OLI11-PR-fd312e7ba7",
         "content": "En el triángulo $ABC$ de área $75$, el punto $D$ está en $AB$ y $E$ en $AC$, con $DE$ paralelo a $BC$ y $AD:DB=2:3$. ¿Cuál es el área del trapecio $DBCE$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Geometría",
         "subtopic": "semejanza y Tales",
         "options": [
@@ -19251,7 +19251,7 @@
     {
         "id": "OLI11-PR-a9a17a2e63",
         "content": "¿Cuánto vale $\\operatorname{sen}^2 15^\\circ+\\operatorname{sen}^2 75^\\circ$?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Geometría",
         "subtopic": "trigonometría aplicada",
         "options": [
@@ -19531,7 +19531,7 @@
     {
         "id": "OLI11-PR-9ae137e540",
         "content": "Una pizza se corta en $8$ porciones iguales. Se comen $2$ y las $6$ restantes se reparten en la bandeja con espacios iguales entre ellas. ¿Cuánto mide el ángulo de cada espacio?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Geometría",
         "subtopic": "ángulos en la circunferencia",
         "options": [
@@ -19797,7 +19797,7 @@
     {
         "id": "OLI11-PR-a9780d5893",
         "content": "Una pirámide tiene $17$ caras en total, contando la base. ¿Cuántas aristas tiene?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Geometría",
         "subtopic": "áreas y perímetros",
         "options": [
@@ -19811,7 +19811,7 @@
     {
         "id": "OLI11-PR-e80d9ff03c",
         "content": "Alan calculó el volumen de un cono usando por error el diámetro de la base en lugar del radio. ¿Qué debe hacer con su resultado para corregirlo?",
-        "difficulty": 1050,
+        "difficulty": 1200,
         "topic": "Geometría",
         "subtopic": "semejanza y Tales",
         "options": [
@@ -21309,7 +21309,7 @@
     {
         "id": "OLI11-PR-18895b4f4f",
         "content": "¿Cuántos de los números $2^1+1,\\;2^2+1,\\;\\ldots,\\;2^{50}+1$ son divisibles por $3$?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "divisibilidad y criterios",
         "options": [
@@ -21659,7 +21659,7 @@
     {
         "id": "OLI11-PR-7bca307bfe",
         "content": "Si $a$, $b$ y $c$ son cifras con $a\\ne0$, ¿cuál de estos números divide siempre al número de seis cifras $\\overline{abcabc}$?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Teoría de números",
         "subtopic": "divisibilidad y criterios",
         "options": [
@@ -21869,7 +21869,7 @@
     {
         "id": "OLI11-PR-2accd3d4e9",
         "content": "Para numerar las páginas de un libro, desde la $1$, se usaron $1500$ cifras. ¿Cuántas páginas tiene?",
-        "difficulty": 1150,
+        "difficulty": 1300,
         "topic": "Teoría de números",
         "subtopic": "cifras y sistemas de numeración",
         "options": [
@@ -21939,7 +21939,7 @@
     {
         "id": "OLI11-PR-4183bca508",
         "content": "Hoy, el producto de las edades (números enteros) de un padre y su hijo es $533$. ¿Cuál es la diferencia entre sus edades?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "ecuaciones en enteros",
         "options": [
@@ -22051,7 +22051,7 @@
     {
         "id": "OLI11-PR-ab81c4b0d0",
         "content": "Thor tiene $5$ piedras y un martillo. Cada vez que golpea una piedra la convierte en $4$ piedras más pequeñas. Golpea piedras varias veces. ¿Cuál de estos números puede ser la cantidad de piedras que tiene al final?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "residuos y congruencias",
         "options": [
@@ -22891,7 +22891,7 @@
     {
         "id": "OLI11-PR-6d8216ee23",
         "content": "Tres campanas suenan cada $12$, $18$ y $30$ minutos. A las $8{:}00$ suenan juntas. ¿Cuántas veces más sonarán juntas antes de las $20{:}00$?",
-        "difficulty": 1100,
+        "difficulty": 1200,
         "topic": "Teoría de números",
         "subtopic": "MCD y MCM",
         "options": [
@@ -23339,7 +23339,7 @@
     {
         "id": "OLI11-PR-b4eb730f82",
         "content": "En una carrera participan $2\\,025$ personas, sin empates. Juan le ganó al triple de personas de las que le ganaron a él. ¿En qué lugar llegó Juan?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "ecuaciones en enteros",
         "options": [
@@ -23353,7 +23353,7 @@
     {
         "id": "OLI11-PR-c961f5587d",
         "content": "La treceava parte de la edad de Caty es igual a la onceava parte de la edad de Tomás. Sus edades suman más de $60$ y menos de $90$. ¿Cuántos años tiene Caty?",
-        "difficulty": 1150,
+        "difficulty": 1250,
         "topic": "Teoría de números",
         "subtopic": "ecuaciones en enteros",
         "options": [

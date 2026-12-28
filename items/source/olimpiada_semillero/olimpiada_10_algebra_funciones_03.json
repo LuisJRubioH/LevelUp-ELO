@@ -474,7 +474,7 @@
         "$\\frac{1}{12}$"
       ],
       "correct_option": "$\\frac{1}{15}$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$\\frac{1}{60}$": "Cancela todo menos el último denominador",
         "$\\frac{4}{5}$": "Solo calcula el primer factor",
@@ -516,7 +516,7 @@
         "$4\\,052$"
       ],
       "correct_option": "$2\\,027$",
-      "difficulty": 1100,
+      "difficulty": 1200,
       "distractores": {
         "$2\\,026$": "Simplifica 2026² entre 2025 como si diera 2026",
         "$2\\,025$": "Factoriza como (2026 − 1)²",

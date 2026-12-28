@@ -369,7 +369,7 @@
         "$3$"
       ],
       "correct_option": "$1$",
-      "difficulty": 1100,
+      "difficulty": 1250,
       "distractores": {
         "$0$": "No revisa el ejemplo del enunciado",
         "$2$": "Cuenta también el número SIETE",
@@ -390,7 +390,7 @@
         "$5$"
       ],
       "correct_option": "$000000$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$0000000$": "Suma la cantidad de ceros",
         "$00000$": "Calcula menos 4 en lugar de menos 5",
@@ -474,7 +474,7 @@
         "$3$"
       ],
       "correct_option": "$4$",
-      "difficulty": 1100,
+      "difficulty": 1250,
       "distractores": {
         "$6$": "Da el número de cuadrados",
         "$10$": "Da los triángulos después de cortar",

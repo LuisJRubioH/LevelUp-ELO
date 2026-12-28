@@ -495,7 +495,7 @@
         "$16^{8056}$"
       ],
       "correct_option": "$4^{2015}$",
-      "difficulty": 1000,
+      "difficulty": 1150,
       "distractores": {
         "$16^{2014}$": "Multiplica las bases entre sí",
         "$4^{8056}$": "Multiplica los exponentes por 4",

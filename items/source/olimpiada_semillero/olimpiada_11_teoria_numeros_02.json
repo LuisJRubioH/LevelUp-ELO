@@ -54,7 +54,7 @@
         "$17$"
       ],
       "correct_option": "$13$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$3$": "Supone que la suma de cifras siempre es múltiplo de 3",
         "$9$": "Confunde repetir el bloque con un criterio de 9",
@@ -369,7 +369,7 @@
         "$537$"
       ],
       "correct_option": "$536$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$500$": "Divide 1500 entre 3 como si todas tuvieran tres cifras",
         "$437$": "Da solo las páginas de tres cifras",
@@ -474,7 +474,7 @@
         "$41$"
       ],
       "correct_option": "$28$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$532$": "Toma las edades 1 y 533",
         "$54$": "Suma las edades en vez de restarlas",
