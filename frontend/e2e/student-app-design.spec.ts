@@ -57,6 +57,7 @@ test.describe("App del estudiante — reglas de diseño (spec 008 UX)", () => {
   });
 
   test("una sola escala de tamaños de letra (FR-151)", async ({ page }) => {
+    test.setTimeout(90_000); // five screens, each loaded and measured
     for (const [url, w, h] of [
       ["/student", 1440, 900],
       ["/student/courses", 1440, 900],
@@ -72,6 +73,7 @@ test.describe("App del estudiante — reglas de diseño (spec 008 UX)", () => {
   });
 
   test("la navegación lleva íconos de línea, no emojis (FR-152)", async ({ page }) => {
+    test.setTimeout(90_000);
     await open(page, "/student");
     const items = page.locator(".tc-nav .nav-item");
     await expect(items).toHaveCount(6);
@@ -79,6 +81,14 @@ test.describe("App del estudiante — reglas de diseño (spec 008 UX)", () => {
       await expect(item.locator(".ic svg.nav-svg")).toHaveCount(1);
       await expect(item.locator(".ic")).toHaveText("");
     }
+    // no pictographic emoji is left in the student screens: icons come from one line set
+    for (const url of ["/student", "/student/courses", "/student/stats", "/student/exam", "/student/course/calculo"]) {
+      await page.goto(url);
+      await page.waitForLoadState("networkidle");
+      const text = await page.locator(".lue-student").innerText();
+      expect(text.match(/\p{Extended_Pictographic}/gu) ?? [], url).toEqual([]);
+    }
+    await page.goto("/student");
     await page.setViewportSize({ width: 390, height: 844 });
     await expect(page.locator(".tc-mobnav a .ic svg.nav-svg").first()).toBeVisible();
     await expect(page.locator(".tc-mobnav a").first()).toHaveCSS("font-size", "12px");

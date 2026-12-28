@@ -15,6 +15,7 @@ import { CourseBanner } from "../../components/CourseCard/CourseBanner";
 import { PageHeader } from "../../components/ui/PageHeader";
 import { useAuthStore } from "../../stores/authStore";
 import "./StudentContent.css";
+import { Icon } from "../../components/ui/Icon";
 
 // «Álgebra» junto a «Aritmética», no al final, y «6°» antes de «10°» (QA 11 dic, estudiante con
 // los 51 cursos): el servidor ordena por el texto tal cual.
@@ -31,6 +32,7 @@ export function Courses() {
   const [chosenTab, setTab] = useState<"explore" | "enrolled" | "code" | null>(null);
   const [inviteCode, setInviteCode] = useState("");
   const [codeMsg, setCodeMsg] = useState("");
+  const [codeOk, setCodeOk] = useState(false);
   const [confirmLeave, setConfirmLeave] = useState<string | null>(null);
   // Spec 001 FR-028o: a semillero student without a grade has no catalogue. No grade is ever
   // assigned here; their enrolments stay listed.
@@ -61,11 +63,15 @@ export function Courses() {
     onSuccess: (data) => {
       // Spec 001 FR-053: the course by its name, not its code.
       const name = courses.find((c) => c.id === data.course_id)?.name ?? data.course_id;
-      setCodeMsg(`✅ ${t("courses.codeActivated", { course: name })}`);
+      setCodeMsg(t("courses.codeActivated", { course: name }));
+      setCodeOk(true);
       qc.invalidateQueries({ queryKey: ["courses"] });
       setInviteCode("");
     },
-    onError: (err: Error) => setCodeMsg(`❌ ${err.message}`),
+    onError: (err: Error) => {
+      setCodeMsg(err.message);
+      setCodeOk(false);
+    },
   });
 
   const handlePractice = (courseId: string) => {
@@ -144,7 +150,8 @@ export function Courses() {
             </Button>
           </div>
           {codeMsg && (
-            <p className={`text-sm ${codeMsg.startsWith("✅") ? "text-green-400" : "text-red-400"}`}>
+            <p className={`flex items-center gap-2 text-sm ${codeOk ? "text-green-400" : "text-red-400"}`}>
+              <Icon name={codeOk ? "check" : "x"} size={18} />
               {codeMsg}
             </p>
           )}
@@ -247,7 +254,8 @@ export function Courses() {
                               size="sm"
                               onClick={() => navigate(`/student/course/${c.id}/map`)}
                             >
-                              🗺️ Mapa
+                              <Icon name="map" size={18} />
+                              Mapa
                             </Button>
                           )}
                         </div>

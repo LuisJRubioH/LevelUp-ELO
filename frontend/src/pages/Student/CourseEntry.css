@@ -140,6 +140,8 @@ html.light .lue-dx {
 .lue-dx .dx-choice { position: relative; overflow: hidden; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 10px; background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 22px; transition: transform .16s, border-color .16s, box-shadow .16s; color: var(--text); }
 .lue-dx .dx-choice:hover:not(:disabled) { transform: translateY(-3px); border-color: var(--accent-2); box-shadow: 0 24px 50px -30px var(--glow-b); }
 .lue-dx .dx-choice .ci { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; font-size: 24px; background: color-mix(in srgb, var(--accent) 14%, transparent); border: 1px solid var(--border); }
+.lue-dx .dx-choice .ci, .lue-dx .dx-point .pi { color: var(--accent-soft); }
+html.light .lue-dx .dx-choice .ci, html.light .lue-dx .dx-point .pi { color: var(--accent-strong); }
 .lue-dx .dx-choice.alt .ci { background: color-mix(in srgb, var(--accent-2) 14%, transparent); }
 .lue-dx .dx-choice h4 { font-family: var(--font-display); font-weight: 700; font-size: 20px; margin: 0; }
 .lue-dx .dx-choice p { color: var(--dim); font-size: 14px; line-height: 1.5; margin: 0; }

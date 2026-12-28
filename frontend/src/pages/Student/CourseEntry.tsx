@@ -21,6 +21,7 @@ import { MathText } from "../../components/Math/MathContent";
 import { displayFractions } from "../../components/Math/displayFractions";
 import { QuestionImage } from "../../components/Question/QuestionImage";
 import "./CourseEntry.css";
+import { Icon } from "../../components/ui/Icon";
 
 const KEYS = ["A", "B", "C", "D", "E", "F"];
 
@@ -107,13 +108,13 @@ function Diagnostic({
             </p>
             <div className="dx-points">
               <div className="dx-point">
-                <span className="pi">🎯</span>
+                <span className="pi"><Icon name="practice" /></span>
                 <span>
                   Responde con calma. Si no sabes una, usa <b>"No lo sé"</b> — es honesto y no penaliza.
                 </span>
               </div>
               <div className="dx-point">
-                <span className="pi">♟</span>
+                <span className="pi"><Icon name="chart" /></span>
                 <span>
                   Con tus respuestas fijamos tu <b>ELO inicial por tema</b>.
                 </span>
@@ -171,7 +172,7 @@ function Diagnostic({
           <div className="dx-foot">
             {/* Spec 001 FR-020e: one way to pass a question — «No lo sé» (a skipped answer, US3-AS4). */}
             <button className="dx-link" onClick={() => skip("")}>
-              🤔 No lo sé
+              No lo sé
             </button>
             <span className="dx-grow" />
             <button className="dx-btn" onClick={advance} disabled={!selected || submitting}>
@@ -279,13 +280,13 @@ function CourseHub({
 
           <div className="dx-choices">
             <button className="dx-choice" onClick={practice}>
-              <span className="ci">🎯</span>
+              <span className="ci"><Icon name="practice" size={22} /></span>
               <h4>Practicar</h4>
               <p>Preguntas de toda la materia a tu nivel, una a la vez.</p>
               <span className="cgo">Ir a practicar</span>
             </button>
             <button className="dx-choice alt" onClick={() => navigate(`/student/course/${courseId}/map`)}>
-              <span className="ci">🗺️</span>
+              <span className="ci"><Icon name="map" size={22} /></span>
               <h4>Mapa de contenido</h4>
               <p>Recorre la materia tema por tema, con lecciones y práctica guiada.</p>
               <span className="cgo">Ir al mapa</span>

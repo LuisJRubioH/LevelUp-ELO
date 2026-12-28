@@ -1113,7 +1113,9 @@ Delivery UX — the student app with the design rules:
 - **FR-151** [CHANGE]: The student app's text shall use one type scale: 12, 14, 16, 20, 24 and 30 px,
   40 px only for big figures, and 8 or 10 px for the pixel font (its game details).
 - **FR-152** [CHANGE]: The student navigation (side menu and the phone's bottom bar) shall carry one
-  set of line icons that take the text's colour, not emojis.
+  set of line icons that take the text's colour, not emojis; no pictographic emoji shall remain in
+  the student screens (theme and language switches, course entry, results, league, ranking, empty
+  states): each takes an icon of that set or plain text.
 - **FR-153** [CHANGE]: The student menu's links and switches, the courses tabs and the cards'
   buttons shall be at least 44 px tall.
 - **FR-154** [CHANGE]: The text of the student app's buttons and links shall carry no decorative

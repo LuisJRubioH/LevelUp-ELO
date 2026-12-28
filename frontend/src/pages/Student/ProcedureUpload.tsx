@@ -19,6 +19,7 @@ import { ValidatedCard, PendingCard } from "./Feedback";
 import { classifyStatus } from "./feedbackStatus";
 import { PageHeader } from "../../components/ui/PageHeader";
 import "./StudentContent.css";
+import { Icon } from "../../components/ui/Icon";
 
 const ALLOWED_TYPES = ["image/jpeg", "image/png", "image/webp", "application/pdf"];
 const MAX_SIZE_MB = 10;
@@ -243,7 +244,7 @@ export function ProcedureUpload() {
               />
             ) : (
               <div className="space-y-2">
-                <div className="text-4xl">📷</div>
+                <div className="flex justify-center text-violet-300"><Icon name="camera" size={40} /></div>
                 <p className="sp-dim text-sm">
                   {t("procedure.dropFile")}{" "}
                   <span className="text-violet-400 underline">{t("procedure.clickToSelect")}</span>
