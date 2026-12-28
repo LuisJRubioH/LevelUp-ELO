@@ -8224,10 +8224,10 @@
         "difficulty": 600,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3$",
-            "$x = 4$",
             "$x = 5$",
-            "$x = 7$"
+            "$x = 3$",
+            "$x = 7$",
+            "$x = 4$"
         ],
         "correct_option": "$x = 4$"
     },
@@ -8250,10 +8250,10 @@
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3$",
+            "$x = 6$",
             "$x = 4$",
             "$x = 5$",
-            "$x = 6$"
+            "$x = 3$"
         ],
         "correct_option": "$x = 5$"
     },
@@ -8263,9 +8263,9 @@
         "difficulty": 650,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 6$",
             "$x = 8$",
             "$x = 10$",
+            "$x = 6$",
             "$x = 12$"
         ],
         "correct_option": "$x = 8$"
@@ -8276,9 +8276,9 @@
         "difficulty": 700,
         "topic": "Álgebra Básica",
         "options": [
+            "$13x - 3$",
             "$13x - 12$",
             "$8x - 12 + 5x$",
-            "$13x - 3$",
             "$8x - 7$"
         ],
         "correct_option": "$13x - 12$"
@@ -8290,9 +8290,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$x = 12$",
-            "$x = 18$",
             "$x = 6$",
-            "$x = 24$"
+            "$x = 24$",
+            "$x = 18$"
         ],
         "correct_option": "$x = 18$"
     },
@@ -8302,10 +8302,10 @@
         "difficulty": 750,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = -14$",
-            "$x = 14$",
+            "$x = 6$",
             "$x = -6$",
-            "$x = 6$"
+            "$x = 14$",
+            "$x = -14$"
         ],
         "correct_option": "$x = -14$"
     },
@@ -8315,10 +8315,10 @@
         "difficulty": 680,
         "topic": "Álgebra Básica",
         "options": [
-            "$-2x^2 + 9x$",
-            "$8x^2 + 9x$",
             "$-2x^2 + 5x$",
-            "$3x^2 + 9x$"
+            "$3x^2 + 9x$",
+            "$8x^2 + 9x$",
+            "$-2x^2 + 9x$"
         ],
         "correct_option": "$-2x^2 + 9x$"
     },
@@ -8328,10 +8328,10 @@
         "difficulty": 850,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 4, y = 3$",
+            "$x = 5, y = 2$",
             "$x = 3, y = 4$",
             "$x = 2, y = 5$",
-            "$x = 5, y = 2$"
+            "$x = 4, y = 3$"
         ],
         "correct_option": "$x = 4, y = 3$"
     },
@@ -8341,9 +8341,9 @@
         "difficulty": 720,
         "topic": "Álgebra Básica",
         "options": [
+            "$(x + 3)^2$",
             "$(x - 3)^2$",
             "$(x + 3)(x - 3)$",
-            "$(x + 3)^2$",
             "$x(x - 9)$"
         ],
         "correct_option": "$(x + 3)(x - 3)$"
@@ -8354,10 +8354,10 @@
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 2, 3$",
+            "$x = -1, -6$",
             "$x = -2, -3$",
-            "$x = 1, 6$",
-            "$x = -1, -6$"
+            "$x = 2, 3$",
+            "$x = 1, 6$"
         ],
         "correct_option": "$x = 2, 3$"
     },
@@ -8369,8 +8369,8 @@
         "options": [
             "$\\frac{7x}{6}$",
             "$\\frac{3x}{5}$",
-            "$\\frac{5x}{6}$",
-            "$\\frac{4x}{5}$"
+            "$\\frac{4x}{5}$",
+            "$\\frac{5x}{6}$"
         ],
         "correct_option": "$\\frac{7x}{6}$"
     },
@@ -8382,8 +8382,8 @@
         "options": [
             "$x < 4$",
             "$x > 4$",
-            "$x < \\frac{2}{3}$",
-            "$x < 2$"
+            "$x < 2$",
+            "$x < \\frac{2}{3}$"
         ],
         "correct_option": "$x < 4$"
     },
@@ -8393,10 +8393,10 @@
         "difficulty": 680,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 2$",
-            "$x = 4$",
             "$x = 8$",
-            "$x = 16$"
+            "$x = 2$",
+            "$x = 16$",
+            "$x = 4$"
         ],
         "correct_option": "$x = 2$"
     },
@@ -8407,8 +8407,8 @@
         "topic": "Álgebra Básica",
         "options": [
             "$6x^5$",
-            "$5x^5$",
             "$6x^6$",
+            "$5x^5$",
             "$5x^6$"
         ],
         "correct_option": "$6x^5$"
@@ -8419,10 +8419,10 @@
         "difficulty": 620,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 25$",
-            "$x = 5$",
             "$x = \\sqrt{5}$",
-            "$x = 10$"
+            "$x = 10$",
+            "$x = 25$",
+            "$x = 5$"
         ],
         "correct_option": "$x = 25$"
     },
@@ -8432,10 +8432,10 @@
         "difficulty": 730,
         "topic": "Álgebra Básica",
         "options": [
-            "$(x + 3)^2$",
             "$(x - 3)^2$",
+            "$(x + 3)(x - 3)$",
             "$(x + 9)(x + 1)$",
-            "$(x + 3)(x - 3)$"
+            "$(x + 3)^2$"
         ],
         "correct_option": "$(x + 3)^2$"
     },
@@ -8445,10 +8445,10 @@
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3, y = 2$",
-            "$x = 2, y = 3$",
             "$x = 4, y = 1$",
-            "$x = 1, y = 0$"
+            "$x = 3, y = 2$",
+            "$x = 1, y = 0$",
+            "$x = 2, y = 3$"
         ],
         "correct_option": "$x = 3, y = 2$"
     },
@@ -8458,10 +8458,10 @@
         "difficulty": 850,
         "topic": "Álgebra Básica",
         "options": [
-            "$x + 2$",
-            "$x - 2$",
             "$x^2 - 2$",
-            "$\\frac{x-2}{x+2}$"
+            "$\\frac{x-2}{x+2}$",
+            "$x + 2$",
+            "$x - 2$"
         ],
         "correct_option": "$x + 2$"
     },
@@ -8471,10 +8471,10 @@
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 8$ o $x = -2$",
-            "$x = 8$ o $x = 2$",
+            "$x = 5$ o $x = -5$",
             "$x = -8$ o $x = 2$",
-            "$x = 5$ o $x = -5$"
+            "$x = 8$ o $x = 2$",
+            "$x = 8$ o $x = -2$"
         ],
         "correct_option": "$x = 8$ o $x = -2$"
     },
@@ -8484,10 +8484,10 @@
         "difficulty": 700,
         "topic": "Álgebra Básica",
         "options": [
-            "$x^2 + x - 12$",
-            "$x^2 - x - 12$",
             "$x^2 + 7x - 12$",
-            "$x^2 - 7x - 12$"
+            "$x^2 + x - 12$",
+            "$x^2 - 7x - 12$",
+            "$x^2 - x - 12$"
         ],
         "correct_option": "$x^2 + x - 12$"
     },
@@ -8497,10 +8497,10 @@
         "difficulty": 680,
         "topic": "Álgebra Básica",
         "options": [
+            "$x = \\frac{1}{3}$",
             "$x = \\frac{2}{3}$",
             "$x = \\frac{3}{2}$",
-            "$x = 6$",
-            "$x = \\frac{1}{3}$"
+            "$x = 6$"
         ],
         "correct_option": "$x = \\frac{2}{3}$"
     },
@@ -8510,10 +8510,10 @@
         "difficulty": 660,
         "topic": "Álgebra Básica",
         "options": [
-            "$5\\sqrt{2}$",
-            "$2\\sqrt{5}$",
             "$10\\sqrt{5}$",
-            "$5\\sqrt{10}$"
+            "$2\\sqrt{5}$",
+            "$5\\sqrt{10}$",
+            "$5\\sqrt{2}$"
         ],
         "correct_option": "$5\\sqrt{2}$"
     },
@@ -8525,8 +8525,8 @@
         "options": [
             "$x = 0, 4$",
             "$x = 0, -4$",
-            "$x = 2, 4$",
-            "$x = 0, 2$"
+            "$x = 0, 2$",
+            "$x = 2, 4$"
         ],
         "correct_option": "$x = 0, 4$"
     },
@@ -8536,10 +8536,10 @@
         "difficulty": 820,
         "topic": "Álgebra Básica",
         "options": [
-            "$(x - 7)(x + 2)$",
             "$(x + 7)(x - 2)$",
+            "$(x + 7)(x + 2)$",
             "$(x - 7)(x - 2)$",
-            "$(x + 7)(x + 2)$"
+            "$(x - 7)(x + 2)$"
         ],
         "correct_option": "$(x - 7)(x + 2)$"
     },
@@ -8549,10 +8549,10 @@
         "difficulty": 780,
         "topic": "Álgebra Básica",
         "options": [
-            "$x \\geq 3$",
+            "$x \\leq -3$",
             "$x \\leq 3$",
             "$x \\geq -3$",
-            "$x \\leq -3$"
+            "$x \\geq 3$"
         ],
         "correct_option": "$x \\geq 3$"
     },
@@ -8562,10 +8562,10 @@
         "difficulty": 950,
         "topic": "Álgebra Básica",
         "options": [
-            "$\\frac{5x -1}{(x+1)(x-1)}$",
-            "$\\frac{5x +1}{(x+1)(x-1)}$",
+            "$\\frac{5x}{(x+1)(x-1)}$",
             "$\\frac{5}{(x+1)(x-1)}$",
-            "$\\frac{5x}{(x+1)(x-1)}$"
+            "$\\frac{5x +1}{(x+1)(x-1)}$",
+            "$\\frac{5x -1}{(x+1)(x-1)}$"
         ],
         "correct_option": "$\\frac{5x -1}{(x+1)(x-1)}$"
     },
@@ -8575,10 +8575,10 @@
         "difficulty": 720,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 4$",
-            "$x = 3$",
+            "$x = 5$",
             "$x = 2$",
-            "$x = 5$"
+            "$x = 3$",
+            "$x = 4$"
         ],
         "correct_option": "$x = 4$"
     },
@@ -8588,9 +8588,9 @@
         "difficulty": 850,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 11$",
-            "$x = -11$",
             "$x = 5$",
+            "$x = -11$",
+            "$x = 11$",
             "$x = -5$"
         ],
         "correct_option": "$x = 11$"
@@ -8602,9 +8602,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$-6x^3y^4$",
-            "$6x^3y^4$",
             "$-6x^2y^3$",
-            "$-5x^3y^4$"
+            "$-5x^3y^4$",
+            "$6x^3y^4$"
         ],
         "correct_option": "$-6x^3y^4$"
     },
@@ -8614,10 +8614,10 @@
         "difficulty": 1000,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3, y = 1$",
-            "$x = 1, y = 3$",
             "$x = 2, y = -1$",
-            "$x = 4, y = -3$"
+            "$x = 4, y = -3$",
+            "$x = 3, y = 1$",
+            "$x = 1, y = 3$"
         ],
         "correct_option": "$x = 3, y = 1$"
     },
@@ -8627,10 +8627,10 @@
         "difficulty": 720,
         "topic": "Álgebra Básica",
         "options": [
+            "$(2x + 3)^2$",
             "$(2x - 3)(2x + 3)$",
             "$(4x - 3)(x + 3)$",
-            "$(2x - 3)^2$",
-            "$(2x + 3)^2$"
+            "$(2x - 3)^2$"
         ],
         "correct_option": "$(2x - 3)(2x + 3)$"
     },
@@ -8640,9 +8640,9 @@
         "difficulty": 820,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3, -7$",
-            "$x = -3, 7$",
             "$x = 3, 7$",
+            "$x = -3, 7$",
+            "$x = 3, -7$",
             "$x = -3, -7$"
         ],
         "correct_option": "$x = 3, -7$"
@@ -8653,10 +8653,10 @@
         "difficulty": 1050,
         "topic": "Álgebra Básica",
         "options": [
-            "$\\frac{3x+4}{(x-2)(x+2)}$",
-            "$\\frac{3x-4}{(x-2)(x+2)}$",
+            "$\\frac{7x+4}{(x-2)(x+2)}$",
             "$\\frac{5x-2}{(x-2)(x+2)}$",
-            "$\\frac{7x+4}{(x-2)(x+2)}$"
+            "$\\frac{3x+4}{(x-2)(x+2)}$",
+            "$\\frac{3x-4}{(x-2)(x+2)}$"
         ],
         "correct_option": "$\\frac{3x-4}{(x-2)(x+2)}$"
     },
@@ -8667,9 +8667,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$-1 < x < 5$",
+            "$x < -5$ o $x > 1$",
             "$x < -1$ o $x > 5$",
-            "$-5 < x < 1$",
-            "$x < -5$ o $x > 1$"
+            "$-5 < x < 1$"
         ],
         "correct_option": "$-1 < x < 5$"
     },
@@ -8679,9 +8679,9 @@
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
+            "$x = 12.5$",
             "$x = 11$",
             "$x = 22$",
-            "$x = 12.5$",
             "$x = 25$"
         ],
         "correct_option": "$x = 11$"
@@ -8693,8 +8693,8 @@
         "topic": "Álgebra Básica",
         "options": [
             "$x^2 + 2x + 4$",
-            "$x^2 - 2x + 4$",
             "$x^2 + 2x - 4$",
+            "$x^2 - 2x + 4$",
             "$x^2 - 2x - 4$"
         ],
         "correct_option": "$x^2 + 2x + 4$"
@@ -8705,10 +8705,10 @@
         "difficulty": 880,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 8$",
-            "$x = 10$",
+            "$x = 4$",
             "$x = 6$",
-            "$x = 4$"
+            "$x = 10$",
+            "$x = 8$"
         ],
         "correct_option": "$x = 8$"
     },
@@ -8718,10 +8718,10 @@
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
-            "$(x - 3)(x^2 + 3x + 9)$",
             "$(x + 3)(x^2 - 3x + 9)$",
+            "$(x + 3)(x^2 + 3x + 9)$",
             "$(x - 3)(x^2 - 3x + 9)$",
-            "$(x + 3)(x^2 + 3x + 9)$"
+            "$(x - 3)(x^2 + 3x + 9)$"
         ],
         "correct_option": "$(x - 3)(x^2 + 3x + 9)$"
     },
@@ -8731,9 +8731,9 @@
         "difficulty": 950,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 2, y = 5$",
             "$x = 5, y = 2$",
             "$x = 3, y = 4$",
+            "$x = 2, y = 5$",
             "$x = 4, y = 3$"
         ],
         "correct_option": "$x = 2, y = 5$"
@@ -8744,8 +8744,8 @@
         "difficulty": 750,
         "topic": "Álgebra Básica",
         "options": [
-            "$x^2 + 5x - 5$",
             "$x^2 + x - 5$",
+            "$x^2 + 5x - 5$",
             "$x^2 + 5x + 3$",
             "$x^2 + x + 3$"
         ],
@@ -8757,10 +8757,10 @@
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = -\\frac{13}{2}$",
             "$x = \\frac{13}{2}$",
+            "$x = \\frac{7}{2}$",
             "$x = -\\frac{7}{2}$",
-            "$x = \\frac{7}{2}$"
+            "$x = -\\frac{13}{2}$"
         ],
         "correct_option": "$x = \\frac{13}{2}$"
     },
@@ -8770,10 +8770,10 @@
         "difficulty": 730,
         "topic": "Álgebra Básica",
         "options": [
+            "$4x^2 - 9$",
             "$4x^2 - 12x + 9$",
             "$4x^2 + 12x + 9$",
-            "$4x^2 - 6x + 9$",
-            "$4x^2 - 9$"
+            "$4x^2 - 6x + 9$"
         ],
         "correct_option": "$4x^2 - 12x + 9$"
     },
@@ -8783,9 +8783,9 @@
         "difficulty": 720,
         "topic": "Álgebra Básica",
         "options": [
-            "$x < -2$",
-            "$x > -2$",
             "$x < 2$",
+            "$x > -2$",
+            "$x < -2$",
             "$x > 2$"
         ],
         "correct_option": "$x < -2$"
@@ -8796,10 +8796,10 @@
         "difficulty": 680,
         "topic": "Álgebra Básica",
         "options": [
-            "$6\\sqrt{2}$",
-            "$2\\sqrt{18}$",
+            "$12\\sqrt{6}$",
             "$3\\sqrt{8}$",
-            "$12\\sqrt{6}$"
+            "$6\\sqrt{2}$",
+            "$2\\sqrt{18}$"
         ],
         "correct_option": "$6\\sqrt{2}$"
     },
@@ -8809,10 +8809,10 @@
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
-            "No hay solución real",
             "$x = 3$",
-            "$x = -3$",
-            "$x = \\pm 3$"
+            "$x = \\pm 3$",
+            "No hay solución real",
+            "$x = -3$"
         ],
         "correct_option": "No hay solución real"
     },
@@ -8823,9 +8823,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$3(x - 2)(x + 2)$",
-            "$3(x^2 - 4)$",
+            "$3(x - 2)^2$",
             "$(3x - 6)(x + 2)$",
-            "$3(x - 2)^2$"
+            "$3(x^2 - 4)$"
         ],
         "correct_option": "$3(x - 2)(x + 2)$"
     },
@@ -8835,10 +8835,10 @@
         "difficulty": 920,
         "topic": "Álgebra Básica",
         "options": [
+            "$x = 5, y = 0$",
             "$x = 4, y = 2$",
             "$x = 2, y = 6$",
-            "$x = 3, y = 4$",
-            "$x = 5, y = 0$"
+            "$x = 3, y = 4$"
         ],
         "correct_option": "$x = 4, y = 2$"
     },
@@ -8848,10 +8848,10 @@
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
-            "$\\frac{2x - 3}{x^2}$",
-            "$\\frac{2 - 3x}{x^2}$",
             "$\\frac{2x - 3}{x}$",
-            "$\\frac{2 - 3}{x^2}$"
+            "$\\frac{2 - 3x}{x^2}$",
+            "$\\frac{2 - 3}{x^2}$",
+            "$\\frac{2x - 3}{x^2}$"
         ],
         "correct_option": "$\\frac{2x - 3}{x^2}$"
     },
@@ -8861,10 +8861,10 @@
         "difficulty": 750,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 1$",
-            "$x = 2$",
             "$x = \\frac{1}{2}$",
-            "$x = 0$"
+            "$x = 0$",
+            "$x = 1$",
+            "$x = 2$"
         ],
         "correct_option": "$x = 1$"
     },
@@ -8875,9 +8875,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$x = 2$",
-            "$x = 16$",
             "$x = 4$",
-            "$x = 9$"
+            "$x = 9$",
+            "$x = 16$"
         ],
         "correct_option": "$x = 2$"
     },
@@ -8887,10 +8887,10 @@
         "difficulty": 720,
         "topic": "Álgebra Básica",
         "options": [
-            "$(x - 3)(x - 4)$",
-            "$(x + 3)(x + 4)$",
+            "$(x + 2)(x + 6)$",
             "$(x - 2)(x - 6)$",
-            "$(x + 2)(x + 6)$"
+            "$(x + 3)(x + 4)$",
+            "$(x - 3)(x - 4)$"
         ],
         "correct_option": "$(x - 3)(x - 4)$"
     },
@@ -8900,10 +8900,10 @@
         "difficulty": 750,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3$ (doble)",
-            "$x = \\pm 3$",
             "$x = 3$ y $x = -3$",
-            "$x = 9$"
+            "$x = 9$",
+            "$x = 3$ (doble)",
+            "$x = \\pm 3$"
         ],
         "correct_option": "$x = 3$ (doble)"
     },
@@ -8915,8 +8915,8 @@
         "options": [
             "$\\frac{x-1}{x+1}$ con $x \\neq 1$",
             "$\\frac{x+1}{x-1}$",
-            "$\\frac{x-1}{x+1}$ con $x \\neq -1$",
-            "$\\frac{x+1}{x-1}$ con $x \\neq 1$"
+            "$\\frac{x+1}{x-1}$ con $x \\neq 1$",
+            "$\\frac{x-1}{x+1}$ con $x \\neq -1$"
         ],
         "correct_option": "$\\frac{x-1}{x+1}$ con $x \\neq -1$"
     },
@@ -8926,10 +8926,10 @@
         "difficulty": 1050,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 2, y = -1$",
-            "$x = -1, y = 2$",
             "$x = 1, y = -2$",
-            "$x = -2, y = 1$"
+            "$x = 2, y = -1$",
+            "$x = -2, y = 1$",
+            "$x = -1, y = 2$"
         ],
         "correct_option": "$x = 2, y = -1$"
     },
@@ -8939,10 +8939,10 @@
         "difficulty": 820,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3$ o $x = -4$",
-            "$x = 3$ o $x = 4$",
             "$x = -3$ o $x = 4$",
-            "$x = -3$ o $x = -4$"
+            "$x = 3$ o $x = -4$",
+            "$x = -3$ o $x = -4$",
+            "$x = 3$ o $x = 4$"
         ],
         "correct_option": "$x = 3$ o $x = -4$"
     },
@@ -8952,10 +8952,10 @@
         "difficulty": 680,
         "topic": "Álgebra Básica",
         "options": [
-            "$x^3y^7$",
+            "$x^2y^7$",
             "$x^2y^{12}$",
             "$x^3y^{12}$",
-            "$x^2y^7$"
+            "$x^3y^7$"
         ],
         "correct_option": "$x^3y^7$"
     },
@@ -8965,10 +8965,10 @@
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
-            "$x \\geq 14$",
             "$x \\geq 10$",
-            "$x \\leq 14$",
-            "$x \\leq 10$"
+            "$x \\leq 10$",
+            "$x \\geq 14$",
+            "$x \\leq 14$"
         ],
         "correct_option": "$x \\geq 14$"
     },
@@ -8979,9 +8979,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$(2x + 1)(x + 3)$",
+            "$(2x - 1)(x - 3)$",
             "$(2x + 3)(x + 1)$",
-            "$(2x + 3)(x + 3)$",
-            "$(2x - 1)(x - 3)$"
+            "$(2x + 3)(x + 3)$"
         ],
         "correct_option": "$(2x + 1)(x + 3)$"
     },
@@ -8991,10 +8991,10 @@
         "difficulty": 850,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3$",
+            "$x = 1$",
             "$x = 6$",
-            "$x = -3$",
-            "$x = 1$"
+            "$x = 3$",
+            "$x = -3$"
         ],
         "correct_option": "$x = 3$"
     },
@@ -9004,10 +9004,10 @@
         "difficulty": 720,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3$",
-            "$x = 4$",
             "$x = 5$",
-            "$x = 2$"
+            "$x = 2$",
+            "$x = 3$",
+            "$x = 4$"
         ],
         "correct_option": "$x = 3$"
     },
@@ -9017,10 +9017,10 @@
         "difficulty": 750,
         "topic": "Álgebra Básica",
         "options": [
-            "$5\\sqrt{3}$",
+            "$7\\sqrt{3}$",
             "$\\sqrt{39}$",
             "$6\\sqrt{3}$",
-            "$7\\sqrt{3}$"
+            "$5\\sqrt{3}$"
         ],
         "correct_option": "$5\\sqrt{3}$"
     },
@@ -9031,9 +9031,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$x = 1, y = 2$",
-            "$x = 2, y = 1.5$",
+            "$x = 1, y = 1$",
             "$x = 2, y = 1$",
-            "$x = 1, y = 1$"
+            "$x = 2, y = 1.5$"
         ],
         "correct_option": "$x = 1, y = 2$"
     },
@@ -9056,10 +9056,10 @@
         "difficulty": 950,
         "topic": "Álgebra Básica",
         "options": [
+            "$x = 8$",
             "$x = 6$",
             "$x = 4$",
-            "$x = 2$",
-            "$x = 8$"
+            "$x = 2$"
         ],
         "correct_option": "$x = 6$"
     },
@@ -9069,9 +9069,9 @@
         "difficulty": 700,
         "topic": "Álgebra Básica",
         "options": [
+            "$4x^2 - 2x - 2$",
             "$4x^2 + 2x - 2$",
             "$4x^2 + 2x + 2$",
-            "$4x^2 - 2x - 2$",
             "$2x^2 + 2x - 2$"
         ],
         "correct_option": "$4x^2 + 2x - 2$"
@@ -9083,8 +9083,8 @@
         "topic": "Álgebra Básica",
         "options": [
             "$-3 \\leq x \\leq 3$",
-            "$x \\leq -3$ o $x \\geq 3$",
             "$x \\leq 3$",
+            "$x \\leq -3$ o $x \\geq 3$",
             "$x \\geq -3$"
         ],
         "correct_option": "$-3 \\leq x \\leq 3$"
@@ -9096,9 +9096,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$-1$",
-            "$1$",
+            "$-5$",
             "$5$",
-            "$-5$"
+            "$1$"
         ],
         "correct_option": "$-1$"
     },
@@ -9108,10 +9108,10 @@
         "difficulty": 750,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = -2, -3$",
             "$x = 2, 3$",
+            "$x = 1, 6$",
             "$x = -1, -6$",
-            "$x = 1, 6$"
+            "$x = -2, -3$"
         ],
         "correct_option": "$x = -2, -3$"
     },
@@ -9121,9 +9121,9 @@
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
-            "$\\frac{2}{x^2-1}$",
             "$\\frac{-2}{x^2-1}$",
             "$\\frac{2x}{x^2-1}$",
+            "$\\frac{2}{x^2-1}$",
             "$\\frac{0}{x^2-1}$"
         ],
         "correct_option": "$\\frac{2}{x^2-1}$"
@@ -9134,10 +9134,10 @@
         "difficulty": 1100,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 2, y = 3$",
-            "$x = 3, y = 2$",
+            "$x = 1, y = 4$",
             "$x = 4, y = 1.5$",
-            "$x = 1, y = 4$"
+            "$x = 3, y = 2$",
+            "$x = 2, y = 3$"
         ],
         "correct_option": "$x = 2, y = 3$"
     },
@@ -9147,10 +9147,10 @@
         "difficulty": 850,
         "topic": "Álgebra Básica",
         "options": [
-            "$(3x - 5)^2$",
             "$(3x + 5)^2$",
-            "$(9x - 5)(x - 5)$",
-            "$(3x - 5)(3x + 5)$"
+            "$(3x - 5)(3x + 5)$",
+            "$(3x - 5)^2$",
+            "$(9x - 5)(x - 5)$"
         ],
         "correct_option": "$(3x - 5)^2$"
     },
@@ -9160,10 +9160,10 @@
         "difficulty": 1050,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3$",
             "$x = 5$",
+            "$x = 3$ y $x = 5$",
             "$x = 1$",
-            "$x = 3$ y $x = 5$"
+            "$x = 3$"
         ],
         "correct_option": "$x = 5$"
     },
@@ -9173,10 +9173,10 @@
         "difficulty": 920,
         "topic": "Álgebra Básica",
         "options": [
-            "$\\frac{x-3}{x+2}$",
             "$\\frac{x-2}{x+2}$",
+            "$\\frac{x+3}{x+2}$",
             "$\\frac{x-3}{x-2}$",
-            "$\\frac{x+3}{x+2}$"
+            "$\\frac{x-3}{x+2}$"
         ],
         "correct_option": "$\\frac{x-3}{x+2}$"
     },
@@ -9187,9 +9187,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$x \\geq 3$",
+            "$x \\leq -3$",
             "$x \\leq 3$",
-            "$x \\geq -3$",
-            "$x \\leq -3$"
+            "$x \\geq -3$"
         ],
         "correct_option": "$x \\geq 3$"
     },
@@ -9199,9 +9199,9 @@
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 11$",
-            "$x = 7$",
             "$x = 5$",
+            "$x = 7$",
+            "$x = 11$",
             "$x = 3$"
         ],
         "correct_option": "$x = 11$"
@@ -9212,10 +9212,10 @@
         "difficulty": 700,
         "topic": "Álgebra Básica",
         "options": [
-            "$(x + 2)(x + 5)$",
             "$(x - 2)(x - 5)$",
-            "$(x + 1)(x + 10)$",
-            "$(x + 7)(x + 3)$"
+            "$(x + 7)(x + 3)$",
+            "$(x + 2)(x + 5)$",
+            "$(x + 1)(x + 10)$"
         ],
         "correct_option": "$(x + 2)(x + 5)$"
     },
@@ -9225,10 +9225,10 @@
         "difficulty": 780,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = -3$",
             "$x = 3$",
             "$x = -\\frac{1}{3}$",
-            "$x = \\frac{1}{3}$"
+            "$x = \\frac{1}{3}$",
+            "$x = -3$"
         ],
         "correct_option": "$x = -3$"
     },
@@ -9239,9 +9239,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$2\\sqrt{2}$",
+            "$4\\sqrt{2}$",
             "$5\\sqrt{2} - 3\\sqrt{2}$",
-            "$\\sqrt{32}$",
-            "$4\\sqrt{2}$"
+            "$\\sqrt{32}$"
         ],
         "correct_option": "$2\\sqrt{2}$"
     },
@@ -9251,9 +9251,9 @@
         "difficulty": 1000,
         "topic": "Álgebra Básica",
         "options": [
+            "$x = 2, y = -1$",
             "$x = 2, y = 1$",
             "$x = 1, y = 2$",
-            "$x = 2, y = -1$",
             "$x = -2, y = 1$"
         ],
         "correct_option": "$x = 2, y = 1$"
@@ -9264,10 +9264,10 @@
         "difficulty": 950,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 2, -\\frac{1}{3}$",
+            "$x = \\frac{5 \\pm 7}{6}$",
             "$x = -2, \\frac{1}{3}$",
-            "$x = \\frac{5 \\pm \\sqrt{25+24}}{6}$",
-            "$x = \\frac{5 \\pm 7}{6}$"
+            "$x = 2, -\\frac{1}{3}$",
+            "$x = \\frac{5 \\pm \\sqrt{25+24}}{6}$"
         ],
         "correct_option": "$x = 2, -\\frac{1}{3}$"
     },
@@ -9277,8 +9277,8 @@
         "difficulty": 700,
         "topic": "Álgebra Básica",
         "options": [
-            "$(x - 4)^2$",
             "$(x + 4)^2$",
+            "$(x - 4)^2$",
             "$(x - 8)^2$",
             "$(x - 2)(x - 8)$"
         ],
@@ -9291,9 +9291,9 @@
         "topic": "Álgebra Básica",
         "options": [
             "$x = \\frac{7}{3}$ o $x = -1$",
-            "$x = \\frac{7}{3}$ o $x = 1$",
             "$x = -\\frac{7}{3}$ o $x = 1$",
-            "$x = -\\frac{7}{3}$ o $x = -1$"
+            "$x = -\\frac{7}{3}$ o $x = -1$",
+            "$x = \\frac{7}{3}$ o $x = 1$"
         ],
         "correct_option": "$x = \\frac{7}{3}$ o $x = -1$"
     },
@@ -9303,10 +9303,10 @@
         "difficulty": 880,
         "topic": "Álgebra Básica",
         "options": [
+            "$4x - 3$",
             "$2x + 3$",
-            "$2x - 3$",
             "$4x + 3$",
-            "$4x - 3$"
+            "$2x - 3$"
         ],
         "correct_option": "$2x + 3$"
     },
@@ -9316,10 +9316,10 @@
         "difficulty": 1000,
         "topic": "Álgebra Básica",
         "options": [
-            "$-\\frac{1}{2} < x < 3$",
             "$x < -\\frac{1}{2}$ o $x > 3$",
-            "$-3 < x < \\frac{1}{2}$",
-            "$x < -3$ o $x > \\frac{1}{2}$"
+            "$x < -3$ o $x > \\frac{1}{2}$",
+            "$-\\frac{1}{2} < x < 3$",
+            "$-3 < x < \\frac{1}{2}$"
         ],
         "correct_option": "$-\\frac{1}{2} < x < 3$"
     },
@@ -9329,10 +9329,10 @@
         "difficulty": 750,
         "topic": "Álgebra Básica",
         "options": [
+            "$x = 5$",
             "$x = 1$",
             "$x = \\frac{5}{3}$",
-            "$x = 3$",
-            "$x = 5$"
+            "$x = 3$"
         ],
         "correct_option": "$x = 1$"
     },
@@ -9355,10 +9355,10 @@
         "difficulty": 820,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 8$",
             "$x = 4$",
-            "$x = 5$",
-            "$x = 6$"
+            "$x = 6$",
+            "$x = 8$",
+            "$x = 5$"
         ],
         "correct_option": "$x = 8$"
     },
@@ -9368,10 +9368,10 @@
         "difficulty": 780,
         "topic": "Álgebra Básica",
         "options": [
-            "$x^3 - x^2 - 2x$",
-            "$x^3 - x^2 + 4x$",
+            "$x^3 - 5x^2 + 4x$",
             "$x^3 - 5x^2 - 2x$",
-            "$x^3 - 5x^2 + 4x$"
+            "$x^3 - x^2 + 4x$",
+            "$x^3 - x^2 - 2x$"
         ],
         "correct_option": "$x^3 - x^2 - 2x$"
     },
@@ -9381,8 +9381,8 @@
         "difficulty": 950,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 1, y = -1$",
             "$x = -1, y = 1$",
+            "$x = 1, y = -1$",
             "$x = 2, y = -1$",
             "$x = -2, y = 1$"
         ],
@@ -9394,10 +9394,10 @@
         "difficulty": 1200,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 4$",
+            "$x = 6$",
             "$x = 2$",
-            "$x = 8$",
-            "$x = 6$"
+            "$x = 4$",
+            "$x = 8$"
         ],
         "correct_option": "$x = 4$"
     },
@@ -9407,10 +9407,10 @@
         "difficulty": 1000,
         "topic": "Álgebra Básica",
         "options": [
+            "$(x^2 + 4)(x^2 - 4)$",
             "$(x^2 + 4)(x + 2)(x - 2)$",
-            "$(x^2 - 4)^2$",
             "$(x^2 + 4)^2$",
-            "$(x^2 + 4)(x^2 - 4)$"
+            "$(x^2 - 4)^2$"
         ],
         "correct_option": "$(x^2 + 4)(x + 2)(x - 2)$"
     },
@@ -9420,10 +9420,10 @@
         "difficulty": 1050,
         "topic": "Álgebra Básica",
         "options": [
-            "$x \\leq -2$ o $x \\geq 1$",
+            "$-2 \\leq x \\leq 1$",
             "$-2 < x \\leq 1$",
-            "$x < -2$ o $x \\geq 1$",
-            "$-2 \\leq x \\leq 1$"
+            "$x \\leq -2$ o $x \\geq 1$",
+            "$x < -2$ o $x \\geq 1$"
         ],
         "correct_option": "$x < -2$ o $x \\geq 1$"
     },
@@ -9433,10 +9433,10 @@
         "difficulty": 700,
         "topic": "Álgebra Básica",
         "options": [
-            "$x^2 - \\frac{1}{4}$",
+            "$x^2 + \\frac{1}{2}$",
             "$x^2 + \\frac{1}{4}$",
-            "$x^2 - \\frac{1}{2}$",
-            "$x^2 + \\frac{1}{2}$"
+            "$x^2 - \\frac{1}{4}$",
+            "$x^2 - \\frac{1}{2}$"
         ],
         "correct_option": "$x^2 - \\frac{1}{4}$"
     },
@@ -9460,10 +9460,10 @@
         "difficulty": 750,
         "topic": "Álgebra Básica",
         "options": [
-            "$7\\sqrt{3}$",
+            "$9\\sqrt{3}$",
             "$5\\sqrt{3} + 2\\sqrt{3}$",
             "$\\sqrt{87}$",
-            "$9\\sqrt{3}$"
+            "$7\\sqrt{3}$"
         ],
         "correct_option": "$7\\sqrt{3}$"
     },
@@ -9473,9 +9473,9 @@
         "difficulty": 1100,
         "topic": "Álgebra Básica",
         "options": [
+            "$x = 4, y = 1$",
             "$x = 3, y = 2$",
             "$x = 2, y = 3$",
-            "$x = 4, y = 1$",
             "$x = 1, y = 4$"
         ],
         "correct_option": "$x = 3, y = 2$"
@@ -9486,9 +9486,9 @@
         "difficulty": 750,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 3, -5$",
-            "$x = -3, 5$",
             "$x = 3, 5$",
+            "$x = -3, 5$",
+            "$x = 3, -5$",
             "$x = -3, -5$"
         ],
         "correct_option": "$x = 3, -5$"
@@ -9499,9 +9499,9 @@
         "difficulty": 950,
         "topic": "Álgebra Básica",
         "options": [
-            "$(3x - 1)(2x + 5)$",
             "$(3x + 1)(2x - 5)$",
             "$(2x - 1)(3x + 5)$",
+            "$(3x - 1)(2x + 5)$",
             "$(2x + 1)(3x - 5)$"
         ],
         "correct_option": "$(3x - 1)(2x + 5)$"
@@ -9512,10 +9512,10 @@
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
-            "$x \\leq -2$ o $x \\geq 5$",
-            "$-2 \\leq x \\leq 5$",
             "$x \\leq -5$ o $x \\geq 2$",
-            "$-5 \\leq x \\leq 2$"
+            "$x \\leq -2$ o $x \\geq 5$",
+            "$-5 \\leq x \\leq 2$",
+            "$-2 \\leq x \\leq 5$"
         ],
         "correct_option": "$x \\leq -2$ o $x \\geq 5$"
     },
@@ -9539,10 +9539,10 @@
         "difficulty": 850,
         "topic": "Álgebra Básica",
         "options": [
-            "$7 + 2\\sqrt{10}$",
-            "$5 + 2\\sqrt{10}$",
             "$7 + \\sqrt{10}$",
-            "$5 + \\sqrt{10}$"
+            "$7 + 2\\sqrt{10}$",
+            "$5 + \\sqrt{10}$",
+            "$5 + 2\\sqrt{10}$"
         ],
         "correct_option": "$7 + 2\\sqrt{10}$"
     },
@@ -9552,10 +9552,10 @@
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
-            "$x = 8$",
             "$x = 2$",
+            "$x = 5$",
             "$x = -2$",
-            "$x = 5$"
+            "$x = 8$"
         ],
         "correct_option": "$x = 8$"
     },
@@ -11136,9 +11136,9 @@
         "subtopic": "clasificación y propiedades",
         "options": [
             "$f(x) = x^2$",
-            "$f(x) = x^3$",
             "$f(x) = x$",
-            "$f(x) = \\sin(x)$"
+            "$f(x) = \\sin(x)$",
+            "$f(x) = x^3$"
         ],
         "correct_option": "$f(x) = x^2$",
         "tags": [
@@ -11152,10 +11152,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
-            "$f(x) = x^3$",
-            "$f(x) = x^2$",
             "$f(x) = |x|$",
-            "$f(x) = \\cos(x)$"
+            "$f(x) = x^3$",
+            "$f(x) = \\cos(x)$",
+            "$f(x) = x^2$"
         ],
         "correct_option": "$f(x) = x^3$",
         "tags": [
@@ -11169,10 +11169,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$2x^2 + 1$",
-            "$(2x+1)^2$",
+            "$4x^2 + 1$",
             "$2x^2$",
-            "$4x^2 + 1$"
+            "$(2x+1)^2$",
+            "$2x^2 + 1$"
         ],
         "correct_option": "$2x^2 + 1$",
         "tags": [
@@ -11186,10 +11186,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
+            "$2x^2$",
             "$(2x+1)^2$",
-            "$2x^2 + 1$",
             "$4x^2 + 1$",
-            "$2x^2$"
+            "$2x^2 + 1$"
         ],
         "correct_option": "$(2x+1)^2$",
         "tags": [
@@ -11203,10 +11203,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
-            "Algebraica irracional",
             "Trascendente",
-            "Polinómica",
-            "Racional"
+            "Algebraica irracional",
+            "Racional",
+            "Polinómica"
         ],
         "correct_option": "Algebraica irracional",
         "tags": [
@@ -11220,10 +11220,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$f^{-1}(x) = \\frac{x+2}{3}$",
-            "$f^{-1}(x) = \\frac{x-2}{3}$",
             "$f^{-1}(x) = 3x + 2$",
-            "$f^{-1}(x) = \\frac{x}{3} + 2$"
+            "$f^{-1}(x) = \\frac{x-2}{3}$",
+            "$f^{-1}(x) = \\frac{x}{3} + 2$",
+            "$f^{-1}(x) = \\frac{x+2}{3}$"
         ],
         "correct_option": "$f^{-1}(x) = \\frac{x+2}{3}$",
         "tags": [
@@ -11237,10 +11237,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
-            "Exponencial",
+            "Polinómica",
             "Logarítmica",
             "Potencia",
-            "Polinómica"
+            "Exponencial"
         ],
         "correct_option": "Exponencial",
         "tags": [
@@ -11254,10 +11254,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$4$",
             "$3$",
             "$5$",
-            "$8$"
+            "$8$",
+            "$4$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -11272,9 +11272,9 @@
         "subtopic": "clasificación y propiedades",
         "options": [
             "Escalonada",
+            "Biyectiva",
             "Continua",
-            "Inyectiva",
-            "Biyectiva"
+            "Inyectiva"
         ],
         "correct_option": "Escalonada",
         "tags": [
@@ -11288,10 +11288,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$x$",
-            "$e^{x}$",
             "$\\ln(x) \\cdot e^x$",
-            "$e^x + \\ln(x)$"
+            "$e^x + \\ln(x)$",
+            "$x$",
+            "$e^{x}$"
         ],
         "correct_option": "$x$",
         "tags": [
@@ -11305,10 +11305,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
+            "$f$ es continua",
             "$f(a) = f(b) \\Rightarrow a = b$",
             "$a = b \\Rightarrow f(a) = f(b)$",
-            "Toda recta horizontal corta la gráfica al menos una vez",
-            "$f$ es continua"
+            "Toda recta horizontal corta la gráfica al menos una vez"
         ],
         "correct_option": "$f(a) = f(b) \\Rightarrow a = b$",
         "tags": [
@@ -11323,8 +11323,8 @@
         "subtopic": "transformaciones de gráficas",
         "options": [
             "$(3, 1)$",
-            "$(1, 3)$",
             "$(-3, 1)$",
+            "$(1, 3)$",
             "$(3, -1)$"
         ],
         "correct_option": "$(3, 1)$",
@@ -11339,10 +11339,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
-            "$x + 1$",
-            "$x - 1$",
+            "$1$",
             "$x^2$",
-            "$1$"
+            "$x + 1$",
+            "$x - 1$"
         ],
         "correct_option": "$x + 1$",
         "tags": [
@@ -11356,10 +11356,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$[3, \\infty)$",
-            "$(3, \\infty)$",
             "$(-\\infty, 3]$",
-            "$\\mathbb{R}$"
+            "$\\mathbb{R}$",
+            "$(3, \\infty)$",
+            "$[3, \\infty)$"
         ],
         "correct_option": "$[3, \\infty)$",
         "tags": [
@@ -11373,10 +11373,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$(1, \\infty)$",
-            "$[1, \\infty)$",
+            "$\\mathbb{R}$",
             "$(0, \\infty)$",
-            "$\\mathbb{R}$"
+            "$(1, \\infty)$",
+            "$[1, \\infty)$"
         ],
         "correct_option": "$(1, \\infty)$",
         "tags": [
@@ -11391,8 +11391,8 @@
         "subtopic": "dominio y rango",
         "options": [
             "$[0, \\infty)$",
-            "$\\mathbb{R}$",
             "$(0, \\infty)$",
+            "$\\mathbb{R}$",
             "$(-\\infty, 0]$"
         ],
         "correct_option": "$[0, \\infty)$",
@@ -11407,10 +11407,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
+            "$(-2, 2)$",
             "$\\mathbb{R} \\setminus \\{-2, 2\\}$",
             "$\\mathbb{R} \\setminus \\{2\\}$",
-            "$\\mathbb{R}$",
-            "$(-2, 2)$"
+            "$\\mathbb{R}$"
         ],
         "correct_option": "$\\mathbb{R} \\setminus \\{-2, 2\\}$",
         "tags": [
@@ -11424,9 +11424,9 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$(0, \\infty)$",
-            "$\\mathbb{R}$",
             "$[0, \\infty)$",
+            "$\\mathbb{R}$",
+            "$(0, \\infty)$",
             "$[1, \\infty)$"
         ],
         "correct_option": "$(0, \\infty)$",
@@ -11442,9 +11442,9 @@
         "subtopic": "dominio y rango",
         "options": [
             "$[-2, 2]$",
-            "$(-2, 2)$",
+            "$\\mathbb{R}$",
             "$[0, 2]$",
-            "$\\mathbb{R}$"
+            "$(-2, 2)$"
         ],
         "correct_option": "$[-2, 2]$",
         "tags": [
@@ -11458,10 +11458,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
+            "$(-1, 1)$",
             "$[-1, 1]$",
             "$[0, 1]$",
-            "$\\mathbb{R}$",
-            "$(-1, 1)$"
+            "$\\mathbb{R}$"
         ],
         "correct_option": "$[-1, 1]$",
         "tags": [
@@ -11475,9 +11475,9 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$[-1, 1]$",
-            "$\\mathbb{R}$",
             "$[0, \\pi]$",
+            "$\\mathbb{R}$",
+            "$[-1, 1]$",
             "$(-\\infty, 1]$"
         ],
         "correct_option": "$[-1, 1]$",
@@ -11492,10 +11492,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
+            "$[0, \\pi]$",
             "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$",
-            "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
             "$\\mathbb{R}$",
-            "$[0, \\pi]$"
+            "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$"
         ],
         "correct_option": "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$",
         "tags": [
@@ -11509,9 +11509,9 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$[0, 1) \\cup (1, \\infty)$",
-            "$(0, \\infty)$",
             "$[0, \\infty)$",
+            "$(0, \\infty)$",
+            "$[0, 1) \\cup (1, \\infty)$",
             "$\\mathbb{R} \\setminus \\{1\\}$"
         ],
         "correct_option": "$[0, 1) \\cup (1, \\infty)$",
@@ -11526,10 +11526,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$[3, \\infty)$",
             "$[2, \\infty)$",
-            "$\\mathbb{R}$",
-            "$(3, \\infty)$"
+            "$[3, \\infty)$",
+            "$(3, \\infty)$",
+            "$\\mathbb{R}$"
         ],
         "correct_option": "$[3, \\infty)$",
         "tags": [
@@ -11543,10 +11543,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
+            "$\\mathbb{R} \\setminus \\{-3, 3\\}$",
             "$(-\\infty, -3) \\cup (3, \\infty)$",
             "$(-3, 3)$",
-            "$(3, \\infty)$",
-            "$\\mathbb{R} \\setminus \\{-3, 3\\}$"
+            "$(3, \\infty)$"
         ],
         "correct_option": "$(-\\infty, -3) \\cup (3, \\infty)$",
         "tags": [

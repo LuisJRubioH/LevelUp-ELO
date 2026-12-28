@@ -508,7 +508,7 @@
   },
   {
     "id": "EPA8-C1-2023-P19",
-    "content": "Un estudiante dibujó un círculo en el plano cartesiano con centro en $(-2,\\,2)$, que corta el eje $x$ en $x=-6$ y en $x=2$. Como el área de un círculo de radio $r$ es $\\pi r^2$, ¿cuál es el área del círculo que dibujó el estudiante?",
+    "content": "Un estudiante dibujó un círculo en el plano cartesiano con centro en $(-2,\\,2)$, cuyo diámetro horizontal va de $x=-6$ a $x=2$. Como el área de un círculo de radio $r$ es $\\pi r^2$, ¿cuál es el área del círculo que dibujó el estudiante?",
     "difficulty": 1000,
     "topic": "Pensamiento métrico — área del círculo",
     "options": ["$16\\pi$", "$4\\pi$", "$64\\pi$", "$8\\pi$"],
