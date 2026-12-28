@@ -3,46 +3,12 @@
    diseño de la docente del equipo y la revisión medida del 2026-12-27: un solo acento (el
    violeta de la marca), texto pequeño a 4,5:1, una escala de tipos (12/14/16/20/24/30, y 40 solo
    para cifras grandes; la pixelada a 8 y 10), íconos de línea y objetivos de 44 px.
-   Solo el shell del estudiante (.lue-student); la consola docente sigue como está.
+   Lo propio del estudiante (.lue-student); lo común del shell está en TeacherConsole.css.
    ============================================================ */
-.lue-tc.lue-student {
-  --mute: #858d9f;
-  --accent: #6c63ff;
-  --accent-soft: #a78bfa;
-  --accent-2: #a78bfa;
-  --accent-2-soft: #c4b5fd;
-  --accent-strong: #5b52e6;
-  --glow-a: rgba(108, 99, 255, 0.42);
-  --glow-b: rgba(167, 139, 250, 0.26);
-}
-html.light .lue-tc.lue-student {
-  --mute: #636b7d;
-  --accent-2: #4f46e5;
-  --accent-2-soft: #6c63ff;
-  --glow-a: rgba(108, 99, 255, 0.18);
-  --glow-b: rgba(108, 99, 255, 0.12);
-}
-
-/* marca y menú */
+/* Los colores, el gris de texto y los objetivos de 44 px del menú son los del shell común
+   (TeacherConsole.css); aquí va lo que solo tiene el estudiante. */
 .lue-student .tc-brand .tag { font-size: 8px; }
-.lue-student .nav-item { font-size: 14px; min-height: 44px; }
-.lue-student .nav-item .ic { width: 20px; height: 20px; color: inherit; }
-.lue-student .nav-item.on .ic { color: inherit; }
-.lue-student .nav-svg { display: block; }
-
-/* pie del menú: persona, interruptores y enlaces, cada uno de 44 px */
-.lue-student .tc-user .ava { background: var(--accent-strong); }
 .lue-student .tc-user .meta span { font-size: 12px; }
-.lue-student .tc-user .meta span .lvl { margin-left: 8px; color: var(--mute); }
-.lue-student .tc-tog { font-size: 14px; min-height: 44px; padding: 0 12px; }
-.lue-student .tc-logout {
-  display: flex; align-items: center; min-height: 44px; width: 100%; padding: 0 4px;
-  font-size: 14px; color: var(--dim);
-}
-.lue-student .tc-logout:hover { color: var(--text); }
-.lue-student .tc-foot .report-problem {
-  min-height: 44px; font-size: 14px; color: var(--dim);
-}
 
 /* barra de abajo del celular */
 @media (max-width: 1024px) {
@@ -53,12 +19,3 @@ html.light .lue-tc.lue-student {
 }
 html.light .lue-student .tc-mobnav a.on { color: var(--accent-strong); }
 
-/* pestañas (Materias): 44 px y el violeta fuerte detrás del texto blanco */
-.lue-student .view-tabs button { min-height: 44px; font-size: 14px; }
-.lue-student .view-tabs button.on { background: var(--accent-strong); }
-.lue-student .tc-mobbar-menu .ic { font-size: 16px; }
-.lue-student .nav-item.on { background: var(--accent-strong); }
-/* con enlaces de 44 px el pie no necesita separación extra entre ellos */
-.lue-student .tc-foot { gap: 2px; }
-.lue-student .tc-foot .tc-user { margin-bottom: 8px; }
-.lue-student .tc-foot .tc-toggles { margin: 6px 0; }

@@ -87,6 +87,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UW** | The console with the design rules (the team's teacher, 2026-12-27: «si», to review the teacher app with the same list as the student app after her course's frontend-design skill): one accent (the brand's violet), the small grey text at 4.5:1, one type scale, line icons in the menu, button text without emojis and 44 px targets | closed |
 | **UC** | The console before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): the student list opens with the students flagged for «attention» first | closed |
 | **UF** | A fix from the screens inventory before class (the team's teacher, 2026-12-26: «Arreglarlos ya»): the exam form's tab goes back to the exam being created or edited as it was, instead of emptying it, and an unsaved change is dropped only once the teacher says so | closed |
 | **UD** | The console's working parts (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): assigning with no start asks first and says what it did, and the exam list opens on a course of the teacher's groups; the dashboard's figures follow the chosen group, the weakest topics come first and a row opens its profile; the procedures queue hides the AI's score until the work is opened and a photo opens at full size | closed |
@@ -959,6 +960,18 @@ and one who completed a step; read the dashboard, the group's steps and the rows
 
 ### Functional Requirements
 
+Delivery UW — the console with the design rules:
+
+- **FR-142** [CHANGE]: The teacher console shall use one accent, the brand's violet #6C63FF with its
+  strong tone #5B52E6 behind white text; no turquoise shall remain as an accent (a student's or a
+  group's own colour stays); its small grey text shall read at 4.5:1 or more.
+- **FR-143** [CHANGE]: The console's text shall use one type scale: 12, 14, 16, 20, 24 and 30 px,
+  40 px only for big figures, and 8 or 10 px for the pixel font.
+- **FR-144** [CHANGE]: The console's menu shall carry one set of line icons, not emojis; its tabs'
+  and buttons' text shall carry no emoji or symbol in front; its tag shall read «Consola docente».
+- **FR-145** [CHANGE]: The console's menu links and switches, tabs, period filters, group chips,
+  sort list and row buttons shall be at least 44 px.
+
 Delivery UC — the console before class:
 
 - **FR-136** [CHANGE]: The console's student list shall open ordered with the students flagged for
@@ -1532,6 +1545,10 @@ closes their delivery.
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
 | FR-141 | UE | `frontend/e2e/student-functions.spec.ts › «Descartar» pregunta antes de borrar el examen guardado (FR-141)` |
+| FR-142 | UW | `frontend/e2e/teacher-app-design.spec.ts › un solo acento: el violeta de la marca, sin turquesa (FR-142)` |
+| FR-143 | UW | `frontend/e2e/teacher-app-design.spec.ts › una sola escala de tamaños de letra (FR-143)` |
+| FR-144 | UW | `frontend/e2e/teacher-app-design.spec.ts › el menú lleva íconos de línea y los botones, texto sin emojis (FR-144)` |
+| FR-145 | UW | `frontend/e2e/teacher-app-design.spec.ts › menú, pestañas, filtros y botones miden al menos 44 px (FR-145)` |
 | FR-138 | UD | `frontend/e2e/teacher-functions.spec.ts › la lista abre en el curso de sus grupos; sin inicio, asignar pregunta antes y dice lo que hizo (FR-138)` |
 | FR-139 | UD | `frontend/e2e/teacher-functions.spec.ts › con un grupo elegido, las cifras son las de ese grupo (FR-139)`<br>`frontend/e2e/teacher-functions.spec.ts › los temas más flojos van primero y la fila abre el perfil (FR-139)` |
 | FR-140 | UD | `frontend/e2e/teacher-functions.spec.ts › la cola no muestra el puntaje de la IA y la foto se abre en tamaño completo (FR-140)` |

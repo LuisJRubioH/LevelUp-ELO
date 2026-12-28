@@ -154,7 +154,7 @@ function StudentsView({
       <div className="panel-head">
         <h3>
           Estudiantes{" "}
-          <span style={{ color: "var(--mute)", fontWeight: 500, fontSize: 13 }}>· {rows.length}</span>
+          <span style={{ color: "var(--mute)", fontWeight: 500, fontSize: 14 }}>· {rows.length}</span>
         </h3>
         <div className="ph-side">
           <select className="sort-sel" aria-label="Ordenar estudiantes" value={sort} onChange={(e) => setSort(e.target.value as typeof sort)}>
@@ -369,7 +369,7 @@ function MetricsView({
         <h4>Dominio por tópico</h4>
         <div className="mc-sub">Acierto promedio en cada tema, los más flojos primero</div>
         {topics.length === 0 ? (
-          <p style={{ color: "var(--mute)", fontSize: 13 }}>Sin datos de tópicos todavía.</p>
+          <p style={{ color: "var(--mute)", fontSize: 14 }}>Sin datos de tópicos todavía.</p>
         ) : (
           topics.map((t) => {
             const v = toPct(t.accuracy);
@@ -407,7 +407,7 @@ function MetricsView({
         <h4>Actividad reciente</h4>
         <div className="mc-sub">Intentos de práctica por día · {totalAct} en total</div>
         {pts.length === 0 ? (
-          <p style={{ color: "var(--mute)", fontSize: 13 }}>Sin actividad registrada.</p>
+          <p style={{ color: "var(--mute)", fontSize: 14 }}>Sin actividad registrada.</p>
         ) : (
           <svg className="spark" viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none">
             <defs>
@@ -438,7 +438,7 @@ function MetricsView({
         </h4>
         <div className="mc-sub">Bajo acierto o ELO bajo</div>
         {attn.length === 0 ? (
-          <p style={{ color: "var(--mute)", fontSize: 13 }}>Ningún estudiante en riesgo. 🎉</p>
+          <p style={{ color: "var(--mute)", fontSize: 14 }}>Ningún estudiante en riesgo. 🎉</p>
         ) : (
           attn.map((s) => (
             <div className="attn-row" key={s.user_id}>
@@ -764,7 +764,7 @@ function StudentDrawer({
               {loading ? "Analizando…" : analysis ? "Regenerar" : "Generar"}
             </button>
           </h4>
-          {err && <p style={{ color: "#f87171", fontSize: 13, marginBottom: 10 }}>{err}</p>}
+          {err && <p style={{ color: "#f87171", fontSize: 14, marginBottom: 10 }}>{err}</p>}
           {analysis ? (
             <div className="sd-ai-out">{analysis}</div>
           ) : (
@@ -817,7 +817,7 @@ function StudentPasswordSection({ studentId, name }: { studentId: number; name: 
           {reset.isPending ? "Restableciendo…" : "Restablecer"}
         </button>
       </h4>
-      {error && <p style={{ color: "#f87171", fontSize: 13, marginBottom: 10 }}>{error}</p>}
+      {error && <p style={{ color: "#f87171", fontSize: 14, marginBottom: 10 }}>{error}</p>}
       {temporary ? (
         <p className="sd-ai-hint" role="status">
           Contraseña temporal: <b className="sd-temp-pass">{temporary}</b>. Dásela a {name}: la cambiará al
@@ -920,9 +920,9 @@ export function TeacherDashboard() {
       </div>
 
       <div className="stat-grid">
-        <StatCard ic="👥" color="#8b5cf6" val={groups.length} lbl="Grupos activos" />
+        <StatCard ic="👥" color="#6c63ff" val={groups.length} lbl="Grupos activos" />
         {/* Spec 006 FR-139: with a group chosen, the figures are that group's. */}
-        <StatCard ic="🎓" color="#2dd4bf" val={groupId === "all" ? students.length : figures.n} lbl="Estudiantes" />
+        <StatCard ic="🎓" color="#a78bfa" val={groupId === "all" ? students.length : figures.n} lbl="Estudiantes" />
         <StatCard ic="♛" color="#ffd700" val={figures.mean ?? "—"} lbl="ELO promedio" />
         <StatCard
           ic="🎯"
@@ -935,10 +935,10 @@ export function TeacherDashboard() {
       <div className="topic-row">
         <button
           className={"topic-chip" + (groupId === "all" ? " on" : "")}
-          style={{ "--c": "#8b5cf6" } as React.CSSProperties}
+          style={{ "--c": "#6c63ff" } as React.CSSProperties}
           onClick={() => setGroupId("all")}
         >
-          <span className="dot" style={{ background: "linear-gradient(140deg,#8b5cf6,#2dd4bf)" }} />
+          <span className="dot" style={{ background: "var(--accent)" }} />
           <b>Todos</b>
           <span>· {students.length}</span>
         </button>
@@ -958,13 +958,13 @@ export function TeacherDashboard() {
 
       <div className="view-tabs">
         <button className={tab === "estudiantes" ? "on" : ""} onClick={() => setTab("estudiantes")}>
-          👥 Estudiantes
+          Estudiantes
         </button>
         <button className={tab === "ranking" ? "on" : ""} onClick={() => setTab("ranking")}>
-          🏆 Ranking
+          Ranking
         </button>
         <button className={tab === "metricas" ? "on" : ""} onClick={() => setTab("metricas")}>
-          📊 Métricas
+          Métricas
         </button>
       </div>
 

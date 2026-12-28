@@ -142,7 +142,7 @@ export function TeacherExport() {
             <span>{fmt === "csv" ? "Un archivo CSV con todos los intentos." : "Un archivo Excel con 6 hojas de datos."}</span>
           </div>
           <button className="btn-pri xp-export-btn" onClick={handleExport} disabled={loading}>
-            {loading ? "Generando…" : "⬇ Descargar"}
+            {loading ? "Generando…" : "Descargar"}
           </button>
         </div>
       </div>

@@ -650,7 +650,7 @@ export function TeacherExams() {
         </div>
         <div className="head-side">
           <button className="btn-soft" aria-expanded={boardOpen} onClick={() => setBoardOpen((v) => !v)}>
-            📺 Tablero de la final
+            Tablero de la final
           </button>
         </div>
       </div>
@@ -693,10 +693,10 @@ export function TeacherExams() {
 
       <div className="view-tabs">
         <button className={tab === "list" ? "on" : ""} onClick={() => setTab("list")}>
-          📋 Mis exámenes
+          Mis exámenes
         </button>
         <button className={tab === "form" ? "on" : ""} onClick={openFormTab}>
-          ＋ {editing ? "Editar examen" : "Crear examen"}
+          {editing ? "Editar examen" : "Crear examen"}
         </button>
       </div>
 
@@ -717,7 +717,7 @@ export function TeacherExams() {
               </select>
             </label>
             <button className="btn-pri" onClick={startCreate}>
-              ＋ Crear examen
+              Crear examen
             </button>
           </div>
 

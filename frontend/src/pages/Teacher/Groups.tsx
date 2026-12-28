@@ -744,7 +744,7 @@ export function TeacherGroups() {
             <input placeholder="Buscar grupo…" value={q} onChange={(e) => setQ(e.target.value)} />
           </div>
           <button className="btn-soft" onClick={() => setExhibiting(true)}>
-            🏁 Exhibición de la Liga
+            Exhibición de la Liga
           </button>
           <button
             className="btn-pri"
@@ -753,7 +753,7 @@ export function TeacherGroups() {
               setCreateError("");
             }}
           >
-            ＋ Crear grupo
+            Crear grupo
           </button>
         </div>
       </div>
