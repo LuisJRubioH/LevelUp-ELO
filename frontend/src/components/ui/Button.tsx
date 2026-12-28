@@ -18,7 +18,8 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    "bg-violet-600 hover:bg-violet-500 text-white shadow-[0_10px_24px_-14px_rgba(109,40,217,0.9)]",
+    // Spec 008 FR-150: el violeta de la marca en su tono fuerte (blanco encima a 5,5:1).
+    "bg-[#5b52e6] hover:bg-[#4f46e5] text-white shadow-[0_10px_24px_-14px_rgba(91,82,230,0.9)]",
   secondary: "border border-slate-600 bg-slate-800 hover:bg-slate-700 text-slate-100",
   // Peligro sin bloque rojo lleno: el rojo es de estado, no de superficie (QA 2026-12-09 #11).
   danger: "border border-red-500/45 bg-red-500/10 hover:bg-red-500/20 text-red-400",
@@ -45,7 +46,7 @@ export function Button({
       {...props}
       disabled={disabled || loading}
       className={[
-        "inline-flex min-h-10 items-center justify-center gap-2 whitespace-nowrap rounded-xl font-semibold",
+        "inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-xl font-semibold",
         "transition-[transform,background-color,border-color,box-shadow] duration-150 cursor-pointer",
         "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-400",
         "active:translate-y-px active:scale-[0.99]",

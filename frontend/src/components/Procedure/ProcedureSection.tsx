@@ -168,12 +168,12 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
         onClick={() => setExpanded((v) => !v)}
         className="w-full flex items-center gap-3 px-4 py-3 hover:bg-slate-800/40 transition-colors text-left"
       >
-        <span className="text-lg">📸</span>
+        <span className="text-xl">📸</span>
         <div className="flex-1">
           <span className="text-sm font-medium text-slate-200">
             {t("procedureSection.toggleTitle")}
           </span>
-          <span className="block text-[11px] text-slate-500">
+          <span className="block text-xs text-slate-500">
             {t("procedureSection.toggleHint")}
           </span>
         </div>
@@ -235,7 +235,7 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
                           {t("procedureSection.dropFile")}{" "}
                           <span className="text-violet-400 underline">{t("procedureSection.selectFile")}</span>
                         </p>
-                        <p className="text-[11px] text-slate-600">
+                        <p className="text-xs text-slate-600">
                           {t("procedureSection.fileTypes", { max: MAX_SIZE_MB })}
                         </p>
                       </div>
@@ -255,7 +255,7 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
                   {file && (
                     <div className="flex items-center gap-2 bg-slate-800/50 rounded-lg px-3 py-1.5 border border-slate-700/50">
                       <span className="text-slate-300 text-xs flex-1 truncate">{file.name}</span>
-                      <span className="text-[10px] text-slate-500">
+                      <span className="text-xs text-slate-500">
                         {(file.size / 1024).toFixed(0)} KB
                       </span>
                       <button
@@ -289,7 +289,7 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
                           </Button>
                           <button
                             onClick={() => handleSendToTeacher()}
-                            className="text-[11px] text-slate-500 hover:text-slate-300 transition-colors"
+                            className="text-xs text-slate-500 hover:text-slate-300 transition-colors"
                           >
                             {t("procedureSection.sendDirectly")}
                           </button>
@@ -361,21 +361,21 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
                       </span>
                       {review.score_procedimiento != null && (
                         <span
-                          className={`text-lg font-bold ${scoreColor(review.score_procedimiento)}`}
+                          className={`text-xl font-bold ${scoreColor(review.score_procedimiento)}`}
                         >
                           {review.score_procedimiento}/100
                         </span>
                       )}
                     </div>
 
-                    <p className="text-[10px] text-slate-500">{t("procedureSection.aiScoreNote")}</p>
+                    <p className="text-xs text-slate-500">{t("procedureSection.aiScoreNote")}</p>
 
                     {review.transcripcion && (
                       <details className="group">
-                        <summary className="cursor-pointer text-[11px] text-slate-400 hover:text-slate-200">
+                        <summary className="cursor-pointer text-xs text-slate-400 hover:text-slate-200">
                           {t("procedureSection.transcriptionShort")}
                         </summary>
-                        <p className="mt-1 text-[11px] text-slate-300 whitespace-pre-wrap">
+                        <p className="mt-1 text-xs text-slate-300 whitespace-pre-wrap">
                           {review.transcripcion}
                         </p>
                       </details>
@@ -383,7 +383,7 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
 
                     {review.pasos && review.pasos.length > 0 && (
                       <details>
-                        <summary className="cursor-pointer text-[11px] text-slate-400 hover:text-slate-200">
+                        <summary className="cursor-pointer text-xs text-slate-400 hover:text-slate-200">
                           {t("procedureSection.stepsShort", { count: review.pasos.length })}
                         </summary>
                         <ul className="mt-1 space-y-1">
@@ -397,7 +397,7 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
                             return (
                               <li
                                 key={i}
-                                className="text-[11px] text-slate-300 border-l-2 border-slate-700 pl-2 py-0.5"
+                                className="text-xs text-slate-300 border-l-2 border-slate-700 pl-2 py-0.5"
                               >
                                 <span className="font-medium text-slate-200">
                                   {t("procedureSection.stepShort", { n: p.numero ?? i + 1 })}
@@ -420,10 +420,10 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
 
                     {review.errores_detectados && review.errores_detectados.length > 0 && (
                       <details>
-                        <summary className="cursor-pointer text-[11px] text-rose-400 hover:text-rose-300">
+                        <summary className="cursor-pointer text-xs text-rose-400 hover:text-rose-300">
                           {t("procedureSection.errorsShort", { count: review.errores_detectados.length })}
                         </summary>
-                        <ul className="mt-1 space-y-0.5 text-[11px] text-slate-300 list-disc list-inside">
+                        <ul className="mt-1 space-y-0.5 text-xs text-slate-300 list-disc list-inside">
                           {review.errores_detectados.map((err, i) => (
                             <li key={i}>{err}</li>
                           ))}
@@ -433,10 +433,10 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
 
                     {review.saltos_logicos && review.saltos_logicos.length > 0 && (
                       <details>
-                        <summary className="cursor-pointer text-[11px] text-amber-400 hover:text-amber-300">
+                        <summary className="cursor-pointer text-xs text-amber-400 hover:text-amber-300">
                           {t("procedureSection.logicalGapsShort", { count: review.saltos_logicos.length })}
                         </summary>
-                        <ul className="mt-1 space-y-0.5 text-[11px] text-slate-300 list-disc list-inside">
+                        <ul className="mt-1 space-y-0.5 text-xs text-slate-300 list-disc list-inside">
                           {review.saltos_logicos.map((s, i) => (
                             <li key={i}>{s}</li>
                           ))}
@@ -444,14 +444,14 @@ export function ProcedureSection({ itemId, itemContent }: ProcedureSectionProps)
                       </details>
                     )}
 
-                    <div className="pt-1 border-t border-slate-700/50 text-[11px] text-slate-400">
+                    <div className="pt-1 border-t border-slate-700/50 text-xs text-slate-400">
                       <strong className="text-slate-300">{t("procedureSection.resultShort")}</strong>{" "}
                       {review.resultado_correcto
                         ? t("procedureSection.correctResult")
                         : t("procedureSection.incorrectResult")}
                     </div>
                     {review.evaluacion_global && (
-                      <p className="text-[11px] text-slate-400">{review.evaluacion_global}</p>
+                      <p className="text-xs text-slate-400">{review.evaluacion_global}</p>
                     )}
                   </div>
 

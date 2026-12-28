@@ -87,11 +87,11 @@ test.describe("Examen — preguntas abiertas", () => {
     await expect(page.getByText("Pregunta uno")).toBeVisible();
     await expect(page.getByText("0/3 respondidas").first()).toBeVisible();
     await page.getByRole("button", { name: "A", exact: true }).click();
-    await page.getByRole("button", { name: "Siguiente →" }).click();
+    await page.getByRole("button", { name: "Siguiente", exact: true }).click();
 
     await expect(page.getByText("Pregunta abierta 1 de 2")).toBeVisible();
     await page.getByLabel(/Escribe solo tu respuesta/).fill("2,5");
-    await page.getByRole("button", { name: "Siguiente →" }).click();
+    await page.getByRole("button", { name: "Siguiente", exact: true }).click();
 
     await expect(page.getByText("Demuestra que la suma de dos pares es par.")).toBeVisible();
     await page.locator("#photo-72").setInputFiles({ name: "hoja.png", mimeType: "image/png", buffer: PNG });

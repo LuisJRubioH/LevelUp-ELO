@@ -187,15 +187,15 @@ export function Courses() {
                     <div>
                       <h3
                         className="leading-snug"
-                        style={{ color: "var(--text)", margin: 0, fontSize: 15, fontWeight: 600 }}
+                        style={{ color: "var(--text)", margin: 0, fontSize: 16, fontWeight: 600 }}
                       >
                         {c.name}
                       </h3>
-                      <p className="sp-mute text-[11px] uppercase tracking-wider mt-1">
+                      <p className="sp-mute text-xs mt-1">
                         {c.block}
                       </p>
                       {c.in_catalogue === false && (
-                        <p className="text-[11px] mt-1" style={{ color: "var(--color-partial)" }}>
+                        <p className="text-xs mt-1" style={{ color: "var(--color-partial)" }}>
                           {t("courses.byInvitation")}
                         </p>
                       )}
@@ -224,7 +224,7 @@ export function Courses() {
                         ) : (
                           // Spec 001 FR-028v/w: no teacher of the student's group reviews it.
                           <div className="flex w-full items-center justify-between gap-2">
-                            <span className="text-[12px]" style={{ color: "var(--color-partial)" }}>
+                            <span className="text-xs" style={{ color: "var(--color-partial)" }}>
                               {t("courses.needsInvitation")}
                             </span>
                             <Button variant="ghost" size="sm" onClick={() => setTab("code")}>
@@ -262,7 +262,7 @@ export function Courses() {
                     )}
                     {tab === "enrolled" && !c.group_id && confirmLeave === c.id && (
                       <div className="flex flex-col gap-2" role="group" aria-label={t("courses.unenrollAsk", { course: c.name })}>
-                        <p className="text-[12px]" style={{ color: "var(--color-partial)" }}>
+                        <p className="text-xs" style={{ color: "var(--color-partial)" }}>
                           {t("courses.unenrollAsk", { course: c.name })}
                         </p>
                         <div className="flex gap-2">

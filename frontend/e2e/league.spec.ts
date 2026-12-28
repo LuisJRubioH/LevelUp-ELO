@@ -35,7 +35,7 @@ async function openLeague(page: Page, server: Server, history: object[] = []) {
 
 async function startMatch(page: Page) {
   await page.locator("select.pv-select").selectOption("calculo");
-  await page.getByRole("button", { name: "Buscar rival →" }).click();
+  await page.getByRole("button", { name: "Buscar rival" }).click();
 }
 
 /** A finished match in the history (spec 007 FR-060 shape). */
@@ -133,7 +133,7 @@ test.describe("Liga PvP", () => {
     await startMatch(page);
 
     await expect(page.getByRole("alert")).toContainText("todavía no tiene preguntas");
-    await expect(page.getByRole("button", { name: "Buscar rival →" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Buscar rival" })).toBeVisible();
   });
 
   test("una segunda pestaña dice por qué (spec 007 US5-AS1)", async ({ page }) => {
@@ -143,7 +143,7 @@ test.describe("Liga PvP", () => {
     await startMatch(page);
 
     await expect(page.getByRole("alert")).toContainText("Ya tienes la Liga abierta en otra pestaña");
-    await expect(page.getByRole("button", { name: "Buscar rival →" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Buscar rival" })).toBeVisible();
   });
 
   test("demasiados mensajes cierran la conexión con su motivo (spec 007 US5-AS2)", async ({ page }) => {
@@ -317,7 +317,7 @@ test.describe("Liga PvP — la partida la decide el servidor (spec 007 F)", () =
     await startMatch(page);
 
     await expect(page.getByRole("alert")).toContainText("La partida ya terminó");
-    await expect(page.getByRole("button", { name: "Buscar rival →" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Buscar rival" })).toBeVisible();
   });
 
   test("una partida perdida por abandono lo dice en el historial (spec 007 FR-042)", async ({ page }) => {
@@ -427,7 +427,7 @@ test.describe("Liga PvP — quién puede entrar (spec 007 G)", () => {
 
     await expect(page.getByRole("alert")).toContainText("Ya tienes una búsqueda o una partida en curso");
     await expect(page.getByRole("link", { name: "Hacer el diagnóstico" })).toHaveCount(0);
-    await expect(page.getByRole("button", { name: "Buscar rival →" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Buscar rival" })).toBeVisible();
   });
 
   test("sin institución la Liga dice qué falta (spec 007 FR-022)", async ({ page }) => {
@@ -436,7 +436,7 @@ test.describe("Liga PvP — quién puede entrar (spec 007 G)", () => {
 
     await expect(page.getByRole("alert")).toContainText("Tu grupo aún no tiene institución registrada");
     await expect(page.getByRole("link", { name: "Hacer el diagnóstico" })).toHaveCount(0);
-    await expect(page.getByRole("button", { name: "Buscar rival →" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Buscar rival" })).toBeVisible();
   });
 
   test("cada rechazo muestra su motivo (spec 007 US2-AS5)", async ({ page }) => {
@@ -450,7 +450,7 @@ test.describe("Liga PvP — quién puede entrar (spec 007 G)", () => {
       "La Liga es solo para estudiantes",
       "Tu grupo aún no tiene institución registrada",
     ]) {
-      await page.getByRole("button", { name: "Buscar rival →" }).click();
+      await page.getByRole("button", { name: "Buscar rival" }).click();
       await expect(page.getByRole("alert")).toContainText(expected);
       texts.push((await page.getByRole("alert").textContent()) ?? "");
     }

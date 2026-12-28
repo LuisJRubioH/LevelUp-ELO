@@ -54,7 +54,7 @@ export function ActivityHeatmap({ data, weeks = 10 }: ActivityHeatmapProps) {
         {/* Etiquetas de días */}
         <div className="flex flex-col gap-0.5 mr-1">
           {DAYS.map((d) => (
-            <span key={d} className="text-[9px] text-slate-600 h-3 flex items-center">
+            <span key={d} className="text-xs text-slate-600 h-3 flex items-center">
               {d}
             </span>
           ))}
@@ -75,11 +75,11 @@ export function ActivityHeatmap({ data, weeks = 10 }: ActivityHeatmapProps) {
       <div className="flex items-center justify-between mt-2">
         <span className="text-xs text-slate-500">{total} intentos en {weeks} semanas</span>
         <div className="flex items-center gap-1">
-          <span className="text-[9px] text-slate-600">Menos</span>
+          <span className="text-xs text-slate-600">Menos</span>
           {["bg-slate-800", "bg-violet-900/70", "bg-violet-700", "bg-violet-500", "bg-violet-400"].map((c, i) => (
             <div key={i} className={`w-2.5 h-2.5 rounded-[2px] ${c}`} />
           ))}
-          <span className="text-[9px] text-slate-600">Más</span>
+          <span className="text-xs text-slate-600">Más</span>
         </div>
       </div>
     </div>

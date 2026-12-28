@@ -124,6 +124,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UX** | The student app with the design rules (the team's teacher, 2026-12-27: «Preparar la ronda», after the measured review with her course's frontend-design skill): one accent (the brand's violet), the small grey text at 4.5:1, one type scale, line icons in the navigation, 44 px targets and button text without arrows | closed |
 | **UR** | The route as in the sketch (the team's teacher, 2026-12-27: «Pasarlo al código», after approving the Claude Design sketch drawn from a course platform she recorded): the travelled stretch in solid brand violet and the rest dotted, «Continuar mi ruta» kept at the bottom, an index of the units always in view, the step's sheet beside the map on a wide screen, and KatIA's simplified cat on the button that opens her chat. Course cards with route progress wait on the courses list carrying that progress | closed |
 | **UE** | The route and lessons in class (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): the route scrolls to the current step, a locked step says what opens it and «back» leaves the map for the courses; a lesson that could not be marked read says so and stays | closed |
 | **UC** | The screens before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): practising a route step names the step, its answers and how it is completed, leads back to the route without closing the session and, when the step is done, says so and offers the next open step; a reload keeps the practice; with a course open the phone's bottom bar carries «Mapa»; entering a route course with its diagnostic done opens the route | closed |
@@ -1103,6 +1104,22 @@ map, answer items of one step, open a unit's banner.
 
 ### Functional Requirements
 
+Delivery UX — the student app with the design rules:
+
+- **FR-150** [CHANGE]: The student app (its shell, courses, entry, league, card and stats screens)
+  shall use one accent, the brand's violet #6C63FF with its light tone and its strong tone #5B52E6
+  behind white text; no turquoise shall remain as an accent there; its small grey text shall read
+  at 4.5:1 or more. The shared button takes the strong violet everywhere.
+- **FR-151** [CHANGE]: The student app's text shall use one type scale: 12, 14, 16, 20, 24 and 30 px,
+  40 px only for big figures, and 8 or 10 px for the pixel font (its game details).
+- **FR-152** [CHANGE]: The student navigation (side menu and the phone's bottom bar) shall carry one
+  set of line icons that take the text's colour, not emojis.
+- **FR-153** [CHANGE]: The student menu's links and switches, the courses tabs and the cards'
+  buttons shall be at least 44 px tall.
+- **FR-154** [CHANGE]: The text of the student app's buttons and links shall carry no decorative
+  arrow, and its small labels shall be in sentence case, not capitals; an arrow that shows a change
+  of value (as an ELO before and after) stays.
+
 Delivery UR — the route as in the sketch:
 
 - **FR-145** [CHANGE]: The route map shall use the one brand accent (violet #6C63FF and its light
@@ -1869,6 +1886,11 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-150 | UX | `frontend/e2e/student-app-design.spec.ts › un solo acento: el violeta de la marca, sin turquesa (FR-150)` |
+| FR-151 | UX | `frontend/e2e/student-app-design.spec.ts › una sola escala de tamaños de letra (FR-151)` |
+| FR-152 | UX | `frontend/e2e/student-app-design.spec.ts › la navegación lleva íconos de línea, no emojis (FR-152)` |
+| FR-153 | UX | `frontend/e2e/student-app-design.spec.ts › los botones del menú y de las tarjetas miden al menos 44 px (FR-153)` |
+| FR-154 | UX | `frontend/e2e/student-app-design.spec.ts › el texto de botones y enlaces no lleva flechas ni etiquetas en mayúsculas (FR-154)` |
 | FR-145 | UR | `frontend/e2e/route-map-design.spec.ts › el tramo recorrido va en violeta sólido y lo que falta, punteado (FR-145)` |
 | FR-146 | UR | `frontend/e2e/route-map-design.spec.ts › «Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)`<br>`frontend/e2e/route-map-design.spec.ts › sin paso actual no aparece «Continuar mi ruta» (FR-146)` |
 | FR-147 | UR | `frontend/e2e/route-map-design.spec.ts › el índice de unidades marca la del paso actual y lleva a cada cartel (FR-147)` |

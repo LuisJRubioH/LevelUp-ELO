@@ -152,7 +152,7 @@ function OpenReview() {
   return (
     <section aria-label={t("exam.openReviewTitle")} className="mb-6">
       <h2 className="text-xs text-slate-400 mb-1">{t("exam.openReviewTitle")}</h2>
-      <p className="text-[11px] text-slate-500 mb-2">{t("exam.openReviewIntro")}</p>
+      <p className="text-xs text-slate-500 mb-2">{t("exam.openReviewIntro")}</p>
       <div className="space-y-3">
         {templates.map((tpl) => (
           <article
@@ -343,7 +343,7 @@ function ExamSetup({
                   ].join(" ")}
                 >
                   <span className="font-medium">{a.title}</span>
-                  <span className="block text-[11px] text-slate-500">
+                  <span className="block text-xs text-slate-500">
                     {a.course_name} · {a.time_limit_min} {t("exam.minutes")}
                     {attemptsNote(a, t) && <> · {attemptsNote(a, t)}</>}
                   </span>
@@ -417,7 +417,7 @@ function ExamSetup({
               >
                 {t("exam.typeTemplate")}
                 {!loadingTemplates && (
-                  <span className="text-[10px] ml-1 opacity-80">
+                  <span className="text-xs ml-1 opacity-80">
                     ({templates.length})
                   </span>
                 )}
@@ -469,7 +469,7 @@ function ExamSetup({
                 onChange={(e) => setNQuestions(Number(e.target.value))}
                 className="w-full accent-violet-500"
               />
-              <div className="flex justify-between text-[10px] text-slate-600 mt-1">
+              <div className="flex justify-between text-xs text-slate-600 mt-1">
                 {[5, 10, 15, 20, 25, 30].map((v) => (
                   <span key={v}>{v}</span>
                 ))}
@@ -490,7 +490,7 @@ function ExamSetup({
                 onChange={(e) => setTimeLimitMin(Number(e.target.value))}
                 className="w-full accent-violet-500"
               />
-              <div className="flex justify-between text-[10px] text-slate-600 mt-1">
+              <div className="flex justify-between text-xs text-slate-600 mt-1">
                 <span>5 {t("exam.minutes")}</span>
                 <span>30 {t("exam.minutes")}</span>
                 <span>60 {t("exam.minutes")}</span>
@@ -1098,7 +1098,7 @@ export function Exam() {
                   {r.graded === false ? "—" : r.is_correct ? "✅" : "❌"}
                 </span>
                 <div className="flex-1 min-w-0">
-                  <p className="text-[10px] text-slate-500 mb-0.5 uppercase tracking-wide">
+                  <p className="text-xs text-slate-500 mb-0.5 uppercase tracking-wide">
                     {t("exam.questionShort")} {i + 1}
                   </p>
                   <p className="text-sm text-slate-300 leading-snug line-clamp-2">
@@ -1198,7 +1198,7 @@ export function Exam() {
           role="status"
           aria-live="polite"
           className={[
-            "px-4 md:px-6 py-1 text-[11px] shrink-0 text-right",
+            "px-4 md:px-6 py-1 text-xs shrink-0 text-right",
             saveState === "offline" ? "text-amber-300" : "text-slate-500",
           ].join(" ")}
         >
@@ -1215,7 +1215,7 @@ export function Exam() {
       {/* Header con timer */}
       <div className="flex items-center justify-between px-4 md:px-6 py-3 border-b border-slate-700 bg-slate-800/80 backdrop-blur-sm shrink-0">
         <div className="min-w-0">
-          <span className="text-[10px] text-slate-500 uppercase tracking-wide">{t("exam.examLabel")}</span>
+          <span className="text-xs text-slate-500 uppercase tracking-wide">{t("exam.examLabel")}</span>
           <p className="text-sm text-slate-300 font-medium truncate max-w-[120px] md:max-w-none">
             {courseName}
           </p>
@@ -1232,7 +1232,7 @@ export function Exam() {
         </div>
 
         <div className="text-right">
-          <p className="text-[10px] text-slate-500">
+          <p className="text-xs text-slate-500">
             {t("exam.answeredOfTotal", { answered: answeredCount, total: totalQuestions })}
           </p>
         </div>
@@ -1299,7 +1299,7 @@ export function Exam() {
         {showConfirm && (
           <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50">
             <div className="grp-modal mx-4">
-              <h3 className="text-lg font-bold mb-2" style={{ color: "var(--text)" }}>{t("exam.confirmTitle")}</h3>
+              <h3 className="text-xl font-bold mb-2" style={{ color: "var(--text)" }}>{t("exam.confirmTitle")}</h3>
               <div className="sp-dim text-sm space-y-1 mb-5">
                 <p>
                   {t("exam.confirmAnsweredPrefix")}{" "}
@@ -1340,12 +1340,12 @@ export function Exam() {
             <div className="max-w-2xl mx-auto">
               {currentItem ? (
               <>
-              <p className="text-[10px] text-slate-500 mb-3 uppercase tracking-wide">
+              <p className="text-xs text-slate-500 mb-3 uppercase tracking-wide">
                 {t("exam.questionLabel", { n: currentIdx + 1, total: totalQuestions })}
               </p>
 
               <div className="sp-card mb-5">
-                <p className="leading-relaxed text-[15px]" style={{ color: "var(--text)" }}>
+                <p className="leading-relaxed text-base" style={{ color: "var(--text)" }}>
                   <MathText text={currentItem.content} />
                 </p>
                 <QuestionImage imageUrl={currentItem.image_url} />
@@ -1374,11 +1374,11 @@ export function Exam() {
               </>
               ) : currentOpen ? (
                 <>
-                  <p className="text-[10px] text-slate-500 mb-3 uppercase tracking-wide">
+                  <p className="text-xs text-slate-500 mb-3 uppercase tracking-wide">
                     {t("exam.openLabel", { n: openIdx + 1, total: openQuestions.length })}
                   </p>
                   <div className="sp-card mb-4">
-                    <p className="leading-relaxed text-[15px]" style={{ color: "var(--text)" }}>
+                    <p className="leading-relaxed text-base" style={{ color: "var(--text)" }}>
                       <MathText text={currentOpen.statement} />
                     </p>
                   </div>
@@ -1403,7 +1403,7 @@ export function Exam() {
                     <>
                       {currentOpen.code && (
                         <div className="mb-3 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-center">
-                          <p className="text-[11px] text-amber-200">{t("exam.sheetCodeLabel")}</p>
+                          <p className="text-xs text-amber-200">{t("exam.sheetCodeLabel")}</p>
                           <p
                             className="font-mono text-2xl tracking-widest text-amber-100"
                             aria-label={t("exam.sheetCodeAria", { code: currentOpen.code })}

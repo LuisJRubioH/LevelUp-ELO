@@ -49,7 +49,7 @@ export function RouteStepBar({ courseId }: { courseId: string }) {
     <section className="sp-card space-y-2" data-testid="route-step-bar" aria-live="polite">
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className="sp-mute text-[11px] uppercase tracking-wider">
+          <p className="sp-mute text-xs uppercase tracking-wider">
             {t("courseMap.route.stepBarEyebrow", { unit: step.unit_title })}
           </p>
           <h2 style={{ margin: 0, fontSize: 16, fontWeight: 600, color: "var(--text)" }}>{step.title}</h2>

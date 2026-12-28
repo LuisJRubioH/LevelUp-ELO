@@ -61,7 +61,7 @@ test.describe("Spec 004 · nombres visibles", () => {
     await injectAuth(page);
     await page.goto("/student/league");
     await page.locator("select.pv-select").selectOption("calculo");
-    await page.getByRole("button", { name: "Buscar rival →" }).click();
+    await page.getByRole("button", { name: "Buscar rival" }).click();
 
     await expect(page.getByText("Laura Gómez").first()).toBeVisible();
   });

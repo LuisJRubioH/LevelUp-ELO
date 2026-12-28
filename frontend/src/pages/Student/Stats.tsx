@@ -345,7 +345,7 @@ export function Stats() {
       <div className="sp-card">
         <div className="flex items-baseline justify-between mb-3">
           <h3 style={{ margin: 0 }}>{t("stats.examHistory")}</h3>
-          <p className="sp-mute text-[10px] italic">{t("stats.examNoElo")}</p>
+          <p className="sp-mute text-xs italic">{t("stats.examNoElo")}</p>
         </div>
         {safeExamHistory.length === 0 ? (
           <p className="sp-empty-text">{t("stats.noExams")}</p>
@@ -364,7 +364,7 @@ export function Stats() {
                     <p className="text-xs font-medium truncate" style={{ color: "var(--text)" }}>
                       {session.course_name || session.course_id}
                     </p>
-                    <p className="sp-mute text-[10px]">{session.created_at}</p>
+                    <p className="sp-mute text-xs">{session.created_at}</p>
                   </div>
                   <span className={`text-sm font-semibold ${scoreColor} tabular-nums`}>
                     {session.correct_count}/{session.n_questions}

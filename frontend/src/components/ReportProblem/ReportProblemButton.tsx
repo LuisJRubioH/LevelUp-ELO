@@ -65,7 +65,7 @@ export function ReportProblemButton() {
       <button
         ref={triggerRef}
         onClick={() => setOpen(true)}
-        className="w-full text-left text-xs text-slate-500 hover:text-slate-200 transition-colors"
+        className="report-problem w-full text-left text-xs text-slate-500 hover:text-slate-200 transition-colors"
         aria-haspopup="dialog"
         aria-expanded={open}
       >

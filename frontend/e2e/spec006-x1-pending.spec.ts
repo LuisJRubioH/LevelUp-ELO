@@ -71,7 +71,7 @@ test.describe("Examen — asignados y preguntas retiradas", () => {
     const assigned = page.getByRole("region", { name: "Exámenes asignados" });
     await expect(assigned.getByText("Parcial de límites")).toBeVisible();
     await assigned.getByRole("button", { name: /Parcial de límites/ }).click();
-    await page.getByRole("button", { name: "Iniciar examen →" }).click();
+    await page.getByRole("button", { name: "Iniciar examen" }).click();
 
     await expect(page.getByText("Pregunta uno")).toBeVisible();
     expect(starts[0].postDataJSON()).toMatchObject({ course_id: "calculo", template_id: 7 });
@@ -85,7 +85,7 @@ test.describe("Examen — asignados y preguntas retiradas", () => {
     await page.goto("/student/exam?course=calculo&n=2&t=15");
     await expect(page.getByText("Pregunta uno")).toBeVisible();
     await page.getByRole("button", { name: "A", exact: true }).click();
-    await page.getByRole("button", { name: "Siguiente →" }).click();
+    await page.getByRole("button", { name: "Siguiente", exact: true }).click();
     await expect(page.getByText("Pregunta dos")).toBeVisible();
     await page.getByRole("button", { name: "B", exact: true }).click();
     await page.getByRole("button", { name: "Finalizar examen" }).click();

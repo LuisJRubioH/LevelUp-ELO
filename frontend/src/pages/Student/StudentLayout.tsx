@@ -21,15 +21,17 @@ import { CourseRail } from "../../components/Course/CourseRail";
 import { resetClientAccountState } from "../../lib/accountCleanup";
 import { useSideDrawer } from "../../hooks/useSideDrawer";
 import { MobileBar } from "../../components/Layout/MobileBar";
+import { NavIcon, type NavIconName } from "../../components/Layout/NavIcon";
 import "../Teacher/TeacherConsole.css";
+import "./StudentShell.css";
 
 const NAV = [
-  { path: "/student", label: "shell.studentPractice", ic: "🎯" },
-  { path: "/student/courses", label: "shell.studentCourses", ic: "📚" },
-  { path: "/student/stats", label: "shell.studentProgress", ic: "📈" },
-  { path: "/student/league", label: "shell.studentLeague", ic: "⚔️" },
-  { path: "/student/exam", label: "shell.studentExams", ic: "📋" },
-  { path: "/student/feedback", label: "KatIA", ic: "💬", raw: true },
+  { path: "/student", label: "shell.studentPractice", ic: "practice" },
+  { path: "/student/courses", label: "shell.studentCourses", ic: "courses" },
+  { path: "/student/stats", label: "shell.studentProgress", ic: "progress" },
+  { path: "/student/league", label: "shell.studentLeague", ic: "league" },
+  { path: "/student/exam", label: "shell.studentExams", ic: "exams" },
+  { path: "/student/feedback", label: "KatIA", ic: "katia", raw: true },
 ];
 const MOB = [NAV[0], NAV[1], NAV[2], NAV[3], NAV[5]];
 // Spec 008 FR-137: con una materia abierta, «Mapa» toma el lugar de la Liga en la barra de abajo.
@@ -75,7 +77,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
   };
 
   return (
-    <div className="lue-tc">
+    <div className="lue-tc lue-student">
       <MobileBar home="/student" open={menuOpen} onOpen={() => setMenuOpen(true)} />
       {menuOpen && <div className="tc-scrim" aria-hidden="true" onClick={() => setMenuOpen(false)} />}
       <aside id="tc-side" className={"tc-side" + (menuOpen ? " open" : "")} onClick={closeOnLink}>
@@ -99,7 +101,9 @@ export function StudentLayout({ children }: { children: ReactNode }) {
         <nav className="tc-nav">
           {NAV.map((n) => (
             <Link key={n.path} to={n.path} className={"nav-item" + (location.pathname === n.path ? " on" : "")}>
-              <span className="ic">{n.ic}</span>
+              <span className="ic" aria-hidden="true">
+                <NavIcon name={n.ic as NavIconName} />
+              </span>
               {navLabel(n)}
             </Link>
           ))}
@@ -108,7 +112,9 @@ export function StudentLayout({ children }: { children: ReactNode }) {
               to={`/student/course/${courseId}/map`}
               className={"nav-item" + (onMap ? " on" : "")}
             >
-              <span className="ic">🗺️</span>
+              <span className="ic" aria-hidden="true">
+                <NavIcon name="map" />
+              </span>
               {t("shell.studentMap")}
             </Link>
           )}
@@ -122,7 +128,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
               <b>{ownName}</b>
               <span>
                 <span className="role">{t("shell.roleStudent")}</span>
-                {user?.education_level ? ` · ${user.education_level}` : ""}
+                {user?.education_level ? <span className="lvl">{user.education_level}</span> : null}
               </span>
             </div>
           </div>
@@ -162,7 +168,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
         {(courseId ? MOB_WITH_MAP : MOB).map((n) => (
           <Link key={n.path} to={n.path} className={location.pathname === n.path ? "on" : ""}>
             <span className="ic" aria-hidden="true">
-              {n.ic}
+              <NavIcon name={n.ic as NavIconName} />
             </span>
             <span>{navLabel(n)}</span>
           </Link>
@@ -172,7 +178,7 @@ export function StudentLayout({ children }: { children: ReactNode }) {
         {courseId && (
           <Link to={`/student/course/${courseId}/map`} className={onMap ? "on" : ""}>
             <span className="ic" aria-hidden="true">
-              🗺️
+              <NavIcon name="map" />
             </span>
             <span>{t("shell.studentMap")}</span>
           </Link>
