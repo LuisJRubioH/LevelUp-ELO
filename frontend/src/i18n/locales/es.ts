@@ -296,6 +296,10 @@ const es = {
       close: "Cerrar",
       free: "En cada unidad, un paso se abre cuando completas el anterior. Toca el cartel de una unidad para ver su escena.",
       seeScene: "Ver la escena",
+      // Spec 008 UR (FR-146, FR-147): el botón al paso actual y el índice de unidades.
+      continue: "Continuar mi ruta",
+      units: "Unidades",
+      unitsAria: "Unidades del curso",
       sceneAria: "Escena de la unidad {{n}}",
       opensAfter: "Se abre al completar «{{step}}».",
       portalBefore: "Antes de entrar",

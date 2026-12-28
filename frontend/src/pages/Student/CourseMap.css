@@ -8,8 +8,11 @@
   --canvas: #0a0a0f; --surface: #12121a; --surface-2: #16161f; --surface-3: #1d1d29;
   --border: rgba(255,255,255,.08); --border-strong: rgba(255,255,255,.15);
   --text: #f3f4f8; --dim: #a9b0c0; --mute: #6b7280;
-  --accent: #8b5cf6; --accent-soft: #a78bfa; --accent-2: #2dd4bf; --accent-2-soft: #7eead8; --gold: #ffd700;
-  --glow-a: rgba(139,92,246,.42);
+  /* Spec 008 FR-145: un solo acento, el violeta de la marca (#6C63FF, DESIGN.md), como la página
+     pública; el turquesa que hacía de segundo acento pasa al violeta claro del mismo tono. */
+  --accent: #6c63ff; --accent-soft: #a78bfa; --accent-2: #a78bfa; --accent-2-soft: #c4b5fd; --gold: #ffd700;
+  --accent-strong: #5b52e6;
+  --glow-a: rgba(108,99,255,.42);
   --font-body: "Inter", system-ui, sans-serif;
   --font-display: "Poppins", "Inter", sans-serif;
   --font-pixel: "Press Start 2P", monospace;
@@ -29,7 +32,9 @@
 html.light .lue-map {
   --canvas: #f4f6fb; --surface: #ffffff; --surface-2: #f7f9fc; --surface-3: #eef1f8;
   --border: rgba(15,23,42,.10); --border-strong: rgba(15,23,42,.17);
-  --text: #10162a; --dim: #4a5568; --mute: #8a93a6; --glow-a: rgba(139,92,246,.18);
+  --text: #10162a; --dim: #4a5568; --mute: #8a93a6; --glow-a: rgba(108,99,255,.18);
+  /* sobre fondo claro, el violeta del acento en su tono oscuro, para que el texto se lea */
+  --accent-2: #4f46e5; --accent-2-soft: #6c63ff;
 }
 .lue-map * { box-sizing: border-box; }
 
@@ -70,7 +75,8 @@ html.light .lue-map {
    unidad (10.°, 11.°, Álgebra básica) pintan encima sus franjas (.lm-band,
    mapBackgrounds.tsx). El sendero SVG de perlas (.lm-trail) va encima de todo
    para marcar el avance. */
-.lue-map .lm-stage { position: relative; overflow: hidden; padding: 8px 0 40px; }
+/* overflow: clip (no hidden) para que «Continuar mi ruta» pueda quedarse pegado abajo (FR-146). */
+.lue-map .lm-stage { position: relative; overflow: clip; padding: 8px 0 40px; }
 .lue-map .lm-stage::before {
   content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
   background: url("/mapa/m-g-oscuro.webp") center top / 402px auto repeat-y;
@@ -112,7 +118,8 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 .lue-map .trail-ribbon { fill: none; stroke: color-mix(in srgb, var(--mute) 24%, transparent); stroke-width: 16; stroke-linecap: round; }
 .lue-map .trail-stones { fill: none; stroke-linecap: round; stroke-dasharray: 0.5 26; stroke-width: 13; }
 .lue-map .trail-stones.upcoming { stroke: color-mix(in srgb, var(--mute) 50%, transparent); }
-.lue-map .trail-stones.traveled { stroke: var(--accent-2); filter: drop-shadow(0 0 5px color-mix(in srgb, var(--accent-2) 55%, transparent)); }
+/* FR-145: el tramo recorrido es una línea violeta sólida; lo que falta sigue punteado. */
+.lue-map .trail-stones.traveled { stroke: var(--accent-2); stroke-dasharray: none; stroke-width: 7; filter: drop-shadow(0 0 5px color-mix(in srgb, var(--accent-2) 55%, transparent)); }
 
 /* ---------- LAYER 3 — nodos ---------- */
 .lue-map .map-nodes { position: absolute; inset: 0; z-index: 3; }
@@ -295,7 +302,7 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
   background: var(--surface-3); color: var(--text); border: 1px solid var(--border-strong);
 }
 .lue-map .lm-sheet-btn svg { width: 18px; height: 18px; }
-.lue-map .lm-sheet-btn.primary { background: var(--accent-2); color: #06201c; border-color: transparent; }
+.lue-map .lm-sheet-btn.primary { background: var(--accent-strong); color: #fff; border-color: transparent; }
 .lue-map .lm-sheet-btn.ghost { flex-basis: 100%; background: transparent; border-color: transparent; color: var(--dim); min-height: 38px; }
 .lue-map .lm-sheet-btn:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 
@@ -382,3 +389,79 @@ html.light .lue-map .lm-stage::before { background-image: url("/mapa/m-g-claro.w
 .lue-map .lm-scene-card.blocked .lm-scene-k { color: var(--mute); }
 .lue-map .lm-scene-t { font-family: var(--font-display); font-weight: 700; font-size: 14px; line-height: 1.25; }
 .lue-map .lm-scene-hint { font-size: 11.5px; line-height: 1.35; color: var(--mute); }
+
+/* ============================================================ ÍNDICE, CONTINUAR Y HOJA AL LADO
+   Spec 008 delivery UR (boceto de la ruta, 2026-12-27). */
+/* FR-147: las unidades, siempre a la vista. Celular: una fila arriba; pantalla ancha: columna. */
+.lue-map .lm-route-body { position: relative; z-index: 1; }
+.lue-map .lm-units {
+  display: flex; gap: 8px; overflow-x: auto; padding: 4px 16px 12px; margin-bottom: 4px;
+  scrollbar-width: thin;
+}
+.lue-map .lm-units-k { display: none; font-size: 12px; font-weight: 600; color: var(--mute); padding-left: 4px; }
+.lue-map .lm-uidx {
+  flex: none; display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 6px 10px 6px 6px;
+  border-radius: 14px; border: 1px solid var(--border); background: color-mix(in srgb, var(--surface) 88%, transparent);
+  color: var(--text); font: inherit; text-align: left; cursor: pointer;
+}
+.lue-map .lm-uidx:hover { border-color: var(--accent-2); }
+.lue-map .lm-uidx:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.lue-map .lm-uidx-n {
+  flex: none; width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center;
+  font-family: var(--font-display); font-weight: 700; font-size: 14px; background: var(--surface-3); color: var(--dim);
+}
+.lue-map .lm-uidx-t { display: none; font-size: 14px; font-weight: 600; line-height: 1.3; }
+.lue-map .lm-uidx.here { border-color: color-mix(in srgb, var(--accent-2) 55%, var(--border)); background: color-mix(in srgb, var(--accent) 16%, var(--surface)); }
+.lue-map .lm-uidx.here .lm-uidx-n { background: var(--accent-strong); color: #fff; }
+.lue-map .lm-uidx.here .lm-uidx-t { display: block; max-width: 220px; }
+@media (min-width: 1100px) {
+  .lue-map .lm-route-body { display: grid; grid-template-columns: 240px minmax(0, 1fr); align-items: start; }
+  .lue-map .lm-units {
+    position: sticky; top: 96px; flex-direction: column; overflow: visible; padding: 8px 16px; margin: 0;
+  }
+  .lue-map .lm-units-k { display: block; }
+  .lue-map .lm-uidx { width: 100%; }
+  /* el mapa a la izquierda de su columna, para que la hoja del paso quepa a su derecha (FR-148) */
+  .lue-map .lm-route-body .lm-canvas { grid-column: 2; margin-inline: 24px auto; }
+  .lue-map .lm-uidx-t { display: block; max-width: 168px; color: var(--dim); }
+  .lue-map .lm-uidx.here .lm-uidx-t { color: var(--text); max-width: 168px; }
+  /* el fondo general, el brillo, la portada y la nota siguen al mapa, en la misma columna */
+  .lue-map .lm-stage::before {
+    background-position: 264px top;
+    -webkit-mask-image: linear-gradient(90deg, transparent 260px, #000 297px, #000 633px, transparent 670px);
+            mask-image: linear-gradient(90deg, transparent 260px, #000 297px, #000 633px, transparent 670px);
+  }
+  .lue-map .lm-stage::after { left: 465px; }
+  .lue-map .lm-cover { max-width: 434px; margin-inline: 248px auto; }
+  .lue-map .lm-route-note { margin-inline: 295px auto; }
+  .lue-map .lm-stage .lm-continue { justify-content: flex-start; padding-left: 465px; }
+  .lue-map .lm-stage .lm-continue-btn { transform: translateX(-50%); }
+}
+
+/* FR-146: «Continuar mi ruta», pegado abajo mientras se recorre el mapa (sobre la barra del celular). */
+.lue-map .lm-continue {
+  position: sticky; bottom: 20px; z-index: 6; display: flex; justify-content: center;
+  margin-top: 8px; pointer-events: none;
+}
+/* En el celular la página entera se desplaza, así que el botón va fijo sobre la barra de abajo. */
+@media (max-width: 1024px) {
+  .lue-map .lm-continue { position: fixed; left: 0; right: 0; bottom: calc(76px + env(safe-area-inset-bottom)); margin: 0; }
+  .lue-map .lm-stage { padding-bottom: 88px; }
+}
+.lue-map .lm-continue-btn {
+  pointer-events: auto; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px;
+  border-radius: 999px; border: 1px solid var(--border-strong); cursor: pointer;
+  background: color-mix(in srgb, var(--surface) 94%, transparent); color: var(--text);
+  font-family: var(--font-display); font-weight: 700; font-size: 16px;
+  box-shadow: 0 12px 30px -10px rgba(0,0,0,.55);
+}
+.lue-map .lm-continue-btn svg { width: 18px; height: 18px; color: var(--accent); }
+.lue-map .lm-continue-btn:hover { border-color: var(--accent-2); }
+.lue-map .lm-continue-btn:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; }
+
+/* FR-148: en pantalla ancha la hoja de un paso se abre al lado del paso, sin tapar el mapa. */
+.lm-sheet-scrim.side { background: transparent; align-items: flex-start; justify-content: flex-start; }
+.lue-map .lm-sheet.side {
+  position: fixed; max-height: calc(100vh - 88px); border-radius: 22px; border-bottom: 1px solid var(--border-strong);
+  box-shadow: 0 22px 48px -18px rgba(0,0,0,.65);
+}

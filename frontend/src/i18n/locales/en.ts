@@ -298,6 +298,10 @@ const en: TranslationKeys = {
       close: "Close",
       free: "In each unit, a step opens when you finish the one before it. Tap a unit's banner to see its scene.",
       seeScene: "See the scene",
+      // Spec 008 UR (FR-146, FR-147): the button to the current step and the units index.
+      continue: "Continue my route",
+      units: "Units",
+      unitsAria: "Course units",
       sceneAria: "Unit {{n}} scene",
       opensAfter: "Opens when you finish «{{step}}».",
       portalBefore: "Before you go in",

@@ -124,6 +124,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UR** | The route as in the sketch (the team's teacher, 2026-12-27: «Pasarlo al código», after approving the Claude Design sketch drawn from a course platform she recorded): the travelled stretch in solid brand violet and the rest dotted, «Continuar mi ruta» kept at the bottom, an index of the units always in view, the step's sheet beside the map on a wide screen, and KatIA's simplified cat on the button that opens her chat. Course cards with route progress wait on the courses list carrying that progress | closed |
 | **UE** | The route and lessons in class (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): the route scrolls to the current step, a locked step says what opens it and «back» leaves the map for the courses; a lesson that could not be marked read says so and stays | closed |
 | **UC** | The screens before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): practising a route step names the step, its answers and how it is completed, leads back to the route without closing the session and, when the step is done, says so and offers the next open step; a reload keeps the practice; with a course open the phone's bottom bar carries «Mapa»; entering a route course with its diagnostic done opens the route | closed |
 | **A** | As-is pins: the validator's checks, the bank content tests, a failed sync releasing the database, duplicate ids resolved alike on both engines, a map change resyncing, the calibrator loaded once, the retired repository methods staying gone | closed |
@@ -1102,6 +1103,23 @@ map, answer items of one step, open a unit's banner.
 
 ### Functional Requirements
 
+Delivery UR — the route as in the sketch:
+
+- **FR-145** [CHANGE]: The route map shall use the one brand accent (violet #6C63FF and its light
+  tone); the travelled stretch of the trail shall be a solid line in that violet and the stretch
+  still to walk a dotted one; the primary button of a step's sheet shall be violet with white text.
+- **FR-146** [NEW]: While the route has a current step, a «Continuar mi ruta» button shall stay at
+  the bottom of the screen (above the phone's bottom bar) and take the student to the current step,
+  moving focus to it; with no current step the button shall not show.
+- **FR-147** [NEW]: The route shall show an index of its units, always in view on a wide screen
+  and as a row above the map on a phone; the current step's unit shall be marked, each entry shall
+  be named by its unit's number and title, and choosing one shall take the student to its banner.
+- **FR-148** [CHANGE]: On a screen 1100 px wide or more, the sheet of a step opened from the trail
+  shall open beside the map, at the step's height, without covering the map; on a narrower screen,
+  or with no room beside the map, it shall open as before.
+- **FR-149** [CHANGE]: The button that opens KatIA's chat from the course's drawer shall carry her
+  simplified icon (the white cat on the brand's violet square), not her picture.
+
 Delivery UE — the route and lessons in class:
 
 - **FR-143** [CHANGE]: The 10.° and 11.° route shall open scrolled to the student's current step; a
@@ -1849,6 +1867,11 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-145 | UR | `frontend/e2e/route-map-design.spec.ts › el tramo recorrido va en violeta sólido y lo que falta, punteado (FR-145)` |
+| FR-146 | UR | `frontend/e2e/route-map-design.spec.ts › «Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)`<br>`frontend/e2e/route-map-design.spec.ts › sin paso actual no aparece «Continuar mi ruta» (FR-146)` |
+| FR-147 | UR | `frontend/e2e/route-map-design.spec.ts › el índice de unidades marca la del paso actual y lleva a cada cartel (FR-147)` |
+| FR-148 | UR | `frontend/e2e/route-map-design.spec.ts › en pantalla ancha la hoja del paso se abre al lado del mapa; en el celular, abajo (FR-148)` |
+| FR-149 | UR | `frontend/e2e/route-map-design.spec.ts › el botón para hablar con KatIA lleva la gata simplificada (FR-149)` |
 | FR-143 | UE | `frontend/e2e/student-functions.spec.ts › abre en el paso actual y un paso bloqueado dice qué lo abre (FR-143)`<br>`frontend/e2e/student-functions.spec.ts › «Volver» deja el mapa y va a las materias, sin volver al mismo mapa (FR-143)` |
 | FR-144 | UE | `frontend/e2e/student-functions.spec.ts › si no se pudo marcar leída, lo dice y no se va (FR-144)`<br>`frontend/e2e/route-map.spec.ts › «Terminé la lección» marca la lección leída y vuelve al mapa (spec 008 FR-097)` |
 | FR-135 | UC | `frontend/e2e/class-screens.spec.ts › la práctica de un paso dice qué paso es y vuelve a la ruta sin salir de la materia (FR-135)`<br>`frontend/e2e/class-screens.spec.ts › al completar el paso avisa y ofrece el siguiente (FR-135)` |
