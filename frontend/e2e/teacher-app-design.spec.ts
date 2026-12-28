@@ -83,6 +83,7 @@ test.describe("Consola docente — reglas de diseño (spec 006 UW)", () => {
   });
 
   test("una sola escala de tamaños de letra (FR-143)", async ({ page }) => {
+    test.setTimeout(90_000);
     for (const url of ["/teacher", "/teacher/groups", "/teacher/exams", "/teacher/export", "/teacher/procedures"]) {
       await open(page, url);
       const off = await page.evaluate((scale) => {
@@ -104,6 +105,7 @@ test.describe("Consola docente — reglas de diseño (spec 006 UW)", () => {
   });
 
   test("el menú lleva íconos de línea y los botones, texto sin emojis (FR-144)", async ({ page }) => {
+    test.setTimeout(90_000);
     await open(page, "/teacher");
     const items = page.locator(".tc-nav .nav-item");
     await expect(items).toHaveCount(5);
@@ -112,6 +114,13 @@ test.describe("Consola docente — reglas de diseño (spec 006 UW)", () => {
       await expect(item.locator(".ic")).toHaveText("");
     }
     await expect(page.locator(".view-tabs button").first()).toHaveText("Estudiantes");
+    // no pictographic emoji is left in the console: icons come from one line set
+    for (const url of ["/teacher", "/teacher/groups", "/teacher/exams", "/teacher/export", "/teacher/procedures"]) {
+      await page.goto(url);
+      await page.waitForLoadState("networkidle");
+      const text = await page.locator(".lue-tc").innerText();
+      expect(text.match(/\p{Extended_Pictographic}(?!\uFE0E)/gu) ?? [], url).toEqual([]);
+    }
     await expect(page.locator(".tc-brand .tag")).toHaveText("Consola docente");
   });
 

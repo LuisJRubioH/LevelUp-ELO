@@ -12,6 +12,7 @@ import {
   type RecordFormat,
 } from "../../api/teacher";
 import { STATUS_LABEL } from "../../lib/classification";
+import { Icon } from "../../components/ui/Icon";
 
 
 function score(value: number | null): string {
@@ -56,7 +57,7 @@ export function ClassificationDrawer({
         <div className="gd-head">
           <div className="gd-htop">
             <span className="gd-ic" style={{ background: "var(--accent)" }}>
-              🏅
+              <Icon name="medal" size={22} />
             </span>
             <button className="gd-x" onClick={onClose} aria-label="Cerrar">
               ✕

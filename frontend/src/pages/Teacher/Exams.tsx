@@ -6,6 +6,7 @@
  * asignaciones con ventana de tiempo) se conserva intacta.
  */
 
+import { Icon } from "../../components/ui/Icon";
 import { useEffect, useMemo, useState } from "react";
 import { MathText } from "../../components/Math/MathContent";
 import { OpenAnswersDrawer } from "./OpenAnswersDrawer";
@@ -65,7 +66,7 @@ function ExamResultsDrawer({ template, onClose }: { template: ExamTemplate; onCl
         <div className="gd-head">
           <div className="gd-htop">
             <span className="gd-ic" style={{ background: "var(--accent)" }}>
-              📊
+              <Icon name="chart" size={22} />
             </span>
             <button className="gd-x" onClick={onClose} aria-label="Cerrar">
               ✕
@@ -731,7 +732,7 @@ export function TeacherExams() {
           ) : templates.length === 0 ? (
             <div className="panel">
               <div className="empty">
-                <div className="em-ic">📋</div>
+                <div className="em-ic"><Icon name="exams" size={30} /></div>
                 <p>No hay exámenes en este curso. Crea el primero.</p>
               </div>
             </div>
@@ -1159,7 +1160,7 @@ export function TeacherExams() {
                   {assignments.map((a) => (
                     <div className="ex-assign-row" key={a.id}>
                       <div>
-                        <div className="ar-b">👥 {a.group_name}</div>
+                        <div className="ar-b inline-flex items-center gap-1.5"><Icon name="groups" size={16} /> {a.group_name}</div>
                         <div className="ar-when">
                           {fmtDT(a.starts_at)} · hasta {fmtDT(a.ends_at)}
                         </div>

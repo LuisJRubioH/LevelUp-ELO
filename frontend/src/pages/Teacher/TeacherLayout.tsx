@@ -25,6 +25,7 @@ import { MobileBar } from "../../components/Layout/MobileBar";
 import "./TeacherConsole.css";
 import { OwnApiKeyInput } from "../../components/OwnApiKeyInput";
 import { NavIcon, type NavIconName } from "../../components/Layout/NavIcon";
+import { Icon } from "../../components/ui/Icon";
 
 const NAV = [
   { path: "/teacher", label: "nav.dashboard", ic: "dashboard" },
@@ -129,16 +130,18 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
               <b>{user?.display_name || user?.username}</b>
               <span>
                 <span className="role">{t("shell.roleTeacher")}</span>
-                {user?.education_level ? ` · ${user.education_level}` : ""}
+                {user?.education_level ? <span className="lvl">{user.education_level}</span> : null}
               </span>
             </div>
           </div>
           <div className="tc-toggles">
             <button className="tc-tog" onClick={toggleTheme}>
+              <Icon name={theme === "light" ? "moon" : "sun"} size={16} />
               {theme === "light" ? t("shell.darkMode") : t("shell.lightMode")}
             </button>
             <button className="tc-tog" onClick={toggleLang}>
-              🌐 {lang.toUpperCase()}
+              <Icon name="globe" size={16} />
+              {lang.toUpperCase()}
             </button>
           </div>
           {/* Spec 004 FR-026: el propio usuario cambia su contraseña. */}

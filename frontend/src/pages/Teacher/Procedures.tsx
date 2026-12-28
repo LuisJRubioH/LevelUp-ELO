@@ -13,6 +13,7 @@ import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { teacherApi, type GradeResult, type PendingProcedure } from "../../api/teacher";
 import { ApiError } from "../../api/client";
 import { MathText } from "../../components/Math/MathContent";
+import { Icon } from "../../components/ui/Icon";
 
 const AVAS = [
   "linear-gradient(140deg,#8b5cf6,#6366f1)",
@@ -149,7 +150,7 @@ function ProcedureDetail({
     <div className="proc-detail">
       <div className="pd-head">
         <div className="pd-htop">
-          <span className="pd-chip">📝 {proc.item_id}</span>
+          <span className="pd-chip inline-flex items-center gap-1.5"><Icon name="procedures" size={14} /> {proc.item_id}</span>
           <span className="pd-when">{proc.created_at.slice(0, 10)}</span>
         </div>
         <div className="pd-who">
@@ -323,7 +324,7 @@ export function TeacherProcedures() {
     return (
       <div className="tc-soon">
         <div className="box" role="alert">
-          <div className="em-ic">⚠️</div>
+          <div className="em-ic"><Icon name="alert" size={30} /></div>
           <h2>No pudimos cargar los procedimientos</h2>
           <p>Revisa tu conexión e inténtalo de nuevo.</p>
           <button type="button" className="btn-pri" onClick={() => refetch()}>
@@ -352,7 +353,7 @@ export function TeacherProcedures() {
       {procedures.length === 0 ? (
         <div className="panel">
           <div className="empty">
-            <div className="em-ic">✅</div>
+            <div className="em-ic"><Icon name="check" size={30} /></div>
             <p>No hay procedimientos pendientes de revisión. ¡Al día!</p>
           </div>
         </div>
@@ -388,7 +389,7 @@ export function TeacherProcedures() {
           ) : (
             <div className="proc-detail empty">
               <div>
-                <div className="em-ic">📝</div>
+                <div className="em-ic"><Icon name="procedures" size={30} /></div>
                 <p>Selecciona un envío de la cola para revisarlo.</p>
               </div>
             </div>

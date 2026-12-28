@@ -968,7 +968,9 @@ Delivery UW — the console with the design rules:
 - **FR-143** [CHANGE]: The console's text shall use one type scale: 12, 14, 16, 20, 24 and 30 px,
   40 px only for big figures, and 8 or 10 px for the pixel font.
 - **FR-144** [CHANGE]: The console's menu shall carry one set of line icons, not emojis; its tabs'
-  and buttons' text shall carry no emoji or symbol in front; its tag shall read «Consola docente».
+  and buttons' text shall carry no emoji or symbol in front; no pictographic emoji shall remain in
+  the console (figures, podium, drawers, empty states, switches): each takes an icon of that set,
+  and a warning sign is drawn as text in the text's colour; its tag shall read «Consola docente».
 - **FR-145** [CHANGE]: The console's menu links and switches, tabs, period filters, group chips,
   sort list and row buttons shall be at least 44 px.
 

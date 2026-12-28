@@ -8,6 +8,7 @@
 
 import { useEffect, useState } from "react";
 import { teacherApi, type RecordFormat } from "../../api/teacher";
+import { Icon } from "../../components/ui/Icon";
 
 type Fmt = "csv" | "xlsx";
 
@@ -113,12 +114,12 @@ export function TeacherExport() {
         <span className="xp-lbl">Formato</span>
         <div className="xp-formats">
           <button className={"xp-fmt" + (fmt === "csv" ? " on" : "")} onClick={() => setFmt("csv")}>
-            <span className="xpf-ic">📄</span>
+            <span className="xpf-ic"><Icon name="file" size={22} /></span>
             <b>CSV</b>
             <span className="xpf-note">Tabla única de intentos. Ideal para hojas de cálculo.</span>
           </button>
           <button className={"xp-fmt" + (fmt === "xlsx" ? " on" : "")} onClick={() => setFmt("xlsx")}>
-            <span className="xpf-ic">📊</span>
+            <span className="xpf-ic"><Icon name="chart" size={22} /></span>
             <b>Excel (XLSX)</b>
             <span className="xpf-note">Libro completo con varias hojas de datos.</span>
           </button>
