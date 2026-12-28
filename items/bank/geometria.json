@@ -635,7 +635,7 @@
     {
         "id": "S59-869d318d13",
         "content": "Con 8 cubos pequeños como éste. se puede armar un cubo mediano como éste. Y con 8 cubos medianos se puede armar un cubo grande como éste. Observa la torre que armó Andrea. Para construir esta torre, Andrea utilizó exactamente",
-        "difficulty": 700,
+        "difficulty": 900,
         "topic": "Geometría",
         "options": [
             "6 cubos grandes.",
@@ -2754,7 +2754,7 @@
     {
         "id": "S59-7915e439a8",
         "content": "El cuadrado 1 tiene 8 unidades de perímetro. La medida del lado de un cuadrado cuyo perímetro es la mitad del perímetro del cuadrado 1 es",
-        "difficulty": 1000,
+        "difficulty": 800,
         "topic": "Geometría",
         "options": [
             "la mitad de la medida del lado del cuadrado 1.",

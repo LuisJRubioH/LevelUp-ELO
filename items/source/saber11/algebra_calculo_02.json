@@ -304,7 +304,7 @@
         "$80000$ pesos; hay que promediar 30 y 10 y aplicar un único descuento del $20\\,\\%$."
       ],
       "correct_option": "$63000$ pesos; en el paso 2 se debe descontar el $10\\,\\%$ de 70000, es decir, 7000.",
-      "difficulty": 1300,
+      "difficulty": 1050,
       "competencia": "argumentacion",
       "contexto": "personal",
       "generico": true,

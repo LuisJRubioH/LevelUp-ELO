@@ -122,7 +122,7 @@
     {
         "id": "ES10-S11-0291f25048",
         "content": "De $40$ familias, $22$ tienen bicicleta, $17$ motocicleta y $9$ ambas. ¿Cuántas no tienen ninguno de esos dos vehículos?",
-        "difficulty": 1100,
+        "difficulty": 900,
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "unión, complemento y diagramas de Venn",
         "options": [

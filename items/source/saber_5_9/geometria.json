@@ -506,7 +506,7 @@
                 "83 cubos pequeños."
             ],
             "correct_option": "83 cubos pequeños.",
-            "difficulty": 700,
+            "difficulty": 900,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario B, pregunta 35 (BAS-5-011-35)",
             "image": "BAS-5-011-35.webp"
@@ -2271,7 +2271,7 @@
                 "el cuádruplo de la medida del lado del cuadrado 1."
             ],
             "correct_option": "la mitad de la medida del lado del cuadrado 1.",
-            "difficulty": 1000,
+            "difficulty": 800,
             "demanda": "argumentacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 39 (BAS-9-007-39)"
         },

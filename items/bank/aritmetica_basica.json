@@ -330,7 +330,7 @@
         "difficulty": 720,
         "topic": "Aritmética Básica",
         "options": [
-            "$\\frac{6}{20}$",
+            "$\\frac{15}{8}$",
             "$\\frac{5}{9}$",
             "$\\frac{3}{10}$",
             "$\\frac{1}{2}$"
@@ -346,7 +346,7 @@
             "$\\frac{5}{2}$",
             "$\\frac{5}{18}$",
             "$\\frac{3}{5}$",
-            "$\\frac{15}{6}$"
+            "$\\frac{2}{5}$"
         ],
         "correct_option": "$\\frac{5}{2}$"
     },
@@ -1431,7 +1431,7 @@
     {
         "id": "S59-d23a0de966",
         "content": "Pedro tenía algunos dulces guardados, se comió la mitad y regaló 2. Ahora tiene 4 dulces. ¿Cuántos dulces tenía guardados Pedro?",
-        "difficulty": 600,
+        "difficulty": 750,
         "topic": "Aritmética Básica",
         "options": [
             "6",
