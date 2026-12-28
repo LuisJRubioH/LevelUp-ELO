@@ -54,7 +54,7 @@
         "$\\frac{5}{7}$"
       ],
       "correct_option": "$\\frac75$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$\\frac52$": "Olvida el helado que ya tenía Kima",
         "$1$": "Cree que quedan iguales",
@@ -327,7 +327,7 @@
         "$7^{2026}-3$"
       ],
       "correct_option": "$7^{2026}$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$7^{2027}$": "Cree que el del medio es la suma",
         "$7^{2020}$": "Resta 7 al exponente",
@@ -390,7 +390,7 @@
         "$211$"
       ],
       "correct_option": "$191$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$210$": "Suma de 1 a 20",
         "$190$": "Olvida el término inicial",

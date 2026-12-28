@@ -348,7 +348,7 @@
         "$-100$"
       ],
       "correct_option": "$-50$",
-      "difficulty": 1100,
+      "difficulty": 1250,
       "distractores": {
         "$50$": "Obtiene el valor correcto con el signo cambiado",
         "$5050$": "Suma todos los números sin tener en cuenta los signos",
@@ -453,7 +453,7 @@
         "$2$"
       ],
       "correct_option": "$4000$",
-      "difficulty": 1050,
+      "difficulty": 1200,
       "distractores": {
         "$4$": "Resta las bases y eleva al cuadrado",
         "$2000$": "Multiplica la diferencia de las bases por mil",

@@ -54,7 +54,7 @@
         "$3$"
       ],
       "correct_option": "$15$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$12$": "Deja por fuera el grupo de cifras 2, 2, 3",
         "$18$": "Cuenta 6 ordenaciones también para 2, 2, 3",
@@ -180,7 +180,7 @@
         "$180$"
       ],
       "correct_option": "$170$",
-      "difficulty": 1000,
+      "difficulty": 1150,
       "distractores": {
         "$190$": "Cuenta también los lados",
         "$340$": "No divide entre 2 al contar cada diagonal",
@@ -285,7 +285,7 @@
         "$243$"
       ],
       "correct_option": "$252$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$648$": "Cuenta los que no tienen ningún 5",
         "$270$": "Suma los que tienen un 5 en cada posición sin quitar repetidos",
@@ -327,7 +327,7 @@
         "$9$"
       ],
       "correct_option": "$17$",
-      "difficulty": 1100,
+      "difficulty": 1200,
       "distractores": {
         "$3$": "Supone que las primeras que salen son rojas",
         "$15$": "Saca todas las no rojas y solo una roja",
@@ -369,7 +369,7 @@
         "$13$"
       ],
       "correct_option": "$25$",
-      "difficulty": 1000,
+      "difficulty": 1200,
       "distractores": {
         "$24$": "Calcula el caso con 2 personas por mes y no añade una",
         "$36$": "Multiplica 12 por 3",
@@ -411,7 +411,7 @@
         "$5$"
       ],
       "correct_option": "$7$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$6$": "Divide 50 entre 8 y redondea hacia abajo",
         "$8$": "Divide 50 entre 7 y redondea hacia arriba",

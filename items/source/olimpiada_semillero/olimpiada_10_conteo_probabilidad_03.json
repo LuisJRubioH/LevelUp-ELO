@@ -75,7 +75,7 @@
         "$15$"
       ],
       "correct_option": "$30$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$24$": "Factoriza 720 como 2^3 · 3^2 · 10",
         "$7$": "Suma los exponentes 4 + 2 + 1",
@@ -327,7 +327,7 @@
         "$12$"
       ],
       "correct_option": "$3$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$2$": "Divide 35 entre 12 y toma la parte entera",
         "$4$": "Redondea 35 entre 12 hacia arriba dos veces",
@@ -390,7 +390,7 @@
         "$8$"
       ],
       "correct_option": "$10$",
-      "difficulty": 1100,
+      "difficulty": 1200,
       "distractores": {
         "$3$": "Piensa que tres colores obligan a tres bolas",
         "$4$": "Toma una de cada color más una",

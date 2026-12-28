@@ -33,7 +33,7 @@
         "$161$ m²"
       ],
       "correct_option": "$221$ m²",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$225$ m²": "Usa un cuadrado de lado 15, que no es primo",
         "$209$ m²": "Elige los primos 11 y 19 sin probar 13 y 17",
@@ -180,7 +180,7 @@
         "$48$"
       ],
       "correct_option": "$63$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$45$": "Usa la razón 2:5 sin elevarla al cuadrado",
         "$12$": "Da el área del triángulo pequeño ADE",

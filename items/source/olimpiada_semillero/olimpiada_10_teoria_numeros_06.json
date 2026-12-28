@@ -222,7 +222,7 @@
         "$13$"
       ],
       "correct_option": "$37$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$11$": "Olvida que 13 es primo",
         "$29$": "Cree que 31 no es primo",
@@ -285,7 +285,7 @@
         "$22$"
       ],
       "correct_option": "$11$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$1$": "Toma 23 y 76 como extremos",
         "$77$": "Da el mayor número sin potencia",
@@ -390,7 +390,7 @@
         "$1$"
       ],
       "correct_option": "$4$",
-      "difficulty": 1000,
+      "difficulty": 1150,
       "distractores": {
         "$9$": "Cuenta todos los múltiplos de 6",
         "$3$": "Olvida contar el número 48",
