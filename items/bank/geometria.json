@@ -2250,17 +2250,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-005-50.webp"
     },
     {
-        "id": "S59-218c94b2b8",
+        "id": "S59-aa65a2f6f2",
         "content": "¿Cuál es el área de la región sombreada?",
         "difficulty": 800,
         "topic": "Geometría",
         "options": [
-            "4 L2",
-            "2 L2",
-            "L2(4 - p)",
-            "L2 (2 - p)"
+            "$4L^{2}$",
+            "$2L^{2}$",
+            "$L^{2}(4-\\pi)$",
+            "$L^{2}(2-\\pi)$"
         ],
-        "correct_option": "L2(4 - p)",
+        "correct_option": "$L^{2}(4-\\pi)$",
         "tags": [
             "Modelación",
             "Saber 9.º"
@@ -2268,8 +2268,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-005-51.webp"
     },
     {
-        "id": "S59-0e01a68875",
-        "content": "La medida m (en grados) de cualquier ángulo de polígono regular de n lados puede deter180º (n-2) . minarse usando la expresión $m = n$ ¿Cuál es la medida m de uno de los ángulos de un polígono regular de 15 lados?",
+        "id": "S59-7ec3cd3c46",
+        "content": "La medida m (en grados) de cualquier ángulo de un polígono regular de n lados puede determinarse usando la expresión $m = \\frac{180^{\\circ}(n-2)}{n}$. ¿Cuál es la medida m de uno de los ángulos de un polígono regular de 15 lados?",
         "difficulty": 900,
         "topic": "Geometría",
         "options": [
@@ -2663,13 +2663,13 @@
         "image_url": "items/assets/saber_5_9/BAS-9-007-20.webp"
     },
     {
-        "id": "S59-99835a5a28",
-        "content": "Un depósito de agua que tiene una superficie rectangular de 15 $m^{2}$ y una altura de 100 cm va a desocuparse utilizando una bomba que extrae 1.000 litros de agua por segundo. ¿Cuánto tiempo tardará en desocuparse el depósito?",
+        "id": "S59-e6988695af",
+        "content": "Un depósito de agua que tiene una superficie rectangular de 15 $m^{2}$ y una altura de 100 cm va a desocuparse utilizando una bomba que extrae 1.000 litros de agua por segundo ($1\\ \\mathrm{m}^{3}$ = 1.000 litros). ¿Cuánto tiempo tardará en desocuparse el depósito?",
         "difficulty": 900,
         "topic": "Geometría",
         "options": [
             "0,15 segundos.",
-            "1,5 segundos. 1 $\\mathrm{m}^{3}$ = 1.000 litros",
+            "1,5 segundos.",
             "15 segundos.",
             "150 segundos."
         ],
@@ -3003,17 +3003,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-008-17.webp"
     },
     {
-        "id": "S59-5dd02b7f39",
-        "content": "En la figura, las rectas h y j son paralelas, y los triángulos LPR y OPS son congruentes. M N j L R S O h Figura P Con la información anterior NO es correcto afirmar que",
+        "id": "S59-38db6ec91f",
+        "content": "En la figura, las rectas h y j son paralelas, y los triángulos LPR y OPS son congruentes. Con la información anterior NO es correcto afirmar que",
         "difficulty": 900,
         "topic": "Geometría",
         "options": [
-            "= . PM PN",
-            "RP = SO. PM PR",
-            "= . PN PS",
-            "MR = NS."
+            "$\\frac{PR}{PM} = \\frac{PS}{PN}$",
+            "$RP = SO$",
+            "$\\frac{PM}{PN} = \\frac{PR}{PS}$",
+            "$MR = NS$"
         ],
-        "correct_option": "RP = SO. PM PR",
+        "correct_option": "$RP = SO$",
         "tags": [
             "Argumentación",
             "Saber 9.º"
@@ -3093,17 +3093,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-008-39.webp"
     },
     {
-        "id": "S59-869f6b4903",
-        "content": "4 42. En nuestro planeta, la superficie ocupada por los océanos es de aproximadamente 3,6 x $10^{1}$ $m^{2}$ y su profundidad promedio es de 3,7 x $10^{3}$ m. volumen = área superficie x altura ¿Cuál de las siguientes expresiones representa el volumen aproximado, en m³, de agua oceánica en el planeta?",
+        "id": "S59-ea2210b8dd",
+        "content": "En nuestro planeta, la superficie ocupada por los océanos es de aproximadamente $3{,}6\\times10^{14}$ $m^{2}$ y su profundidad promedio es de $3{,}7\\times10^{3}$ m. Volumen = área de la superficie × altura. ¿Cuál de las siguientes expresiones representa el volumen aproximado, en m³, de agua oceánica en el planeta?",
         "difficulty": 1000,
         "topic": "Geometría",
         "options": [
-            "(3,6 x 3,7) x 103",
-            "(3,6 x 3,7) x 106",
-            "(3,6 x 3,7) x 1017",
-            "(3,6 x 3,7) x 1042"
+            "$(3{,}6\\times3{,}7)\\times10^{3}$",
+            "$(3{,}6\\times3{,}7)\\times10^{6}$",
+            "$(3{,}6\\times3{,}7)\\times10^{17}$",
+            "$(3{,}6\\times3{,}7)\\times10^{42}$"
         ],
-        "correct_option": "(3,6 x 3,7) x 1017",
+        "correct_option": "$(3{,}6\\times3{,}7)\\times10^{17}$",
         "tags": [
             "Interpretación",
             "Saber 9.º"
@@ -3467,5 +3467,98 @@
             "Saber 5.º"
         ],
         "image_url": "items/assets/saber_5_9/SABER5-2003-25.webp"
+    },
+    {
+        "id": "S59-0e01a68875",
+        "content": "La medida m (en grados) de cualquier ángulo de polígono regular de n lados puede deter180º (n-2) . minarse usando la expresión $m = n$ ¿Cuál es la medida m de uno de los ángulos de un polígono regular de 15 lados?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "150º",
+            "156º",
+            "165º",
+            "170º"
+        ],
+        "correct_option": "156º",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "retired": true
+    },
+    {
+        "id": "S59-218c94b2b8",
+        "content": "¿Cuál es el área de la región sombreada?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "4 L2",
+            "2 L2",
+            "L2(4 - p)",
+            "L2 (2 - p)"
+        ],
+        "correct_option": "L2(4 - p)",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-51.webp",
+        "retired": true
+    },
+    {
+        "id": "S59-5dd02b7f39",
+        "content": "En la figura, las rectas h y j son paralelas, y los triángulos LPR y OPS son congruentes. M N j L R S O h Figura P Con la información anterior NO es correcto afirmar que",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "= . PM PN",
+            "RP = SO. PM PR",
+            "= . PN PS",
+            "MR = NS."
+        ],
+        "correct_option": "RP = SO. PM PR",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-21.webp",
+        "retired": true
+    },
+    {
+        "id": "S59-869f6b4903",
+        "content": "4 42. En nuestro planeta, la superficie ocupada por los océanos es de aproximadamente 3,6 x $10^{1}$ $m^{2}$ y su profundidad promedio es de 3,7 x $10^{3}$ m. volumen = área superficie x altura ¿Cuál de las siguientes expresiones representa el volumen aproximado, en m³, de agua oceánica en el planeta?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "(3,6 x 3,7) x 103",
+            "(3,6 x 3,7) x 106",
+            "(3,6 x 3,7) x 1017",
+            "(3,6 x 3,7) x 1042"
+        ],
+        "correct_option": "(3,6 x 3,7) x 1017",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "retired": true
+    },
+    {
+        "id": "S59-99835a5a28",
+        "content": "Un depósito de agua que tiene una superficie rectangular de 15 $m^{2}$ y una altura de 100 cm va a desocuparse utilizando una bomba que extrae 1.000 litros de agua por segundo. ¿Cuánto tiempo tardará en desocuparse el depósito?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "0,15 segundos.",
+            "1,5 segundos. 1 $\\mathrm{m}^{3}$ = 1.000 litros",
+            "15 segundos.",
+            "150 segundos."
+        ],
+        "correct_option": "15 segundos.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-22.webp",
+        "retired": true
     }
 ]

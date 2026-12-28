@@ -4473,15 +4473,15 @@
         "image_url": "items/assets/saber_5_9/BAS-5-013-11.webp"
     },
     {
-        "id": "OLI7-S59-7297a31412",
+        "id": "OLI7-S59-94c1ed3a05",
         "content": "Fernando tiene hoy 25.000 pesos. Ayer tenía 13.000 pesos menos de lo que tiene hoy. ¿Cuánto dinero tenía Fernando ayer?",
         "difficulty": 800,
         "topic": "Aritmética Básica",
         "options": [
             "12.000",
-            "13.000 01",
-            "26.000 ill",
-            "38.000 d C"
+            "13.000",
+            "26.000",
+            "38.000"
         ],
         "correct_option": "12.000",
         "tags": [
@@ -5879,5 +5879,23 @@
             "Modelación",
             "Saber 5.º"
         ]
+    },
+    {
+        "id": "OLI7-S59-7297a31412",
+        "content": "Fernando tiene hoy 25.000 pesos. Ayer tenía 13.000 pesos menos de lo que tiene hoy. ¿Cuánto dinero tenía Fernando ayer?",
+        "difficulty": 800,
+        "topic": "Aritmética Básica",
+        "options": [
+            "12.000",
+            "13.000 01",
+            "26.000 ill",
+            "38.000 d C"
+        ],
+        "correct_option": "12.000",
+        "tags": [
+            "Modelación",
+            "Saber 5.º"
+        ],
+        "retired": true
     }
 ]
