@@ -83,7 +83,7 @@
         "Se equivoca: los datos tienen dos modas, $3$ y $5$; la moda siempre es un valor que aparece en los datos"
       ],
       "correct_option": "Se equivoca: los datos tienen dos modas, $3$ y $5$; la moda siempre es un valor que aparece en los datos",
-      "difficulty": 1100,
+      "difficulty": 900,
       "demanda": "argumentacion",
       "distractores": {
         "Tiene razón: cuando hay dos modas se promedian": "moda_promedia_las_modas",
@@ -175,7 +175,7 @@
         "Da igual: en los dos casos sube $0{,}5$, porque son dos notas"
       ],
       "correct_option": "Se equivoca: un punto más en el examen sube la nota final $0{,}6$, y en el taller solo $0{,}4$",
-      "difficulty": 1150,
+      "difficulty": 950,
       "demanda": "argumentacion",
       "distractores": {
         "Tiene razón: un punto más en el taller sube la nota final $0{,}6$": "ponderada_cruza_pesos",
@@ -221,7 +221,7 @@
         "La moda de las tallas vendidas: la talla que más se vende"
       ],
       "correct_option": "La moda de las tallas vendidas: la talla que más se vende",
-      "difficulty": 1100,
+      "difficulty": 850,
       "demanda": "modelacion",
       "distractores": {
         "La media de las tallas vendidas": "media_para_decision_de_categoria",

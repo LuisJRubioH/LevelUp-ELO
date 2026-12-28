@@ -41,7 +41,7 @@
                 "11 - 2"
             ],
             "correct_option": "11 + 2",
-            "difficulty": 800,
+            "difficulty": 600,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 5.º Matemáticas 2009 calendario A, pregunta 36 (BAS-5-010-36)"
         },
@@ -470,7 +470,7 @@
                 "En el paso 4."
             ],
             "correct_option": "En el paso 3.",
-            "difficulty": 1000,
+            "difficulty": 800,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 38 (BAS-9-005-38)"
         },
@@ -675,7 +675,7 @@
                 "15"
             ],
             "correct_option": "10",
-            "difficulty": 900,
+            "difficulty": 700,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 39 (BAS-9-006-39)"
         },
@@ -704,7 +704,7 @@
                 "25"
             ],
             "correct_option": "25",
-            "difficulty": 900,
+            "difficulty": 700,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 46 (BAS-9-006-46)",
             "image": "BAS-9-006-46.webp"
@@ -824,7 +824,7 @@
                 "72 y 144."
             ],
             "correct_option": "48 y 96.",
-            "difficulty": 1000,
+            "difficulty": 850,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 25 (BAS-9-007-25)"
         },
@@ -1199,7 +1199,7 @@
                 "256"
             ],
             "correct_option": "256",
-            "difficulty": 900,
+            "difficulty": 700,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 15 (SABER9-2003-15)",
             "clave": "por resolución",
@@ -1295,7 +1295,7 @@
                 "1 + 2 + 3 + ... + (n -1)"
             ],
             "correct_option": "1 + 2 + 3 + ... + (n -1)",
-            "difficulty": 800,
+            "difficulty": 1000,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 26 (SABER9-2003-26)",
             "clave": "por resolución",

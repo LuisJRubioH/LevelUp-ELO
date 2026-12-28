@@ -37,7 +37,7 @@
         "¿Cuántas horas durmió Ana anoche?"
       ],
       "correct_option": "¿Cuántas horas duermen entre semana los estudiantes de 11.°?",
-      "difficulty": 1000,
+      "difficulty": 800,
       "demanda": "interpretacion",
       "distractores": {
         "¿Cuántas horas durmió Ana anoche?": "pregunta_de_un_solo_dato",
@@ -290,7 +290,7 @@
         "Laura tiene razón: un contraejemplo invalida el estudio"
       ],
       "correct_option": "El estudio describe una tendencia del grupo, no lo que le pasa a cada persona; un caso que no la sigue no la refuta",
-      "difficulty": 1300,
+      "difficulty": 1050,
       "demanda": "argumentacion",
       "distractores": {
         "Laura tiene razón: un contraejemplo invalida el estudio": "contraejemplo_refuta_tendencia",

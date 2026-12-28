@@ -2,7 +2,7 @@
     {
         "id": "ES11-S11-a7fecf5f93",
         "content": "Una encuesta estima un apoyo del $52\\,\\%$ a una propuesta, con margen de error de $3$ puntos porcentuales. Al sumar y restar ese margen a la estimación, ¿qué intervalo se obtiene?",
-        "difficulty": 1100,
+        "difficulty": 850,
         "topic": "Diseño de estudios y estimación",
         "subtopic": "estimación y margen de error",
         "options": [
@@ -105,7 +105,7 @@
     {
         "id": "ES11-S11-ab6172772f",
         "content": "En varios barrios, durante los días más calurosos aumentan tanto la venta de helados como el uso de piscinas. Un estudiante concluye que comprar helado causa que las personas usen piscinas. ¿Por qué no está justificada la conclusión?",
-        "difficulty": 1250,
+        "difficulty": 1050,
         "topic": "Correlación y regresión",
         "subtopic": "recta de regresión y causalidad",
         "options": [
@@ -122,7 +122,7 @@
     {
         "id": "ES11-S11-55a2985c37",
         "content": "Dos sondeos independientes estiman el apoyo a una propuesta: $48\\,\\%$ y $51\\,\\%$, cada uno con margen de $3$ puntos porcentuales. Se afirma que esos resultados por sí solos prueban un aumento real. ¿Qué limita esa conclusión?",
-        "difficulty": 1500,
+        "difficulty": 1250,
         "topic": "Diseño de estudios y estimación",
         "subtopic": "validez de las conclusiones",
         "options": [
@@ -190,7 +190,7 @@
     {
         "id": "ES11-S11-f1c7d0815c",
         "content": "Un municipio tiene 600 hogares en el centro y 400 en la periferia. Se encuestan al azar 60 de cada zona: 18 del centro y 42 de la periferia separan residuos. Si se extrapola por separado la proporción de cada zona, ¿cuántos hogares del municipio se estima que separan residuos?",
-        "difficulty": 1450,
+        "difficulty": 1250,
         "topic": "Diseño de estudios y estimación",
         "subtopic": "estimación y margen de error",
         "options": [
@@ -445,7 +445,7 @@
     {
         "id": "ES11-qpb29",
         "content": "¿De cuántas formas se pueden repartir 5 libros distintos en 3 estantes si solo importa en qué estante queda cada libro (no el orden dentro del estante)?",
-        "difficulty": 1000,
+        "difficulty": 1150,
         "topic": "Técnicas de conteo",
         "subtopic": "permutaciones",
         "options": [
@@ -1244,7 +1244,7 @@
     {
         "id": "ES11-f47bf683fc",
         "content": "Una tabla asigna a $X = 0,\\ 1,\\ 2,\\ 3$ las probabilidades $0{,}2;\\ 0{,}3;\\ 0{,}4;\\ 0{,}2$. Un estudiante dice que es una distribución de probabilidad válida. ¿Qué es correcto?",
-        "difficulty": 1200,
+        "difficulty": 1000,
         "topic": "Probabilidad condicional y variable aleatoria",
         "subtopic": "variable aleatoria y valor esperado",
         "options": [
@@ -2011,7 +2011,7 @@
     {
         "id": "ES11-6aa2dab2c4",
         "content": "¿Cuál de estas es una pregunta estadística, es decir, una que se responde con datos que varían?",
-        "difficulty": 1000,
+        "difficulty": 800,
         "topic": "Diseño de estudios y estimación",
         "subtopic": "diseño de un estudio",
         "options": [
@@ -2198,7 +2198,7 @@
     {
         "id": "ES11-743565f4ed",
         "content": "Un estudio con $2000$ adultos encontró que, en promedio, quienes duermen menos de $6$ horas rinden menos en el trabajo. Laura duerme $5$ horas y es la mejor de su oficina, así que dice que el estudio está mal. ¿Qué es correcto?",
-        "difficulty": 1300,
+        "difficulty": 1050,
         "topic": "Diseño de estudios y estimación",
         "subtopic": "validez de las conclusiones",
         "options": [

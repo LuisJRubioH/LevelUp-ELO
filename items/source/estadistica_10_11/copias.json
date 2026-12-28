@@ -19,12 +19,20 @@
   "S11-1f35d7b88a": {
    "curso": "saber11_matematicas",
    "id_mapa": "E10.C3",
-   "demanda": "argumentacion"
+   "demanda": "argumentacion",
+   "ajustes": {
+    "difficulty": 1000
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): contar cuántos pagos están bajo el promedio dado"
   },
   "S11-20baa5c34a": {
    "curso": "saber11_matematicas",
    "id_mapa": "E10.M4",
-   "demanda": "argumentacion"
+   "demanda": "argumentacion",
+   "ajustes": {
+    "difficulty": 1050
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): 100 a 110 es 10 %; la opción lo explica"
   },
   "S11-255cedb116": {
    "curso": "saber11_matematicas",
@@ -55,7 +63,11 @@
   "S11-55a2985c37": {
    "curso": "saber11_matematicas",
    "id_mapa": "E11.E3",
-   "demanda": "argumentacion"
+   "demanda": "argumentacion",
+   "ajustes": {
+    "difficulty": 1250
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): intervalos que se cruzan; la opción lo explica"
   },
   "S11-5fc80b1e50": {
    "curso": "saber11_matematicas",
@@ -65,12 +77,20 @@
   "S11-6b65cb72fb": {
    "curso": "saber11_matematicas",
    "id_mapa": "E10.M4",
-   "demanda": "argumentacion"
+   "demanda": "argumentacion",
+   "ajustes": {
+    "difficulty": 1000
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): sesgo de selección evidente; distractores absurdos"
   },
   "S11-7090ea17db": {
    "curso": "saber11_matematicas",
    "id_mapa": "E10.D2",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "difficulty": 1050
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): varianza de 1,1,3,3 con la definición dada"
   },
   "S11-71e68a6822": {
    "curso": "saber11_matematicas",
@@ -125,17 +145,29 @@
   "S11-a46cd2cb17": {
    "curso": "saber11_matematicas",
    "id_mapa": "E10.P2",
-   "demanda": "argumentacion"
+   "demanda": "argumentacion",
+   "ajustes": {
+    "difficulty": 900
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): falacia del jugador con opciones claras"
   },
   "S11-a7fecf5f93": {
    "curso": "saber11_matematicas",
    "id_mapa": "E11.E2",
-   "demanda": "interpretacion"
+   "demanda": "interpretacion",
+   "ajustes": {
+    "difficulty": 850
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): sumar y restar 3 puntos a 52 %"
   },
   "S11-ab6172772f": {
    "curso": "saber11_matematicas",
    "id_mapa": "E11.R4",
-   "demanda": "argumentacion"
+   "demanda": "argumentacion",
+   "ajustes": {
+    "difficulty": 1050
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): correlación y causa con tercera variable evidente"
   },
   "S11-b9d420101d": {
    "curso": "saber11_matematicas",
@@ -155,7 +187,11 @@
   "S11-c39a287351": {
    "curso": "saber11_matematicas",
    "id_mapa": "E10.C2",
-   "demanda": "argumentacion"
+   "demanda": "argumentacion",
+   "ajustes": {
+    "difficulty": 1150
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): promedio ponderado de dos grupos"
   },
   "S11-dc9ec61605": {
    "curso": "saber11_matematicas",
@@ -180,7 +216,11 @@
   "S11-f1c7d0815c": {
    "curso": "saber11_matematicas",
    "id_mapa": "E11.E2",
-   "demanda": "modelacion"
+   "demanda": "modelacion",
+   "ajustes": {
+    "difficulty": 1250
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): dos proporciones, cada una por su total"
   },
   "S11-f3ad74c141": {
    "curso": "saber11_matematicas",
@@ -200,7 +240,11 @@
   "S11-fc31704fba": {
    "curso": "saber11_matematicas",
    "id_mapa": "E10.P3",
-   "demanda": "argumentacion"
+   "demanda": "argumentacion",
+   "ajustes": {
+    "difficulty": 1050
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): 26·10·10, principio multiplicativo directo"
   },
   "qpb1": {
    "curso": "probabilidad",
@@ -342,7 +386,11 @@
   "qpb29": {
    "curso": "probabilidad",
    "id_mapa": "E11.T1",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "difficulty": 1150
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): 3^5 contra la trampa 5^3"
   },
   "qpb3": {
    "curso": "probabilidad",
@@ -504,7 +552,11 @@
   "qpb47": {
    "curso": "probabilidad",
    "id_mapa": "E10.P4",
-   "demanda": "rutina"
+   "demanda": "rutina",
+   "ajustes": {
+    "difficulty": 1050
+   },
+   "motivo": "dificultad revisada con rúbrica (2026-12-27): al menos un 6: complemento, con la trampa 4·1/6"
   },
   "qpb48": {
    "curso": "probabilidad",
