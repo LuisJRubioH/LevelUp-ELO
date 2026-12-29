@@ -122,7 +122,10 @@ test.describe("Spec 004 · nombres visibles", () => {
     await page.getByLabel("Nombre de usuario").fill("tomas.r");
     await page.getByLabel("Contraseña", { exact: true }).fill("password123");
     await page.getByLabel("Confirmar contraseña").fill("password123");
-    await page.locator("label.check.terms").click();
+    // Los términos vienen aceptados. Un clic en el centro de la etiqueta los desmarcaba cuando
+    // caía en el texto y no en un enlace, según el ancho de la letra; la prueba solo comprueba
+    // que estén aceptados.
+    await expect(page.locator("label.check.terms input")).toBeChecked();
     await page.getByRole("button", { name: /Crear mi cuenta/ }).click();
 
     await expect.poll(() => bodies.length).toBe(1);
