@@ -2776,8 +2776,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-004-36.webp"
     },
     {
-        "id": "OLI9-S59-81f40cb152",
-        "content": "¿Cuál es la medida del lado del cuadrado 5? xA. 16 xB. 12 xC. 11 xD.",
+        "id": "OLI9-S59-368847d62b",
+        "content": "La figura muestra una secuencia de cuadrados; las medidas de los lados se indican en cada uno. ¿Cuál es la medida del lado del cuadrado 5?",
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
@@ -2794,17 +2794,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-004-39.webp"
     },
     {
-        "id": "OLI9-S59-d575b044fb",
+        "id": "OLI9-S59-085a9bc4d0",
         "content": "¿Cuál es el área del cuadrado 4?",
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
             "$\\frac{4x}{8}$",
             "$\\frac{2x}{64}$",
-            "2 $\\frac{x}{64}$",
-            "2 $\\frac{x}{8}$"
+            "$\\frac{x^{2}}{64}$",
+            "$\\frac{x^{2}}{8}$"
         ],
-        "correct_option": "2 $\\frac{x}{64}$",
+        "correct_option": "$\\frac{x^{2}}{64}$",
         "tags": [
             "Modelación",
             "Saber 9.º"
@@ -2971,8 +2971,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-005-21.webp"
     },
     {
-        "id": "OLI9-S59-f768433ad4",
-        "content": "A continuación se presentan dos gráficas. La gráfica 1 representa la relación entre el costo C, de recubrir un piso utilizando baldosín y el área x del piso. La gráfica 2 representa la relación entre el costo C, de recubrir un piso utilizando mármol y el área x del piso. Costo utilizando baldosín Costo utilizando mármol 70.000 70.000 60.000 60.000 50.000 50.000 40.000 40.000 30.000 30.000 20.000 20.000 10.000 10.000 10 20 30 40 50 10 20 30 40 50 (Metros cuadrados) (Metros cuadrados) Gráfica 1 Gráfica 2 En las dos gráficas se presenta un valor inicial que corresponde al alquiler de algunas máquinas que se utilizan para realizar el trabajo. ¿Cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? I. Para cualquier área es más costoso recubrir en mármol que en baldosín. II. El costo por cada metro cuadrado es mayor cuando se utiliza mármol. III. Recubrir una habitación de 20 metros tiene el mismo costo utilizando mármol o baldosín.",
+        "id": "OLI9-S59-6e2d42a27f",
+        "content": "A continuación se presentan dos gráficas. La gráfica 1 representa la relación entre el costo C, de recubrir un piso utilizando baldosín y el área x del piso. La gráfica 2 representa la relación entre el costo C, de recubrir un piso utilizando mármol y el área x del piso. En las dos gráficas se presenta un valor inicial que corresponde al alquiler de algunas máquinas que se utilizan para realizar el trabajo. ¿Cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? I. Para cualquier área es más costoso recubrir en mármol que en baldosín. II. El costo por cada metro cuadrado es mayor cuando se utiliza mármol. III. Recubrir una habitación de 20 metros tiene el mismo costo utilizando mármol o baldosín.",
         "difficulty": 1000,
         "topic": "Álgebra Básica",
         "options": [
@@ -4114,6 +4114,25 @@
         "retired": true
     },
     {
+        "id": "OLI9-S59-81f40cb152",
+        "content": "¿Cuál es la medida del lado del cuadrado 5? xA. 16 xB. 12 xC. 11 xD.",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{x}{16}$",
+            "$\\frac{x}{12}$",
+            "$\\frac{x}{11}$",
+            "$\\frac{x}{10}$"
+        ],
+        "correct_option": "$\\frac{x}{16}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-39.webp",
+        "retired": true
+    },
+    {
         "id": "OLI9-S59-ba02a9a918",
         "content": "Cuenta una leyenda que un rey pagó al inventor del ajedrez, un grano de maíz por el cuadrado número 1, el doble por el segundo, el doble del segundo por el tercer cuadrado y así sucesivamente. La siguiente ilustración muestra un tablero de ajedrez en el cual se han numerado algunos de sus cuadrados. 1 2 3 4 5 6 7 8 ... 15 64 De acuerdo a la leyenda, ¿cuántos granos de maíz tuvo que pagar el rey, por el cuadrado número 15?",
         "difficulty": 1000,
@@ -4130,6 +4149,25 @@
             "Saber 9.º"
         ],
         "image_url": "items/assets/saber_5_9/BAS-9-005-25.webp",
+        "retired": true
+    },
+    {
+        "id": "OLI9-S59-d575b044fb",
+        "content": "¿Cuál es el área del cuadrado 4?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "$\\frac{4x}{8}$",
+            "$\\frac{2x}{64}$",
+            "2 $\\frac{x}{64}$",
+            "2 $\\frac{x}{8}$"
+        ],
+        "correct_option": "2 $\\frac{x}{64}$",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-40.webp",
         "retired": true
     },
     {
@@ -4186,6 +4224,25 @@
             "Interpretación",
             "Saber 9.º"
         ],
+        "retired": true
+    },
+    {
+        "id": "OLI9-S59-f768433ad4",
+        "content": "A continuación se presentan dos gráficas. La gráfica 1 representa la relación entre el costo C, de recubrir un piso utilizando baldosín y el área x del piso. La gráfica 2 representa la relación entre el costo C, de recubrir un piso utilizando mármol y el área x del piso. Costo utilizando baldosín Costo utilizando mármol 70.000 70.000 60.000 60.000 50.000 50.000 40.000 40.000 30.000 30.000 20.000 20.000 10.000 10.000 10 20 30 40 50 10 20 30 40 50 (Metros cuadrados) (Metros cuadrados) Gráfica 1 Gráfica 2 En las dos gráficas se presenta un valor inicial que corresponde al alquiler de algunas máquinas que se utilizan para realizar el trabajo. ¿Cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? I. Para cualquier área es más costoso recubrir en mármol que en baldosín. II. El costo por cada metro cuadrado es mayor cuando se utiliza mármol. III. Recubrir una habitación de 20 metros tiene el mismo costo utilizando mármol o baldosín.",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "I solamente.",
+            "II solamente.",
+            "I y II solamente.",
+            "II y III solamente."
+        ],
+        "correct_option": "II y III solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-22.webp",
         "retired": true
     }
 ]
