@@ -72,6 +72,7 @@ request that completes a delivery marks it `closed` and fills all its rows.
 
 | Delivery | Content | Order rule | State |
 |---|---|---|---|
+| **VB** | The sign-in screen as in the sketch (the team's teacher, 2026-12-28: after a design critique of entrada, Mis cursos, ruta and práctica she asked «con los cambios que teniamos pendientes, pódemos ir adelantando?», saw a sketch of the entry and route fixes drawn with her course's rule of avoiding redundant texts, and said «Pasarlo al código»): it greets someone who may be new, in words for everyone, says under its title what goes in the user field, and shows no tabs when there is nothing to switch to | — | closed |
 | **UG** | The sign-in and password screens (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): no «Recordarme» that did nothing; the new password says its rule first, can be shown, and a refusal sits above the button | None: screen behaviour only | closed |
 | **UC** | The sign-in screen before class (the team's teacher, 2026-12-23: «Todos», approving the screens review before Oulad is used in class from 2027-01-18): it says what goes in the user field, the phone's keyboard does not alter it, spaces around the user name are ignored, and no Google or Microsoft button is shown while there is no such sign-in | None: screen and request validation only | closed |
 | **LC** | The notification socket stays open through a class (the team's teacher, 2026-12-24: «Preparar PR», after the 40-student load rehearsal): the server reads what the client sends, so the protocol's keepalive is answered and a client that leaves is seen at once | None: one handler | closed |
@@ -550,6 +551,15 @@ The initial import's user story is spec 009's; the stories keep their numbers.
 
 ### Functional Requirements
 
+Delivery VB — the sign-in screen as in the sketch:
+
+- **FR-103** [CHANGE]: The sign-in screen shall greet with «Hola, qué bueno verte» (no «Bienvenido de
+  vuelta», no «Continúa tu ascenso») and say under that title, once, that the user name and the first
+  password are the student's identification number, the user field pointing to that line for screen
+  readers (FR-098's line moves there). With public sign-up closed (FR-003) it shall show no tabs, and
+  on a phone the logo takes their place; its button reads «Entrar» and its link «Olvidé mi
+  contraseña».
+
 Delivery UG — the sign-in and password screens before class:
 
 - **FR-101** [CHANGE]: The sign-in screen shall not offer «Recordarme», which kept nothing.
@@ -559,7 +569,7 @@ Delivery UG — the sign-in and password screens before class:
 
 Delivery UC — the sign-in screen before class:
 
-- **FR-098** [CHANGE]: The sign-in screen shall say under the user field that at school the user
+- **FR-098** [CHANGE]: The sign-in screen shall say under the user field (under its title since FR-103) that at school the user
   name and the first password are the student's identification number; the phone's keyboard shall
   neither capitalise nor correct that field; and the server shall ignore spaces before and after
   the user name. The password is taken as typed.
@@ -822,6 +832,7 @@ scenario. Reuse adequate existing tests; create or strengthen tests where covera
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-103 | VB | `frontend/e2e/entry-route-sketch.spec.ts › la entrada saluda a quien llega por primera vez y dice arriba qué va en el usuario, sin pestañas sueltas (FR-103)`<br>`frontend/e2e/class-screens.spec.ts › dice qué va en el usuario, no lo corrige el teclado y quita los espacios (FR-098)`<br>`frontend/e2e/auth.spec.ts › con el registro público cerrado, login no ofrece crear cuenta (spec 004 US1-AS2, FR-003)` |
 | FR-101 | UG | `frontend/e2e/more-functions.spec.ts › la entrada no ofrece un «Recordarme» que no hace nada (FR-101)` |
 | FR-102 | UG | `frontend/e2e/more-functions.spec.ts › la nueva contraseña dice su regla antes y se puede ver (FR-102)`<br>`frontend/e2e/spec004-passwords.spec.ts › una contraseña temporal se cambia antes de seguir (spec 004 US5-AS1, FR-030)` |
 | FR-098 | UC | `tests/integration/test_spec004_uc_login.py::test_spec004_uc_spaces_around_the_user_name_are_not_part_of_it`<br>`tests/integration/test_spec004_uc_login.py::test_spec004_uc_the_password_is_sent_as_typed`<br>`frontend/e2e/class-screens.spec.ts › dice qué va en el usuario, no lo corrige el teclado y quita los espacios (FR-098)` |

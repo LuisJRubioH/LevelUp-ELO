@@ -1710,7 +1710,7 @@
         ]
     },
     {
-        "id": "S11-5197d7f332",
+        "id": "S11-2f75a35d1e",
         "content": "En la tabla se proporciona información sobre una secuencia de cuadrados construidos con dos tipos de fichas: blancas y negras.\n\n| Número de cuadrado ($n$) | Fichas blancas | Fichas negras | Área total ($a$) |\n|---|---|---|---|\n| 1 | 1 | 2 | $4\\ \\text{cm}^2$ |\n| 2 | 4 | 8 | $16\\ \\text{cm}^2$ |\n| 3 | 9 | 18 | $36\\ \\text{cm}^2$ |\n| 4 | 16 | 32 | $64\\ \\text{cm}^2$ |\n| ⋮ | ⋮ | ⋮ | ⋮ |\n\nUna de las generalizaciones que puede deducirse de la información proporcionada en la tabla es",
         "difficulty": 1350,
         "topic": "Álgebra y cálculo",
@@ -1719,7 +1719,7 @@
             "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado $n$ está dada por la expresión $C(n)=3n^2$.",
             "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado $n$ está dada por la expresión $C_b(n)=(2n)^{n-1}$.",
             "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C(a)=\\frac{4}{3}a$.",
-            "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C_b(a)=\\frac{a}{4\\ \\text{cm}^2}$."
+            "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C_b(a)=\\frac{a}{2\\ \\text{cm}^2}$."
         ],
         "correct_option": "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado $n$ está dada por la expresión $C(n)=3n^2$.",
         "tags": [
@@ -1749,14 +1749,14 @@
         "image_url": "items/assets/saber11/h03029_58.webp"
     },
     {
-        "id": "S11-0abf61ebe2",
+        "id": "S11-a3dc5f364d",
         "content": "Don Juan desea medir el perímetro de una extensión de tierra, pero decide medirla con sus pies. La forma de medir consiste en dar pasos de tal manera que la punta de un pie toque el talón del otro. Parte del punto A bordeando la extensión en el sentido 1, pero cuando llega al punto B decide delegar a su hijo Carlitos, de 8 años, para que continúe con su labor. Carlitos cuenta pasos hasta el punto de salida de su padre (A). En total, Don Juan dio 288 pasos y Carlitos 432 pasos.\n\nDon Juan sabe que 2 pasos suyos equivalen a 3 de Carlitos. Dado este hecho, podemos concluir que",
         "difficulty": 1300,
         "topic": "Álgebra y cálculo",
         "subtopic": "fracciones, razones, decimales y porcentajes",
         "options": [
             "La distancia recorrida por ambos es igual.",
-            "La talla del pie de Carlitos es $\\frac{2}{3}$ de la talla de Don Juan.",
+            "La talla del pie de Carlitos es $\\frac{1}{2}$ de la talla de Don Juan.",
             "La talla del pie de Carlitos es $\\frac{3}{2}$ de la talla de Don Juan.",
             "La distancia recorrida por Carlitos es menor que la recorrida por Don Juan."
         ],
@@ -9690,5 +9690,46 @@
             "Contenido no genérico"
         ],
         "image_url": "items/assets/saber11/geometria_13_05.webp"
+    },
+    {
+        "id": "S11-0abf61ebe2",
+        "content": "Don Juan desea medir el perímetro de una extensión de tierra, pero decide medirla con sus pies. La forma de medir consiste en dar pasos de tal manera que la punta de un pie toque el talón del otro. Parte del punto A bordeando la extensión en el sentido 1, pero cuando llega al punto B decide delegar a su hijo Carlitos, de 8 años, para que continúe con su labor. Carlitos cuenta pasos hasta el punto de salida de su padre (A). En total, Don Juan dio 288 pasos y Carlitos 432 pasos.\n\nDon Juan sabe que 2 pasos suyos equivalen a 3 de Carlitos. Dado este hecho, podemos concluir que",
+        "difficulty": 1300,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "fracciones, razones, decimales y porcentajes",
+        "options": [
+            "La distancia recorrida por ambos es igual.",
+            "La talla del pie de Carlitos es $\\frac{2}{3}$ de la talla de Don Juan.",
+            "La talla del pie de Carlitos es $\\frac{3}{2}$ de la talla de Don Juan.",
+            "La distancia recorrida por Carlitos es menor que la recorrida por Don Juan."
+        ],
+        "correct_option": "La distancia recorrida por ambos es igual.",
+        "tags": [
+            "Argumentación",
+            "Contexto personal",
+            "Contenido genérico"
+        ],
+        "image_url": "items/assets/saber11/h03029_66.webp",
+        "retired": true
+    },
+    {
+        "id": "S11-5197d7f332",
+        "content": "En la tabla se proporciona información sobre una secuencia de cuadrados construidos con dos tipos de fichas: blancas y negras.\n\n| Número de cuadrado ($n$) | Fichas blancas | Fichas negras | Área total ($a$) |\n|---|---|---|---|\n| 1 | 1 | 2 | $4\\ \\text{cm}^2$ |\n| 2 | 4 | 8 | $16\\ \\text{cm}^2$ |\n| 3 | 9 | 18 | $36\\ \\text{cm}^2$ |\n| 4 | 16 | 32 | $64\\ \\text{cm}^2$ |\n| ⋮ | ⋮ | ⋮ | ⋮ |\n\nUna de las generalizaciones que puede deducirse de la información proporcionada en la tabla es",
+        "difficulty": 1350,
+        "topic": "Álgebra y cálculo",
+        "subtopic": "expresiones algebraicas",
+        "options": [
+            "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado $n$ está dada por la expresión $C(n)=3n^2$.",
+            "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado $n$ está dada por la expresión $C_b(n)=(2n)^{n-1}$.",
+            "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C(a)=\\frac{4}{3}a$.",
+            "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C_b(a)=\\frac{a}{4\\ \\text{cm}^2}$."
+        ],
+        "correct_option": "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado $n$ está dada por la expresión $C(n)=3n^2$.",
+        "tags": [
+            "Formulación y ejecución",
+            "Contexto matemático",
+            "Contenido no genérico"
+        ],
+        "retired": true
     }
 ]

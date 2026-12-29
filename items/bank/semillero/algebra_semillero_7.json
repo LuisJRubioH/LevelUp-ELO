@@ -299,7 +299,7 @@
             "$n = \\frac{-1 \\pm \\sqrt{1 + 8S}}{2}$",
             "$n = \\frac{1 \\pm \\sqrt{1 - 8S}}{2}$"
         ],
-        "correct_option": "$n = \\frac{-1 \\pm \\sqrt{1 + 8S}}{2}$",
+        "correct_option": "$n = \\frac{-1 + \\sqrt{1 + 8S}}{2}$",
         "image_url": "",
         "tags": [
             "[Enfoque: Hacer]",

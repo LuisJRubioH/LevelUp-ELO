@@ -71,5 +71,23 @@
             "[General: Resolución de Problemas Aplicados]",
             "[Específica: Medidas de Tendencia y Dispersión]"
         ]
+    },
+    {
+        "id": "Octavo_Estadistica_2016_N2_Q14",
+        "content": "El diagrama de barras muestra las notas que obtuvo un grupo en la primera ronda de las Olimpiadas. La nota mínima para pasar a la segunda fase es 6. ¿Cuál de las siguientes afirmaciones es falsa?",
+        "difficulty": 750,
+        "topic": "Estadística",
+        "options": [
+            "Más de la mitad del grupo pasó a la otra ronda.",
+            "La nota más alta en la evaluación fue 6.",
+            "En el gráfico aparecen 40 alumnos.",
+            "La nota que más se repitió fue 6."
+        ],
+        "correct_option": "La nota más alta en la evaluación fue 6.",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q14.png"
     }
 ]

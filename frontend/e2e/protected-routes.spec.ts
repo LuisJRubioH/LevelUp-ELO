@@ -76,10 +76,10 @@ test.describe("Rutas protegidas — control de roles", () => {
 test.describe("Página de login", () => {
   test("muestra el formulario de login", async ({ page }) => {
     await page.goto("/login");
-    await expect(page.getByRole("heading", { name: /Continúa tu ascenso/i })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Hola, qué bueno verte" })).toBeVisible();
     await expect(page.getByLabel("Usuario o correo")).toBeVisible();
     await expect(page.getByLabel("Contraseña")).toBeVisible();
-    await expect(page.getByRole("button", { name: /Entrar a Oulad/ })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Entrar", exact: true })).toBeVisible();
   });
 
   test("estudiante sin sesión de práctica accede al catálogo", async ({ page }) => {

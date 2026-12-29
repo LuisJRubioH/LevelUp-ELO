@@ -180,6 +180,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **CX** | Extras of Precálculo y cálculo that other schools' 11.° teach and the map left thin (owner, 2026-12-23: «Escríbelas» to the coverage review that found the map covers the school's four periods and the MEN DBA of 11.°, then «Todo aprobado» after reviewing them): 26 new questions written by the planner — 10 on one-sided and trigonometric limits, 5 on implicit differentiation, 5 on higher-order derivatives, 6 on spherical coordinates — on the map's closed lists, every key checked by computation; and four cards (C11.L3, D3, D4, F6) that explain them; no new subtopic and no change to a generator | closed |
 | **DE** | The entry diagnostic of 10.° and 11.° (owner, 2026-12-24: «Las 3», then «Apruebo todas» after reviewing the 24 questions in a sheet, with «cuidado con cortar los =» and «alinear … con respecto al =»): what a student brings from the grade before, 12 questions per course in four «Entrada» areas, three each, every key checked by computation; they are items reserved for a teacher's template (FR-035), so the teacher gives them through «Exámenes» as a practice test, one copy per group, and reads each group's results by question, area and student; the course's map, route, practice and ratings do not change | closed |
 | **VA** | The practice and courses screens as in the sketch (the team's teacher, 2026-12-28: after a design critique of entrada, Mis cursos, ruta and práctica she chose «mostremos la respuesta correcta antes de pasar a la siguiente», asked to see the fixes before any code — «solo con descripcion verbal no es suficiente» — and, after approving the sketch, said «Pasarlo al código»; the correct option itself is spec 001 UZ): the route step bar is one compact row, a route course in «Materias» has one main button, the question card holds only its statement, and a missed answer's card names the correct option in a calm tone, with «Siguiente pregunta» first and «¿Por qué? Pregúntale a KatIA» below; the topic's rating stays as it was | closed |
+| **VB** | The route on the phone as in the sketch (the team's teacher, 2026-12-28: after a design critique of entrada, Mis cursos, ruta and práctica she asked «con los cambios que teniamos pendientes, pódemos ir adelantando?», saw a sketch of the entry and route fixes drawn with her course's rule of avoiding redundant texts, and said «Pasarlo al código»): the course bar stays at the top with the course and its progress, «Continuar mi ruta» is the route's main button over a fading band and the map leaves room at its end, and a locked step no longer repeats under its label what opens it: a tap says which step opens it | closed |
 
 ## Clarifications
 
@@ -1191,6 +1192,18 @@ Delivery UY — signing in, signing up and the lessons with the design rules:
   40 px and its section titles at most 30 px. The five zone colours of the eleven-block lessons
   (explore, build, trap, work, close) keep their code.
 
+Delivery VB — the route on the phone as in the sketch:
+
+- **FR-162** [CHANGE]: On a phone, the route's course bar shall stay at the top of the screen while
+  the map scrolls, with the back button, the course's name and its progress («3 de 10 pasos» and a
+  thin bar); «Continuar mi ruta» (FR-146) shall be the route's main button, in the strong violet with
+  white text, over a band that fades the map behind it, and the map shall leave room at its end so
+  its last step can be scrolled clear of the button.
+- **FR-163** [CHANGE]: A locked step of the route shall not say under its label that it opens when the
+  step before is finished (the lock says it, and the route's note says it once); tapping it shall not
+  open the step (FR-117) but a sheet that names the step before it in its unit («Se abre cuando
+  completes «…».») and offers to go to the student's current step.
+
 Delivery UX — the student app with the design rules:
 
 - **FR-150** [CHANGE]: The student app (its shell, courses, entry, league, card and stats screens)
@@ -1231,7 +1244,7 @@ Delivery UR — the route as in the sketch:
 Delivery UE — the route and lessons in class:
 
 - **FR-143** [CHANGE]: The 10.° and 11.° route shall open scrolled to the student's current step; a
-  locked step shall say, under its label, that it opens when the step before is finished; the map's
+  locked step shall say that it opens when the step before is finished (on a tap since FR-163); the map's
   «back» shall go to the courses screen for a course with a route.
 - **FR-144** [CHANGE]: While a lesson is marked read its buttons shall wait; if the mark fails, the
   screen shall say so and stay on the lesson, so the route's step is never left pending unsaid.
@@ -2018,6 +2031,8 @@ closes their delivery.
 | FR-159 | VA | `frontend/e2e/practice-correct-answer.spec.ts › la barra del paso es una fila: volver, el paso y cinco puntos con «N de 4 aciertos» (FR-159)`<br>`frontend/e2e/class-screens.spec.ts › la práctica de un paso dice qué paso es y vuelve a la ruta sin salir de la materia (FR-135)` |
 | FR-160 | VA | `frontend/e2e/practice-correct-answer.spec.ts › en Materias, una materia con ruta tiene «Continuar mi ruta» y «Practicar libre» (FR-160)`<br>`frontend/e2e/class-screens.spec.ts › con el diagnóstico hecho, entrar a una materia con ruta abre la ruta (FR-138)` |
 | FR-161 | VA | `frontend/e2e/practice-correct-answer.spec.ts › la pregunta lleva solo el enunciado y, tras fallar, «Siguiente pregunta» va antes de «¿Por qué? Pregúntale a KatIA» (FR-161)` |
+| FR-162 | VB | `frontend/e2e/entry-route-sketch.spec.ts › la barra del curso queda arriba con su avance y «Continuar mi ruta» es el botón principal (FR-162)`<br>`frontend/e2e/route-map-design.spec.ts › «Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)` |
+| FR-163 | VB | `frontend/e2e/student-functions.spec.ts › abre en el paso actual y un paso bloqueado dice qué lo abre (FR-143)`<br>`frontend/e2e/route-map.spec.ts › el cartel abre la escena de la unidad y un paso bloqueado no se abre (spec 008 FR-117, FR-119)` |
 | FR-145 | UR | `frontend/e2e/route-map-design.spec.ts › el tramo recorrido va en violeta sólido y lo que falta, punteado (FR-145)` |
 | FR-146 | UR | `frontend/e2e/route-map-design.spec.ts › «Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)`<br>`frontend/e2e/route-map-design.spec.ts › sin paso actual no aparece «Continuar mi ruta» (FR-146)` |
 | FR-147 | UR | `frontend/e2e/route-map-design.spec.ts › el índice de unidades marca la del paso actual y lleva a cada cartel (FR-147)` |

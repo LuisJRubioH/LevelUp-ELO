@@ -333,6 +333,18 @@ jobs:
         run: pnpm exec playwright test
         working-directory: frontend
 
+      - name: Mostrar en el registro cómo quedó la página de cada prueba que falló
+        # error-context.md holds the page's accessibility snapshot at the failure, readable here
+        # without downloading the report.
+        if: failure()
+        run: |
+          find frontend/test-results -name error-context.md -print -exec cat {} \; || true
+          # What each action waited on, plus dialogs, page errors and console lines, from each trace.
+          for z in $(find frontend/test-results -name trace.zip); do
+            echo "== $z"
+            unzip -p "$z" '*.trace' | grep -oE '"type":"(log|console)"[^}]{0,240}|"method":"(dialog|pageError|goto|reload)"[^}]{0,240}' | head -150 || true
+          done
+
       - name: Upload report, traces and screenshots
         if: failure()
         uses: actions/upload-artifact@v4
@@ -472,3 +484,26 @@ jobs:
           DATABASE_SSLMODE: disable
           ADMIN_PASSWORD: testadmin123
           TESTING: "1"
+
+      - name: Mostrar en el registro cómo quedó la página de cada prueba que falló
+        # error-context.md holds the page's accessibility snapshot at the failure, readable here
+        # without downloading the report.
+        if: failure()
+        run: |
+          find frontend/test-results -name error-context.md -print -exec cat {} \; || true
+          # What each action waited on, plus dialogs, page errors and console lines, from each trace.
+          for z in $(find frontend/test-results -name trace.zip); do
+            echo "== $z"
+            unzip -p "$z" '*.trace' | grep -oE '"type":"(log|console)"[^}]{0,240}|"method":"(dialog|pageError|goto|reload)"[^}]{0,240}' | head -150 || true
+          done
+
+      - name: Guardar lo que dejaron las pruebas de Playwright que fallaron
+        # The traceability run keeps its JSON report in a temporary folder; the screenshot, trace
+        # and error of each failing test stay in frontend/test-results.
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trazabilidad-playwright
+          path: frontend/test-results/
+          if-no-files-found: ignore
+          retention-days: 7
