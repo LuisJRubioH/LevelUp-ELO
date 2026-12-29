@@ -3753,11 +3753,12 @@
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]"
         ],
-        "image_url": "items/images/octavo_q15_centro_O.png"
+        "image_url": "items/images/octavo_q15_centro_O.png",
+        "retired": true
     },
     {
         "id": "OLI8-Octavo_Geometria_2012_F1_Q4",
-        "content": "En la siguiente figura las áreas de los cuadrados son 20, 35 y 36. La suma de todas las cuatro áreas de la figura es:",
+        "content": "En la siguiente figura las áreas de tres de los rectángulos son 20, 35 y 36. La suma de todas las cuatro áreas de la figura es:",
         "difficulty": 750,
         "topic": "Geometría",
         "options": [
@@ -3766,7 +3767,7 @@
             "119",
             "154"
         ],
-        "correct_option": "119",
+        "correct_option": "154",
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]"
@@ -3784,7 +3785,7 @@
             "$S_3 = S_2 = S_1 < S_4$",
             "$S_3 < S_2 = S_1 = S_4$"
         ],
-        "correct_option": "$S_3 = S_2 < S_1 = S_4$",
+        "correct_option": "$S_3 < S_2 = S_1 = S_4$",
         "tags": [
             "[Enfoque: Saber]",
             "[General: Inferencia y Deducción Lógica]",
@@ -3794,7 +3795,7 @@
     },
     {
         "id": "OLI8-Octavo_Geometria_2012_F1_Q7",
-        "content": "Al doblar por las líneas se forma un cubo. La cara opuesta a la marcada con r es:",
+        "content": "Al doblar por las líneas se forma un cubo. La cara opuesta a la marcada con x es:",
         "difficulty": 700,
         "topic": "Geometría",
         "options": [
@@ -3862,7 +3863,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "OLI8-Octavo_Geometria_2013_F1_Q18",
@@ -4022,7 +4024,7 @@
             "11",
             "12"
         ],
-        "correct_option": "12",
+        "correct_option": "10",
         "tags": [
             "[Enfoque: Hacer]",
             "[General: Inferencia y Deducción Lógica]"
@@ -4076,7 +4078,7 @@
             "Roger",
             "Norberto"
         ],
-        "correct_option": "Gabriel",
+        "correct_option": "Norberto",
         "tags": [
             "[Enfoque: Saber]",
             "[General: Resolución de Problemas Aplicados]",
@@ -4095,7 +4097,7 @@
             "4",
             "5"
         ],
-        "correct_option": "4",
+        "correct_option": "3",
         "tags": [
             "[Enfoque: Hacer]",
             "[General: Inferencia y Deducción Lógica]"
@@ -6201,8 +6203,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-005-43.webp"
     },
     {
-        "id": "OLI8-S59-5756965784",
-        "content": "¿Cuál o cuáles de las siguientes secuencias es o son progresión(es) aritmética(s)? I. 5, 8, 11, 14, 17... $\\frac{1}{3}$ $\\frac{1}{9}$ $\\frac{1}{27}$ $\\frac{1}{81}$ $\\frac{1}{243}$ II. III. $\\frac{19}{2}$ $\\frac{25}{2}$ $\\frac{31}{2}$ $\\frac{7}{2}$ $\\frac{13}{2}$",
+        "id": "OLI8-S59-0c0b99a7af",
+        "content": "¿Cuál o cuáles de las siguientes secuencias es o son progresión(es) aritmética(s)? I. 5, 8, 11, 14, 17, ...\n\nII. $\\frac{1}{3}$, $\\frac{1}{9}$, $\\frac{1}{27}$, $\\frac{1}{81}$, $\\frac{1}{243}$, ...\n\nIII. $\\frac{7}{2}$, $\\frac{13}{2}$, $\\frac{19}{2}$, $\\frac{25}{2}$, $\\frac{31}{2}$, ...",
         "difficulty": 1000,
         "topic": "Álgebra Básica",
         "options": [
@@ -6344,17 +6346,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-006-21.webp"
     },
     {
-        "id": "OLI8-S59-1f01fe47c9",
+        "id": "OLI8-S59-3b97c41e84",
         "content": "¿Cuál es el resultado de la suma de los términos de la fila 5 ?",
         "difficulty": 800,
         "topic": "Álgebra Básica",
         "options": [
-            "52",
-            "62",
-            "102",
-            "112"
+            "$5^{2}$",
+            "$6^{2}$",
+            "$10^{2}$",
+            "$11^{2}$"
         ],
-        "correct_option": "62",
+        "correct_option": "$6^{2}$",
         "tags": [
             "Modelación",
             "Saber 9.º"
@@ -6398,8 +6400,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-006-34.webp"
     },
     {
-        "id": "OLI8-S59-d79b5f1678",
-        "content": "Cuando en un grupo cada persona abraza a otra del grupo una sola vez, el número total de abrazos, a, se calcula mediante la expresión, donde n es el número de a = $\\frac{n(n-1)}{2}$ personas en el grupo. ¿Cuál es el valor de a para un grupo de 5 personas?",
+        "id": "OLI8-S59-4c38989c22",
+        "content": "Cuando en un grupo cada persona abraza a otra del grupo una sola vez, el número total de abrazos, a, se calcula mediante la expresión $a = \\frac{n(n-1)}{2}$, donde n es el número de personas en el grupo. ¿Cuál es el valor de a para un grupo de 5 personas?",
         "difficulty": 700,
         "topic": "Álgebra Básica",
         "options": [
@@ -6415,17 +6417,17 @@
         ]
     },
     {
-        "id": "OLI8-S59-2247499641",
+        "id": "OLI8-S59-d3f415835b",
         "content": "Con triángulos equiláteros iguales se construyó la siguiente secuencia de paralelogramos. Por ejemplo, el paralelogramo en la posición 1 tiene 2 triángulos equiláteros iguales. Posición 1 Posición 2 Posición 3 ¿Cuántos triángulos equiláteros iguales tiene el paralelogramo correspondiente a la posición n?",
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
-            "n2",
-            "2n2",
-            "2n2 - 4n + 2",
-            "2 (n+1) - 2n + 1"
+            "$n^{2}$",
+            "$2n^{2}$",
+            "$2n^{2} - 4n + 2$",
+            "$2(n+1) - 2n + 1$"
         ],
-        "correct_option": "2n2",
+        "correct_option": "$2n^{2}$",
         "tags": [
             "Modelación",
             "Saber 9.º"
@@ -6523,17 +6525,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-007-13.webp"
     },
     {
-        "id": "OLI8-S59-a6fb807267",
+        "id": "OLI8-S59-7ac64de4fb",
         "content": "En la tabla se presentan las frecuencias en hertz de la nota musical “La”. A menudo se le denomina “nota de afinar”. Se produce un “La de afinar” cuando el aire vibra 440 veces por segundo, es decir, a 440 hertz. Como se ve en la tabla, esta nota se encuentra en la tercera octava. Tabla NOTA: en música, una octava es el intervalo que separa dos sonidos cuyas frecuencias tienen una relación del doble. Para calcular la frecuencia en hertz en la cuarta octava se debe multiplicar 110 con",
         "difficulty": 1000,
         "topic": "Álgebra Básica",
         "options": [
-            "23",
-            "24",
-            "32",
-            "42"
+            "$2^{3}$",
+            "$2^{4}$",
+            "$3^{2}$",
+            "$4^{2}$"
         ],
-        "correct_option": "23",
+        "correct_option": "$2^{3}$",
         "tags": [
             "Modelación",
             "Saber 9.º"
@@ -7168,6 +7170,44 @@
         "image_url": "items/assets/saber_5_9/SABER5-2003-14.webp"
     },
     {
+        "id": "OLI8-S59-1f01fe47c9",
+        "content": "¿Cuál es el resultado de la suma de los términos de la fila 5 ?",
+        "difficulty": 800,
+        "topic": "Álgebra Básica",
+        "options": [
+            "52",
+            "62",
+            "102",
+            "112"
+        ],
+        "correct_option": "62",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-29.webp",
+        "retired": true
+    },
+    {
+        "id": "OLI8-S59-2247499641",
+        "content": "Con triángulos equiláteros iguales se construyó la siguiente secuencia de paralelogramos. Por ejemplo, el paralelogramo en la posición 1 tiene 2 triángulos equiláteros iguales. Posición 1 Posición 2 Posición 3 ¿Cuántos triángulos equiláteros iguales tiene el paralelogramo correspondiente a la posición n?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "n2",
+            "2n2",
+            "2n2 - 4n + 2",
+            "2 (n+1) - 2n + 1"
+        ],
+        "correct_option": "2n2",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-43.webp",
+        "retired": true
+    },
+    {
         "id": "OLI8-S59-256de0fa28",
         "content": "Cuando se toma una cantidad m de un medicamento, el organismo tarda un determinado tiempo en eliminarlo progresivamente. t La expresión y = m0,8 permite calcular la cantidad de medicamento y, en miligramos, que queda en el organismo, transcurrido un periodo de tiempo t, en horas, desde que una persona toma el medicamento. t De acuerdo con la información anterior, la expresión $\\frac{1}{2}$ $m = m$ 0,8 permite calcular",
         "difficulty": 900,
@@ -7183,6 +7223,25 @@
             "Modelación",
             "Saber 9.º"
         ],
+        "retired": true
+    },
+    {
+        "id": "OLI8-S59-5756965784",
+        "content": "¿Cuál o cuáles de las siguientes secuencias es o son progresión(es) aritmética(s)? I. 5, 8, 11, 14, 17... $\\frac{1}{3}$ $\\frac{1}{9}$ $\\frac{1}{27}$ $\\frac{1}{81}$ $\\frac{1}{243}$ II. III. $\\frac{19}{2}$ $\\frac{25}{2}$ $\\frac{31}{2}$ $\\frac{7}{2}$ $\\frac{13}{2}$",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "I solamente.",
+            "I y II solamente.",
+            "I y III solamente.",
+            "I, II y III."
+        ],
+        "correct_option": "I y III solamente.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-44.webp",
         "retired": true
     },
     {
@@ -7202,6 +7261,25 @@
             "Saber 9.º"
         ],
         "image_url": "items/assets/saber_5_9/BAS-9-004-39.webp",
+        "retired": true
+    },
+    {
+        "id": "OLI8-S59-a6fb807267",
+        "content": "En la tabla se presentan las frecuencias en hertz de la nota musical “La”. A menudo se le denomina “nota de afinar”. Se produce un “La de afinar” cuando el aire vibra 440 veces por segundo, es decir, a 440 hertz. Como se ve en la tabla, esta nota se encuentra en la tercera octava. Tabla NOTA: en música, una octava es el intervalo que separa dos sonidos cuyas frecuencias tienen una relación del doble. Para calcular la frecuencia en hertz en la cuarta octava se debe multiplicar 110 con",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "23",
+            "24",
+            "32",
+            "42"
+        ],
+        "correct_option": "23",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-19.webp",
         "retired": true
     },
     {
@@ -7240,6 +7318,24 @@
             "Saber 9.º"
         ],
         "image_url": "items/assets/saber_5_9/BAS-9-004-40.webp",
+        "retired": true
+    },
+    {
+        "id": "OLI8-S59-d79b5f1678",
+        "content": "Cuando en un grupo cada persona abraza a otra del grupo una sola vez, el número total de abrazos, a, se calcula mediante la expresión, donde n es el número de a = $\\frac{n(n-1)}{2}$ personas en el grupo. ¿Cuál es el valor de a para un grupo de 5 personas?",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "3",
+            "5",
+            "10",
+            "15"
+        ],
+        "correct_option": "10",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
         "retired": true
     },
     {

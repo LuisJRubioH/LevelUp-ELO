@@ -36,11 +36,12 @@
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]"
         ],
-        "image_url": "items/images/octavo_q15_centro_O.png"
+        "image_url": "items/images/octavo_q15_centro_O.png",
+        "retired": true
     },
     {
         "id": "Octavo_Geometria_2012_F1_Q4",
-        "content": "En la siguiente figura las áreas de los cuadrados son 20, 35 y 36. La suma de todas las cuatro áreas de la figura es:",
+        "content": "En la siguiente figura las áreas de tres de los rectángulos son 20, 35 y 36. La suma de todas las cuatro áreas de la figura es:",
         "difficulty": 750,
         "topic": "Geometría",
         "options": [
@@ -49,7 +50,7 @@
             "119",
             "154"
         ],
-        "correct_option": "119",
+        "correct_option": "154",
         "image_url": "items/images/Octavo_Geometria_2012_F1_Q4.png",
         "tags": [
             "[Enfoque: Hacer]",
@@ -67,7 +68,7 @@
             "$S_3 = S_2 = S_1 < S_4$",
             "$S_3 < S_2 = S_1 = S_4$"
         ],
-        "correct_option": "$S_3 = S_2 < S_1 = S_4$",
+        "correct_option": "$S_3 < S_2 = S_1 = S_4$",
         "image_url": "items/images/Octavo_Geometria_2012_F1_Q6.png",
         "tags": [
             "[Enfoque: Saber]",
@@ -77,7 +78,7 @@
     },
     {
         "id": "Octavo_Geometria_2012_F1_Q7",
-        "content": "Al doblar por las líneas se forma un cubo. La cara opuesta a la marcada con r es:",
+        "content": "Al doblar por las líneas se forma un cubo. La cara opuesta a la marcada con x es:",
         "difficulty": 700,
         "topic": "Geometría",
         "options": [
@@ -145,7 +146,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Octavo_Geometria_2013_F1_Q18",

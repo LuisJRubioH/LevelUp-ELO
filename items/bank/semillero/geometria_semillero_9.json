@@ -124,7 +124,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Noveno_Geometria_2013_F1_Q18",
