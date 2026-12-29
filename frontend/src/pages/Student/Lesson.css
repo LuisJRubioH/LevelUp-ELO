@@ -1,12 +1,14 @@
 .lesson-page {
   --text: #f1f5f9;
   --dim: #a9b0c0;
-  --mute: #6b7280;
+  --mute: #858d9f;
   --surface-2: #12121a;
   --border: rgba(148, 163, 184, .18);
   --border-strong: rgba(148, 163, 184, .34);
   --accent: #6c63ff;
-  --accent-2: #2dd4bf;
+  --accent-soft: #a78bfa;
+  --accent-strong: #5b52e6;
+  --accent-2: #a78bfa;
   --radius: 20px;
   --radius-sm: 12px;
   --font-body: "Inter", system-ui, sans-serif;
@@ -20,12 +22,12 @@
 html.light .lesson-page {
   --text: #10162a;
   --dim: #4a5568;
-  --mute: #717b8f;
+  --mute: #636b7d;
   --surface-2: #ffffff;
   --border: rgba(30, 41, 59, .14);
   --border-strong: rgba(30, 41, 59, .26);
   --accent: #5b52df;
-  --accent-2: #0f8f82;
+  --accent-2: #4f46e5;
 }
 
 .lesson-topbar {
@@ -86,7 +88,7 @@ html.light .lesson-page {
   max-width: 14ch;
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(38px, 6vw, 68px);
+  font-size: clamp(30px, 5vw, 40px);
   line-height: 1.02;
   letter-spacing: -.045em;
   text-wrap: balance;
@@ -96,7 +98,7 @@ html.light .lesson-page {
   max-width: 56ch;
   margin: 24px 0 0;
   color: var(--text);
-  font-size: clamp(17px, 2vw, 20px);
+  font-size: clamp(16px, 2vw, 20px);
   line-height: 1.55;
 }
 
@@ -122,7 +124,7 @@ html.light .lesson-page {
 .level-presentation-header h1 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-size: clamp(30px, 5vw, 40px);
   line-height: 1.04;
   letter-spacing: -0.03em;
   text-wrap: balance;
@@ -132,7 +134,7 @@ html.light .lesson-page {
   margin: 0;
   max-width: 64ch;
   color: var(--dim);
-  font-size: clamp(16px, 2vw, 19px);
+  font-size: clamp(16px, 2vw, 20px);
   line-height: 1.65;
 }
 
@@ -156,7 +158,7 @@ html.light .lesson-page {
     );
   color: var(--accent);
   text-align: center;
-  font: 800 clamp(15px, 2.2vw, 20px)/1.25 var(--font-display);
+  font: 800 clamp(16px, 2.2vw, 20px)/1.25 var(--font-display);
 }
 
 .level-presentation-media img {
@@ -175,7 +177,7 @@ html.light .lesson-page {
   border-radius: var(--radius-sm);
   background: var(--surface-2);
   color: var(--accent-2);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -211,7 +213,7 @@ html.light .lesson-page {
 }
 
 .lesson-dialogue b { color: var(--accent-2); font-size: 12px; }
-.lesson-dialogue p { margin: 4px 0 0; color: var(--text); font-size: 13px; line-height: 1.5; }
+.lesson-dialogue p { margin: 4px 0 0; color: var(--text); font-size: 14px; line-height: 1.5; }
 
 .lesson-disclosures {
   display: grid;
@@ -252,7 +254,7 @@ html.light .lesson-page {
   margin-bottom: 6px;
   color: var(--mute);
   font-family: var(--font-body);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -282,7 +284,7 @@ html.light .lesson-page {
   text-align: center;
   border-radius: var(--radius-sm);
   background: var(--canvas);
-  font-size: clamp(18px, 3vw, 28px);
+  font-size: clamp(20px, 3vw, 30px);
 }
 .lesson-formula .math-rendered {
   display: block;
@@ -307,7 +309,7 @@ html.light .lesson-page {
 }
 .lesson-footer-actions { display: flex; align-items: center; gap: 12px; }
 .lesson-footer span { color: var(--accent-2); font-size: 12px; font-weight: 700; }
-.lesson-footer p { margin: 5px 0 0; color: var(--dim); font-size: 13px; }
+.lesson-footer p { margin: 5px 0 0; color: var(--dim); font-size: 14px; }
 
 .lesson-state {
   min-height: 60dvh;
@@ -325,7 +327,7 @@ html.light .lesson-page {
 .trigger-heading h1 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(36px, 6vw, 64px);
+  font-size: clamp(30px, 5vw, 40px);
   line-height: 1.03;
   letter-spacing: -.045em;
   text-wrap: balance;
@@ -334,7 +336,7 @@ html.light .lesson-page {
   max-width: 62ch;
   margin: 20px 0 0;
   color: var(--dim);
-  font-size: clamp(16px, 2vw, 19px);
+  font-size: clamp(16px, 2vw, 20px);
   line-height: 1.65;
 }
 
@@ -367,7 +369,7 @@ html.light .lesson-page {
 .situation-card > span,
 .trigger-challenge > span {
   color: var(--accent-2);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -381,7 +383,7 @@ html.light .lesson-page {
   padding: 12px;
   border-radius: var(--radius-sm);
   background: var(--canvas);
-  font-size: clamp(21px, 3vw, 28px);
+  font-size: clamp(20px, 3vw, 30px);
 }
 
 .trigger-question {
@@ -401,7 +403,7 @@ html.light .lesson-page {
   padding-top: 8px;
 }
 .trigger-question h2,
-.trigger-challenge h2 { margin: 0 0 20px; font-family: var(--font-display); font-size: clamp(20px, 3vw, 28px); }
+.trigger-challenge h2 { margin: 0 0 20px; font-family: var(--font-display); font-size: clamp(20px, 3vw, 30px); }
 .choice-row { display: flex; flex-wrap: wrap; gap: 10px; }
 .choice-row button,
 .choice-stack button {
@@ -444,7 +446,7 @@ html.light .lesson-page {
 }
 .trigger-challenge h2 { margin-top: 8px; }
 .challenge-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px; }
-.challenge-grid label { display: grid; gap: 8px; color: var(--dim); font-size: 13px; font-weight: 700; }
+.challenge-grid label { display: grid; gap: 8px; color: var(--dim); font-size: 14px; font-weight: 700; }
 .challenge-grid select {
   min-height: 44px;
   padding: 8px 10px;
@@ -460,7 +462,7 @@ html.light .lesson-page {
 .staircase-heading h1 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(38px, 6vw, 66px);
+  font-size: clamp(30px, 5vw, 40px);
   line-height: 1.02;
   letter-spacing: -.05em;
   text-wrap: balance;
@@ -469,7 +471,7 @@ html.light .lesson-page {
   max-width: 64ch;
   margin: 20px 0 0;
   color: var(--dim);
-  font-size: clamp(16px, 2vw, 19px);
+  font-size: clamp(16px, 2vw, 20px);
   line-height: 1.65;
 }
 
@@ -540,7 +542,7 @@ html.light .lesson-page {
   border: 1px solid rgba(248, 250, 252, .42);
   border-radius: 8px;
   outline: 1px solid transparent;
-  background: rgba(45, 212, 191, .08);
+  background: rgba(167, 139, 250, .08);
   box-shadow: 0 0 0 1px rgba(0, 0, 0, .18), inset 0 1px 0 rgba(255, 255, 255, .18);
   cursor: pointer;
   text-shadow: 0 2px 8px rgba(0, 0, 0, .9);
@@ -548,27 +550,27 @@ html.light .lesson-page {
 
 .staircase-hotspots button:hover,
 .staircase-hotspots button:focus-visible {
-  border-color: #2dd4bf;
-  outline-color: rgba(45, 212, 191, .55);
-  background: rgba(45, 212, 191, .13);
+  border-color: var(--accent-2);
+  outline-color: rgba(167, 139, 250, .55);
+  background: rgba(167, 139, 250, .13);
 }
 
 .staircase-hotspots button.active {
-  border-color: #2dd4bf;
-  outline-color: rgba(45, 212, 191, .72);
-  background: rgba(45, 212, 191, .16);
-  box-shadow: 0 0 0 2px rgba(45, 212, 191, .32), 0 0 28px rgba(45, 212, 191, .28);
+  border-color: var(--accent-2);
+  outline-color: rgba(167, 139, 250, .72);
+  background: rgba(167, 139, 250, .16);
+  box-shadow: 0 0 0 2px rgba(167, 139, 250, .32), 0 0 28px rgba(167, 139, 250, .28);
 }
 
 .staircase-hotspots button > span {
   font-family: var(--font-pixel);
-  font-size: 7px;
+  font-size: 8px;
 }
 
 .staircase-hotspots button b {
   overflow: hidden;
   font-family: var(--font-display);
-  font-size: clamp(11px, 1.5vw, 15px);
+  font-size: clamp(12px, 1.5vw, 16px);
   line-height: 1.05;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -576,7 +578,7 @@ html.light .lesson-page {
 
 .staircase-hotspots button small {
   color: #e6fffb;
-  font-size: clamp(10px, 1.4vw, 13px);
+  font-size: clamp(12px, 1.4vw, 14px);
 }
 
 .number-staircase {
@@ -606,10 +608,10 @@ html.light .lesson-page {
 .number-staircase button > span {
   color: var(--mute);
   font-family: var(--font-pixel);
-  font-size: 7px;
+  font-size: 8px;
 }
-.number-staircase button b { font-family: var(--font-display); font-size: 15px; }
-.number-staircase button small { color: var(--dim); font-size: 13px; }
+.number-staircase button b { font-family: var(--font-display); font-size: 16px; }
+.number-staircase button small { color: var(--dim); font-size: 14px; }
 .number-staircase button.active {
   border-color: var(--accent);
   background: color-mix(in srgb, var(--accent) 18%, var(--canvas));
@@ -626,7 +628,7 @@ html.light .lesson-page {
 }
 .step-explanation > span {
   color: var(--accent-2);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: .07em;
   text-transform: uppercase;
@@ -635,7 +637,7 @@ html.light .lesson-page {
   max-width: 18ch;
   margin: 12px 0;
   font-family: var(--font-display);
-  font-size: clamp(24px, 4vw, 38px);
+  font-size: clamp(20px, 3vw, 30px);
   line-height: 1.12;
   text-wrap: balance;
 }
@@ -648,7 +650,7 @@ html.light .lesson-page {
   text-align: center;
   border-radius: var(--radius-sm);
   background: var(--canvas);
-  font-size: clamp(17px, 3vw, 24px);
+  font-size: clamp(16px, 3vw, 24px);
 }
 
 .complex-detour {
@@ -666,14 +668,14 @@ html.light .lesson-page {
   left: -28px;
   top: -22px;
   color: var(--accent-2);
-  font-size: 26px;
+  font-size: 24px;
 }
-.complex-detour > span { color: var(--accent-2); font-size: 10px; font-weight: 800; text-transform: uppercase; }
-.complex-detour h2 { margin: 6px 0; font-family: var(--font-display); font-size: 17px; }
-.complex-detour p { margin: 0; color: var(--dim); font-size: 13px; line-height: 1.55; }
+.complex-detour > span { color: var(--accent-2); font-size: 12px; font-weight: 800; text-transform: uppercase; }
+.complex-detour h2 { margin: 6px 0; font-family: var(--font-display); font-size: 16px; }
+.complex-detour p { margin: 0; color: var(--dim); font-size: 14px; line-height: 1.55; }
 .staircase-question { margin-top: 24px; }
 .trigger-feedback p { margin: 0; }
-.trigger-feedback strong { display: block; margin-top: 7px; color: var(--accent-2); font-size: 13px; }
+.trigger-feedback strong { display: block; margin-top: 7px; color: var(--accent-2); font-size: 14px; }
 .challenge-grid.four { grid-template-columns: repeat(2, 1fr); }
 
 .set-node-scene {
@@ -724,7 +726,7 @@ html.light .lesson-page {
   color: #f8fafc;
   border: 1px solid rgba(248, 250, 252, .36);
   border-radius: 8px;
-  background: rgba(45, 212, 191, .08);
+  background: rgba(167, 139, 250, .08);
   box-shadow: 0 0 0 1px rgba(0, 0, 0, .18), inset 0 1px 0 rgba(255, 255, 255, .16);
   text-shadow: 0 2px 8px rgba(0, 0, 0, .9);
 }
@@ -735,20 +737,20 @@ html.light .lesson-page {
 }
 
 .set-node-static-step.active {
-  border-color: #2dd4bf;
-  background: rgba(45, 212, 191, .16);
-  box-shadow: 0 0 0 2px rgba(45, 212, 191, .28), 0 0 24px rgba(45, 212, 191, .28);
+  border-color: var(--accent-2);
+  background: rgba(167, 139, 250, .16);
+  box-shadow: 0 0 0 2px rgba(167, 139, 250, .28), 0 0 24px rgba(167, 139, 250, .28);
 }
 
 .set-node-static-step small {
   font-family: var(--font-pixel);
-  font-size: 7px;
+  font-size: 8px;
 }
 
 .set-node-static-step b {
   overflow: hidden;
   font-family: var(--font-display);
-  font-size: clamp(11px, 1.5vw, 15px);
+  font-size: clamp(12px, 1.5vw, 16px);
   line-height: 1.05;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -757,7 +759,7 @@ html.light .lesson-page {
 .set-node-static-step em {
   color: #e6fffb;
   font-style: normal;
-  font-size: clamp(10px, 1.4vw, 13px);
+  font-size: clamp(12px, 1.4vw, 14px);
 }
 
 .katia-story-slot {
@@ -820,7 +822,7 @@ html.light .lesson-page {
       color-mix(in srgb, var(--accent-2) 10%, transparent) 0 8px,
       transparent 8px 16px
     );
-  font: 800 clamp(15px, 2.2vw, 20px)/1.25 var(--font-display);
+  font: 800 clamp(16px, 2.2vw, 20px)/1.25 var(--font-display);
 }
 
 .katia-story-copy {
@@ -833,7 +835,7 @@ html.light .lesson-page {
 .set-story-flow article > span,
 .real-line-showcase > div:last-child > span {
   color: var(--accent-2);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -844,7 +846,7 @@ html.light .lesson-page {
 .real-line-showcase h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(24px, 3.2vw, 36px);
+  font-size: clamp(20px, 3vw, 30px);
   line-height: 1.08;
   text-wrap: balance;
 }
@@ -864,7 +866,7 @@ html.light .lesson-page {
   overflow-x: auto;
   border-radius: var(--radius-sm);
   background: color-mix(in srgb, var(--accent) 13%, transparent);
-  font-size: clamp(18px, 2.6vw, 26px);
+  font-size: clamp(20px, 2.6vw, 24px);
 }
 
 .katia-story-formula-line {
@@ -875,15 +877,15 @@ html.light .lesson-page {
   border-radius: var(--radius-sm);
   background: color-mix(in srgb, var(--accent) 10%, transparent);
 }
-.katia-story-formula-line .math-rendered { font-size: clamp(18px, 2.4vw, 24px); }
-.katia-story-formula-line small { color: var(--dim); font-size: 13px; line-height: 1.45; }
+.katia-story-formula-line .math-rendered { font-size: clamp(20px, 2.4vw, 24px); }
+.katia-story-formula-line small { color: var(--dim); font-size: 14px; line-height: 1.45; }
 
 .katia-story-question {
   margin: 4px 0 0;
   padding-left: 16px;
   color: var(--text);
   border-left: 3px solid var(--accent-2);
-  font: 700 17px/1.45 var(--font-display);
+  font: 700 16px/1.45 var(--font-display);
 }
 
 .set-story-flow {
@@ -939,7 +941,7 @@ html.light .lesson-page {
 .set-definition-copy > span:not(.math-rendered),
 .set-base-examples article > span:not(.math-rendered) {
   color: var(--accent-2);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   text-transform: uppercase;
 }
@@ -947,7 +949,7 @@ html.light .lesson-page {
 .set-definition-copy h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(24px, 3vw, 34px);
+  font-size: clamp(20px, 3vw, 30px);
   line-height: 1.08;
 }
 .set-story p,
@@ -976,7 +978,7 @@ html.light .lesson-page {
   padding-left: 16px;
   color: var(--text);
   border-left: 3px solid var(--accent-2);
-  font: 700 18px/1.45 var(--font-display);
+  font: 700 20px/1.45 var(--font-display);
 }
 .set-definition-flow {
   display: grid;
@@ -1021,7 +1023,7 @@ html.light .lesson-page {
 .set-base-examples h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 18px;
+  font-size: 20px;
 }
 .set-base-examples ol {
   margin: 2px 0 0;
@@ -1054,14 +1056,14 @@ html.light .lesson-page {
     padding: 4px 6px;
   }
   .staircase-hotspots button small { display: none; }
-  .staircase-hotspots button b { font-size: clamp(9px, 2.7vw, 12px); }
+  .staircase-hotspots button b { font-size: 12px; }
   .set-node-static-step {
     grid-template-columns: 18px minmax(0, 1fr);
     gap: 5px;
     padding: 4px 6px;
   }
   .set-node-static-step em { display: none; }
-  .set-node-static-step b { font-size: clamp(9px, 2.7vw, 12px); }
+  .set-node-static-step b { font-size: 12px; }
   .katia-story-slot,
   .katia-story-slot.reverse {
     grid-template-columns: 1fr;

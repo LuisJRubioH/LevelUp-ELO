@@ -2,7 +2,7 @@
   --n4-surface: color-mix(in srgb, var(--surface, #12121a) 92%, white 8%);
   --n4-line: color-mix(in srgb, var(--text, #f1f5f9) 14%, transparent);
   --n4-accent: var(--accent, #6c63ff);
-  --n4-teal: #2dd4bf;
+  --n4-teal: var(--accent-2, #a78bfa);
 }
 
 .n4-shell {

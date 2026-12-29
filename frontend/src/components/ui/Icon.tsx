@@ -1,5 +1,5 @@
 /**
- * components/ui/Icon.tsx — El juego de íconos de línea de Oulad (spec 008 FR-152, FR-155)
+ * components/ui/Icon.tsx — El juego de íconos de línea de Oulad (spec 008 FR-152, FR-157)
  * ===================================================================================
  * Un solo juego (trazo de 1,8 sobre 24) en lugar de emojis, que cada teléfono dibuja distinto y
  * que no toman el color del texto. Heredan `currentColor`. Decorativos por defecto (aria-hidden);
@@ -12,7 +12,8 @@ export type IconName =
   | "sun" | "moon" | "globe" | "check" | "x" | "alert" | "search" | "flame" | "bolt"
   | "send" | "camera" | "image" | "refresh" | "sparkle" | "key" | "pen" | "compass"
   | "help" | "pause" | "handshake" | "medal" | "crown" | "student" | "file" | "chart"
-  | "book" | "link" | "steps" | "trophy";
+  | "book" | "link" | "steps" | "trophy"
+  | "lock" | "user" | "mail" | "badge" | "shield" | "target" | "sprout";
 
 const P: Record<IconName, string[]> = {
   practice: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z", "M12 12h.01"],
@@ -55,6 +56,13 @@ const P: Record<IconName, string[]> = {
   book: ["M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5Z", "M13 4h5.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H13Z"],
   link: ["M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1", "M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"],
   steps: ["M9 6h11", "M9 12h11", "M9 18h11", "M4 6h1", "M4 12h1", "M4 18h1"],
+  lock: ["M6 11h12v9H6Z", "M8.5 11V8a3.5 3.5 0 0 1 7 0v3", "M12 15v2"],
+  user: ["M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z", "M4.5 20.5a7.5 7.5 0 0 1 15 0"],
+  mail: ["M4 6.5h16v11H4Z", "M4.5 7l7.5 6 7.5-6"],
+  badge: ["M3.5 6h17v12h-17Z", "M9 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z", "M6 16a3 3 0 0 1 6 0", "M14.5 10h3.5", "M14.5 13.5h3.5"],
+  shield: ["M12 3.5 19 6v5.5c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6Z", "M9 12l2 2 4-4"],
+  target: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Z", "M12 12h.01"],
+  sprout: ["M12 20v-8", "M12 12c0-3.5-2.5-6-6.5-6 0 3.5 2.5 6 6.5 6Z", "M12 14.5c0-3 2-5 5.5-5 0 3-2 5-5.5 5Z", "M8 20h8"],
 };
 
 export function Icon({

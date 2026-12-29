@@ -124,6 +124,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UY** | Signing in, signing up and the lessons with the design rules (the team's teacher, 2026-12-28: «Sigue trabajando en cosas pendientes», the screens the student app's design round left out): one accent (the brand's violet, no turquoise), the small grey text at 4.5:1, one type scale, line icons in place of emojis, 44 px controls and button text without arrows. The lessons' five zone colours keep their code | closed |
 | **UX** | The student app with the design rules (the team's teacher, 2026-12-27: «Preparar la ronda», after the measured review with her course's frontend-design skill): one accent (the brand's violet), the small grey text at 4.5:1, one type scale, line icons in the navigation, 44 px targets and button text without arrows | closed |
 | **UR** | The route as in the sketch (the team's teacher, 2026-12-27: «Pasarlo al código», after approving the Claude Design sketch drawn from a course platform she recorded): the travelled stretch in solid brand violet and the rest dotted, «Continuar mi ruta» kept at the bottom, an index of the units always in view, the step's sheet beside the map on a wide screen, and KatIA's simplified cat on the button that opens her chat. Course cards with route progress wait on the courses list carrying that progress | closed |
 | **UE** | The route and lessons in class (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): the route scrolls to the current step, a locked step says what opens it and «back» leaves the map for the courses; a lesson that could not be marked read says so and stays | closed |
@@ -1104,6 +1105,23 @@ map, answer items of one step, open a unit's banner.
 
 ### Functional Requirements
 
+Delivery UY — signing in, signing up and the lessons with the design rules:
+
+- **FR-155** [CHANGE]: The sign-in, sign-up, change-password and display-name screens shall use one
+  accent, the brand's violet #6C63FF with its light tone, and its strong tone #5B52E6 behind white
+  text (the main button, the chosen language); no turquoise shall remain there; their small grey
+  text shall read at 4.5:1 or more in the dark and the light theme.
+- **FR-156** [CHANGE]: Those screens and the lessons shall use the student app's type scale (FR-151):
+  12, 14, 16, 20, 24 and 30 px, 40 px for a page's title, and 8 or 10 px for the pixel font. A label
+  drawn inside a lesson's picture keeps its size, which follows the picture.
+- **FR-157** [CHANGE]: Those screens shall carry the line icons of FR-152 in place of emojis (the
+  fields, the role and level cards, the teacher notice); every button and field there shall be at
+  least 44 px tall at any width, and the main button's text shall carry no arrow.
+- **FR-158** [CHANGE]: The lessons (the entry lessons, levels two to four and the eleven-block
+  lessons) shall use the brand's violet in place of turquoise; a lesson's title shall be at most
+  40 px and its section titles at most 30 px. The five zone colours of the eleven-block lessons
+  (explore, build, trap, work, close) keep their code.
+
 Delivery UX — the student app with the design rules:
 
 - **FR-150** [CHANGE]: The student app (its shell, courses, entry, league, card and stats screens)
@@ -1888,6 +1906,10 @@ closes their delivery.
 
 | Requirement / Scenario | Delivery | Test |
 |---|---|---|
+| FR-155 | UY | `frontend/e2e/entry-lessons-design.spec.ts › la entrada y el registro llevan un solo acento, el violeta de la marca (FR-155)` |
+| FR-156 | UY | `frontend/e2e/entry-lessons-design.spec.ts › la entrada, el registro y la lección usan una sola escala de letra (FR-156)` |
+| FR-157 | UY | `frontend/e2e/entry-lessons-design.spec.ts › la entrada y el registro llevan íconos de línea, no emojis, y botones de 44 px (FR-157)` |
+| FR-158 | UY | `frontend/e2e/entry-lessons-design.spec.ts › la lección lleva el violeta de la marca y títulos de la escala (FR-158)` |
 | FR-150 | UX | `frontend/e2e/student-app-design.spec.ts › un solo acento: el violeta de la marca, sin turquesa (FR-150)` |
 | FR-151 | UX | `frontend/e2e/student-app-design.spec.ts › una sola escala de tamaños de letra (FR-151)` |
 | FR-152 | UX | `frontend/e2e/student-app-design.spec.ts › la navegación lleva íconos de línea, no emojis (FR-152)` |
