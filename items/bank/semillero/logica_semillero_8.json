@@ -66,7 +66,7 @@
             "11",
             "12"
         ],
-        "correct_option": "12",
+        "correct_option": "10",
         "image_url": "items/images/Octavo_Logica_2012_F1_Q8.png",
         "tags": [
             "[Enfoque: Hacer]",
@@ -120,7 +120,7 @@
             "Roger",
             "Norberto"
         ],
-        "correct_option": "Gabriel",
+        "correct_option": "Norberto",
         "image_url": "items/images/Octavo_Logica_2013_F1_Q14.png",
         "tags": [
             "[Enfoque: Saber]",
@@ -139,7 +139,7 @@
             "4",
             "5"
         ],
-        "correct_option": "4",
+        "correct_option": "3",
         "image_url": "items/images/Octavo_Logica_2013_F2_Q4.png",
         "tags": [
             "[Enfoque: Hacer]",

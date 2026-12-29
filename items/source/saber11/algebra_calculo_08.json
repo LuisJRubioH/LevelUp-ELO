@@ -125,7 +125,7 @@
         "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado $n$ está dada por la expresión $C(n)=3n^2$.",
         "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado $n$ está dada por la expresión $C_b(n)=(2n)^{n-1}$.",
         "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C(a)=\\frac{4}{3}a$.",
-        "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C_b(a)=\\frac{a}{4\\ \\text{cm}^2}$."
+        "La cantidad de fichas blancas empleadas ($C_b$) para la construcción de cualquier cuadrado, en función de su área ($a$), está dada por la expresión $C_b(a)=\\frac{a}{2\\ \\text{cm}^2}$."
       ],
       "correct_option": "La cantidad de fichas blancas y negras empleadas para la construcción de cualquier cuadrado $n$ está dada por la expresión $C(n)=3n^2$.",
       "difficulty": 1350,
@@ -162,7 +162,7 @@
       "content": "Don Juan desea medir el perímetro de una extensión de tierra, pero decide medirla con sus pies. La forma de medir consiste en dar pasos de tal manera que la punta de un pie toque el talón del otro. Parte del punto A bordeando la extensión en el sentido 1, pero cuando llega al punto B decide delegar a su hijo Carlitos, de 8 años, para que continúe con su labor. Carlitos cuenta pasos hasta el punto de salida de su padre (A). En total, Don Juan dio 288 pasos y Carlitos 432 pasos.\n\nDon Juan sabe que 2 pasos suyos equivalen a 3 de Carlitos. Dado este hecho, podemos concluir que",
       "options": [
         "La distancia recorrida por ambos es igual.",
-        "La talla del pie de Carlitos es $\\frac{2}{3}$ de la talla de Don Juan.",
+        "La talla del pie de Carlitos es $\\frac{1}{2}$ de la talla de Don Juan.",
         "La talla del pie de Carlitos es $\\frac{3}{2}$ de la talla de Don Juan.",
         "La distancia recorrida por Carlitos es menor que la recorrida por Don Juan."
       ],

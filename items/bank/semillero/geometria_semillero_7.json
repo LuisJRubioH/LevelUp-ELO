@@ -16,7 +16,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]"
         ],
-        "image_url": "items/images/septimo_q13_superposicion.png"
+        "image_url": "items/images/septimo_q13_superposicion.png",
+        "retired": true
     },
     {
         "id": "gs_7_02",
@@ -54,7 +55,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]",
             "[Enfoque: Saber]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Septimo_Geometria_2012_F1_Q6",
@@ -67,7 +69,7 @@
             "Felipe",
             "Carlos"
         ],
-        "correct_option": "Felipe",
+        "correct_option": "Gonzalo",
         "image_url": "items/images/Septimo_Geometria_2012_F1_Q6.png",
         "tags": [
             "[Enfoque: Hacer]",
@@ -124,7 +126,7 @@
             "11",
             "12"
         ],
-        "correct_option": "12",
+        "correct_option": "11",
         "image_url": "items/images/Septimo_Geometria_2013_F1_Q12.png",
         "tags": [
             "[Enfoque: Hacer]",

@@ -506,7 +506,7 @@
         },
         {
             "grade": "9",
-            "content": "¿Cuál o cuáles de las siguientes secuencias es o son progresión(es) aritmética(s)? I. 5, 8, 11, 14, 17... $\\frac{1}{3}$ $\\frac{1}{9}$ $\\frac{1}{27}$ $\\frac{1}{81}$ $\\frac{1}{243}$ II. III. $\\frac{19}{2}$ $\\frac{25}{2}$ $\\frac{31}{2}$ $\\frac{7}{2}$ $\\frac{13}{2}$",
+            "content": "¿Cuál o cuáles de las siguientes secuencias es o son progresión(es) aritmética(s)? I. 5, 8, 11, 14, 17, ...\n\nII. $\\frac{1}{3}$, $\\frac{1}{9}$, $\\frac{1}{27}$, $\\frac{1}{81}$, $\\frac{1}{243}$, ...\n\nIII. $\\frac{7}{2}$, $\\frac{13}{2}$, $\\frac{19}{2}$, $\\frac{25}{2}$, $\\frac{31}{2}$, ...",
             "options": [
                 "I solamente.",
                 "I y II solamente.",
@@ -627,12 +627,12 @@
             "grade": "9",
             "content": "¿Cuál es el resultado de la suma de los términos de la fila 5 ?",
             "options": [
-                "52",
-                "62",
-                "102",
-                "112"
+                "$5^{2}$",
+                "$6^{2}$",
+                "$10^{2}$",
+                "$11^{2}$"
             ],
-            "correct_option": "62",
+            "correct_option": "$6^{2}$",
             "difficulty": 800,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 29 (BAS-9-006-29)",
@@ -670,7 +670,7 @@
         },
         {
             "grade": "9",
-            "content": "Cuando en un grupo cada persona abraza a otra del grupo una sola vez, el número total de abrazos, a, se calcula mediante la expresión, donde n es el número de a = $\\frac{n(n-1)}{2}$ personas en el grupo. ¿Cuál es el valor de a para un grupo de 5 personas?",
+            "content": "Cuando en un grupo cada persona abraza a otra del grupo una sola vez, el número total de abrazos, a, se calcula mediante la expresión $a = \\frac{n(n-1)}{2}$, donde n es el número de personas en el grupo. ¿Cuál es el valor de a para un grupo de 5 personas?",
             "options": [
                 "3",
                 "5",
@@ -686,12 +686,12 @@
             "grade": "9",
             "content": "Con triángulos equiláteros iguales se construyó la siguiente secuencia de paralelogramos. Por ejemplo, el paralelogramo en la posición 1 tiene 2 triángulos equiláteros iguales. Posición 1 Posición 2 Posición 3 ¿Cuántos triángulos equiláteros iguales tiene el paralelogramo correspondiente a la posición n?",
             "options": [
-                "n2",
-                "2n2",
-                "2n2 - 4n + 2",
-                "2 (n+1) - 2n + 1"
+                "$n^{2}$",
+                "$2n^{2}$",
+                "$2n^{2} - 4n + 2$",
+                "$2(n+1) - 2n + 1$"
             ],
-            "correct_option": "2n2",
+            "correct_option": "$2n^{2}$",
             "difficulty": 900,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 43 (BAS-9-006-43)",
@@ -776,12 +776,12 @@
             "grade": "9",
             "content": "En la tabla se presentan las frecuencias en hertz de la nota musical “La”. A menudo se le denomina “nota de afinar”. Se produce un “La de afinar” cuando el aire vibra 440 veces por segundo, es decir, a 440 hertz. Como se ve en la tabla, esta nota se encuentra en la tercera octava. Tabla NOTA: en música, una octava es el intervalo que separa dos sonidos cuyas frecuencias tienen una relación del doble. Para calcular la frecuencia en hertz en la cuarta octava se debe multiplicar 110 con",
             "options": [
-                "23",
-                "24",
-                "32",
-                "42"
+                "$2^{3}$",
+                "$2^{4}$",
+                "$3^{2}$",
+                "$4^{2}$"
             ],
-            "correct_option": "23",
+            "correct_option": "$2^{3}$",
             "difficulty": 1000,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2013, pregunta 19 (BAS-9-007-19)",
