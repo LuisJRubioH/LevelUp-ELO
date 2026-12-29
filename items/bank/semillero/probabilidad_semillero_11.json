@@ -89,7 +89,7 @@
     {
         "id": "SEM11-baddc89645",
         "content": "Una familia tiene dos hijos y se sabe que al menos uno es niña. ¿Cuál es la probabilidad de que los dos sean niñas?",
-        "difficulty": 1100,
+        "difficulty": 1250,
         "topic": "Probabilidad condicional",
         "subtopic": "independencia",
         "options": [
