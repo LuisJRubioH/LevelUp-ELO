@@ -72,7 +72,7 @@ test.describe("Spec 004 · contraseñas y sesiones", () => {
     await page.goto("/login");
     await page.getByLabel("Usuario o correo").fill(MOCK_STUDENT.username);
     await page.getByLabel("Contraseña").fill("Temporal1234");
-    await page.getByRole("button", { name: /Entrar a Oulad/ }).click();
+    await page.getByRole("button", { name: "Entrar", exact: true }).click();
 
     await expect(page).toHaveURL("/cambiar-contrasena");
     await expect(page.getByText("Entraste con una contraseña temporal.", { exact: false })).toBeVisible();

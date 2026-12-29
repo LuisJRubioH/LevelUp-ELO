@@ -228,20 +228,21 @@ test.describe("Ingreso para la clase (spec 004 UC)", () => {
     await page.goto("/login");
 
     const user = page.getByLabel("Usuario o correo");
-    await expect(page.getByText("En el colegio, tu usuario y tu contraseña inicial son tu número de documento.")).toBeVisible();
+    // Spec 004 FR-103: the line sits under the title and still describes the field.
+    await expect(user).toHaveAccessibleDescription("Tu usuario y tu primera contraseña son tu número de documento.");
     await expect(user).toHaveAttribute("autocapitalize", "none");
     await expect(user).toHaveAttribute("autocorrect", "off");
 
     await user.fill(" 1023456789 ");
     await page.getByLabel("Contraseña", { exact: true }).fill(" clave ");
-    await page.getByRole("button", { name: /Entrar a Oulad/ }).click();
+    await page.getByRole("button", { name: "Entrar", exact: true }).click();
     await expect.poll(() => sent).toMatchObject({ username: "1023456789", password: " clave " });
   });
 
   test("no muestra botones de Google ni Microsoft, que aún no existen (FR-099)", async ({ page }) => {
     await mockStudentApi(page);
     await page.goto("/login");
-    await expect(page.getByRole("button", { name: /Entrar a Oulad/ })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Entrar", exact: true })).toBeVisible();
     await expect(page.getByRole("button", { name: "Google" })).toHaveCount(0);
     await expect(page.getByRole("button", { name: "Microsoft" })).toHaveCount(0);
   });

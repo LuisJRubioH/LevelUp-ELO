@@ -194,7 +194,8 @@ html.light .lue-map .node-label .here-tag { text-shadow: none; }
 .lue-map .node-label .nl-idx { text-shadow: 0 1px 2px rgba(0,0,0,.85), 0 0 6px rgba(0,0,0,.6); }
 html.light .lue-map .node-label .nl-idx { text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
 /* Spec 008 FR-143: what opens a locked step. */
-.lue-map .node-label .nl-lock { display: block; margin-top: 3px; font-family: var(--font-body, inherit); font-weight: 500; font-size: 12px; color: var(--dim); }
+/* FR-163: un paso con candado se puede tocar (dice qué lo abre), pero no se abre. */
+.lue-map .node.blocked { cursor: help; }
 
 /* ============================================================ ESTADOS */
 .lue-map .lm-state { grid-column: 1 / -1; display: grid; place-items: center; min-height: 60vh; text-align: center; padding: 40px; }
@@ -315,8 +316,22 @@ html.light .lue-map .node-label .nl-idx { text-shadow: 0 0 3px #fff, 0 0 6px #ff
 .lue-map .lm-sheet-btn:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 
 /* ============================================================ RESPONSIVE */
+/* Spec 008 FR-162 (entrega VB): en el celular la barra del curso queda arriba mientras se recorre
+   el mapa, con la materia y «3 de 10 pasos»; la página entera se desplaza, así que el contenedor
+   del shell recorta sin desplazarse (overflow: clip) para que la barra pueda quedarse pegada. */
+@media (max-width: 1024px) {
+  .lue-tc .tc-main:has(.lue-map) { overflow: clip; }
+}
 @media (max-width: 700px) {
-  .lue-map .lm-prog { display: none; }
+  .lue-map .lm-bar { gap: 10px; padding: 10px 16px 10px 8px; background: var(--canvas); }
+  .lue-map .lm-iconbtn { width: 44px; height: 44px; border-color: transparent; background: transparent; }
+  .lue-map .lm-kicker { display: none; }
+  .lue-map .lm-title { margin-right: 0; flex: 1; }
+  .lue-map .lm-h { font-size: 16px; font-weight: 600; }
+  .lue-map .lm-prog { width: 104px; }
+  .lue-map .lm-prog-top { margin-bottom: 5px; justify-content: flex-end; }
+  .lue-map .lm-prog-top b { display: none; }
+  .lue-map .lm-bar-track { height: 4px; border: 0; }
 }
 
 /* ============================================================ ESCENA DE UNA UNIDAD
@@ -453,18 +468,25 @@ html.light .lue-map .node-label .nl-idx { text-shadow: 0 0 3px #fff, 0 0 6px #ff
 }
 /* En el celular la página entera se desplaza, así que el botón va fijo sobre la barra de abajo. */
 @media (max-width: 1024px) {
-  .lue-map .lm-continue { position: fixed; left: 0; right: 0; bottom: calc(76px + env(safe-area-inset-bottom)); margin: 0; }
-  .lue-map .lm-stage { padding-bottom: 88px; }
+  /* FR-162: el botón va sobre un fondo que se oscurece y el mapa deja espacio al final, para que
+     no tape el cartel de la unidad ni el último paso. */
+  .lue-map .lm-continue {
+    position: fixed; left: 0; right: 0; bottom: calc(66px + env(safe-area-inset-bottom)); margin: 0;
+    padding: 28px 0 10px;
+    background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--canvas) 94%, transparent) 45%);
+  }
+  .lue-map .lm-stage { padding-bottom: 140px; }
 }
 .lue-map .lm-continue-btn {
-  pointer-events: auto; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px;
-  border-radius: 999px; border: 1px solid var(--border-strong); cursor: pointer;
-  background: color-mix(in srgb, var(--surface) 94%, transparent); color: var(--text);
-  font-family: var(--font-display); font-weight: 700; font-size: 16px;
+  pointer-events: auto; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 24px;
+  border-radius: 999px; border: 1px solid transparent; cursor: pointer;
+  background: var(--accent-strong); color: #fff;
+  font-family: var(--font-display); font-weight: 600; font-size: 16px;
   box-shadow: 0 12px 30px -10px rgba(0,0,0,.55);
 }
-.lue-map .lm-continue-btn svg { width: 18px; height: 18px; color: var(--accent); }
-.lue-map .lm-continue-btn:hover { border-color: var(--accent-2); }
+/* FR-162: es el botón principal de la ruta, en el violeta fuerte con texto blanco. */
+.lue-map .lm-continue-btn svg { width: 18px; height: 18px; color: #fff; }
+.lue-map .lm-continue-btn:hover { background: #4f46e5; }
 .lue-map .lm-continue-btn:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; }
 
 /* FR-148: en pantalla ancha la hoja de un paso se abre al lado del paso, sin tapar el mapa. */
