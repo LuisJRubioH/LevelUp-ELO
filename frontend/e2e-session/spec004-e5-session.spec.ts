@@ -13,7 +13,7 @@ async function signIn(page: Page, username: string, password: string) {
   await page.goto("/login");
   await page.getByLabel("Usuario o correo").fill(username);
   await page.getByLabel("Contraseña").fill(password);
-  await page.getByRole("button", { name: /Entrar a Oulad/ }).click();
+  await page.getByRole("button", { name: "Entrar", exact: true }).click();
   await expect(page).toHaveURL(/\/student\/courses$/);
 }
 

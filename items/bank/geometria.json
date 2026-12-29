@@ -399,8 +399,8 @@
         "image_url": "items/assets/saber_5_9/BAS-5-011-01.webp"
     },
     {
-        "id": "S59-9c432b8d80",
-        "content": "Observa el camino que debe recorrer José de su casa a la escuela. EEssccuueellaa El lado de cada cuadradito representa 10 metros. CCaassaa ddee JJoosséé ¿Cuántos metros, en total, debe recorrer José de su casa a la escuela?",
+        "id": "S59-e7a69fe90d",
+        "content": "Observa el camino que debe recorrer José de su casa a la escuela. El lado de cada cuadradito representa 10 metros. ¿Cuántos metros, en total, debe recorrer José de su casa a la escuela?",
         "difficulty": 700,
         "topic": "Geometría",
         "options": [
@@ -1784,8 +1784,8 @@
         ]
     },
     {
-        "id": "S59-41e34877d0",
-        "content": "Observa los cuadriláteros 1 y 2 dibujados en la siguiente cuadrícula: CCuuaaddrriilláátteerroo 22. CCuuaaddrriilláátteerroo 11. Los cuadriláteros son semejantes porque",
+        "id": "S59-fa1ed08fc3",
+        "content": "Observa los cuadriláteros 1 y 2 dibujados en la siguiente cuadrícula: Los cuadriláteros son semejantes porque",
         "difficulty": 900,
         "topic": "Geometría",
         "options": [
@@ -2303,8 +2303,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-006-10.webp"
     },
     {
-        "id": "S59-3e5d9f22aa",
-        "content": "o 11. La figura 1 se rota 180 en sentido contrario al movimiento de las manecillas del reloj, teniendo como punto fijo a F. ¿Cuál es la posición de la figura 1 luego de la rotación?\n\nLas opciones de respuesta están en la imagen.",
+        "id": "S59-7592c9011c",
+        "content": "La figura 1 se rota 180° en sentido contrario al movimiento de las manecillas del reloj, teniendo como punto fijo a F. ¿Cuál es la posición de la figura 1 luego de la rotación?\n\nLas opciones de respuesta están en la imagen.",
         "difficulty": 900,
         "topic": "Geometría",
         "options": [
@@ -2411,8 +2411,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-006-38.webp"
     },
     {
-        "id": "S59-aa4892862a",
-        "content": "Observa la casa de la figura. FFrreennttee ¿Cuál es la vista de frente de esta casa?\n\nLas opciones de respuesta están en la imagen.",
+        "id": "S59-a07869d744",
+        "content": "Observa la casa de la figura. ¿Cuál es la vista de frente de esta casa?\n\nLas opciones de respuesta están en la imagen.",
         "difficulty": 800,
         "topic": "Geometría",
         "options": [
@@ -3506,6 +3506,44 @@
         "retired": true
     },
     {
+        "id": "S59-3e5d9f22aa",
+        "content": "o 11. La figura 1 se rota 180 en sentido contrario al movimiento de las manecillas del reloj, teniendo como punto fijo a F. ¿Cuál es la posición de la figura 1 luego de la rotación?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-11.webp",
+        "retired": true
+    },
+    {
+        "id": "S59-41e34877d0",
+        "content": "Observa los cuadriláteros 1 y 2 dibujados en la siguiente cuadrícula: CCuuaaddrriilláátteerroo 22. CCuuaaddrriilláátteerroo 11. Los cuadriláteros son semejantes porque",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "tienen diferente perímetro pero sus áreas son iguales.",
+            "tienen el mismo perímetro y sus áreas son diferentes.",
+            "sus lados correspondientes son congruentes y sus ángulos correspondientes son proporcionales.",
+            "sus ángulos correspondientes son congruentes y sus lados correspondientes son proporcionales."
+        ],
+        "correct_option": "sus ángulos correspondientes son congruentes y sus lados correspondientes son proporcionales.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-004-21.webp",
+        "retired": true
+    },
+    {
         "id": "S59-5dd02b7f39",
         "content": "En la figura, las rectas h y j son paralelas, y los triángulos LPR y OPS son congruentes. M N j L R S O h Figura P Con la información anterior NO es correcto afirmar que",
         "difficulty": 900,
@@ -3559,6 +3597,44 @@
             "Saber 9.º"
         ],
         "image_url": "items/assets/saber_5_9/BAS-9-007-22.webp",
+        "retired": true
+    },
+    {
+        "id": "S59-9c432b8d80",
+        "content": "Observa el camino que debe recorrer José de su casa a la escuela. EEssccuueellaa El lado de cada cuadradito representa 10 metros. CCaassaa ddee JJoosséé ¿Cuántos metros, en total, debe recorrer José de su casa a la escuela?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "110 metros.",
+            "170 metros.",
+            "230 metros.",
+            "300 metros."
+        ],
+        "correct_option": "170 metros.",
+        "tags": [
+            "Interpretación",
+            "Saber 5.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-5-011-03.webp",
+        "retired": true
+    },
+    {
+        "id": "S59-aa4892862a",
+        "content": "Observa la casa de la figura. FFrreennttee ¿Cuál es la vista de frente de esta casa?\n\nLas opciones de respuesta están en la imagen.",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-41.webp",
         "retired": true
     }
 ]

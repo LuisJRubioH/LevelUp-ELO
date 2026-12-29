@@ -60,6 +60,8 @@ interface FieldProps {
   minLength?: number;
   /** Spec 004 FR-098: a line under the field that says what goes in it. */
   hint?: string;
+  /** Spec 004 FR-103: the id of a line elsewhere on the screen that says what goes in it. */
+  describedBy?: string;
   /** Spec 004 FR-098: a user name — the phone keyboard neither capitalises nor corrects it. */
   plain?: boolean;
   showLabel: Bi;
@@ -79,6 +81,7 @@ function Field({
   autoComplete,
   minLength,
   hint,
+  describedBy,
   plain,
   showLabel,
   hideLabel,
@@ -105,7 +108,7 @@ function Field({
           required={required}
           autoComplete={autoComplete}
           minLength={minLength}
-          aria-describedby={hint ? hintId : undefined}
+          aria-describedby={hint ? hintId : describedBy}
           {...(plain ? { autoCapitalize: "none", autoCorrect: "off", spellCheck: false } : {})}
         />
         {isPw ? (
@@ -137,6 +140,7 @@ export function Login() {
     document.documentElement.lang = l;
   };
 
+  const loginHelpId = useId();
   const [mode, setMode] = useState<Mode>("login");
   // Spec 004 FR-003: sign-up is offered only while the server says public registration is open;
   // closed by default, and an error reads as closed.
@@ -352,16 +356,23 @@ export function Login() {
         <main className="form-panel">
           <div className="form-scroll">
             <div className="form-topbar">
-              <div className="auth-tabs" role="tablist">
-                <button className={mode === "login" ? "on" : ""} onClick={() => changeMode("login")}>
-                  {t({ es: "Iniciar sesión", en: "Log in" })}
-                </button>
-                {registrationOpen && (
+              {/* Spec 004 FR-103: with sign-up closed there is nothing to switch to, so no tabs. */}
+              {registrationOpen ? (
+                <div className="auth-tabs" role="tablist">
+                  <button className={mode === "login" ? "on" : ""} onClick={() => changeMode("login")}>
+                    {t({ es: "Iniciar sesión", en: "Log in" })}
+                  </button>
                   <button className={mode === "signup" ? "on" : ""} onClick={() => changeMode("signup")}>
                     {t({ es: "Crear cuenta", en: "Sign up" })}
                   </button>
-                )}
-              </div>
+                </div>
+              ) : (
+                // En el celular el panel de la marca no se ve: el logo va donde iban las pestañas.
+                <a href="/" className="auth-top-logo" aria-label="Oulad">
+                  <img className="auth-logo auth-logo-dark" src="/oulad-logo-dark.png" alt="" />
+                  <img className="auth-logo auth-logo-light" src="/oulad-logo-light.png" alt="" />
+                </a>
+              )}
               <span className="auth-lang" role="group" aria-label="Idioma">
                 <button className={lang === "es" ? "on" : ""} onClick={() => switchLang("es")}>
                   ES
@@ -373,19 +384,14 @@ export function Login() {
             </div>
 
             <form className="auth-form" onSubmit={mode === "signup" && registrationOpen ? handleSignup : handleLogin}>
-              <span className="auth-eyebrow">
-                {t(
-                  mode === "login"
-                    ? { es: "Bienvenido de vuelta", en: "Welcome back" }
-                    : { es: "Únete a Oulad", en: "Join Oulad" }
-                )}
-              </span>
+              {/* Spec 004 FR-103 (delivery VB): the sign-in greets someone who may be new, in words
+                  for everyone, and says up front what goes in the user field. */}
+              {mode === "signup" && (
+                <span className="auth-eyebrow">{t({ es: "Únete a Oulad", en: "Join Oulad" })}</span>
+              )}
               <h1 className="auth-title">
                 {mode === "login" ? (
-                  <>
-                    {t({ es: "Continúa tu ", en: "Continue your " })}
-                    <span className="em">{t({ es: "ascenso", en: "climb" })}</span>.
-                  </>
+                  t({ es: "Hola, qué bueno verte", en: "Hi, good to see you" })
                 ) : (
                   <>
                     {t({ es: "Crea tu ", en: "Create your " })}
@@ -393,13 +399,18 @@ export function Login() {
                   </>
                 )}
               </h1>
-              <p className="auth-sub">
+              <p className="auth-sub" id={loginHelpId}>
                 {t(
                   mode === "login"
-                    ? {
-                        es: "Tu ELO, tus rangos y KatIA te están esperando.",
-                        en: "Your ELO, your ranks and KatIA are waiting for you.",
-                      }
+                    ? registrationOpen
+                      ? {
+                          es: "En el colegio, tu usuario y tu primera contraseña son tu número de documento.",
+                          en: "At school, your username and first password are your ID number.",
+                        }
+                      : {
+                          es: "Tu usuario y tu primera contraseña son tu número de documento.",
+                          en: "Your username and first password are your ID number.",
+                        }
                     : {
                         es: "Configura tu perfil y deja que el motor ELO encuentre tu reto perfecto.",
                         en: "Set up your profile and let the ELO engine find your perfect challenge.",
@@ -419,10 +430,7 @@ export function Login() {
                       required
                       autoComplete="username"
                       plain
-                      hint={t({
-                        es: "En el colegio, tu usuario y tu contraseña inicial son tu número de documento.",
-                        en: "At school, your username and first password are your ID number.",
-                      })}
+                      describedBy={loginHelpId}
                       showLabel={showPw}
                       hideLabel={hidePw}
                       lang={lang}
@@ -457,7 +465,7 @@ export function Login() {
                         )
                       }
                     >
-                      {t({ es: "¿Olvidaste tu contraseña?", en: "Forgot password?" })}
+                      {t({ es: "Olvidé mi contraseña", en: "I forgot my password" })}
                     </button>
                   </div>
                 </>
@@ -656,7 +664,7 @@ export function Login() {
                   ? t({ es: "Un momento…", en: "One moment…" })
                   : t(
                       mode === "login"
-                        ? { es: "Entrar a Oulad", en: "Enter Oulad" }
+                        ? { es: "Entrar", en: "Log in" }
                         : { es: "Crear mi cuenta", en: "Create my account" }
                     )}
               </button>
@@ -673,7 +681,7 @@ export function Login() {
                 </div>
               ) : (
                 <div className="auth-switch" data-testid="registration-closed">
-                  {t({ es: "¿Aún no tienes cuenta? Tu cuenta la crea tu colegio.", en: "No account yet? Your school creates it." })}
+                  {t({ es: "¿No tienes cuenta? La crea tu colegio.", en: "No account? Your school creates it." })}
                 </div>
               )}
             </form>

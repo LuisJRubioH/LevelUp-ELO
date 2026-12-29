@@ -1739,7 +1739,7 @@
             "grade": "10",
             "topic": "Probabilidad y experimentos aleatorios",
             "subtopic": "espacio muestral y probabilidad clásica",
-            "content": "Un grupo de amigos juega “Lanza y acierta”. Cada jugador en su turno: 1 oca tres fichas en casillas distintas en un tablero como el siguiente: $\\frac{.Col}{2}$ 3 4 5 6 7 8 9 10 11 12 2. Lanza dos dados y suma el número de puntos de las caras superiores 3. Se anota un punto si el resultado anterior coincide con el número de una de las casillas donde colocó las fichas. ¿Cuáles son las casillas que un jugador debe escoger para tener mayor probabilidad de ganar un punto?",
+            "content": "Un grupo de amigos juega “Lanza y acierta”. Cada jugador en su turno: 1. Coloca tres fichas en casillas distintas de un tablero numerado del 2 al 12. 2. Lanza dos dados y suma el número de puntos de las caras superiores. 3. Se anota un punto si el resultado anterior coincide con el número de una de las casillas donde colocó las fichas. ¿Cuáles son las casillas que un jugador debe escoger para tener mayor probabilidad de ganar un punto?",
             "options": [
                 "2, 3 y 4",
                 "2, 7 y 12",

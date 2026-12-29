@@ -1020,7 +1020,7 @@
         "topic": "Álgebra Lineal",
         "options": [
             "Ortonormal",
-            "Ortogonal",
+            "Triangular",
             "Simétrico",
             "Diagonal"
         ],

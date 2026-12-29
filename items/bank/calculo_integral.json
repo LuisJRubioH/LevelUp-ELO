@@ -876,7 +876,7 @@
         "difficulty": 1000,
         "topic": "Cálculo Integral",
         "options": [
-            "$x = a\\cos(\\theta)$",
+            "$x = a\\cosh(\\theta)$",
             "$x = a\\tan(\\theta)$",
             "$x = a\\sin(\\theta)$",
             "$x = a\\sec(\\theta)$"
@@ -1097,7 +1097,7 @@
         "difficulty": 750,
         "topic": "Cálculo Integral",
         "options": [
-            "$\\int_a^b f(x) \\, dx - \\int_a^b g(x) \\, dx$",
+            "$\\int_a^b [g(x) - f(x)] \\, dx$",
             "$\\int_a^b |f(x) \\cdot g(x)| \\, dx$",
             "$\\int_a^b [f(x) - g(x)] \\, dx$",
             "$\\int_a^b [f(x) + g(x)] \\, dx$"
