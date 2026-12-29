@@ -335,7 +335,8 @@ class TestAnswer:
         assert response.status_code == 200
         result = response.json()
         assert result["is_correct"] is True
-        assert "correct_option" not in result
+        # Spec 001 FR-014 (delivery UZ): it names the stored correct option, not the forged one.
+        assert result["correct_option"] == canonical["correct_option"]
         conn = repo.get_connection()
         try:
             attempt = conn.execute(
