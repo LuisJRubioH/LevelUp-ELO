@@ -35,6 +35,7 @@ const es = {
     teacherGroups: "Grupos",
     teacherProcedures: "Procedimientos",
     teacherExams: "Exámenes",
+    teacherMyItems: "Mis preguntas",
     teacherExport: "Exportar datos",
     closeMenu: "Cerrar menú",
     aiKey: "Key",

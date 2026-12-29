@@ -108,7 +108,7 @@ test.describe("Consola docente — reglas de diseño (spec 006 UW)", () => {
     test.setTimeout(90_000);
     await open(page, "/teacher");
     const items = page.locator(".tc-nav .nav-item");
-    await expect(items).toHaveCount(5);
+    await expect(items).toHaveCount(6);
     for (const item of await items.all()) {
       await expect(item.locator(".ic svg.nav-svg")).toHaveCount(1);
       await expect(item.locator(".ic")).toHaveText("");

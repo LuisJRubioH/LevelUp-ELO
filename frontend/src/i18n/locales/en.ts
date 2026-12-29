@@ -37,6 +37,7 @@ const en: TranslationKeys = {
     teacherGroups: "Groups",
     teacherProcedures: "Procedures",
     teacherExams: "Exams",
+    teacherMyItems: "My questions",
     teacherExport: "Export data",
     closeMenu: "Close menu",
     aiKey: "Key",

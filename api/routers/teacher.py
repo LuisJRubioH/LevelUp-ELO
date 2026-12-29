@@ -996,7 +996,10 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
         raise HTTPException(status_code=400, detail="La plantilla contiene items duplicados.")
     # Validar que todos los item_ids existan en el curso indicado
     # Spec 008 FR-035: a template may hold items reserved for templates.
-    bank_items = repo.get_items_from_db(course_id=body.course_id, include_reserved=True)
+    # Spec 008 FR-172: and its author's own questions, never another teacher's nor a draft.
+    bank_items = repo.get_items_from_db(
+        course_id=body.course_id, include_reserved=True, owner_id=user["user_id"]
+    )
     valid_ids = {it["id"] for it in bank_items}
     invalid = [i for i in body.item_ids if i not in valid_ids]
     if invalid:
@@ -1041,7 +1044,7 @@ def update_exam_template(
         if len(body.item_ids) != len(set(body.item_ids)):
             raise HTTPException(status_code=400, detail="La plantilla contiene items duplicados.")
         bank_items = repo.get_items_from_db(
-            course_id=template["course_id"], include_reserved=True
+            course_id=template["course_id"], include_reserved=True, owner_id=user["user_id"]
         )
         valid_ids = {it["id"] for it in bank_items}
         invalid = [i for i in body.item_ids if i not in valid_ids]
@@ -1664,7 +1667,10 @@ def list_items_catalog(
 ):
     """Catálogo de items de un curso — para que el docente arme exámenes."""
     # Spec 008 FR-035: the catalogue a template is built from includes the reserved items.
-    items = repo.get_items_from_db(course_id=course_id, include_reserved=True)
+    # Spec 008 FR-172: and the teacher's own questions, marked as theirs.
+    items = repo.get_items_from_db(
+        course_id=course_id, include_reserved=True, owner_id=user["user_id"]
+    )
     items.sort(key=lambda it: it["difficulty"])
     return [
         ItemCatalogEntry(
@@ -1673,6 +1679,8 @@ def list_items_catalog(
             difficulty=it["difficulty"],
             topic=it["topic"],
             tags=it.get("tags") or [],
+            own=it.get("owner_id") is not None,
+            image_url=it.get("image_url") if it.get("owner_id") is not None else None,
         )
         for it in items
     ]

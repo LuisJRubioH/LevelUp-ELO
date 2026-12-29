@@ -32,6 +32,7 @@ const NAV = [
   { path: "/teacher/groups", label: "shell.teacherGroups", ic: "groups" },
   { path: "/teacher/procedures", label: "shell.teacherProcedures", ic: "procedures" },
   { path: "/teacher/exams", label: "shell.teacherExams", ic: "exams" },
+  { path: "/teacher/my-items", label: "shell.teacherMyItems", ic: "bank" },
   { path: "/teacher/export", label: "shell.teacherExport", ic: "export" },
 ];
 

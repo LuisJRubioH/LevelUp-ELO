@@ -13,7 +13,8 @@ export type IconName =
   | "send" | "camera" | "image" | "refresh" | "sparkle" | "key" | "pen" | "compass"
   | "help" | "pause" | "handshake" | "medal" | "crown" | "student" | "file" | "chart"
   | "book" | "link" | "steps" | "trophy"
-  | "lock" | "user" | "mail" | "badge" | "shield" | "target" | "sprout" | "back";
+  | "lock" | "user" | "mail" | "badge" | "shield" | "target" | "sprout" | "back"
+  | "bank" | "plus" | "crop";
 
 const P: Record<IconName, string[]> = {
   practice: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z", "M12 12h.01"],
@@ -63,6 +64,9 @@ const P: Record<IconName, string[]> = {
   badge: ["M3.5 6h17v12h-17Z", "M9 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z", "M6 16a3 3 0 0 1 6 0", "M14.5 10h3.5", "M14.5 13.5h3.5"],
   shield: ["M12 3.5 19 6v5.5c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6Z", "M9 12l2 2 4-4"],
   target: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "M12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Z", "M12 12h.01"],
+  bank: ["M12 9c4.1 0 7.5-1.2 7.5-2.75S16.1 3.5 12 3.5 4.5 4.7 4.5 6.25 7.9 9 12 9Z", "M4.5 6.25v11.5c0 1.5 3.4 2.75 7.5 2.75s7.5-1.25 7.5-2.75V6.25", "M4.5 12c0 1.5 3.4 2.75 7.5 2.75s7.5-1.25 7.5-2.75"],
+  plus: ["M12 5v14", "M5 12h14"],
+  crop: ["M7 2.5V17h14.5", "M2.5 7H17v14.5"],
   sprout: ["M12 20v-8", "M12 12c0-3.5-2.5-6-6.5-6 0 3.5 2.5 6 6.5 6Z", "M12 14.5c0-3 2-5 5.5-5 0 3-2 5-5.5 5Z", "M8 20h8"],
 };
 

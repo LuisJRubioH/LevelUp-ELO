@@ -18,6 +18,9 @@
 .pp-item { break-inside: avoid; }
 .pp-q { display: flex; gap: 8px; font-size: 14.5px; line-height: 1.5; }
 .pp-n { font-weight: 700; min-width: 24px; }
+.pp-img.pp-small { width: 32%; }
+.pp-img.pp-medium { width: 50%; }
+.pp-img.pp-wide { width: 80%; max-width: 80%; max-height: 320px; object-fit: contain; object-position: left; }
 .pp-img { max-width: 60%; max-height: 220px; margin: 8px 0 0 32px; display: block; }
 .pp-opts { list-style: none; margin: 6px 0 0 32px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; font-size: 14px; }
 .pp-opts li { display: flex; align-items: baseline; gap: 8px; }

@@ -743,8 +743,8 @@ Never `pg_advisory_lock` or `pg_advisory_xact_lock` — `statement_timeout=60s` 
 | `student_course_topic_elo_archive` | spec 008 T: fine-topic ratings merged into their coarse topic by `scripts/repairs/merge_fine_topic_ratings.py` (rule A), with `merged_into` |
 | `groups` | unique `(teacher_id, name_normalized)`, `invite_code`, `institution` and `grade` (spec 009 N26 (a): what the import pairs a file's institution and grade with; NULL when not set) |
 | `group_invitations` | single-use invitations (spec 001 delivery INV): `token` UNIQUE (10 chars, stored without the hyphen), `group_id`, `created_by`, `expires_at`, `used_by`/`used_at`, `revoked_at`. V2 no longer reads `groups.invite_code` (only frozen V1 does) |
-| `items` | `difficulty`, `rating_deviation`, `image_url`, `tags` (JSON array), `subtopic`, `retired_at` (spec 008 L: NULL = in circulation; never deleted), `bank_difficulty` (the bank value last synced; NULL until the first sync after L), `reserved_at` (spec 008 R: NOT NULL = served only through a teacher's template), `imported_at` and `imported_by` (spec 008 IM: NOT NULL = an unseen question the admin imported, in no bank file) |
-| `imported_item_images` | spec 008 IM: an imported question's image — `token` (32 hex of the WebP's SHA-256), `item_id`, `content_type`, `data` (WebP, ≤ 1600 px); served at `/api/item-images/<token>` |
+| `items` | `difficulty`, `rating_deviation`, `image_url`, `tags` (JSON array), `subtopic`, `retired_at` (spec 008 L: NULL = in circulation; never deleted), `bank_difficulty` (the bank value last synced; NULL until the first sync after L), `reserved_at` (spec 008 R: NOT NULL = served only through a teacher's template), `imported_at` and `imported_by` (spec 008 IM: NOT NULL = an unseen question the admin imported, in no bank file), `owner_id` (spec 008 MB: NOT NULL = a teacher's own question, read by no one else; always reserved), `own_draft` (1 = incomplete, in no exam), `own_correct_index`, `image_alt`, `image_size` |
+| `imported_item_images` | spec 008 IM, MB: the image of an imported or a teacher's own question — `token` (32 hex of the WebP's SHA-256), `item_id`, `content_type`, `data` (WebP, ≤ 1600 px); served at `/api/item-images/<token>` |
 | `item_difficulty_changes` | spec 008 L: every difficulty change that is not an answer — `item_id`, `previous_difficulty`, `new_difficulty`, `source` (`sync`/`bank`/`dstar`), `detail`, `changed_at` |
 | `attempts` | `elo_before`, `elo_after`, `elo_valid`, `prob_failure`, `expected_score`, `time_taken`, `request_id` |
 | `procedure_submissions` | `storage_url` (relative), `image_data` (BYTEA fallback), `ai_proposed_score` (never moves rating), `teacher_score`, `elo_delta` (computed), `elo_applied`, `file_hash`, `contribution` (net amount applied; NULL = unknown, B7-P1), `contribution_origin`, `review_round`, `is_copy`; unique `(student_id, item_id)` when no duplicate exists |
@@ -893,6 +893,12 @@ the 10.° one `python scripts/build_olympiad_bank.py` (Olimpiada 10.° and 11.°
   bank file and no manifest: the sync never touches them and `retire_orphan_items` skips them. A
   wrong one is retired from the screen and imported corrected — never edited in place. The import
   inserts a difficulty; it never changes one.
+- **A teacher's own questions** (spec 008 MB, FR-170 … FR-175): written one by one in «Mis
+  preguntas» (`/teacher/my-items`, `api/routers/own_items.py`), in the database only, with
+  `items.owner_id`, id `DOC-<random>`, always reserved. `get_items_from_db` leaves them out unless
+  it is asked with `owner_id` = their author: the catalogue and the templates of that teacher ask
+  so, nothing else may. A draft (`own_draft = 1`) is in no read but its owner's list. One a
+  student has met is never edited: the teacher copies it. Its image is cut in the browser.
 - **Drafts for the committee** (spec 008 BR, FR-056 … FR-059): `python scripts/draft_olympiad_items.py`
   turns the extracted grade-8 textbook statements with one checkable answer (`items/source/caminos8`,
   `hipertexto8`) into questions in the import format, each with three wrong options from named
@@ -998,7 +1004,7 @@ fails or does not answer in time is a 502/503 with a fixed message — never exc
 
 - **student** — group required · adaptive practice · stats · procedures · KatIA · per-course streak
   · problem reports.
-- **teacher** — approval required · ELO dashboard · procedure review · AI analysis · CSV/XLSX export
+- **teacher** — approval required · own question bank for their exams (spec 008 MB) · ELO dashboard · procedure review · AI analysis · CSV/XLSX export
   · cross-level invite codes · makes colleagues co-organisers of their templates, and grades and reads
   the templates they co-organise (spec 006 OR).
 - **observer** (spec 006 OB) — a teacher account with `users.observer_institution` set, created by

@@ -329,6 +329,8 @@ class ItemCatalogEntry(BaseModel):
     difficulty: float
     topic: str
     tags: list[str] = []
+    own: bool = False  # spec 008 FR-172: written by the teacher who reads the catalogue
+    image_url: str | None = None  # of the teacher's own questions only
 
 
 # ── Spec 003 L4: a student's learning path, read only ───────────────────────

@@ -44,6 +44,8 @@ class ItemResponse(BaseModel):
     topic: str
     options: list[str]
     image_url: str | None = None
+    image_alt: str | None = None  # spec 008 FR-173: how its teacher describes the image
+    image_size: str | None = None  # small, medium or wide; None = as the bank's
     tags: list[str] = []
     ficha: FichaRef | None = None  # spec 008 FR-088: the card of the item's subtopic
 

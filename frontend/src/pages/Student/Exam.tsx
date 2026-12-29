@@ -13,9 +13,9 @@ import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { studentApi } from "../../api/student";
 import { api, ApiError } from "../../api/client";
-import { QuestionImage } from "../../components/Question/QuestionImage";
+import { ExamQuestion } from "../../components/Question/ExamQuestion";
+import type { ImageSize } from "../../components/Question/QuestionImage";
 import { MathText } from "../../components/Math/MathContent";
-import { displayFractions } from "../../components/Math/displayFractions";
 import { PageHeader } from "../../components/ui/PageHeader";
 import "./StudentContent.css";
 import { Icon } from "../../components/ui/Icon";
@@ -29,6 +29,8 @@ interface ExamItem {
   topic: string;
   options: string[];
   image_url?: string;
+  image_alt?: string | null;
+  image_size?: ImageSize | null;
 }
 
 /** Spec 006 FR-061: an open question as the student sees it — its statement and kind, never an
@@ -1351,33 +1353,15 @@ export function Exam() {
                 {t("exam.questionLabel", { n: currentIdx + 1, total: totalQuestions })}
               </p>
 
-              <div className="sp-card mb-5">
-                <p className="leading-relaxed text-base" style={{ color: "var(--text)" }}>
-                  <MathText text={currentItem.content} />
-                </p>
-                <QuestionImage imageUrl={currentItem.image_url} />
-
-              </div>
-
-              <div className="space-y-3">
-                {currentItem.options.map((opt) => {
-                  const selected = answers[currentItem.id] === opt;
-                  return (
-                    <button
-                      key={opt}
-                      onClick={() => selectAnswer(currentItem.id, opt)}
-                      className={[
-                        "w-full text-left px-4 py-3 rounded-xl border text-sm transition-all",
-                        selected
-                          ? "border-violet-500 bg-violet-600/20 text-violet-200 ring-1 ring-violet-500"
-                          : "border-slate-600 bg-slate-800/60 text-slate-300 hover:border-slate-500 hover:bg-slate-700/60",
-                      ].join(" ")}
-                    >
-                      <MathText text={displayFractions(opt)} />
-                    </button>
-                  );
-                })}
-              </div>
+              <ExamQuestion
+                content={currentItem.content}
+                options={currentItem.options}
+                imageUrl={currentItem.image_url}
+                imageAlt={currentItem.image_alt}
+                imageSize={currentItem.image_size}
+                selected={answers[currentItem.id]}
+                onSelect={(opt) => selectAnswer(currentItem.id, opt)}
+              />
               </>
               ) : currentOpen ? (
                 <>

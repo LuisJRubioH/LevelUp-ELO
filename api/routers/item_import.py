@@ -14,17 +14,15 @@ The file and the images are read in memory and never kept as sent: each image is
 converted to WebP (D6), under a token derived from its content.
 """
 
-import hashlib
-import io
 import json
 import posixpath
 import re
 
 from fastapi import APIRouter, File, Form, HTTPException, Response, UploadFile, status
-from PIL import Image, ImageOps, UnidentifiedImageError
 from pydantic import BaseModel
 
 from api.dependencies import CurrentUser, RepoDep, require_role
+from api.item_images import MAX_IMAGE_BYTES, image_token, read_upload, webp
 from src.domain.bank.catalogue import COURSES
 from src.domain.bank.item_import import CREATE, ERROR, EXISTS, MAX_ITEMS, file_items, import_plan
 from src.domain.bank.olympiad import olympiad_grade, olympiad_name
@@ -33,36 +31,8 @@ router = APIRouter(prefix="/admin/items", tags=["admin"], dependencies=[require_
 public_router = APIRouter(tags=["items"])
 
 MAX_FILE_BYTES = 5 * 1024 * 1024
-MAX_IMAGE_BYTES = 5 * 1024 * 1024
 MAX_IMAGES = 400
-MAX_IMAGE_PIXELS = 25_000_000
-MAX_SIDE = 1600  # px: a statement's figure, never a poster
-WEBP_QUALITY = 90  # D6
 _TOKEN = re.compile(r"^[0-9a-f]{32}$")
-
-
-def _read(upload: UploadFile, limit: int, too_large: str) -> bytes:
-    data = upload.file.read(limit + 1)
-    if len(data) > limit:
-        raise HTTPException(status.HTTP_413_REQUEST_ENTITY_TOO_LARGE, too_large)
-    return data
-
-
-def _webp(data: bytes) -> bytes | None:
-    """The image as WebP, at most MAX_SIDE on its longer side; None when it cannot be read."""
-    try:
-        with Image.open(io.BytesIO(data)) as image:
-            if image.width * image.height > MAX_IMAGE_PIXELS:
-                return None
-            image = ImageOps.exif_transpose(image)
-            image.thumbnail((MAX_SIDE, MAX_SIDE))
-            if image.mode not in ("RGB", "RGBA"):
-                image = image.convert("RGBA" if "transparency" in image.info else "RGB")
-            out = io.BytesIO()
-            image.save(out, "WEBP", quality=WEBP_QUALITY, method=4)
-            return out.getvalue()
-    except (UnidentifiedImageError, OSError, ValueError, Image.DecompressionBombError):
-        return None
 
 
 def _images(uploads: list[UploadFile]) -> tuple[dict, set[str]]:
@@ -77,11 +47,11 @@ def _images(uploads: list[UploadFile]) -> tuple[dict, set[str]]:
         name = posixpath.basename((upload.filename or "").replace("\\", "/"))
         if not name:
             continue
-        webp = _webp(_read(upload, MAX_IMAGE_BYTES, f"La imagen «{name}» pasa de 5 MB."))
-        if webp is None:
+        data = webp(read_upload(upload, MAX_IMAGE_BYTES, f"La imagen «{name}» pasa de 5 MB."))
+        if data is None:
             unreadable.add(name)
         else:
-            read[name] = (hashlib.sha256(webp).hexdigest()[:32], "image/webp", webp)
+            read[name] = (image_token(data), "image/webp", data)
     return read, unreadable
 
 
@@ -105,7 +75,7 @@ def import_items(
     no error, stores the new questions in one transaction — reserved for templates, in the
     olympiad course of their grade — and answers how many were stored. Importing the same file
     again stores nothing."""
-    data = _read(file, MAX_FILE_BYTES, "El archivo pasa de 5 MB.")
+    data = read_upload(file, MAX_FILE_BYTES, "El archivo pasa de 5 MB.")
     try:
         parsed = json.loads(data.decode("utf-8-sig"))
     except (UnicodeDecodeError, ValueError):
