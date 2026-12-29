@@ -6738,7 +6738,7 @@ class SQLiteRepository:
         conn = self.get_connection()
         cursor = conn.cursor()
         cursor.execute(
-            "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, course_id "
+            "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, course_id, reserved_at "
             "FROM items WHERE id = ?",
             (item_id,),
         )
@@ -6757,6 +6757,7 @@ class SQLiteRepository:
             "image_url": r[7],
             "tags": json.loads(r[8]) if r[8] else [],
             "course_id": r[9],
+            "reserved_at": r[10],
         }
 
     # ── Achievements / Logros ─────────────────────────────────────────────────

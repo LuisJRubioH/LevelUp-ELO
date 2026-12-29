@@ -66,6 +66,7 @@ request that completes a delivery marks it closed and fills all its rows.
 
 | Delivery | Content | State |
 |---|---|---|
+| **UZ** | The correct answer after a practice answer (the team's teacher, 2026-12-28: «mostremos la respuesta correcta antes de pasar a la siguiente», after a design critique found that a missed question showed only «Incorrecto» and the rating's drop; she then approved a sketch and said «Pasarlo al código»): once the student answered, the answer's response names the item's correct option, right or wrong, and practice shows it before the next question; exams never send it, and an item reserved for a teacher's template never reveals it | closed |
 | **UK** | The calibration safety net before class (the team's teacher, 2026-12-26: «no quiero quemar a mis testers. Necesito que las preguntas a las que se enfrenten tengan al menos un mínimo de calibración»; in the semillero trial questions shown as easy were too hard, and students stopped using the app; she chose «Las dos cosas»: this net and a review of the bank values): a real student's answer moves a new item faster and shrinks its uncertainty, test accounts never move or calibrate an item, and a student whose rating is still uncertain is served easier items | closed |
 | **UF** | A fix from the screens inventory before class (the team's teacher, 2026-12-26: «Arreglarlos ya»): the diagnostic offers one way to pass a question, «No lo sé», instead of a «Saltar» that did exactly the same | closed |
 | **UD** | The groups screen's invitations (the team's teacher, 2026-12-26: «ataquemos el funcionamiento», the working part of the screens inventory before class, its look left for the redesign): every unused code is copied at once and a code is revoked only after asking; a group shows its course's name and a new group opens where its invitations are made | closed |
@@ -1019,8 +1020,8 @@ Delivery UF — the diagnostic before class:
 
 Delivery UC — the courses screen before class:
 
-- **FR-028y** [CHANGE]: The courses screen shall open on «Mis matrículas» when the student has an
-  enrolment and on «Explorar» when they have none; a tab the student chooses stays chosen.
+- **FR-028y** [CHANGE]: The courses screen shall open on «Mis materias» (until spec 008 VA, «Mis
+  matrículas») when the student has an enrolment and on «Explorar» when they have none; a tab the student chooses stays chosen.
 - **FR-028z** [CHANGE]: The courses screen shall not offer «Salir» for a course the student is
   enrolled in through a group; for any other enrolment, «Salir» shall ask first («¿Salir de …?»,
   «Sí, salir», «Cancelar») and leave the course only on «Sí, salir».
@@ -1073,8 +1074,11 @@ Delivery UC — the courses screen before class:
   stored, so near a rounding edge they differ by 0.01 — owner decision 2026-10-07.)*
 - **FR-013** [AS-IS]: If a retry key was already accepted for a different answer, then the system
   shall reject the request as a conflict.
-- **FR-014** [AS-IS]: The system shall never send the correct option to the client in an answer or
-  exam response.
+- **FR-014** [CHANGE]: The system shall never send the correct option to the client in an exam
+  response, nor before the student answers. Once the student has answered a practice item, the
+  answer's response shall name that item's correct option, whether the answer was right or wrong,
+  and a retry with the same key shall name it too; an item reserved for a teacher's template
+  (spec 008 FR-035) shall never reveal it. *(Until delivery UZ no answer response carried it.)*
 - **FR-015** [CHANGE]: If awarding achievements fails after an answer, then the system shall log
   the failure and still return the answer's result. *(Today the failure is silently discarded —
   Known Deviation D-3.)*
@@ -1708,7 +1712,7 @@ match the scenarios' text.
 | FR-012 | S1 | `tests/api/test_spec001_answer_pins.py::test_spec001_retry_with_the_same_key_returns_the_stored_result`<br>`tests/integration/test_postgres_production_guards.py::test_postgres_concurrent_answer_retry_has_one_effect` |
 | FR-012a | S1 | `tests/integration/test_spec001_answer_retry.py::test_spec001_retry_returns_the_persisted_attempt_and_applies_once`<br>`tests/integration/test_spec001_answer_retry.py::test_spec001_boundary_values_are_a_real_boundary` |
 | FR-013 | S1 | `tests/api/test_spec001_answer_pins.py::test_spec001_same_key_for_another_answer_is_a_conflict`<br>`tests/integration/test_postgres_production_guards.py::test_postgres_concurrent_answer_retry_has_one_effect` |
-| FR-014 | S1 | `tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
+| FR-014 | UZ | `tests/api/test_spec001_answer_pins.py::test_spec001_exam_responses_never_carry_the_correct_option`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_an_answer_returns_the_correct_option`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_a_reserved_item_never_reveals_its_correct_option`<br>`frontend/e2e/practice-correct-answer.spec.ts › tras fallar, la práctica muestra la opción correcta y la del estudiante (FR-014)` |
 | FR-015 | S1 | `tests/unit/application/test_spec001_service.py::test_spec001_badge_failure_is_logged_and_the_answer_returns` |
 | FR-016 | S1 | `tests/unit/application/test_student_service.py::TestGetNextQuestion::test_variety_preserves_unseen_priority_and_session_exclusions`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_failed_item_returns_after_three_questions`<br>`tests/unit/application/test_spec001_service_pins.py::test_spec001_item_correct_this_session_is_never_offered`<br>`tests/unit/application/test_student_service.py::TestTopicFilter::test_unknown_topic_filter_falls_back_to_full_pool` |
 | FR-017 | S1 | `tests/unit/domain/test_spec001_engine_pins.py::test_spec001_selection_keeps_the_zdp_window_and_the_probability_band`<br>`tests/unit/domain/test_item_selector.py::test_spec001_band_widens_by_005_up_to_10_steps_then_whole_pool` |

@@ -7,6 +7,11 @@
  * «¡Paso completado!» con el siguiente paso abierto de la ruta. El estado lo decide el servidor: la
  * barra lee la misma ruta que el mapa (queryKey ["course-map", courseId]), que la práctica vuelve a
  * pedir tras cada respuesta.
+ *
+ * Spec 008 FR-159 (entrega VA, boceto aprobado por la docente): la barra es una sola fila compacta —
+ * el botón de volver a la ruta, el nombre del paso y cinco puntos con las últimas respuestas de esta
+ * práctica («1 de 4 aciertos»). La unidad, las respuestas y correctas del paso y la regla para
+ * completarlo siguen en la barra para lectores de pantalla.
  */
 
 import { useState } from "react";
@@ -15,6 +20,7 @@ import { useTranslation } from "react-i18next";
 import { nextOpenStep, useRouteStep } from "./routeStep";
 import { usePracticeStore } from "../../stores/practiceStore";
 import { Button } from "../../components/ui/Button";
+import { Icon } from "../../components/ui/Icon";
 
 export function RouteStepBar({ courseId }: { courseId: string }) {
   const { t } = useTranslation();
@@ -23,6 +29,7 @@ export function RouteStepBar({ courseId }: { courseId: string }) {
   const subtopic = usePracticeStore((s) => s.subtopic);
   const startSession = usePracticeStore((s) => s.startSession);
   const { route, step } = useRouteStep(courseId, topic, subtopic);
+  const sessionResults = usePracticeStore((s) => s.sessionResults);
 
   // Si el paso ya estaba completo al empezar esta práctica, no se anuncia otra vez.
   // Se ajusta durante el render (como Practice), no en un efecto.
@@ -45,29 +52,57 @@ export function RouteStepBar({ courseId }: { courseId: string }) {
     startSession(courseId, undefined, next.topic, next.subtopic);
   };
 
+  // Las últimas cinco respuestas de esta práctica, como en la regla «4 aciertos en 5 seguidas».
+  const recent = sessionResults.slice(-5);
+  const recentCorrect = recent.filter(Boolean).length;
+  const dots = Array.from({ length: 5 }, (_, i) => recent[i]);
+
   return (
-    <section className="sp-card space-y-2" data-testid="route-step-bar" aria-live="polite">
-      <div className="flex items-start justify-between gap-3">
-        <div className="min-w-0">
-          <p className="sp-mute text-xs uppercase tracking-wider">
-            {t("courseMap.route.stepBarEyebrow", { unit: step.unit_title })}
-          </p>
-          <h2 style={{ margin: 0, fontSize: 16, fontWeight: 600, color: "var(--text)" }}>{step.title}</h2>
-        </div>
-        <button type="button" className="text-xs text-violet-400 hover:text-violet-300 shrink-0" onClick={toRoute}>
-          {t("courseMap.route.backToRoute")}
+    <section className="sp-card space-y-2" data-testid="route-step-bar" aria-live="polite" style={{ padding: "8px 12px 8px 8px" }}>
+      <div className="flex items-center gap-3">
+        <button
+          type="button"
+          onClick={toRoute}
+          aria-label={t("courseMap.route.backToRouteButton")}
+          className="flex h-11 w-11 flex-none items-center justify-center rounded-xl"
+          style={{ background: "var(--surface-2)", color: "var(--text)" }}
+        >
+          <Icon name="back" size={20} />
         </button>
+        <div className="min-w-0 flex-1">
+          <span className="sr-only">{t("courseMap.route.stepBarEyebrow", { unit: step.unit_title })}. </span>
+          <h2 style={{ margin: 0, fontSize: 16, fontWeight: 600, color: "var(--text)" }}>{step.title}</h2>
+          {step.state === "completed" ? (
+            <p className="text-sm" style={{ margin: 0, color: "var(--color-correct, #4ade80)" }}>
+              {justCompleted ? t("courseMap.route.stepDoneTitle") : t("courseMap.route.done")}
+            </p>
+          ) : (
+            <div className="mt-1 flex items-center gap-1.5" data-testid="route-step-dots">
+              {dots.map((r, i) => (
+                <span
+                  key={i}
+                  aria-hidden="true"
+                  data-result={r === undefined ? "none" : r ? "right" : "wrong"}
+                  className="inline-block h-2.5 w-2.5 rounded-full"
+                  style={
+                    r === undefined
+                      ? { border: "1.5px solid var(--mute)" }
+                      : { background: r ? "var(--color-correct, #34d399)" : "var(--color-wrong, #f87171)" }
+                  }
+                />
+              ))}
+              <span className="sp-mute ml-1 text-xs" aria-hidden="true">
+                {t("courseMap.route.stepDots", { correct: recentCorrect })}
+              </span>
+              <span className="sr-only">
+                {t("courseMap.route.stepDotsAria", { answers: recent.length, correct: recentCorrect })}{" "}
+                {t("courseMap.route.answers", { answers: step.answers, correct: step.correct })}{" "}
+                {t("courseMap.route.doneRuleShort")}
+              </span>
+            </div>
+          )}
+        </div>
       </div>
-      {step.state === "completed" ? (
-        <p className="text-sm" style={{ color: "var(--color-correct, #4ade80)" }}>
-          {justCompleted ? t("courseMap.route.stepDoneTitle") : t("courseMap.route.done")}
-        </p>
-      ) : (
-        <p className="text-sm sp-dim">
-          {t("courseMap.route.answers", { answers: step.answers, correct: step.correct })}{" "}
-          {t("courseMap.route.doneRuleShort")}
-        </p>
-      )}
       {justCompleted && (
         <div className="grid gap-2 sm:grid-cols-2" data-testid="route-step-done">
           <Button size="sm" className="whitespace-normal text-center" onClick={goNext}>

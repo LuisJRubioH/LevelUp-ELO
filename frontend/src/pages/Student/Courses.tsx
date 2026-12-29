@@ -2,6 +2,11 @@
  * pages/Student/Courses.tsx
  * ==========================
  * Catálogo de cursos: explorar + practicar, gestionar matrículas, acceso por código.
+ *
+ * Spec 008 FR-160 (entrega VA, boceto aprobado por la docente): una materia con ruta (10.° y 11.°)
+ * tiene un solo botón principal, «Continuar mi ruta» («Empezar mi ruta» antes del diagnóstico), y
+ * «Practicar libre» como enlace al lado; la pantalla se llama «Materias» y sus pestañas, «Mis
+ * materias», «Explorar» y «Código».
  */
 
 import { useState } from "react";
@@ -16,6 +21,8 @@ import { PageHeader } from "../../components/ui/PageHeader";
 import { useAuthStore } from "../../stores/authStore";
 import "./StudentContent.css";
 import { Icon } from "../../components/ui/Icon";
+import { usePracticeStore } from "../../stores/practiceStore";
+import { isRouteCourse } from "./routeStep";
 
 // «Álgebra» junto a «Aritmética», no al final, y «6°» antes de «10°» (QA 11 dic, estudiante con
 // los 51 cursos): el servidor ordena por el texto tal cual.
@@ -78,10 +85,49 @@ export function Courses() {
     // Entrar a la materia: gating de diagnóstico → bifurcación Practicar/Mapa.
     navigate(`/student/course/${courseId}`);
   };
+  // Spec 008 FR-160: la ruta se abre por la entrada de la materia, que pide el diagnóstico si falta
+  // y, hecho, abre la ruta (FR-138).
+  const startSession = usePracticeStore((s) => s.startSession);
+  const openRoute = (c: Course) => handlePractice(c.id);
+  const practiceFree = (courseId: string) => {
+    startSession(courseId);
+    navigate("/student");
+  };
+  /** El botón principal de una materia matriculada y, en una con ruta, «Practicar libre». */
+  const enrolledActions = (c: Course) =>
+    isRouteCourse(c.id) ? (
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+        <Button size="sm" onClick={() => openRoute(c)}>
+          {c.diagnostic_done ? t("courses.continueRoute") : t("courses.startRoute")}
+        </Button>
+        {c.diagnostic_done && (
+          <button
+            type="button"
+            className="min-h-11 px-1 text-sm font-semibold"
+            style={{ color: "var(--accent-2)" }}
+            onClick={() => practiceFree(c.id)}
+          >
+            {t("courses.practiceFree")}
+          </button>
+        )}
+      </div>
+    ) : (
+      <div className="flex items-center gap-2">
+        <Button size="sm" onClick={() => handlePractice(c.id)}>
+          {t("courses.practice")}
+        </Button>
+        {c.diagnostic_done && c.block !== "Concursos" && (
+          <Button variant="ghost" size="sm" onClick={() => navigate(`/student/course/${c.id}/map`)}>
+            <Icon name="map" size={18} />
+            Mapa
+          </Button>
+        )}
+      </div>
+    );
 
   const tabs = [
-    { id: "explore" as const, label: t("courses.tabExplore") },
     { id: "enrolled" as const, label: t("courses.tabEnrolled") },
+    { id: "explore" as const, label: t("courses.tabExplore") },
     { id: "code" as const, label: t("courses.tabCode") },
   ];
 
@@ -95,7 +141,11 @@ export function Courses() {
 
   return (
     <div className="sp-page-wide">
-      <PageHeader eyebrow={t("courses.eyebrow")} title={t("courses.title")} subtitle={t("courses.intro")} />
+      <PageHeader
+        eyebrow={t("courses.eyebrow")}
+        title={t("courses.title")}
+        subtitle={enrolled.some((c) => isRouteCourse(c.id)) ? t("courses.introRoute") : t("courses.intro")}
+      />
 
       {/* Tabs */}
       <div className="view-tabs">
@@ -169,9 +219,6 @@ export function Courses() {
               {enrollError}
             </p>
           )}
-          {tab === "enrolled" && (
-            <p className="sp-dim text-sm mb-4">{t("courses.enrolledIntro")}</p>
-          )}
 
           {isLoading ? (
             <CoursesSkeleton />
@@ -211,13 +258,17 @@ export function Courses() {
                     {tab === "explore" && (
                       <div className="flex items-center justify-between gap-2 pt-1">
                         {c.enrolled ? (
-                          <Button
-                            size="sm"
-                            onClick={() => handlePractice(c.id)}
-                            className="w-full"
-                          >
-                            {t("courses.practice")}
-                          </Button>
+                          isRouteCourse(c.id) ? (
+                            enrolledActions(c)
+                          ) : (
+                            <Button
+                              size="sm"
+                              onClick={() => handlePractice(c.id)}
+                              className="w-full"
+                            >
+                              {t("courses.practice")}
+                            </Button>
+                          )
                         ) : c.enrollable ? (
                           <Button
                             size="sm"
@@ -244,21 +295,7 @@ export function Courses() {
 
                     {tab === "enrolled" && (
                       <div className="flex items-center justify-between gap-2 pt-1">
-                        <div className="flex items-center gap-2">
-                          <Button size="sm" onClick={() => handlePractice(c.id)}>
-                            {t("courses.practice")}
-                          </Button>
-                          {c.diagnostic_done && c.block !== "Concursos" && (
-                            <Button
-                              variant="ghost"
-                              size="sm"
-                              onClick={() => navigate(`/student/course/${c.id}/map`)}
-                            >
-                              <Icon name="map" size={18} />
-                              Mapa
-                            </Button>
-                          )}
-                        </div>
+                        {enrolledActions(c)}
                         {/* Spec 001 FR-028z: la materia de su grupo no se deja desde aquí (la
                             quitaría del grupo del docente); otra se deja tras confirmarlo. */}
                         {!c.group_id && confirmLeave !== c.id && (

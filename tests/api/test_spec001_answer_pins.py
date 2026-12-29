@@ -102,12 +102,11 @@ def test_spec001_retry_key_length_is_1_to_128(api_client, key, status):
     assert _attempts(repo, user_id) == (1 if status == 200 else 0)
 
 
-def test_spec001_no_response_carries_the_correct_option(api_client):
-    """FR-014: neither /answer nor the exam endpoints send the correct option."""
+def test_spec001_exam_responses_never_carry_the_correct_option(api_client):
+    """FR-014: the exam endpoints never send the correct option."""
     repo, user_id, headers = _student(api_client)
     course_id, items = _item(repo, user_id, items_per_topic=3)
 
-    answered = _answer(api_client, headers, items[0])
     start = api_client.post(
         "/api/student/exam/start", headers=headers, json={"course_id": course_id, "n_questions": 3}
     )
@@ -122,9 +121,40 @@ def test_spec001_no_response_carries_the_correct_option(api_client):
         },
     )
 
-    assert [r.status_code for r in (answered, start, submit)] == [200, 200, 200]
-    for response in (answered, start, submit):
+    assert [r.status_code for r in (start, submit)] == [200, 200]
+    for response in (start, submit):
         assert "correct_option" not in response.text
+
+
+def test_spec001_an_answer_returns_the_correct_option(api_client):
+    """FR-014 (delivery UZ): once the student answered, the response names the correct option,
+    right or wrong, so practice shows it before the next question; a retry returns it too."""
+    repo, user_id, headers = _student(api_client)
+    _, items = _item(repo, user_id, items_per_topic=2)
+    wrong = next(o for o in items[0]["options"] if o != items[0]["correct_option"])
+
+    missed = _answer(api_client, headers, items[0], option=wrong)
+    key = uuid.uuid4().hex
+    first = _answer(api_client, headers, items[1], option=items[1]["correct_option"], key=key)
+    retry = _answer(api_client, headers, items[1], option=items[1]["correct_option"], key=key)
+
+    assert [r.status_code for r in (missed, first, retry)] == [200, 200, 200]
+    assert missed.json()["is_correct"] is False
+    assert missed.json()["correct_option"] == items[0]["correct_option"]
+    for response in (first, retry):
+        assert response.json()["correct_option"] == items[1]["correct_option"]
+
+
+def test_spec001_a_reserved_item_never_reveals_its_correct_option(api_client):
+    """FR-014 (delivery UZ): an item reserved for a teacher's template keeps its key hidden."""
+    repo, user_id, headers = _student(api_client)
+    _, items = _item(repo, user_id, items_per_topic=1)
+    sql(repo, "UPDATE items SET reserved_at = CURRENT_TIMESTAMP WHERE id = ?", (items[0]["id"],))
+
+    response = _answer(api_client, headers, items[0])
+
+    assert response.status_code == 200
+    assert response.json()["correct_option"] is None
 
 
 def test_spec001_exam_submission_changes_no_rating(api_client):

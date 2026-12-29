@@ -386,6 +386,9 @@ def answer(
     fingerprint = hashlib.sha256(
         "\0".join((body.item_id, body.selected_option, item_db["topic"])).encode("utf-8")
     ).hexdigest()
+    # Spec 001 FR-014 (delivery UZ): after the answer, practice shows the correct option. A
+    # reserved item (a teacher's template, FR-035 of spec 008) never reveals it.
+    revealed = None if item_db.get("reserved_at") else item_db["correct_option"]
 
     def persisted(saved: dict, cog_data: dict) -> AnswerResponse:
         if saved["request_fingerprint"] != fingerprint:
@@ -402,6 +405,7 @@ def answer(
             delta_elo=round(after - before, 2),
             elo_valid=bool(saved["elo_valid"]),
             cog_data=cog_data,
+            correct_option=revealed,
         )
 
     if idempotency_key:
@@ -437,6 +441,7 @@ def answer(
         delta_elo=round(result["elo_after"] - result["elo_before"], 2),
         elo_valid=result["elo_valid"],
         cog_data=result,
+        correct_option=revealed,
     )
 
 
