@@ -101,7 +101,10 @@ html.light .lue-tc .mie-msg.warn svg, html.light .lue-tc .ia-note svg, html.ligh
 .lue-tc .mie-image.empty:hover { border-color: var(--accent); }
 
 .lue-tc .mie-options { border: none; margin: 0 0 16px; padding: 0; min-width: 0; }
-.lue-tc .mie-option { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 10px; align-items: start; margin-bottom: 8px; }
+.lue-tc .mie-option { display: grid; grid-template-columns: 44px minmax(0, 1fr); grid-auto-flow: column; grid-auto-columns: 44px; gap: 6px; align-items: start; margin-bottom: 8px; }
+.lue-tc .mie-option .mie-image { flex-wrap: nowrap; margin: 0; gap: 16px; }
+.lue-tc .mie-option .mie-image div { display: flex; flex-wrap: wrap; column-gap: 24px; }
+.lue-tc .mie-option .mie-image img { max-height: 64px; }
 .lue-tc .mie-key {
   width: 44px; height: 44px; margin-top: 2px; display: grid; place-items: center; cursor: pointer; border-radius: 50%;
   font-family: var(--font-display); font-weight: 700; font-size: 16px; color: var(--text); background: none; border: 2px solid var(--border-strong);

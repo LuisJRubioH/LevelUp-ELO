@@ -1,9 +1,10 @@
 /**
- * pages/Teacher/ImageAdjuster.tsx — Ajustar la imagen de una pregunta (spec 008 FR-173)
+ * pages/Teacher/ImageAdjuster.tsx — Ajustar la imagen de una pregunta (spec 008 FR-173, FR-176)
  * ====================================================================================
  * Recorta en el navegador, sobre blanco (una figura de líneas negras con fondo transparente se
- * perdería en la tarjeta oscura), y elige el ancho en la pregunta y su descripción. Entrega un
- * archivo ya recortado: el servidor nunca recibe la foto entera.
+ * perdería en la tarjeta oscura), y elige el ancho en la pregunta y su descripción. La imagen de
+ * una opción no elige ancho: todas caben igual. Entrega un archivo ya recortado: el servidor nunca
+ * recibe la foto entera.
  */
 import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import type { ImageSize } from "../../components/Question/QuestionImage";
@@ -11,7 +12,7 @@ import { Icon } from "../../components/ui/Icon";
 
 export interface AdjustedImage {
   blob: Blob;
-  size: ImageSize;
+  size?: ImageSize;
   alt: string;
 }
 
@@ -83,7 +84,8 @@ const GRIPS: { id: Exclude<Grip, "move">; name: string }[] = [
 interface ImageAdjusterProps {
   /** La imagen completa, como URL que crea y libera quien abre el diálogo. */
   url: string;
-  size: ImageSize;
+  /** Sin él es la imagen de una opción. */
+  size?: ImageSize;
   alt: string;
   onUse: (image: AdjustedImage) => void;
   onAnother: () => void;
@@ -96,7 +98,7 @@ export function ImageAdjuster({ url, size, alt, onUse, onAnother, onCancel }: Im
   const [natural, setNatural] = useState<{ width: number; height: number } | null>(null);
   const [failed, setFailed] = useState(false);
   const [crop, setCrop] = useState<Crop>({ left: 0, top: 0, right: 1, bottom: 1 });
-  const [chosenSize, setChosenSize] = useState<ImageSize>(size);
+  const [chosenSize, setChosenSize] = useState(size);
   const [text, setText] = useState(alt);
   const [busy, setBusy] = useState(false);
   const [drag, setDrag] = useState<{ grip: Grip; x: number; y: number; crop: Crop } | null>(null);
@@ -126,7 +128,7 @@ export function ImageAdjuster({ url, size, alt, onUse, onAnother, onCancel }: Im
     setCrop((c) => moved(c, grip, by[0], by[1]));
   };
 
-  const wanted = SIZES.find((s) => s.id === chosenSize) ?? SIZES[1];
+  const wanted = SIZES.find((s) => s.id === chosenSize) ?? SIZES[0];
   const blurry = natural !== null && (crop.right - crop.left) * natural.width < wanted.width * 0.75;
 
   const use = async () => {
@@ -208,20 +210,24 @@ export function ImageAdjuster({ url, size, alt, onUse, onAnother, onCancel }: Im
               </span>
             </p>
           )}
-          <span className="mi-label" id="ia-size">Tamaño en la pregunta</span>
-          <div className="mi-seg" role="group" aria-labelledby="ia-size">
-            {SIZES.map((s) => (
-              <button
-                key={s.id}
-                type="button"
-                className={s.id === chosenSize ? "on" : ""}
-                aria-pressed={s.id === chosenSize}
-                onClick={() => setChosenSize(s.id)}
-              >
-                {s.name}
-              </button>
-            ))}
-          </div>
+          {size && (
+            <>
+              <span className="mi-label" id="ia-size">Tamaño en la pregunta</span>
+              <div className="mi-seg" role="group" aria-labelledby="ia-size">
+                {SIZES.map((s) => (
+                  <button
+                    key={s.id}
+                    type="button"
+                    className={s.id === chosenSize ? "on" : ""}
+                    aria-pressed={s.id === chosenSize}
+                    onClick={() => setChosenSize(s.id)}
+                  >
+                    {s.name}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
           <label className="mi-label" htmlFor="ia-alt">Descríbela para quien no puede verla</label>
           <input
             id="ia-alt"

@@ -1,5 +1,5 @@
 /**
- * api/myItems.ts — El banco propio del docente (spec 008, entrega MB; FR-170 … FR-175).
+ * api/myItems.ts — El banco propio del docente (spec 008, entregas MB y MC; FR-170 … FR-176).
  */
 import { api } from "./client";
 import type { ImageSize } from "../components/Question/QuestionImage";
@@ -45,10 +45,18 @@ export interface MyItemInput {
   undrawn: boolean;
 }
 
-const form = (question: MyItemInput, image: Blob | null) => {
+/** Los archivos de una pregunta: la imagen nueva del enunciado y las de las opciones, que la
+ *  opción nombra por su puesto (`nueva:0`). */
+export interface MyItemFiles {
+  image: Blob | null;
+  options: Blob[];
+}
+
+const form = (question: MyItemInput, { image, options }: MyItemFiles) => {
   const data = new FormData();
   data.append("question", JSON.stringify(question));
   if (image) data.append("image", image, "imagen");
+  for (const option of options) data.append("option_images", option, "opcion");
   return data;
 };
 
@@ -56,8 +64,8 @@ const URL = "/api/teacher/my-items";
 
 export const myItemsApi = {
   list: () => api.get<{ courses: MyItemCourse[]; items: MyItem[] }>(URL),
-  create: (question: MyItemInput, image: Blob | null) => api.postForm<MyItem>(URL, form(question, image)),
-  update: (id: string, question: MyItemInput, image: Blob | null) =>
-    api.putForm<MyItem>(`${URL}/${encodeURIComponent(id)}`, form(question, image)),
+  create: (question: MyItemInput, files: MyItemFiles) => api.postForm<MyItem>(URL, form(question, files)),
+  update: (id: string, question: MyItemInput, files: MyItemFiles) =>
+    api.putForm<MyItem>(`${URL}/${encodeURIComponent(id)}`, form(question, files)),
   remove: (id: string) => api.delete<void>(`${URL}/${encodeURIComponent(id)}`),
 };

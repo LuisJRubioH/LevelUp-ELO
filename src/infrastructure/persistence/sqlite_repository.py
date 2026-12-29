@@ -1,4 +1,5 @@
 import json
+import re
 import os
 import sqlite3
 import logging
@@ -6431,11 +6432,12 @@ class SQLiteRepository:
             conn.close()
         return sorted(r[0] for r in rows)
 
-    def save_own_item(self, owner_id: int, item: dict, image: tuple | None, create: bool) -> bool:
-        """Spec 008 MB (FR-170, FR-173): stores a teacher's question, or changes one of theirs, in
-        one transaction with its image (`image`: token, content type, bytes; None keeps what
-        `item["image_url"]` says). Always reserved for templates (FR-035). An image no question
-        shows any more is dropped. False when `item["id"]` is not theirs to change."""
+    def save_own_item(self, owner_id: int, item: dict, images: list[tuple], create: bool) -> bool:
+        """Spec 008 MB, MC (FR-170, FR-173, FR-176): stores a teacher's question, or changes one
+        of theirs, in one transaction with its new images (`images`: token, content type, bytes;
+        the statement's in `image_url`, an option's in the option). Always reserved for templates
+        (FR-035). An image no question shows any more is dropped. False when `item["id"]` is not
+        theirs to change."""
         values = (
             item["course_id"],
             item["topic"],
@@ -6454,7 +6456,7 @@ class SQLiteRepository:
         cursor = conn.cursor()
         try:
             cursor.execute("BEGIN IMMEDIATE")
-            previous = None
+            previous = ""
             if create:
                 cursor.execute(
                     "INSERT INTO items (course_id, topic, content, options, correct_option,"
@@ -6466,14 +6468,14 @@ class SQLiteRepository:
                 )
             else:
                 row = cursor.execute(
-                    "SELECT image_url FROM items WHERE id = ? AND owner_id = ?"
+                    "SELECT image_url, options FROM items WHERE id = ? AND owner_id = ?"
                     " AND retired_at IS NULL",
                     (item["id"], owner_id),
                 ).fetchone()
                 if row is None:
                     cursor.execute("ROLLBACK")
                     return False
-                previous = row[0]
+                previous = f"{row[0]} {row[1]}"
                 cursor.execute(
                     "UPDATE items SET course_id = ?, topic = ?, content = ?, options = ?,"
                     " correct_option = ?, own_correct_index = ?, difficulty = ?,"
@@ -6481,18 +6483,18 @@ class SQLiteRepository:
                     " own_draft = ? WHERE id = ? AND owner_id = ?",
                     (*values, item["id"], owner_id),
                 )
-            if image is not None:
-                token, content_type, data = image
+            for token, content_type, data in images:
                 cursor.execute(
                     "INSERT OR IGNORE INTO imported_item_images"
                     " (token, item_id, content_type, data) VALUES (?, ?, ?, ?)",
                     (token, item["id"], content_type, data),
                 )
-            if previous and previous != item["image_url"]:
+            for token in set(re.findall(r"item-images/([0-9a-f]{32})", previous)):
                 cursor.execute(
-                    "DELETE FROM imported_item_images WHERE token = ?"
-                    " AND NOT EXISTS (SELECT 1 FROM items WHERE image_url = ?)",
-                    (previous.rsplit("/", 1)[-1], previous),
+                    "DELETE FROM imported_item_images WHERE token = ? AND NOT EXISTS"
+                    " (SELECT 1 FROM items WHERE image_url = ?"
+                    " OR (owner_id IS NOT NULL AND options LIKE ?))",
+                    (token, f"api/item-images/{token}", f"%item-images/{token}%"),
                 )
             cursor.execute("COMMIT")
             return True

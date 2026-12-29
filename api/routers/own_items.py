@@ -1,11 +1,12 @@
 """
 api/routers/own_items.py
 ========================
-Spec 008 delivery MB (FR-170 … FR-175): a teacher's own question bank.
+Spec 008 deliveries MB and MC (FR-170 … FR-176): a teacher's own question bank.
 
   GET    /teacher/my-items        → the teacher's questions, and the courses of their groups with
                                     each course's topics
-  POST   /teacher/my-items        → a new question (multipart: `question` as JSON, `image`)
+  POST   /teacher/my-items        → a new question (multipart: `question` as JSON, `image`,
+                                    and `option_images` for the options that are a new image)
   PUT    /teacher/my-items/{id}   → changes one no student has met yet
   DELETE /teacher/my-items/{id}   → takes one out of the bank
 
@@ -20,7 +21,16 @@ from pydantic import BaseModel, Field, ValidationError
 
 from api.dependencies import CurrentUser, RepoDep, refuse_observer, require_role
 from api.item_images import MAX_IMAGE_BYTES, image_token, read_upload, webp
-from src.domain.bank.own_items import DEFAULT_IMAGE_SIZE, is_blank, missing, refusal
+from src.domain.bank.own_items import (
+    DEFAULT_IMAGE_SIZE,
+    MAX_OPTIONS,
+    image_option,
+    is_blank,
+    missing,
+    new_image,
+    option_image,
+    refusal,
+)
 
 router = APIRouter(
     prefix="/teacher/my-items",
@@ -101,7 +111,43 @@ def _find(repo, user: dict, item_id: str) -> tuple[dict, list[dict]]:
     return _entry(question, repo.list_template_item_uses(user["user_id"])), own
 
 
-def _save(repo, user: dict, raw: str, image: UploadFile | None, current: dict | None, own) -> dict:
+def _stored(upload: UploadFile) -> tuple[str, str, bytes]:
+    """(token, content type, bytes) of a new image, as the bank keeps it."""
+    data = webp(read_upload(upload, MAX_IMAGE_BYTES, "La imagen pasa de 5 MB."), on_white=True)
+    if data is None:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, _BAD_IMAGE)
+    return image_token(data), "image/webp", data
+
+
+def _take_option_images(question: dict, uploads: list[UploadFile], own: list[dict]) -> list[tuple]:
+    """FR-176: gives each option that is a new image its address and returns those images; an
+    address already written must be an image of this teacher's bank."""
+    if len(uploads) > MAX_OPTIONS:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, _BAD_IMAGE)
+    kept = {q["image_url"] for q in own}
+    kept |= {image[1] for q in own for image in map(option_image, q["options"]) if image}
+    images = [_stored(upload) for upload in uploads]
+    options = []
+    for option in question["options"]:
+        fresh, known = new_image(option), option_image(option)
+        if (fresh and fresh[1] >= len(images)) or (known and known[1] not in kept):
+            raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, _BAD_IMAGE)
+        if fresh:
+            option = image_option(fresh[0], f"api/item-images/{images[fresh[1]][0]}")
+        options.append(option)
+    question["options"] = options
+    return images
+
+
+def _save(
+    repo,
+    user: dict,
+    raw: str,
+    image: UploadFile | None,
+    option_images: list[UploadFile],
+    current: dict | None,
+    own: list[dict],
+) -> dict:
     """Checks and stores a question; an incomplete one is kept as a draft (FR-171)."""
     question = _question(raw)
     course = next((c for c in _courses(repo, user, own) if c["id"] == question["course_id"]), None)
@@ -109,6 +155,7 @@ def _save(repo, user: dict, raw: str, image: UploadFile | None, current: dict | 
         raise HTTPException(
             status.HTTP_422_UNPROCESSABLE_CONTENT, "Elige una materia de tus grupos."
         )
+    images = _take_option_images(question, option_images, own)
     problem = refusal(question, course["topics"])
     if problem is None and is_blank(question) and image is None and not question["image_url"]:
         problem = "Escribe el enunciado antes de guardar."
@@ -133,13 +180,9 @@ def _save(repo, user: dict, raw: str, image: UploadFile | None, current: dict | 
                 f"Está en el examen «{title}»: quítala de ahí antes de cambiarle la materia.",
             )
 
-    stored_image = None
     if image is not None:
-        data = webp(read_upload(image, MAX_IMAGE_BYTES, "La imagen pasa de 5 MB."), on_white=True)
-        if data is None:
-            raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, _BAD_IMAGE)
-        stored_image = (image_token(data), "image/webp", data)
-        question["image_url"] = f"api/item-images/{stored_image[0]}"
+        images.append(_stored(image))
+        question["image_url"] = f"api/item-images/{images[-1][0]}"
     if not question["image_url"]:
         question["image_alt"], question["image_size"] = "", DEFAULT_IMAGE_SIZE
 
@@ -154,7 +197,7 @@ def _save(repo, user: dict, raw: str, image: UploadFile | None, current: dict | 
         "image_alt": question["image_alt"].strip() or None,
         "draft": bool(lacks),
     }
-    if not repo.save_own_item(user["user_id"], item, stored_image, create=current is None):
+    if not repo.save_own_item(user["user_id"], item, images, create=current is None):
         raise HTTPException(status.HTTP_404_NOT_FOUND, _NOT_YOURS)
     return _find(repo, user, item["id"])[0]
 
@@ -174,10 +217,11 @@ def create_my_item(
     repo: RepoDep,
     question: str = Form(max_length=20_000),
     image: UploadFile | None = File(None),
+    option_images: list[UploadFile] = File([]),
 ):
     """FR-170, FR-171, FR-173: a new question; an incomplete one is kept as a draft."""
     own = repo.list_own_items(user["user_id"])
-    return _save(repo, user, question, image, None, own)
+    return _save(repo, user, question, image, option_images, None, own)
 
 
 @router.put("/{item_id}")
@@ -187,12 +231,13 @@ def update_my_item(
     repo: RepoDep,
     question: str = Form(max_length=20_000),
     image: UploadFile | None = File(None),
+    option_images: list[UploadFile] = File([]),
 ):
     """FR-174: changes a question of the teacher's, unless a student has already met it."""
     current, own = _find(repo, user, item_id)
     if current["used"]:
         raise HTTPException(status.HTTP_409_CONFLICT, _USED)
-    return _save(repo, user, question, image, current, own)
+    return _save(repo, user, question, image, option_images, current, own)
 
 
 @router.delete("/{item_id}", status_code=status.HTTP_204_NO_CONTENT)

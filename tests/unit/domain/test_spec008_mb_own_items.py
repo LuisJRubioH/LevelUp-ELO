@@ -1,8 +1,16 @@
-"""Spec 008 delivery MB (FR-171, FR-175): what a teacher's own question lacks, and what is refused."""
+"""Spec 008 deliveries MB, MC (FR-171, FR-175, FR-176): what a teacher's own question lacks, and what is refused."""
 
 import pytest
 
-from src.domain.bank.own_items import formula_problem, is_blank, missing, refusal
+from src.domain.bank.own_items import (
+    formula_problem,
+    image_option,
+    is_blank,
+    missing,
+    new_image,
+    option_image,
+    refusal,
+)
 
 TOPICS = ["Razones trigonométricas", "Identidades"]
 
@@ -77,3 +85,33 @@ def test_spec008_mb_formulas_and_money():
 def test_spec008_mb_nothing_written_is_no_draft():
     assert is_blank(_question(content=" ", options=["", " "]))
     assert not is_blank(_question(content="", options=["3"]))
+
+
+# ── MC: an option that is an image (FR-176) ──────────────────────────────────
+
+GRAPH = "api/item-images/" + "a" * 32
+OTHER = "api/item-images/" + "b" * 32
+
+
+def test_spec008_mc_an_option_image_is_a_text_and_back():
+    """FR-176: the option's text carries the image's description and address, and only an address
+    of the API's own images counts: any other stays plain text."""
+    option = image_option(" Parábola [que] abre\narriba ", GRAPH)
+    assert option == f"![Parábola que abre arriba]({GRAPH})"
+    assert option_image(option) == ("Parábola que abre arriba", GRAPH)
+    assert option_image(image_option("", GRAPH)) == ("", GRAPH)
+    for text in ("$[0, 1)$", "![x](https://example.com/a.png)", f"Mira ![x]({GRAPH})", ""):
+        assert option_image(text) is None
+    assert new_image("![Una recta](nueva:2)") == ("Una recta", 2)
+    assert new_image(option) is None
+
+
+def test_spec008_mc_the_same_image_twice_is_a_repeated_option():
+    """FR-171, FR-176: two options are the same when they show the same image, however described;
+    a `$` in a description is no formula."""
+    two = [image_option("Una recta de $5", GRAPH), image_option("Una parábola", OTHER)]
+    assert missing(_question(options=two, correct_index=0)) == []
+    twice = [image_option("Una recta", GRAPH), image_option("Otra recta", GRAPH)]
+    assert "hay dos opciones iguales" in missing(_question(options=twice, correct_index=0))
+    long = [image_option("a" * 301, GRAPH), "2"]
+    assert "descripción" in refusal(_question(options=long), TOPICS)

@@ -4,3 +4,9 @@
 .qi-small { width: min(100%, 220px); }
 .qi-medium { width: min(100%, 380px); }
 .qi-wide { width: 100%; }
+/* Spec 008 FR-176: una opción que es una imagen. Donde solo se nombra la opción (los resultados,
+   la digitación de una hoja) va pequeña. */
+.qi-option { display: block; max-width: 100%; max-height: 200px; margin: 0 auto; background: #fff; border-radius: 8px; }
+.qi-lost { font-style: italic; }
+.s-answers .qi-option, .pa-opt .qi-option { max-width: 120px; max-height: 64px; margin: 0; }
+.qi-options { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }

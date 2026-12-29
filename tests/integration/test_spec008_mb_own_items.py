@@ -1,5 +1,5 @@
 """
-Spec 008 delivery MB (US33; FR-170 … FR-175): a teacher writes their own questions, one by one,
+Spec 008 deliveries MB and MC (US33; FR-170 … FR-176): a teacher writes their own questions, one by one,
 and draws their exams from them. Both engines; the shared PostgreSQL database keeps its rows
 between tests, so every test makes its own teachers and courses.
 """
@@ -56,10 +56,11 @@ def _image(color=(0, 0, 0, 0), size=(2000, 1000), kind="PNG") -> bytes:
     return out.getvalue()
 
 
-def _send(client, teacher, question, image=None, item_id=None):
-    files = {"question": (None, json.dumps(question))}
+def _send(client, teacher, question, image=None, item_id=None, option_images=()):
+    files = [("question", (None, json.dumps(question)))]
     if image is not None:
-        files["image"] = ("figura.png", image, "image/png")
+        files.append(("image", ("figura.png", image, "image/png")))
+    files += [("option_images", ("opcion.png", option, "image/png")) for option in option_images]
     call, url = (client.put, f"{URL}/{item_id}") if item_id else (client.post, URL)
     return call(url, headers=teacher["headers"], files=files)
 
@@ -278,3 +279,84 @@ def test_spec008_mb_a_question_leaves_the_bank(repo, client):
         repo.retire_orphan_items(apply=True)
         left = client.get(URL, headers=teacher["headers"]).json()["items"]
         assert [i["id"] for i in left] == [kept["id"]]
+
+
+def test_spec008_mc_the_options_are_images(repo, client):
+    """US33-AS5, FR-176: an option may be an image, stored as the statement's; it goes when no
+    question shows it, and only an image of the teacher's own bank may be named by its address."""
+    course, _ = make_course(repo, ["Razones"])
+    teacher = _teacher(repo, course)
+    graphs = [_image((shade, 0, 0, 255), (60, 40)) for shade in (10, 90, 200)]
+    drawn = ["![Una recta](nueva:0)", "![](nueva:1)", "Ninguna"]
+
+    made = _send(client, teacher, _question(course, options=drawn), option_images=graphs[:2])
+    assert made.status_code == 201, made.text
+    item = made.json()
+    assert (item["draft"], item["options"][2]) == (False, "Ninguna")
+    line, curve = item["options"][:2]
+    assert line.startswith("![Una recta](api/item-images/") and curve.startswith("![](api/item-")
+
+    def served(option):
+        return client.get("/" + option[option.index("(") + 1 : -1])
+
+    assert served(line).headers["content-type"] == "image/webp"
+
+    # One replaced, one kept by its address: the image nobody shows any more is dropped.
+    again = _send(
+        client,
+        teacher,
+        _question(course, options=["![](nueva:0)", curve]),
+        item_id=item["id"],
+        option_images=graphs[2:],
+    )
+    assert again.status_code == 200, again.text
+    assert again.json()["options"][1] == curve
+    assert (served(line).status_code, served(curve).status_code) == (404, 200)
+
+    twice = _question(course, options=["![Una](nueva:0)", "![Otra](nueva:1)"])
+    same = _send(client, teacher, twice, option_images=[graphs[0], graphs[0]]).json()
+    assert same["missing"] == ["hay dos opciones iguales"]
+
+    absent = _question(course, options=["![](nueva:1)", "2"])
+    assert _send(client, teacher, absent, option_images=graphs[:1]).status_code == 422
+    broken = _question(course, options=["![](nueva:0)", "2"])
+    assert _send(client, teacher, broken, option_images=[b"not a picture"]).status_code == 422
+    other = _teacher(repo, course)
+    assert _send(client, other, _question(course, options=[curve, "2"])).status_code == 422
+
+
+def test_spec008_mc_an_exam_with_images_in_the_options(repo, client):
+    """US33-AS5, FR-176: the student is served the option's image and its answer is saved, graded
+    and reported as any other."""
+    course, _ = make_course(repo, ["Razones"])
+    teacher = _teacher(repo, course)
+    own = _send(
+        client,
+        teacher,
+        _question(course, options=["![Una recta](nueva:0)", "![Una curva](nueva:1)"]),
+        option_images=[_image((s, 7, 7, 255), (60, 40)) for s in (20, 120)],
+    ).json()
+    template_id = _template(client, teacher, course, [own["id"]]).json()["id"]
+    _assign(client, teacher, template_id)
+    student = _student_of(repo, teacher, course)
+    exam = client.post(
+        "/api/student/exam/start",
+        headers=student,
+        json={"course_id": course, "template_id": template_id},
+    ).json()
+    assert sorted(exam["items"][0]["options"]) == sorted(own["options"])
+
+    answer = {"item_id": own["id"], "selected_option": own["options"][0]}
+    saved = client.put(
+        "/api/student/exam/saved-answer",
+        headers=student,
+        json={"session_id": exam["session_id"], **answer},
+    )
+    assert saved.status_code in (200, 204), saved.text
+    result = client.post(
+        "/api/student/exam/submit",
+        headers=student,
+        json={"session_id": exam["session_id"], "course_id": course, "answers": [answer]},
+    )
+    assert result.status_code == 200, result.text
+    assert result.json()["correct_count"] == 1

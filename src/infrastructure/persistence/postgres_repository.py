@@ -7239,11 +7239,12 @@ class PostgresRepository:
             self.put_connection(conn)
         return sorted(topics)
 
-    def save_own_item(self, owner_id: int, item: dict, image: tuple | None, create: bool) -> bool:
-        """Spec 008 MB (FR-170, FR-173): stores a teacher's question, or changes one of theirs, in
-        one transaction with its image (`image`: token, content type, bytes; None keeps what
-        `item["image_url"]` says). Always reserved for templates (FR-035). An image no question
-        shows any more is dropped. False when `item["id"]` is not theirs to change."""
+    def save_own_item(self, owner_id: int, item: dict, images: list[tuple], create: bool) -> bool:
+        """Spec 008 MB, MC (FR-170, FR-173, FR-176): stores a teacher's question, or changes one
+        of theirs, in one transaction with its new images (`images`: token, content type, bytes;
+        the statement's in `image_url`, an option's in the option). Always reserved for templates
+        (FR-035). An image no question shows any more is dropped. False when `item["id"]` is not
+        theirs to change."""
         values = (
             item["course_id"],
             item["topic"],
@@ -7261,7 +7262,7 @@ class PostgresRepository:
         conn = self.get_connection()
         try:
             with conn.cursor(cursor_factory=RealDictCursor) as cursor:
-                previous = None
+                previous = ""
                 if create:
                     cursor.execute(
                         "INSERT INTO items (course_id, topic, content, options, correct_option,"
@@ -7273,7 +7274,7 @@ class PostgresRepository:
                     )
                 else:
                     cursor.execute(
-                        "SELECT image_url FROM items WHERE id = %s AND owner_id = %s"
+                        "SELECT image_url, options FROM items WHERE id = %s AND owner_id = %s"
                         " AND retired_at IS NULL FOR UPDATE",
                         (item["id"], owner_id),
                     )
@@ -7281,7 +7282,7 @@ class PostgresRepository:
                     if row is None:
                         conn.rollback()
                         return False
-                    previous = row["image_url"]
+                    previous = f"{row['image_url']} {row['options']}"
                     cursor.execute(
                         "UPDATE items SET course_id = %s, topic = %s, content = %s, options = %s,"
                         " correct_option = %s, own_correct_index = %s, difficulty = %s,"
@@ -7289,18 +7290,18 @@ class PostgresRepository:
                         " own_draft = %s WHERE id = %s AND owner_id = %s",
                         (*values, item["id"], owner_id),
                     )
-                if image is not None:
-                    token, content_type, data = image
+                for token, content_type, data in images:
                     cursor.execute(
                         "INSERT INTO imported_item_images (token, item_id, content_type, data)"
                         " VALUES (%s, %s, %s, %s) ON CONFLICT (token) DO NOTHING",
                         (token, item["id"], content_type, psycopg2.Binary(data)),
                     )
-                if previous and previous != item["image_url"]:
+                for token in set(re.findall(r"item-images/([0-9a-f]{32})", previous)):
                     cursor.execute(
-                        "DELETE FROM imported_item_images WHERE token = %s"
-                        " AND NOT EXISTS (SELECT 1 FROM items WHERE image_url = %s)",
-                        (previous.rsplit("/", 1)[-1], previous),
+                        "DELETE FROM imported_item_images WHERE token = %s AND NOT EXISTS"
+                        " (SELECT 1 FROM items WHERE image_url = %s"
+                        " OR (owner_id IS NOT NULL AND options LIKE %s))",
+                        (token, f"api/item-images/{token}", f"%item-images/{token}%"),
                     )
             conn.commit()
             return True

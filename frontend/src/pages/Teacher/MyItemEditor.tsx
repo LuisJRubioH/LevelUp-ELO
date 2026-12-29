@@ -1,5 +1,5 @@
 /**
- * pages/Teacher/MyItemEditor.tsx — Crear o editar una pregunta propia (spec 008, entrega MB)
+ * pages/Teacher/MyItemEditor.tsx — Crear o editar una pregunta propia (spec 008, entregas MB y MC)
  * ========================================================================================
  * A la izquierda se escribe; a la derecha se ve la pregunta con el mismo componente del examen
  * (FR-175). En el celular son dos pestañas, «Escribir» y «Ver». Una pregunta incompleta se
@@ -7,10 +7,11 @@
  */
 import { useEffect, useRef, useState, type ClipboardEvent, type DragEvent } from "react";
 import { ApiError, resolveImageUrl } from "../../api/client";
-import { myItemsApi, type MyItem, type MyItemCourse } from "../../api/myItems";
+import { myItemsApi, type MyItem, type MyItemCourse, type MyItemFiles } from "../../api/myItems";
 import { MathFormula } from "../../components/Math/MathContent";
 import { formulaProblem } from "../../components/Math/latex";
 import { ExamQuestion } from "../../components/Question/ExamQuestion";
+import { imageOption, optionImage } from "../../components/Question/optionText";
 import type { ImageSize } from "../../components/Question/QuestionImage";
 import { Icon } from "../../components/ui/Icon";
 import "../Student/StudentContent.css";
@@ -22,6 +23,17 @@ import { DIFFICULTIES, difficultyName } from "./myItemsDifficulty";
 const MAX_OPTIONS = 6;
 const ACCEPT = "image/png,image/jpeg,image/webp,image/gif";
 const LETTERS = "ABCDEF";
+
+/** Dónde va una imagen: en el enunciado o en la opción de ese puesto. */
+type Place = "content" | number;
+/** Un recorte sin guardar: lo que se envía y el original, para reajustar. */
+interface Cut { blob: Blob; original: Blob }
+
+/** La opción sobre la que se pegó o se soltó una imagen; fuera de una opción, el enunciado. */
+const placeOf = (target: EventTarget): Place => {
+  const option = target instanceof Element && target.closest<HTMLElement>("[data-option]");
+  return option ? Number(option.dataset.option) : "content";
+};
 
 interface Draft {
   courseId: string;
@@ -83,15 +95,18 @@ export function MyItemEditor({
 }: MyItemEditorProps) {
   const [draft, setDraft] = useState<Draft>(() => (item ? fromItem(item) : blank(courseId)));
   const [saved, setSaved] = useState(() => JSON.stringify(draft));
-  // La imagen elegida y todavía sin guardar: el recorte que se envía y el original, para reajustar.
-  const [picked, setPicked] = useState<{ blob: Blob; url: string; original: Blob } | null>(null);
-  const [adjusting, setAdjusting] = useState<{ blob: Blob; url: string } | null>(null);
+  const [picked, setPicked] = useState<(Cut & { url: string }) | null>(null);
+  // Los recortes de las opciones, por la dirección `blob:` que lleva cada una.
+  const [cuts, setCuts] = useState<Record<string, Cut>>({});
+  const [adjusting, setAdjusting] = useState<{ blob: Blob; url: string; place: Place } | null>(null);
   const [view, setView] = useState<"write" | "see">("write");
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [over, setOver] = useState(false);
   const file = useRef<HTMLInputElement>(null);
+  const wanted = useRef<Place>("content");
+  const optionUrls = useRef<string[]>([]);
   const fields = useRef<Record<string, HTMLTextAreaElement | null>>({});
   const focused = useRef("content");
 
@@ -121,6 +136,11 @@ export function MyItemEditor({
     };
   }, [picked]);
 
+  useEffect(() => {
+    const urls = optionUrls.current;
+    return () => urls.forEach((url) => URL.revokeObjectURL(url));
+  }, []);
+
   const press = (key: LatexKey) => {
     const name = fields.current[focused.current] ? focused.current : "content";
     const field = fields.current[name];
@@ -134,39 +154,46 @@ export function MyItemEditor({
     });
   };
 
-  const openAdjuster = (blob: Blob) => setAdjusting({ blob, url: URL.createObjectURL(blob) });
+  const choose = (place: Place) => {
+    wanted.current = place;
+    file.current?.click();
+  };
+  const openAdjuster = (blob: Blob, place: Place) =>
+    setAdjusting({ blob, url: URL.createObjectURL(blob), place });
   const closeAdjuster = () => {
     if (adjusting) URL.revokeObjectURL(adjusting.url);
     setAdjusting(null);
   };
-  const take = (chosen: File | null | undefined) => {
+  const take = (chosen: File | null | undefined, place: Place) => {
     if (!chosen) return;
     if (!chosen.type.startsWith("image/")) {
       setError("Ese archivo no es una imagen.");
       return;
     }
     setError("");
-    openAdjuster(chosen);
+    openAdjuster(chosen, place);
   };
   const paste = (e: ClipboardEvent) => {
     const image = [...e.clipboardData.files].find((f) => f.type.startsWith("image/"));
     if (!image) return;
     e.preventDefault();
-    take(image);
+    take(image, placeOf(e.target));
   };
   const dropped = (e: DragEvent) => {
     if (!e.dataTransfer.types.includes("Files")) return;
     e.preventDefault();
     setOver(false);
-    take(e.dataTransfer.files[0]);
+    take(e.dataTransfer.files[0], placeOf(e.target));
   };
 
-  const adjust = async () => {
-    if (picked) return openAdjuster(picked.original);
+  const adjust = async (place: Place) => {
+    const url = place === "content" ? draft.imageUrl : optionImage(draft.options[place])?.url;
+    const cut = place === "content" ? picked : cuts[url ?? ""];
+    if (cut) return openAdjuster(cut.original, place);
     try {
-      const answer = await fetch(resolveImageUrl(draft.imageUrl) ?? "");
+      const answer = await fetch(resolveImageUrl(url) ?? "");
       if (!answer.ok) throw new Error(String(answer.status));
-      openAdjuster(await answer.blob());
+      openAdjuster(await answer.blob(), place);
     } catch {
       setError("No se pudo abrir la imagen guardada. Puedes subirla otra vez.");
     }
@@ -176,25 +203,34 @@ export function MyItemEditor({
     setSaving(true);
     setError("");
     setNotice("");
+    const files: MyItemFiles = { image: picked?.blob ?? null, options: [] };
+    const options = draft.options.map((option) => {
+      const image = optionImage(option);
+      const cut = image && cuts[image.url];
+      return cut ? imageOption(image.alt, `nueva:${files.options.push(cut.blob) - 1}`) : option;
+    });
     const question = {
       course_id: draft.courseId,
       topic: draft.topic,
       content: draft.content,
-      options: draft.options,
+      options,
       correct_index: draft.correct,
       difficulty: draft.difficulty,
       image_url: picked ? null : draft.imageUrl,
       image_alt: draft.imageAlt,
       image_size: draft.imageSize,
-      undrawn: [draft.content, ...draft.options].some((text) => formulaProblem(text) !== null),
+      undrawn: [draft.content, ...draft.options.filter((o) => !optionImage(o))].some(
+        (text) => formulaProblem(text) !== null,
+      ),
     };
     try {
       const kept = editing
-        ? await myItemsApi.update(editing.id, question, picked?.blob ?? null)
-        : await myItemsApi.create(question, picked?.blob ?? null);
+        ? await myItemsApi.update(editing.id, question, files)
+        : await myItemsApi.create(question, files);
       onSaved(kept);
       const stored = fromItem(kept);
       setPicked(null);
+      setCuts({});
       setDraft(stored);
       setSaved(JSON.stringify(stored));
       if (kept.draft) {
@@ -347,14 +383,15 @@ export function MyItemEditor({
             tabIndex={-1}
             aria-label="Imagen de la pregunta"
             onChange={(e) => {
-              take(e.target.files?.[0]);
+              take(e.target.files?.[0], wanted.current);
+              wanted.current = "content";
               e.target.value = "";
             }}
           />
           {shownImage ? (
             <div className="mie-image">
               <img src={shownImage} alt={draft.imageAlt || "Imagen de la pregunta"} />
-              <button type="button" className="mi-link" onClick={adjust}>
+              <button type="button" className="mi-link" onClick={() => adjust("content")}>
                 <Icon name="crop" size={18} /> Ajustar
               </button>
               <button
@@ -369,7 +406,7 @@ export function MyItemEditor({
               </button>
             </div>
           ) : (
-            <button type="button" className="mie-image empty" onClick={() => file.current?.click()}>
+            <button type="button" className="mie-image empty" onClick={() => choose("content")}>
               <Icon name="image" size={20} />
               <span>
                 <b>Poner una imagen</b> También puedes pegarla o arrastrarla aquí.
@@ -379,52 +416,80 @@ export function MyItemEditor({
 
           <fieldset className="mie-options">
             <legend className="mi-label">Opciones: marca la correcta</legend>
-            {draft.options.map((option, i) => (
-              <div key={i} className="mie-option">
-                <button
-                  type="button"
-                  className={"mie-key" + (draft.correct === i ? " on" : "")}
-                  aria-pressed={draft.correct === i}
-                  aria-label={draft.correct === i ? `${LETTERS[i]} es la correcta` : `Marcar ${LETTERS[i]} como la correcta`}
-                  onClick={() => change({ correct: i })}
-                >
-                  {draft.correct === i ? <Icon name="check" size={22} /> : LETTERS[i]}
-                </button>
-                <LatexField
-                  id={`mie-option-${i}`}
-                  label={`Opción ${LETTERS[i]}`}
-                  single
-                  value={option}
-                  maxLength={600}
-                  fieldRef={(node) => {
-                    fields.current[i] = node;
-                  }}
-                  onFocus={() => {
-                    focused.current = String(i);
-                  }}
-                  onChange={(value) => setOption(i, value)}
-                />
-                {draft.options.length > 2 && (
+            {draft.options.map((option, i) => {
+              const image = optionImage(option);
+              return (
+                <div key={i} className="mie-option" data-option={i}>
                   <button
                     type="button"
-                    className="mie-drop"
-                    aria-label={`Quitar la opción ${LETTERS[i]}`}
-                    title="Quitar"
-                    onClick={() =>
-                      change({
-                        options: draft.options.filter((_, k) => k !== i),
-                        correct:
-                          draft.correct === null || draft.correct === i
-                            ? null
-                            : draft.correct - (draft.correct > i ? 1 : 0),
-                      })
-                    }
+                    className={"mie-key" + (draft.correct === i ? " on" : "")}
+                    aria-pressed={draft.correct === i}
+                    aria-label={draft.correct === i ? `${LETTERS[i]} es la correcta` : `Marcar ${LETTERS[i]} como la correcta`}
+                    onClick={() => change({ correct: i })}
                   >
-                    <Icon name="x" size={18} />
+                    {draft.correct === i ? <Icon name="check" size={22} /> : LETTERS[i]}
                   </button>
-                )}
-              </div>
-            ))}
+                  {image ? (
+                    <div className="mie-image">
+                      <img src={resolveImageUrl(image.url)} alt={image.alt || `Imagen de la opción ${LETTERS[i]}`} />
+                      <div>
+                        <button type="button" className="mi-link" aria-label={`Ajustar la imagen de la opción ${LETTERS[i]}`} onClick={() => adjust(i)}>
+                          <Icon name="crop" size={18} /> Ajustar
+                        </button>
+                        <button type="button" className="mi-link" aria-label={`Quitar la imagen de la opción ${LETTERS[i]}`} onClick={() => setOption(i, "")}>
+                          <Icon name="x" size={18} /> Quitar
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <LatexField
+                      id={`mie-option-${i}`}
+                      label={`Opción ${LETTERS[i]}`}
+                      single
+                      value={option}
+                      maxLength={600}
+                      fieldRef={(node) => {
+                        fields.current[i] = node;
+                      }}
+                      onFocus={() => {
+                        focused.current = String(i);
+                      }}
+                      onChange={(value) => setOption(i, value)}
+                    />
+                  )}
+                  {!image && (
+                    <button
+                      type="button"
+                      className="mie-drop"
+                      aria-label={`Poner una imagen en la opción ${LETTERS[i]}`}
+                      title="Poner una imagen"
+                      onClick={() => choose(i)}
+                    >
+                      <Icon name="image" size={18} />
+                    </button>
+                  )}
+                  {draft.options.length > 2 && (
+                    <button
+                      type="button"
+                      className="mie-drop"
+                      aria-label={`Quitar la opción ${LETTERS[i]}`}
+                      title="Quitar"
+                      onClick={() =>
+                        change({
+                          options: draft.options.filter((_, k) => k !== i),
+                          correct:
+                            draft.correct === null || draft.correct === i
+                              ? null
+                              : draft.correct - (draft.correct > i ? 1 : 0),
+                        })
+                      }
+                    >
+                      <Icon name="x" size={18} />
+                    </button>
+                  )}
+                </div>
+              );
+            })}
             {draft.options.length < MAX_OPTIONS && (
               <button type="button" className="mi-link" onClick={() => change({ options: [...draft.options, ""] })}>
                 <Icon name="plus" size={18} /> Agregar opción
@@ -482,16 +547,24 @@ export function MyItemEditor({
         <ImageAdjuster
           key={adjusting.url}
           url={adjusting.url}
-          size={draft.imageSize}
-          alt={draft.imageAlt}
+          size={adjusting.place === "content" ? draft.imageSize : undefined}
+          alt={adjusting.place === "content" ? draft.imageAlt : (optionImage(draft.options[adjusting.place])?.alt ?? "")}
           onUse={({ blob, size, alt }) => {
-            setPicked({ blob, url: URL.createObjectURL(blob), original: adjusting.blob });
-            change({ imageSize: size, imageAlt: alt });
+            const url = URL.createObjectURL(blob);
+            const cut = { blob, original: adjusting.blob };
+            if (adjusting.place === "content") {
+              setPicked({ ...cut, url });
+              change({ imageSize: size ?? "medium", imageAlt: alt });
+            } else {
+              optionUrls.current.push(url);
+              setCuts((c) => ({ ...c, [url]: cut }));
+              setOption(adjusting.place, imageOption(alt, url));
+            }
             closeAdjuster();
           }}
           onAnother={() => {
             closeAdjuster();
-            file.current?.click();
+            choose(adjusting.place);
           }}
           onCancel={closeAdjuster}
         />
