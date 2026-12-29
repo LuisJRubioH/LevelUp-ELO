@@ -76,7 +76,7 @@ test.describe("Bloque 7 — lo que ve el estudiante", () => {
       mimeType: "image/png",
       buffer: PNG,
     });
-    await page.getByRole("button", { name: "📤 Enviar al docente" }).click();
+    await page.getByRole("button", { name: "Enviar al docente" }).click();
   }
 
   test("una copia queda calificada con 0 y lo dice", async ({ page }) => {

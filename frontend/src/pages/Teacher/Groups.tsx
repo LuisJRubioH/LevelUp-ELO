@@ -7,6 +7,7 @@
  * invitations() / createInvitations() / revokeInvitation()). Estilos en TeacherConsole.css.
  */
 
+import { Icon } from "../../components/ui/Icon";
 import { useMemo, useState } from "react";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { AnimatePresence, motion } from "framer-motion";
@@ -105,7 +106,7 @@ const invitationState = (i: Invitation) =>
 function InvitationsChip() {
   return (
     <span className="code-chip" title="Invitaciones de un solo uso">
-      <span className="ic">🔑</span>
+      <span className="ic"><Icon name="key" size={16} /></span>
       <span className="cl">Invitaciones de un solo uso</span>
       <span className="cp">Gestionar</span>
     </span>
@@ -307,7 +308,7 @@ function GroupCard({
         </div>
         {st.attn > 0 ? (
           <span className="gc-attn" title={st.attn + " necesitan atención"}>
-            ⚠ {st.attn}
+            ⚠︎ {st.attn}
           </span>
         ) : null}
       </div>
@@ -720,7 +721,7 @@ export function TeacherGroups() {
     return (
       <div className="tc-soon">
         <div className="box" role="alert">
-          <div className="em-ic">⚠️</div>
+          <div className="em-ic"><Icon name="alert" size={30} /></div>
           <h2>No pudimos cargar tus grupos</h2>
           <p>Revisa tu conexión e inténtalo de nuevo.</p>
         </div>
@@ -740,11 +741,11 @@ export function TeacherGroups() {
         </div>
         <div className="head-side">
           <div className="search">
-            <span className="ic">🔍</span>
+            <span className="ic"><Icon name="search" size={14} /></span>
             <input placeholder="Buscar grupo…" value={q} onChange={(e) => setQ(e.target.value)} />
           </div>
           <button className="btn-soft" onClick={() => setExhibiting(true)}>
-            🏁 Exhibición de la Liga
+            Exhibición de la Liga
           </button>
           <button
             className="btn-pri"
@@ -753,7 +754,7 @@ export function TeacherGroups() {
               setCreateError("");
             }}
           >
-            ＋ Crear grupo
+            Crear grupo
           </button>
         </div>
       </div>
@@ -890,7 +891,7 @@ function GroupRouteSection({ groupId }: { groupId: number }) {
                 </span>
                 <span className="cur">
                   {st.current ? `Va en: ${st.current}` : "Completó todos los pasos"}
-                  {st.stuck ? <span className="flag"> ⚠ Trabado</span> : null}
+                  {st.stuck ? <span className="flag"> ⚠︎ Trabado</span> : null}
                 </span>
               </div>
             ))}

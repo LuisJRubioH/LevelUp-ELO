@@ -4,6 +4,7 @@
  * and the AI's proposal. Every grade the teacher sets needs a reason and stays on record — who,
  * when, before, after — which the student also sees (when and why).
  */
+import { Icon } from "../../components/ui/Icon";
 import { useCallback, useEffect, useState } from "react";
 import { MathText } from "../../components/Math/MathContent";
 import { openGradeLabel } from "../../lib/openGrade";
@@ -227,7 +228,7 @@ export function OpenAnswersDrawer({ template, onClose }: { template: ExamTemplat
         <div className="gd-head">
           <div className="gd-htop">
             <span className="gd-ic" style={{ background: "var(--accent)" }}>
-              ✍️
+              <Icon name="pen" size={22} />
             </span>
             <button className="gd-x" onClick={onClose} aria-label="Cerrar">
               ✕

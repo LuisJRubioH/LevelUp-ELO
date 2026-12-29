@@ -19,6 +19,7 @@ import { RouteMap } from "./RouteMap";
 import { MapBands } from "./MapBands";
 import { levelBackground, mapBands } from "./mapBackgrounds";
 import "./CourseMap.css";
+import { Icon } from "../../components/ui/Icon";
 
 // geometría del lienzo (igual que el prototipo, sin banners de unidad)
 const MAP_W = 402;
@@ -197,7 +198,7 @@ export function CourseMap() {
     return (
       <div className="lue-map">
         <div className="lm-state">
-          <div className="em-ic">🗺️</div>
+          <div className="em-ic"><Icon name="map" size={36} /></div>
           <h2>{t("courseMap.loading")}</h2>
         </div>
       </div>
@@ -206,7 +207,7 @@ export function CourseMap() {
     return (
       <div className="lue-map">
         <div className="lm-state">
-          <div className="em-ic">⚠️</div>
+          <div className="em-ic"><Icon name="alert" size={36} /></div>
           <h2>{t("courseMap.errorTitle")}</h2>
           <p>{t("courseMap.errorBody")}</p>
         </div>
@@ -216,7 +217,7 @@ export function CourseMap() {
     return (
       <div className="lue-map">
         <div className="lm-state">
-          <div className="em-ic">🧭</div>
+          <div className="em-ic"><Icon name="compass" size={36} /></div>
           <h2>{t("courseMap.emptyTitle")}</h2>
           <p>{t("courseMap.emptyBody")}</p>
         </div>

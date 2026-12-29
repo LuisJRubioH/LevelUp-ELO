@@ -18,6 +18,7 @@ import { usePvpMatch } from "../../hooks/usePvpMatch";
 import { useAuthStore } from "../../stores/authStore";
 import "./CourseEntry.css";
 import "./League.css";
+import { Icon } from "../../components/ui/Icon";
 
 const KEYS = ["A", "B", "C", "D", "E"];
 
@@ -207,7 +208,7 @@ export function League() {
                 animate={{ scale: 1 }}
                 transition={{ type: "spring", stiffness: 320, damping: 16 }}
               >
-                {result.abandoned ? "⏸" : result.draw ? "🤝" : result.won ? "🏆" : "💔"}
+                <Icon name={result.abandoned ? "pause" : result.draw ? "handshake" : result.won ? "trophy" : "x"} size={56} />
               </motion.div>
               <h2
                 className={
@@ -338,7 +339,7 @@ export function League() {
                 </div>
               ) : totalItems > 0 ? (
                 <div className="pv-center">
-                  <div className="pv-done-emoji">✅</div>
+                  <div className="pv-done-emoji"><Icon name="check" size={48} /></div>
                   <h2 className="pv-title" style={{ justifyContent: "center" }}>
                     {t("league.doneTitle", { count: totalItems })}
                   </h2>

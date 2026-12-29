@@ -79,7 +79,7 @@ test.describe("Consola docente — cifras del servidor y ventanas", () => {
     await expect(page.locator(".stu-row").filter({ hasText: "Caro" }).getByText("Necesita atención")).toBeVisible();
 
     await page.getByRole("button", { name: /Ranking/ }).click();
-    await expect(page.locator(".pod .medal").filter({ hasText: "🥇" })).toHaveCount(2);
+    await expect(page.locator('.pod .medal[data-place="1"]')).toHaveCount(2);
     await expect(page.locator(".rank-line").filter({ hasText: "Caro" }).locator(".pos")).toHaveText("—");
 
     await page.goto("/teacher/groups");

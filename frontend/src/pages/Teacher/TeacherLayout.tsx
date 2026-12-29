@@ -24,13 +24,15 @@ import { useSideDrawer } from "../../hooks/useSideDrawer";
 import { MobileBar } from "../../components/Layout/MobileBar";
 import "./TeacherConsole.css";
 import { OwnApiKeyInput } from "../../components/OwnApiKeyInput";
+import { NavIcon, type NavIconName } from "../../components/Layout/NavIcon";
+import { Icon } from "../../components/ui/Icon";
 
 const NAV = [
-  { path: "/teacher", label: "nav.dashboard", ic: "▦" },
-  { path: "/teacher/groups", label: "shell.teacherGroups", ic: "👥" },
-  { path: "/teacher/procedures", label: "shell.teacherProcedures", ic: "📝" },
-  { path: "/teacher/exams", label: "shell.teacherExams", ic: "📋" },
-  { path: "/teacher/export", label: "shell.teacherExport", ic: "📤" },
+  { path: "/teacher", label: "nav.dashboard", ic: "dashboard" },
+  { path: "/teacher/groups", label: "shell.teacherGroups", ic: "groups" },
+  { path: "/teacher/procedures", label: "shell.teacherProcedures", ic: "procedures" },
+  { path: "/teacher/exams", label: "shell.teacherExams", ic: "exams" },
+  { path: "/teacher/export", label: "shell.teacherExport", ic: "export" },
 ];
 
 function initials(name: string): string {
@@ -91,7 +93,9 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
             const active = location.pathname === n.path;
             return (
               <Link key={n.path} to={n.path} className={"nav-item" + (active ? " on" : "")}>
-                <span className="ic">{n.ic}</span>
+                <span className="ic" aria-hidden="true">
+                  <NavIcon name={n.ic as NavIconName} />
+                </span>
                 {t(n.label)}
               </Link>
             );
@@ -126,16 +130,18 @@ export function TeacherLayout({ children }: { children: ReactNode }) {
               <b>{user?.display_name || user?.username}</b>
               <span>
                 <span className="role">{t("shell.roleTeacher")}</span>
-                {user?.education_level ? ` · ${user.education_level}` : ""}
+                {user?.education_level ? <span className="lvl">{user.education_level}</span> : null}
               </span>
             </div>
           </div>
           <div className="tc-toggles">
             <button className="tc-tog" onClick={toggleTheme}>
+              <Icon name={theme === "light" ? "moon" : "sun"} size={16} />
               {theme === "light" ? t("shell.darkMode") : t("shell.lightMode")}
             </button>
             <button className="tc-tog" onClick={toggleLang}>
-              🌐 {lang.toUpperCase()}
+              <Icon name="globe" size={16} />
+              {lang.toUpperCase()}
             </button>
           </div>
           {/* Spec 004 FR-026: el propio usuario cambia su contraseña. */}

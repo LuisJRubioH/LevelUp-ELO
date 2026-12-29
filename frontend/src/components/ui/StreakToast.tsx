@@ -6,25 +6,26 @@
  */
 
 import { useEffect, useState } from "react";
+import { Icon, type IconName } from "./Icon";
 
 interface StreakToastProps {
   streak: number; // 5, 10, 20 o cualquier hito
   onDismiss: () => void;
 }
 
-const STREAK_MESSAGES: Record<number, { emoji: string; title: string; subtitle: string }> = {
+const STREAK_MESSAGES: Record<number, { icon: IconName; title: string; subtitle: string }> = {
   5: {
-    emoji: "🔥",
+    icon: "flame",
     title: "¡Racha de 5!",
     subtitle: "¡Llevas 5 respuestas correctas seguidas!",
   },
   10: {
-    emoji: "⚡",
+    icon: "bolt",
     title: "¡Racha imparable!",
     subtitle: "¡10 correctas consecutivas! KatIA está impresionada.",
   },
   20: {
-    emoji: "🏆",
+    icon: "trophy",
     title: "¡LEYENDA!",
     subtitle: "¡20 seguidas! Eres una máquina de aprender.",
   },
@@ -33,7 +34,7 @@ const STREAK_MESSAGES: Record<number, { emoji: string; title: string; subtitle: 
 export function StreakToast({ streak, onDismiss }: StreakToastProps) {
   const [visible, setVisible] = useState(true);
   const data = STREAK_MESSAGES[streak] ?? {
-    emoji: "🔥",
+    icon: "flame",
     title: `¡Racha de ${streak}!`,
     subtitle: `${streak} respuestas correctas seguidas`,
   };
@@ -57,7 +58,7 @@ export function StreakToast({ streak, onDismiss }: StreakToastProps) {
       aria-live="polite"
     >
       <div className="bg-gradient-to-r from-violet-600 to-fuchsia-600 rounded-2xl px-6 py-4 shadow-2xl border border-violet-400/30 flex items-center gap-4">
-        <span className="text-3xl">{data.emoji}</span>
+        <span className="text-amber-300"><Icon name={data.icon} size={32} /></span>
         <div>
           <div className="text-slate-100 font-bold text-base">{data.title}</div>
           <div className="text-violet-200 text-sm">{data.subtitle}</div>

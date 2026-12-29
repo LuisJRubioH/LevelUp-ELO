@@ -159,7 +159,7 @@ test.describe("Spec 001 · calificaciones en pantalla", () => {
     const card = page.locator(".sp-card").filter({ hasText: "Ranking" });
     await expect(card.getByText(/Cálculo Diferencial/)).toBeVisible();
     await expect(card.getByText("1201", { exact: true })).toHaveCount(2);
-    await expect(card.locator(".pos").filter({ hasText: /^(#2|🥈)$/ })).toHaveCount(2);
+    await expect(card.locator(".pos").filter({ hasText: /^(#2|2)$/ })).toHaveCount(2);
     await expect(card.locator(".sp-row").last()).toContainText("marta");
     await expect(card.locator(".sp-row").last()).toContainText(/Diagnóstico pendiente/);
   });

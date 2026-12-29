@@ -75,7 +75,7 @@ test.describe("Grupos e invitaciones (spec 001 UD)", () => {
     await expect(card.getByText("Trigonometría")).toBeVisible();
     await expect(card.getByText("trigonometria", { exact: true })).toHaveCount(0);
 
-    await page.getByRole("button", { name: "＋ Crear grupo", exact: true }).click();
+    await page.getByRole("button", { name: "Crear grupo", exact: true }).click();
     const modal = page.getByRole("dialog", { name: "Crear grupo" });
     await modal.getByLabel("Nombre del grupo").fill("10-2");
     await modal.getByLabel("Curso").selectOption("trigonometria");

@@ -6,6 +6,7 @@
  * asignaciones con ventana de tiempo) se conserva intacta.
  */
 
+import { Icon } from "../../components/ui/Icon";
 import { useEffect, useMemo, useState } from "react";
 import { MathText } from "../../components/Math/MathContent";
 import { OpenAnswersDrawer } from "./OpenAnswersDrawer";
@@ -65,7 +66,7 @@ function ExamResultsDrawer({ template, onClose }: { template: ExamTemplate; onCl
         <div className="gd-head">
           <div className="gd-htop">
             <span className="gd-ic" style={{ background: "var(--accent)" }}>
-              📊
+              <Icon name="chart" size={22} />
             </span>
             <button className="gd-x" onClick={onClose} aria-label="Cerrar">
               ✕
@@ -650,7 +651,7 @@ export function TeacherExams() {
         </div>
         <div className="head-side">
           <button className="btn-soft" aria-expanded={boardOpen} onClick={() => setBoardOpen((v) => !v)}>
-            📺 Tablero de la final
+            Tablero de la final
           </button>
         </div>
       </div>
@@ -693,10 +694,10 @@ export function TeacherExams() {
 
       <div className="view-tabs">
         <button className={tab === "list" ? "on" : ""} onClick={() => setTab("list")}>
-          📋 Mis exámenes
+          Mis exámenes
         </button>
         <button className={tab === "form" ? "on" : ""} onClick={openFormTab}>
-          ＋ {editing ? "Editar examen" : "Crear examen"}
+          {editing ? "Editar examen" : "Crear examen"}
         </button>
       </div>
 
@@ -717,7 +718,7 @@ export function TeacherExams() {
               </select>
             </label>
             <button className="btn-pri" onClick={startCreate}>
-              ＋ Crear examen
+              Crear examen
             </button>
           </div>
 
@@ -731,7 +732,7 @@ export function TeacherExams() {
           ) : templates.length === 0 ? (
             <div className="panel">
               <div className="empty">
-                <div className="em-ic">📋</div>
+                <div className="em-ic"><Icon name="exams" size={30} /></div>
                 <p>No hay exámenes en este curso. Crea el primero.</p>
               </div>
             </div>
@@ -1159,7 +1160,7 @@ export function TeacherExams() {
                   {assignments.map((a) => (
                     <div className="ex-assign-row" key={a.id}>
                       <div>
-                        <div className="ar-b">👥 {a.group_name}</div>
+                        <div className="ar-b inline-flex items-center gap-1.5"><Icon name="groups" size={16} /> {a.group_name}</div>
                         <div className="ar-when">
                           {fmtDT(a.starts_at)} · hasta {fmtDT(a.ends_at)}
                         </div>

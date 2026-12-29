@@ -26,6 +26,7 @@ import {
   type StudentSummary,
 } from "../../api/teacher";
 import { useSettingsStore } from "../../stores/settingsStore";
+import { Icon, type IconName } from "../../components/ui/Icon";
 
 /* ── helpers de presentación ─────────────────────────────────────────────── */
 /** Spec 001: ratings and labels come from the API (display_rating, rank_label) as given. */
@@ -87,10 +88,10 @@ function fmtLastAnswer(at: string | null | undefined, day: string | null, now = 
 
 /** Spec 006 FR-134: the reason the server gave for «attention», in words. */
 function attentionLabel(reason: AttentionReason | undefined) {
-  if (!reason) return "⚠ Necesita atención";
-  if (reason.reason === "stuck") return reason.step ? `⚠ Trabado en «${reason.step}»` : "⚠ Trabado";
-  if (reason.reason === "inactive") return "⚠ Sin actividad";
-  return "⚠ Acierto bajo";
+  if (!reason) return "⚠︎ Necesita atención";
+  if (reason.reason === "stuck") return reason.step ? `⚠︎ Trabado en «${reason.step}»` : "⚠︎ Trabado";
+  if (reason.reason === "inactive") return "⚠︎ Sin actividad";
+  return "⚠︎ Acierto bajo";
 }
 
 /* ── stat card ───────────────────────────────────────────────────────────── */
@@ -101,7 +102,7 @@ function StatCard({
   lbl,
   sub,
 }: {
-  ic: string;
+  ic: IconName;
   color: string;
   val: string | number;
   lbl: string;
@@ -110,7 +111,7 @@ function StatCard({
   return (
     <div className="stat-card" style={{ "--c": color } as React.CSSProperties}>
       <div className="sc-top">
-        <span className="sc-ic">{ic}</span>
+        <span className="sc-ic"><Icon name={ic} size={18} /></span>
       </div>
       <div className="sc-val">{val}</div>
       <div className="sc-lbl">{lbl}</div>
@@ -154,7 +155,7 @@ function StudentsView({
       <div className="panel-head">
         <h3>
           Estudiantes{" "}
-          <span style={{ color: "var(--mute)", fontWeight: 500, fontSize: 13 }}>· {rows.length}</span>
+          <span style={{ color: "var(--mute)", fontWeight: 500, fontSize: 14 }}>· {rows.length}</span>
         </h3>
         <div className="ph-side">
           <select className="sort-sel" aria-label="Ordenar estudiantes" value={sort} onChange={(e) => setSort(e.target.value as typeof sort)}>
@@ -164,7 +165,7 @@ function StudentsView({
             <option value="name">Ordenar: Nombre</option>
           </select>
           <div className="search">
-            <span className="ic">🔍</span>
+            <span className="ic"><Icon name="search" size={14} /></span>
             <input placeholder="Buscar estudiante…" value={q} onChange={(e) => setQ(e.target.value)} />
           </div>
         </div>
@@ -172,7 +173,7 @@ function StudentsView({
 
       {rows.length === 0 ? (
         <div className="empty">
-          <div className="em-ic">🗒️</div>
+          <div className="em-ic"><Icon name="file" size={30} /></div>
           <p>Sin estudiantes para los filtros aplicados.</p>
         </div>
       ) : (
@@ -249,7 +250,7 @@ function RankingView({ ranked, basis }: { ranked: Ranked[]; basis: ConsoleBasis 
   // The podium holds places 1–3 (ties share one); a pending student never stands on it.
   const top3 = sorted.slice(0, 3).filter((s) => s.rank != null && s.rank <= 3);
   const order = [top3[1], top3[0], top3[2]].filter(Boolean) as Ranked[];
-  const medals = ["🥇", "🥈", "🥉"];
+  const medals = ["#ffd700", "#c0c7d1", "#cd7f32"];
 
   return (
     <div className="panel">
@@ -259,7 +260,7 @@ function RankingView({ ranked, basis }: { ranked: Ranked[]; basis: ConsoleBasis 
       </div>
       {sorted.length === 0 ? (
         <div className="empty">
-          <div className="em-ic">🏆</div>
+          <div className="em-ic"><Icon name="trophy" size={30} /></div>
           <p>Aún no hay estudiantes con actividad.</p>
         </div>
       ) : (
@@ -269,7 +270,9 @@ function RankingView({ ranked, basis }: { ranked: Ranked[]; basis: ConsoleBasis 
               const rk = s.rank_label;
               return (
                 <div className={"pod " + (s.rank === 1 ? "p1" : "")} key={s.user_id}>
-                  <div className="medal">{medals[(s.rank ?? 1) - 1]}</div>
+                  <div className="medal" data-place={s.rank ?? 1} style={{ color: medals[(s.rank ?? 1) - 1] }}>
+                    <Icon name="medal" size={24} label={`Puesto ${s.rank ?? 1}`} />
+                  </div>
                   <div
                     className="av"
                     style={{
@@ -369,7 +372,7 @@ function MetricsView({
         <h4>Dominio por tópico</h4>
         <div className="mc-sub">Acierto promedio en cada tema, los más flojos primero</div>
         {topics.length === 0 ? (
-          <p style={{ color: "var(--mute)", fontSize: 13 }}>Sin datos de tópicos todavía.</p>
+          <p style={{ color: "var(--mute)", fontSize: 14 }}>Sin datos de tópicos todavía.</p>
         ) : (
           topics.map((t) => {
             const v = toPct(t.accuracy);
@@ -407,7 +410,7 @@ function MetricsView({
         <h4>Actividad reciente</h4>
         <div className="mc-sub">Intentos de práctica por día · {totalAct} en total</div>
         {pts.length === 0 ? (
-          <p style={{ color: "var(--mute)", fontSize: 13 }}>Sin actividad registrada.</p>
+          <p style={{ color: "var(--mute)", fontSize: 14 }}>Sin actividad registrada.</p>
         ) : (
           <svg className="spark" viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none">
             <defs>
@@ -438,7 +441,7 @@ function MetricsView({
         </h4>
         <div className="mc-sub">Bajo acierto o ELO bajo</div>
         {attn.length === 0 ? (
-          <p style={{ color: "var(--mute)", fontSize: 13 }}>Ningún estudiante en riesgo. 🎉</p>
+          <p style={{ color: "var(--mute)", fontSize: 14 }}>Ningún estudiante en riesgo.</p>
         ) : (
           attn.map((s) => (
             <div className="attn-row" key={s.user_id}>
@@ -527,7 +530,7 @@ function StudentRouteSection({ studentId, courseId }: { studentId: number; cours
             )}
             <div className={`sd-path-row sd-route-row st-row-${s.state}`}>
               <span className="t">
-                {s.kind === "lesson" ? "📖 " : ""}
+                {s.kind === "lesson" ? <Icon name="book" size={14} className="mr-1 inline align-[-2px]" /> : null}
                 {s.title}
               </span>
               <span className={`st st-${s.state}`}>{ROUTE_STATE[s.state] ?? s.state}</span>
@@ -764,7 +767,7 @@ function StudentDrawer({
               {loading ? "Analizando…" : analysis ? "Regenerar" : "Generar"}
             </button>
           </h4>
-          {err && <p style={{ color: "#f87171", fontSize: 13, marginBottom: 10 }}>{err}</p>}
+          {err && <p style={{ color: "#f87171", fontSize: 14, marginBottom: 10 }}>{err}</p>}
           {analysis ? (
             <div className="sd-ai-out">{analysis}</div>
           ) : (
@@ -780,7 +783,7 @@ function StudentDrawer({
           <p className="sd-ai-hint">
             Última actividad: {fmtLast(student.last_activity)}.{" "}
             {flagged
-              ? "⚠ Este estudiante puede necesitar atención."
+              ? "⚠︎ Este estudiante puede necesitar atención."
               : "Progreso dentro de lo esperado."}
           </p>
         </div>
@@ -817,7 +820,7 @@ function StudentPasswordSection({ studentId, name }: { studentId: number; name: 
           {reset.isPending ? "Restableciendo…" : "Restablecer"}
         </button>
       </h4>
-      {error && <p style={{ color: "#f87171", fontSize: 13, marginBottom: 10 }}>{error}</p>}
+      {error && <p style={{ color: "#f87171", fontSize: 14, marginBottom: 10 }}>{error}</p>}
       {temporary ? (
         <p className="sd-ai-hint" role="status">
           Contraseña temporal: <b className="sd-temp-pass">{temporary}</b>. Dásela a {name}: la cambiará al
@@ -888,7 +891,7 @@ export function TeacherDashboard() {
     return (
       <div className="tc-soon">
         <div className="box">
-          <div className="em-ic">⚠️</div>
+          <div className="em-ic"><Icon name="alert" size={30} /></div>
           <h2>No pudimos cargar el panel</h2>
           <p>Revisa tu conexión e inténtalo de nuevo.</p>
         </div>
@@ -920,12 +923,12 @@ export function TeacherDashboard() {
       </div>
 
       <div className="stat-grid">
-        <StatCard ic="👥" color="#8b5cf6" val={groups.length} lbl="Grupos activos" />
+        <StatCard ic="groups" color="#6c63ff" val={groups.length} lbl="Grupos activos" />
         {/* Spec 006 FR-139: with a group chosen, the figures are that group's. */}
-        <StatCard ic="🎓" color="#2dd4bf" val={groupId === "all" ? students.length : figures.n} lbl="Estudiantes" />
-        <StatCard ic="♛" color="#ffd700" val={figures.mean ?? "—"} lbl="ELO promedio" />
+        <StatCard ic="student" color="#a78bfa" val={groupId === "all" ? students.length : figures.n} lbl="Estudiantes" />
+        <StatCard ic="crown" color="#ffd700" val={figures.mean ?? "—"} lbl="ELO promedio" />
         <StatCard
-          ic="🎯"
+          ic="practice"
           color="#34d399"
           val={figures.accuracy == null ? "—" : figures.accuracy + "%"}
           lbl="Acierto promedio"
@@ -935,10 +938,10 @@ export function TeacherDashboard() {
       <div className="topic-row">
         <button
           className={"topic-chip" + (groupId === "all" ? " on" : "")}
-          style={{ "--c": "#8b5cf6" } as React.CSSProperties}
+          style={{ "--c": "#6c63ff" } as React.CSSProperties}
           onClick={() => setGroupId("all")}
         >
-          <span className="dot" style={{ background: "linear-gradient(140deg,#8b5cf6,#2dd4bf)" }} />
+          <span className="dot" style={{ background: "var(--accent)" }} />
           <b>Todos</b>
           <span>· {students.length}</span>
         </button>
@@ -958,13 +961,13 @@ export function TeacherDashboard() {
 
       <div className="view-tabs">
         <button className={tab === "estudiantes" ? "on" : ""} onClick={() => setTab("estudiantes")}>
-          👥 Estudiantes
+          Estudiantes
         </button>
         <button className={tab === "ranking" ? "on" : ""} onClick={() => setTab("ranking")}>
-          🏆 Ranking
+          Ranking
         </button>
         <button className={tab === "metricas" ? "on" : ""} onClick={() => setTab("metricas")}>
-          📊 Métricas
+          Métricas
         </button>
       </div>
 
