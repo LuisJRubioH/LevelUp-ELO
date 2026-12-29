@@ -18,6 +18,133 @@
         "image_url": ""
     },
     {
+        "id": "UdeA10_2012_F1_Q2",
+        "content": "Un equipo de fútbol pierde $12$ partidos de $26$ jugados. Si gana los siguientes $8$ partidos y nunca empató, la razón de partidos ganados en relación con los jugados es:",
+        "difficulty": 900,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "proporcionalidad",
+        "options": [
+            "$\\frac{4}{17}$",
+            "$\\frac{11}{17}$",
+            "$\\frac{6}{17}$",
+            "$\\frac{10}{17}$"
+        ],
+        "correct_option": "$\\frac{11}{17}$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA10_2012_F1_Q6",
+        "content": "De las siguientes expresiones, la única que es impar para cualquier entero $n$ es:",
+        "difficulty": 1050,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "criterios de divisibilidad",
+        "options": [
+            "$2012(2n+1)+n^2$",
+            "$(n+1)^2-(n-1)^2$",
+            "$n^3+2012$",
+            "$2n^2+2011$"
+        ],
+        "correct_option": "$2n^2+2011$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA11_2012_F1_Q2",
+        "content": "Pablo y su hermana salen al mismo tiempo de casa para la escuela. Pablo va en bicicleta a una velocidad promedio de $18$ km/h y su hermana va en moto. Ella llega $20$ minutos antes que Pablo. En ese momento, los kilómetros que le faltan a Pablo para llegar son:",
+        "difficulty": 950,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "proporcionalidad",
+        "options": [
+            "$8$",
+            "$6$",
+            "$9$",
+            "$18$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA11_2012_F1_Q8",
+        "content": "La cantidad de elementos del mayor subconjunto de $\\{1, 2, \\ldots, 25\\}$ que no contiene dos números distintos cuyo producto sea un cuadrado perfecto es:",
+        "difficulty": 1450,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "divisores y primos",
+        "options": [
+            "$18$",
+            "$17$",
+            "$16$",
+            "$15$"
+        ],
+        "correct_option": "$16$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q14",
+        "content": "Se venden $140$ naranjas: una parte se vende ganando el $30\\%$ y el resto perdiendo el $20\\%$. Si al final no se gana ni se pierde, la cantidad de naranjas que se vendieron con ganancia fue:",
+        "difficulty": 1050,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "porcentajes",
+        "options": [
+            "$84$",
+            "$60$",
+            "$49$",
+            "$56$"
+        ],
+        "correct_option": "$56$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F2_Q7",
+        "content": "Paco llena un vaso con soda y bebe una cuarta parte del contenido. Vuelve a llenarlo, esta vez con agua, y bebe una tercera parte de la mezcla. Finalmente lo llena nuevamente con agua y bebe la mitad del contenido del vaso. Si la capacidad del vaso es de $200$ ml, la cantidad de soda que queda finalmente en el vaso es:",
+        "difficulty": 1050,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "fracciones",
+        "options": [
+            "$25$ ml",
+            "$75$ ml",
+            "$50$ ml",
+            "$100$ ml"
+        ],
+        "correct_option": "$50$ ml",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B1_Q4",
+        "content": "¿Cuántos de los números $2$, $3$, $5$, $7$ y $11$ son divisores de $341^4-41^4$?",
+        "difficulty": 1250,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "divisores y primos",
+        "options": [
+            "Uno",
+            "Dos",
+            "Tres",
+            "Cuatro",
+            "Cinco"
+        ],
+        "correct_option": "Tres",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "SEM10-4977d28109",
         "content": "¿Cuál de estos números es divisible por 3 y por 4 a la vez?",
         "difficulty": 650,

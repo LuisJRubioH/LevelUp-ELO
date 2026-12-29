@@ -55,6 +55,154 @@
         "retired": true
     },
     {
+        "id": "UdeA11_2012_F1_Q1",
+        "content": "El valor de la suma $2\\times2^2+3\\times2^3+4\\times2^4+\\cdots+10\\times2^{10}$ es:",
+        "difficulty": 1350,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "$9\\times2^{11}$",
+            "$10\\times2^{11}$",
+            "$11\\times2^{10}$",
+            "$11\\times2^{11}$"
+        ],
+        "correct_option": "$9\\times2^{11}$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q3",
+        "content": "Si $a=\\frac{3}{5}+\\frac{3}{7}+\\frac{3}{9}+\\cdots+\\frac{3}{2013}$ y $b=\\frac{2}{5}+\\frac{4}{7}+\\frac{6}{9}+\\cdots+\\frac{2010}{2013}$, el valor de $a+b$ es:",
+        "difficulty": 1200,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "$1005$",
+            "$2010$",
+            "$2013$",
+            "$1020$"
+        ],
+        "correct_option": "$1005$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q6",
+        "content": "Si $f(x)=8^x$, de las siguientes expresiones la única que NO representa $f(f(x))$ es:",
+        "difficulty": 1250,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$8^{2^{3x}}$",
+            "$2^{3\\cdot 8^x}$",
+            "$2^{8\\cdot 3^x}$",
+            "$2^{3(8^x)}$"
+        ],
+        "correct_option": "$2^{8\\cdot 3^x}$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F2_Q3",
+        "content": "Una función $f$ sobre los naturales se define por $f(n)=2n$ si $n$ es impar, y $f(n)=2n+1$ si $n$ es par. Si $k$ es un entero y $f(f(f(k)))=106$, el valor de $k$ es:",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$13$",
+            "$15$",
+            "$26$",
+            "$30$"
+        ],
+        "correct_option": "$13$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F2_Q8",
+        "content": "Los enteros positivos se organizan en orden creciente en un triángulo, como muestra la figura. Si cada fila contiene un número más que la fila anterior, la suma de los números de la fila que contiene al número $100$ es:",
+        "difficulty": 1250,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "$1379$",
+            "$1729$",
+            "$864$",
+            "$1024$"
+        ],
+        "correct_option": "$1379$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F2_Q8.png"
+    },
+    {
+        "id": "UdeA1011_Taller2014_B1_Q3",
+        "content": "Considere la función $f$ definida sobre los números reales por $f(x)=\\frac{cx}{2x+3}$, para cada $x\\neq-\\frac{3}{2}$. ¿Para cuántos valores de $c$ se cumple que $f(f(x))=x$ para todo $x$ tal que $f(f(x))$ esté bien definida?",
+        "difficulty": 1400,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$0$",
+            "$1$",
+            "$4$",
+            "$2$",
+            "Infinitos"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B4_Q1",
+        "content": "Sea $f:\\mathbb{Z}\\to\\mathbb{Z}$ una función tal que $f(0)=0$, $f(1)=1$, $f(2)=2$ y $f(x+12)=f(x)$ y $f(x+21)=f(x)$ para cada $x\\in\\mathbb{Z}$. Entonces $f(2014)$ es igual a:",
+        "difficulty": 1350,
+        "topic": "Funciones",
+        "subtopic": "ecuaciones funcionales",
+        "options": [
+            "$0$",
+            "$1$",
+            "$2$",
+            "$3$",
+            "$2014$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B4_Q2",
+        "content": "Para cada entero positivo $n$, $S_n$ representa la suma de los $10$ primeros múltiplos positivos de $n$. Por ejemplo, $S_2=2+4+6+8+10+12+14+16+18+20$. ¿Cuánto es $S_1+S_2+S_3+\\cdots+S_{10}$?",
+        "difficulty": 1200,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "$2925$",
+            "$3025$",
+            "$3125$",
+            "$3225$",
+            "$3325$"
+        ],
+        "correct_option": "$3025$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "SEM11-e45da68907",
         "content": "Si $f(x)=2x+3$ y $g(x)=x^2$, ¿cuánto vale $(g\\circ f)(1)$?",
         "difficulty": 700,

@@ -54,6 +54,134 @@
         "image_url": ""
     },
     {
+        "id": "UdeA10_2012_F1_Q3",
+        "content": "La expresión $2^{n+2003}+2^{n+2003}$ es igual a:",
+        "difficulty": 950,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "productos notables y factorización",
+        "options": [
+            "$2^{n+2004}$",
+            "$2^{2n+4006}$",
+            "$4^{2n+4006}$",
+            "$4^{n+2003}$"
+        ],
+        "correct_option": "$2^{n+2004}$",
+        "tags": [
+            "Rutina",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA11_2012_F1_Q6",
+        "content": "Si $a$ y $b$ son números reales tales que $0<a\\leq1$ y $0<b\\leq1$, el mayor valor de la fracción $\\frac{ab}{a+b}$ es:",
+        "difficulty": 1200,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "desigualdades y optimización",
+        "options": [
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{2}$",
+            "$1$"
+        ],
+        "correct_option": "$\\frac{1}{2}$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q1",
+        "content": "En una lista ordenada de $5$ números, el primero es $4$ y el último es $20$. El producto de los tres primeros números es $240$. El producto de los tres números del medio es $720$. El producto de los últimos tres números es $2400$. El número del centro de la lista es:",
+        "difficulty": 1100,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "sistemas de ecuaciones",
+        "options": [
+            "$6$",
+            "$8$",
+            "$10$",
+            "$12$"
+        ],
+        "correct_option": "$10$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q17",
+        "content": "A un congreso asistieron $120$ participantes en total. Por la mañana ocuparon los salones $A$, $B$ y $C$. Por la tarde, la mitad de los participantes que estaban en la mañana en el salón $A$ pasaron al $B$, la quinta parte de los que estaban en la mañana en el salón $B$ pasaron al $C$ y la tercera parte de los del $C$ pasaron al $A$. A pesar de estos movimientos, el número de participantes en cada salón en la tarde fue el mismo que en la mañana. El número de participantes que hubo en el salón $A$ en la mañana fue:",
+        "difficulty": 1250,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "ecuaciones lineales y cuadráticas",
+        "options": [
+            "$24$",
+            "$36$",
+            "$48$",
+            "$60$"
+        ],
+        "correct_option": "$24$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F2_Q1",
+        "content": "Si $x-y<x$ y $x+y<y$, de las siguientes afirmaciones la única verdadera es:",
+        "difficulty": 1000,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "desigualdades y optimización",
+        "options": [
+            "$y<0<x$",
+            "$0<x<y$",
+            "$x<y<0$",
+            "$x<0<y$"
+        ],
+        "correct_option": "$x<0<y$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B1_Q2",
+        "content": "En la recta numérica, el número entero positivo $a$ queda a la derecha de $\\frac{1}{a}$ y la distancia entre los dos es $\\frac{80}{9}$. ¿Cuál es la suma de estos dos números?",
+        "difficulty": 1150,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "ecuaciones lineales y cuadráticas",
+        "options": [
+            "$\\frac{9}{81}$",
+            "$\\frac{9}{80}$",
+            "$\\frac{81}{9}$",
+            "$\\frac{82}{9}$",
+            "$9$"
+        ],
+        "correct_option": "$\\frac{82}{9}$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B4_Q3",
+        "content": "Dos carros salen simultáneamente de las ciudades $A$ y $B$, yendo de una ciudad en dirección a la otra, con velocidades constantes y en sentidos opuestos. Las dos ciudades están unidas por una carretera recta. Cuando el carro más rápido llega al punto medio $M$ de $AB$, la distancia entre los dos carros es de $96$ km. Cuando el carro más lento llega al punto $M$, los carros están a $160$ km uno del otro. ¿Cuál es la distancia, en km, entre las dos ciudades?",
+        "difficulty": 1400,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "sistemas de ecuaciones",
+        "options": [
+            "$320$",
+            "$420$",
+            "$480$",
+            "$520$",
+            "$560$"
+        ],
+        "correct_option": "$480$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "SEM10-f8b56750bb",
         "content": "El costo, en pesos, de sacar $n$ fotocopias en una papelería es $C=150n+2000$. ¿Qué significa el número $2000$?",
         "difficulty": 700,

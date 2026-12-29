@@ -55,6 +55,24 @@
         "image_url": ""
     },
     {
+        "id": "UdeA1011_2013_F1_Q19",
+        "content": "Un examen está formado por $10$ preguntas que deben responderse con falso o verdadero. La clave del examen (la lista de respuestas correctas) está diseñada de tal manera que si un estudiante responde al azar $5$ verdaderas y $5$ falsas, seguro obtiene al menos $4$ respuestas correctas. El número de posibles claves distintas que puede tener el examen es:",
+        "difficulty": 1450,
+        "topic": "Complemento y conteo por casos",
+        "subtopic": "complemento y casos",
+        "options": [
+            "$10$",
+            "$22$",
+            "$60$",
+            "$124$"
+        ],
+        "correct_option": "$22$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "SEM11-c86dc61977",
         "content": "¿Cuánto vale $\\binom72$?",
         "difficulty": 700,

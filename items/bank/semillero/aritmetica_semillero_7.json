@@ -225,5 +225,23 @@
             "[Específica: Operaciones con Racionales]",
             "[General: Resolución de Problemas Aplicados]"
         ]
+    },
+    {
+        "id": "Taller2014_Nivel1_Aritmetica_Q2",
+        "content": "Una barra de chocolate se divide entre Pedro, Juan y María. Si María recibe $\\frac{2}{5}$ de la barra, Pedro recibe $\\frac{1}{4}$ de la barra y Juan $70$ gramos, ¿cuál es el peso de la barra, en gramos?",
+        "difficulty": 750,
+        "topic": "Aritmética",
+        "options": [
+            "160",
+            "200",
+            "240",
+            "280",
+            "400"
+        ],
+        "correct_option": "200",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
     }
 ]

@@ -76,6 +76,251 @@
         "image_url": "items/images/decimo_q20_paralelogramo_ADEF.png"
     },
     {
+        "id": "UdeA10_2012_F1_Q7",
+        "content": "Si un triángulo rectángulo es tal que las medidas de sus lados son números enteros, su perímetro es $30$ cm y su área es $30$ cm², entonces su hipotenusa mide, en cm:",
+        "difficulty": 1050,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "$5$",
+            "$12$",
+            "$13$",
+            "$15$"
+        ],
+        "correct_option": "$13$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA11_2012_F1_Q4",
+        "content": "El triángulo $ABC$ es isósceles con $AB=BC$ y el ángulo $B$ mide $40°$. Los triángulos $ADC$ y $DEC$ también son isósceles, con $AD=AC$ y $ED=DC$. ¿Cuánto mide el ángulo $AEC$?",
+        "difficulty": 1200,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$120°$",
+            "$130°$",
+            "$135°$",
+            "$125°$"
+        ],
+        "correct_option": "$125°$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA11_2012_F1_Q4.png"
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q4",
+        "content": "Con cubos de madera iguales se armó la torre de la figura, de $864$ cm² de área total. El volumen de la torre, en cm³, es:",
+        "difficulty": 1250,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$2^7$",
+            "$4^5$",
+            "$4^{12}$",
+            "$2^{16}$"
+        ],
+        "correct_option": "$4^5$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F1_Q4.png"
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q5",
+        "content": "Si $\\overrightarrow{OX}$ y $\\overrightarrow{OY}$ son las bisectrices de dos ángulos agudos consecutivos, $\\widehat{AOB}$ y $\\widehat{BOC}$, con $\\widehat{AOB}-\\widehat{BOC}>0$, y $\\overrightarrow{OZ}$ es la bisectriz del ángulo $\\widehat{XOY}$, entonces el segmento $OZ$ está en el interior del ángulo:",
+        "difficulty": 1350,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$\\widehat{AOX}$",
+            "$\\widehat{XOB}$",
+            "$\\widehat{BOY}$",
+            "$\\widehat{YOC}$"
+        ],
+        "correct_option": "$\\widehat{XOB}$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q9",
+        "content": "En la figura, los triángulos $CDE$ y $ADF$ son equiláteros y $O$ es el centro del cuadrado $ABCD$. Si $A_1$ es el área del triángulo $EDF$ y $A_2$ es el área del triángulo $DCO$, entonces la relación entre $A_1$ y $A_2$ es:",
+        "difficulty": 1400,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$2A_1=A_2$",
+            "$2A_2=A_1$",
+            "$2A_2=3A_1$",
+            "$A_1=A_2$"
+        ],
+        "correct_option": "$A_1=A_2$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F1_Q9.png"
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q11",
+        "content": "Una mesa tiene un agujero circular de $12$ cm de diámetro. Sobre el agujero hay una esfera de $20$ cm de diámetro. Si la mesa tiene $30$ cm de altura, la distancia en cm desde el punto más alto de la esfera hasta el piso es:",
+        "difficulty": 1150,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "$40$",
+            "$42$",
+            "$45$",
+            "$48$"
+        ],
+        "correct_option": "$48$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q12",
+        "content": "Se tiene un cilindro de $4$ cm de diámetro y una cinta de ancho igual a la altura del cilindro. Si se envuelve la cinta alrededor del cilindro dándole $200$ vueltas, se obtiene un nuevo cilindro de $8$ cm de diámetro. El grosor de la cinta, en cm, es:",
+        "difficulty": 1150,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "circunferencia y círculo",
+        "options": [
+            "$\\frac{1}{100}$",
+            "$\\frac{2}{100}$",
+            "$\\frac{1}{200}$",
+            "$\\frac{1}{400}$"
+        ],
+        "correct_option": "$\\frac{1}{100}$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q13",
+        "content": "El rectángulo $ABCD$ es tal que $5\\overline{AB}=6\\overline{BC}$. $M$ es un punto de $\\overline{CD}$ tal que $\\overline{MC}=\\overline{BC}$ y $N$ es el punto medio de $\\overline{MB}$. La fracción del rectángulo $ABCD$ que representa el cuadrilátero $AMCN$ es:",
+        "difficulty": 1300,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$\\frac{13}{30}$",
+            "$\\frac{11}{24}$",
+            "$\\frac{5}{12}$",
+            "$\\frac{13}{24}$"
+        ],
+        "correct_option": "$\\frac{11}{24}$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F1_Q13.png"
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q18",
+        "content": "Se arma una torre de tres niveles con tres cubos apilados de mayor a menor tamaño, de abajo hacia arriba, de arista $4$, $2$ y $1$ cm respectivamente. El área superficial del cuerpo resultante, en cm², es:",
+        "difficulty": 1150,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$110$",
+            "$116$",
+            "$120$",
+            "$126$"
+        ],
+        "correct_option": "$116$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B2_Q1",
+        "content": "En la figura se tiene $\\overline{AE}=\\overline{BE}=\\overline{CD}=\\overline{CE}$, y el ángulo marcado en $C$ mide $20°$. Además, $\\alpha$ y $\\beta$ representan medidas de ángulos. ¿Cuál es el valor de la razón $\\frac{\\alpha}{\\beta}$?",
+        "difficulty": 1250,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$\\frac{3}{5}$",
+            "$\\frac{4}{5}$",
+            "$\\frac{5}{3}$",
+            "$1$",
+            "$\\frac{5}{4}$"
+        ],
+        "correct_option": "$\\frac{5}{4}$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_Taller2014_B2_Q1.png"
+    },
+    {
+        "id": "UdeA1011_Taller2014_B2_Q2",
+        "content": "En un triángulo $ABC$ con $m(\\angle ABC)-m(\\angle BAC)=50°$, la bisectriz del ángulo $ACB$ corta el lado $\\overline{AB}$ en $D$. Sea $E$ el punto del lado $\\overline{AC}$ tal que $m(\\angle CDE)=90°$. La medida del ángulo $ADE$ es:",
+        "difficulty": 1350,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$25°$",
+            "$30°$",
+            "$40°$",
+            "$45°$",
+            "$50°$"
+        ],
+        "correct_option": "$25°$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B2_Q3",
+        "content": "En la figura, $ABCD$ es un cuadrado de lado $4$; $K$ está sobre el lado $\\overline{AD}$, $L$ sobre el lado $\\overline{AB}$ y $M$ sobre el lado $\\overline{BC}$, y $KLM$ es un triángulo isósceles con el ángulo recto en $L$. ¿Cuál es el área del cuadrilátero $CDKM$?",
+        "difficulty": 1350,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$6$",
+            "$8$",
+            "$10$",
+            "$12$",
+            "$14$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_Taller2014_B2_Q3.png"
+    },
+    {
+        "id": "UdeA10_2020_Q13",
+        "content": "En el triángulo rectángulo $ABC$ de la figura, $AX=AD$ y $CY=CD$. ¿Cuánto mide el ángulo $XDY$?",
+        "difficulty": 1250,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$20°$",
+            "$30°$",
+            "$40°$",
+            "$45°$",
+            "$50°$"
+        ],
+        "correct_option": "$45°$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA10_2020_Q13.png"
+    },
+    {
         "id": "SEM10-7e5979645e",
         "content": "Los catetos de un triángulo rectángulo miden 9 cm y 12 cm. ¿Cuánto mide la hipotenusa?",
         "difficulty": 650,

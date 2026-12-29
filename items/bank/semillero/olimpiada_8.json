@@ -3938,6 +3938,24 @@
         "image_url": ""
     },
     {
+        "id": "OLI8-Octavo_Geometria_2012_F1_Q12",
+        "content": "En la primera figura hay un círculo de radio $1$ inscrito en un cuadrado. En la segunda figura hay tres círculos de radio $1$, uno al lado del otro y tangentes, rodeados por un borde formado por dos segmentos y dos semicircunferencias. ¿Cuál es el área sombreada de la segunda figura?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "$8-2\\pi$",
+            "$4-\\pi$",
+            "$2\\pi-4$",
+            "$8-\\pi$"
+        ],
+        "correct_option": "$8-2\\pi$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/Octavo_Geometria_2012_F1_Q12.png"
+    },
+    {
         "id": "OLI8-ls_8_01",
         "content": "Alejandra, Sara y Tatiana tienen diferentes edades. Exactamente una de las siguientes afirmaciones es verdadera: 1) Sara es la mayor. 2) Alejandra no es la mayor. 3) Tatiana no es la más joven. ¿Quién es la menor?",
         "difficulty": 1150,

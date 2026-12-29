@@ -54,6 +54,134 @@
         "image_url": ""
     },
     {
+        "id": "OLI10-UdeA10_2012_F1_Q3",
+        "content": "La expresión $2^{n+2003}+2^{n+2003}$ es igual a:",
+        "difficulty": 950,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "productos notables y factorización",
+        "options": [
+            "$2^{n+2004}$",
+            "$2^{2n+4006}$",
+            "$4^{2n+4006}$",
+            "$4^{n+2003}$"
+        ],
+        "correct_option": "$2^{n+2004}$",
+        "tags": [
+            "Rutina",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA11_2012_F1_Q6",
+        "content": "Si $a$ y $b$ son números reales tales que $0<a\\leq1$ y $0<b\\leq1$, el mayor valor de la fracción $\\frac{ab}{a+b}$ es:",
+        "difficulty": 1200,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "desigualdades y optimización",
+        "options": [
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{2}$",
+            "$1$"
+        ],
+        "correct_option": "$\\frac{1}{2}$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q1",
+        "content": "En una lista ordenada de $5$ números, el primero es $4$ y el último es $20$. El producto de los tres primeros números es $240$. El producto de los tres números del medio es $720$. El producto de los últimos tres números es $2400$. El número del centro de la lista es:",
+        "difficulty": 1100,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "sistemas de ecuaciones",
+        "options": [
+            "$6$",
+            "$8$",
+            "$10$",
+            "$12$"
+        ],
+        "correct_option": "$10$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q17",
+        "content": "A un congreso asistieron $120$ participantes en total. Por la mañana ocuparon los salones $A$, $B$ y $C$. Por la tarde, la mitad de los participantes que estaban en la mañana en el salón $A$ pasaron al $B$, la quinta parte de los que estaban en la mañana en el salón $B$ pasaron al $C$ y la tercera parte de los del $C$ pasaron al $A$. A pesar de estos movimientos, el número de participantes en cada salón en la tarde fue el mismo que en la mañana. El número de participantes que hubo en el salón $A$ en la mañana fue:",
+        "difficulty": 1250,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "ecuaciones lineales y cuadráticas",
+        "options": [
+            "$24$",
+            "$36$",
+            "$48$",
+            "$60$"
+        ],
+        "correct_option": "$24$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F2_Q1",
+        "content": "Si $x-y<x$ y $x+y<y$, de las siguientes afirmaciones la única verdadera es:",
+        "difficulty": 1000,
+        "topic": "Expresiones y desigualdades",
+        "subtopic": "desigualdades y optimización",
+        "options": [
+            "$y<0<x$",
+            "$0<x<y$",
+            "$x<y<0$",
+            "$x<0<y$"
+        ],
+        "correct_option": "$x<0<y$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_Taller2014_B1_Q2",
+        "content": "En la recta numérica, el número entero positivo $a$ queda a la derecha de $\\frac{1}{a}$ y la distancia entre los dos es $\\frac{80}{9}$. ¿Cuál es la suma de estos dos números?",
+        "difficulty": 1150,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "ecuaciones lineales y cuadráticas",
+        "options": [
+            "$\\frac{9}{81}$",
+            "$\\frac{9}{80}$",
+            "$\\frac{81}{9}$",
+            "$\\frac{82}{9}$",
+            "$9$"
+        ],
+        "correct_option": "$\\frac{82}{9}$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_Taller2014_B4_Q3",
+        "content": "Dos carros salen simultáneamente de las ciudades $A$ y $B$, yendo de una ciudad en dirección a la otra, con velocidades constantes y en sentidos opuestos. Las dos ciudades están unidas por una carretera recta. Cuando el carro más rápido llega al punto medio $M$ de $AB$, la distancia entre los dos carros es de $96$ km. Cuando el carro más lento llega al punto $M$, los carros están a $160$ km uno del otro. ¿Cuál es la distancia, en km, entre las dos ciudades?",
+        "difficulty": 1400,
+        "topic": "Ecuaciones y sistemas",
+        "subtopic": "sistemas de ecuaciones",
+        "options": [
+            "$320$",
+            "$420$",
+            "$480$",
+            "$520$",
+            "$560$"
+        ],
+        "correct_option": "$480$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "OLI10-SEM10-f8b56750bb",
         "content": "El costo, en pesos, de sacar $n$ fotocopias en una papelería es $C=150n+2000$. ¿Qué significa el número $2000$?",
         "difficulty": 700,
@@ -274,6 +402,133 @@
             "[Específica: Teoría de Números]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI10-UdeA10_2012_F1_Q2",
+        "content": "Un equipo de fútbol pierde $12$ partidos de $26$ jugados. Si gana los siguientes $8$ partidos y nunca empató, la razón de partidos ganados en relación con los jugados es:",
+        "difficulty": 900,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "proporcionalidad",
+        "options": [
+            "$\\frac{4}{17}$",
+            "$\\frac{11}{17}$",
+            "$\\frac{6}{17}$",
+            "$\\frac{10}{17}$"
+        ],
+        "correct_option": "$\\frac{11}{17}$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA10_2012_F1_Q6",
+        "content": "De las siguientes expresiones, la única que es impar para cualquier entero $n$ es:",
+        "difficulty": 1050,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "criterios de divisibilidad",
+        "options": [
+            "$2012(2n+1)+n^2$",
+            "$(n+1)^2-(n-1)^2$",
+            "$n^3+2012$",
+            "$2n^2+2011$"
+        ],
+        "correct_option": "$2n^2+2011$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA11_2012_F1_Q2",
+        "content": "Pablo y su hermana salen al mismo tiempo de casa para la escuela. Pablo va en bicicleta a una velocidad promedio de $18$ km/h y su hermana va en moto. Ella llega $20$ minutos antes que Pablo. En ese momento, los kilómetros que le faltan a Pablo para llegar son:",
+        "difficulty": 950,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "proporcionalidad",
+        "options": [
+            "$8$",
+            "$6$",
+            "$9$",
+            "$18$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA11_2012_F1_Q8",
+        "content": "La cantidad de elementos del mayor subconjunto de $\\{1, 2, \\ldots, 25\\}$ que no contiene dos números distintos cuyo producto sea un cuadrado perfecto es:",
+        "difficulty": 1450,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "divisores y primos",
+        "options": [
+            "$18$",
+            "$17$",
+            "$16$",
+            "$15$"
+        ],
+        "correct_option": "$16$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q14",
+        "content": "Se venden $140$ naranjas: una parte se vende ganando el $30\\%$ y el resto perdiendo el $20\\%$. Si al final no se gana ni se pierde, la cantidad de naranjas que se vendieron con ganancia fue:",
+        "difficulty": 1050,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "porcentajes",
+        "options": [
+            "$84$",
+            "$60$",
+            "$49$",
+            "$56$"
+        ],
+        "correct_option": "$56$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F2_Q7",
+        "content": "Paco llena un vaso con soda y bebe una cuarta parte del contenido. Vuelve a llenarlo, esta vez con agua, y bebe una tercera parte de la mezcla. Finalmente lo llena nuevamente con agua y bebe la mitad del contenido del vaso. Si la capacidad del vaso es de $200$ ml, la cantidad de soda que queda finalmente en el vaso es:",
+        "difficulty": 1050,
+        "topic": "Fracciones, porcentajes y proporciones",
+        "subtopic": "fracciones",
+        "options": [
+            "$25$ ml",
+            "$75$ ml",
+            "$50$ ml",
+            "$100$ ml"
+        ],
+        "correct_option": "$50$ ml",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_Taller2014_B1_Q4",
+        "content": "¿Cuántos de los números $2$, $3$, $5$, $7$ y $11$ son divisores de $341^4-41^4$?",
+        "difficulty": 1250,
+        "topic": "Divisibilidad y primos",
+        "subtopic": "divisores y primos",
+        "options": [
+            "Uno",
+            "Dos",
+            "Tres",
+            "Cuatro",
+            "Cinco"
+        ],
+        "correct_option": "Tres",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
     },
     {
         "id": "OLI10-SEM10-4977d28109",
@@ -535,6 +790,97 @@
             "[Específica: Conteo y Combinatoria]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI10-UdeA10_2012_F1_Q1",
+        "content": "La máxima cantidad de puntos donde se pueden intersectar $5$ líneas rectas es:",
+        "difficulty": 950,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "combinaciones",
+        "options": [
+            "$10$",
+            "$8$",
+            "$12$",
+            "$9$"
+        ],
+        "correct_option": "$10$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q2",
+        "content": "Se escriben todos los números de tres cifras que se pueden formar con dígitos no nulos en orden creciente y cuya suma es $12$. La suma de todos los números escritos es:",
+        "difficulty": 1150,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de suma y casos",
+        "options": [
+            "$1090$",
+            "$1398$",
+            "$1895$",
+            "$2013$"
+        ],
+        "correct_option": "$1398$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q16",
+        "content": "En una cuadrícula de $4\\times4$ se quiere pintar de rojo $4$ cuadrados de modo que en cada fila y cada columna haya un solo cuadrado rojo. El número de formas distintas en que se puede hacer es:",
+        "difficulty": 1050,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "$12$",
+            "$16$",
+            "$24$",
+            "$256$"
+        ],
+        "correct_option": "$24$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q20",
+        "content": "Se tienen $31$ cajas, cada una con una o más monedas. Entre ellas hay $25$ que tienen dos o más monedas, $17$ que tienen tres o más, $15$ que tienen cuatro o más, $9$ que tienen cinco o más y $6$ que tienen seis monedas. Se sabe que ninguna caja tiene más de $6$ monedas. La cantidad de monedas que hay en total es:",
+        "difficulty": 1300,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de suma y casos",
+        "options": [
+            "$72$",
+            "$97$",
+            "$103$",
+            "$167$"
+        ],
+        "correct_option": "$103$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_Taller2014_B3_Q3",
+        "content": "Aurora tiene $5$ libros de egiptología en un estante. Al final de semana limpió el estante y, al reubicar los libros, puso dos de ellos en el lugar donde estaban y los demás en lugares diferentes de donde estaban. ¿De cuántas maneras pudo hacer esto?",
+        "difficulty": 1300,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "$20$",
+            "$25$",
+            "$30$",
+            "$34$",
+            "$45$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
     },
     {
         "id": "OLI10-SEM10-a6706b86d5",
@@ -811,6 +1157,251 @@
             "[Específica: Semejanza y Congruencia]"
         ],
         "image_url": "items/images/decimo_q20_paralelogramo_ADEF.png"
+    },
+    {
+        "id": "OLI10-UdeA10_2012_F1_Q7",
+        "content": "Si un triángulo rectángulo es tal que las medidas de sus lados son números enteros, su perímetro es $30$ cm y su área es $30$ cm², entonces su hipotenusa mide, en cm:",
+        "difficulty": 1050,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "$5$",
+            "$12$",
+            "$13$",
+            "$15$"
+        ],
+        "correct_option": "$13$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA11_2012_F1_Q4",
+        "content": "El triángulo $ABC$ es isósceles con $AB=BC$ y el ángulo $B$ mide $40°$. Los triángulos $ADC$ y $DEC$ también son isósceles, con $AD=AC$ y $ED=DC$. ¿Cuánto mide el ángulo $AEC$?",
+        "difficulty": 1200,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$120°$",
+            "$130°$",
+            "$135°$",
+            "$125°$"
+        ],
+        "correct_option": "$125°$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA11_2012_F1_Q4.png"
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q4",
+        "content": "Con cubos de madera iguales se armó la torre de la figura, de $864$ cm² de área total. El volumen de la torre, en cm³, es:",
+        "difficulty": 1250,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$2^7$",
+            "$4^5$",
+            "$4^{12}$",
+            "$2^{16}$"
+        ],
+        "correct_option": "$4^5$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F1_Q4.png"
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q5",
+        "content": "Si $\\overrightarrow{OX}$ y $\\overrightarrow{OY}$ son las bisectrices de dos ángulos agudos consecutivos, $\\widehat{AOB}$ y $\\widehat{BOC}$, con $\\widehat{AOB}-\\widehat{BOC}>0$, y $\\overrightarrow{OZ}$ es la bisectriz del ángulo $\\widehat{XOY}$, entonces el segmento $OZ$ está en el interior del ángulo:",
+        "difficulty": 1350,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$\\widehat{AOX}$",
+            "$\\widehat{XOB}$",
+            "$\\widehat{BOY}$",
+            "$\\widehat{YOC}$"
+        ],
+        "correct_option": "$\\widehat{XOB}$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q9",
+        "content": "En la figura, los triángulos $CDE$ y $ADF$ son equiláteros y $O$ es el centro del cuadrado $ABCD$. Si $A_1$ es el área del triángulo $EDF$ y $A_2$ es el área del triángulo $DCO$, entonces la relación entre $A_1$ y $A_2$ es:",
+        "difficulty": 1400,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$2A_1=A_2$",
+            "$2A_2=A_1$",
+            "$2A_2=3A_1$",
+            "$A_1=A_2$"
+        ],
+        "correct_option": "$A_1=A_2$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F1_Q9.png"
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q11",
+        "content": "Una mesa tiene un agujero circular de $12$ cm de diámetro. Sobre el agujero hay una esfera de $20$ cm de diámetro. Si la mesa tiene $30$ cm de altura, la distancia en cm desde el punto más alto de la esfera hasta el piso es:",
+        "difficulty": 1150,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "teorema de Pitágoras",
+        "options": [
+            "$40$",
+            "$42$",
+            "$45$",
+            "$48$"
+        ],
+        "correct_option": "$48$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q12",
+        "content": "Se tiene un cilindro de $4$ cm de diámetro y una cinta de ancho igual a la altura del cilindro. Si se envuelve la cinta alrededor del cilindro dándole $200$ vueltas, se obtiene un nuevo cilindro de $8$ cm de diámetro. El grosor de la cinta, en cm, es:",
+        "difficulty": 1150,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "circunferencia y círculo",
+        "options": [
+            "$\\frac{1}{100}$",
+            "$\\frac{2}{100}$",
+            "$\\frac{1}{200}$",
+            "$\\frac{1}{400}$"
+        ],
+        "correct_option": "$\\frac{1}{100}$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q13",
+        "content": "El rectángulo $ABCD$ es tal que $5\\overline{AB}=6\\overline{BC}$. $M$ es un punto de $\\overline{CD}$ tal que $\\overline{MC}=\\overline{BC}$ y $N$ es el punto medio de $\\overline{MB}$. La fracción del rectángulo $ABCD$ que representa el cuadrilátero $AMCN$ es:",
+        "difficulty": 1300,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$\\frac{13}{30}$",
+            "$\\frac{11}{24}$",
+            "$\\frac{5}{12}$",
+            "$\\frac{13}{24}$"
+        ],
+        "correct_option": "$\\frac{11}{24}$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F1_Q13.png"
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q18",
+        "content": "Se arma una torre de tres niveles con tres cubos apilados de mayor a menor tamaño, de abajo hacia arriba, de arista $4$, $2$ y $1$ cm respectivamente. El área superficial del cuerpo resultante, en cm², es:",
+        "difficulty": 1150,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$110$",
+            "$116$",
+            "$120$",
+            "$126$"
+        ],
+        "correct_option": "$116$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_Taller2014_B2_Q1",
+        "content": "En la figura se tiene $\\overline{AE}=\\overline{BE}=\\overline{CD}=\\overline{CE}$, y el ángulo marcado en $C$ mide $20°$. Además, $\\alpha$ y $\\beta$ representan medidas de ángulos. ¿Cuál es el valor de la razón $\\frac{\\alpha}{\\beta}$?",
+        "difficulty": 1250,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$\\frac{3}{5}$",
+            "$\\frac{4}{5}$",
+            "$\\frac{5}{3}$",
+            "$1$",
+            "$\\frac{5}{4}$"
+        ],
+        "correct_option": "$\\frac{5}{4}$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_Taller2014_B2_Q1.png"
+    },
+    {
+        "id": "OLI10-UdeA1011_Taller2014_B2_Q2",
+        "content": "En un triángulo $ABC$ con $m(\\angle ABC)-m(\\angle BAC)=50°$, la bisectriz del ángulo $ACB$ corta el lado $\\overline{AB}$ en $D$. Sea $E$ el punto del lado $\\overline{AC}$ tal que $m(\\angle CDE)=90°$. La medida del ángulo $ADE$ es:",
+        "difficulty": 1350,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$25°$",
+            "$30°$",
+            "$40°$",
+            "$45°$",
+            "$50°$"
+        ],
+        "correct_option": "$25°$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_Taller2014_B2_Q3",
+        "content": "En la figura, $ABCD$ es un cuadrado de lado $4$; $K$ está sobre el lado $\\overline{AD}$, $L$ sobre el lado $\\overline{AB}$ y $M$ sobre el lado $\\overline{BC}$, y $KLM$ es un triángulo isósceles con el ángulo recto en $L$. ¿Cuál es el área del cuadrilátero $CDKM$?",
+        "difficulty": 1350,
+        "topic": "Áreas y circunferencia",
+        "subtopic": "áreas de polígonos",
+        "options": [
+            "$6$",
+            "$8$",
+            "$10$",
+            "$12$",
+            "$14$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_Taller2014_B2_Q3.png"
+    },
+    {
+        "id": "OLI10-UdeA10_2020_Q13",
+        "content": "En el triángulo rectángulo $ABC$ de la figura, $AX=AD$ y $CY=CD$. ¿Cuánto mide el ángulo $XDY$?",
+        "difficulty": 1250,
+        "topic": "Triángulos y semejanza",
+        "subtopic": "ángulos",
+        "options": [
+            "$20°$",
+            "$30°$",
+            "$40°$",
+            "$45°$",
+            "$50°$"
+        ],
+        "correct_option": "$45°$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA10_2020_Q13.png"
     },
     {
         "id": "OLI10-SEM10-7e5979645e",
@@ -1090,6 +1681,99 @@
         "image_url": ""
     },
     {
+        "id": "OLI10-UdeA10_2012_F1_Q8",
+        "content": "En una librería hay $50$ libros de Matemáticas y Física en un estante. No hay dos libros de Física juntos, pero cada libro de Matemáticas tiene otro de Matemáticas junto a él. De las siguientes afirmaciones, la única falsa es:",
+        "difficulty": 1350,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "Hay por lo menos $33$ libros de Matemáticas",
+            "Hay máximo $17$ libros de Física",
+            "Entre $9$ libros consecutivos cualesquiera, al menos $6$ son de Matemáticas",
+            "Hay al menos tres libros de Matemáticas consecutivos"
+        ],
+        "correct_option": "Hay al menos tres libros de Matemáticas consecutivos",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA11_2012_F1_Q5",
+        "content": "Los niños Cami, Dani, Fer y Juli hacen las siguientes afirmaciones. Cami dice: «Dani, Fer y Juli son chicas». Dani dice: «Cami, Fer y Juli son chicos». Fer dice: «Cami y Dani están mintiendo». Juli dice: «Cami, Dani y Fer dicen la verdad». ¿Cuántos de los niños dicen la verdad?",
+        "difficulty": 1300,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "veraces y mentirosos",
+        "options": [
+            "$0$",
+            "$1$",
+            "$2$",
+            "$3$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F2_Q5",
+        "content": "Se escriben los números del $1$ al $11$ en los cuadrados de la figura, sin repetición, de tal manera que la suma de los cuadrados verticales es $43$ y la de los cuadrados horizontales es $28$. El número que va en la casilla marcada con $x$ es:",
+        "difficulty": 1100,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "$7$",
+            "$5$",
+            "$11$",
+            "$9$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F2_Q5.png"
+    },
+    {
+        "id": "OLI10-UdeA1011_Taller2014_B3_Q1",
+        "content": "En una clase de $36$ alumnos, todos tienen alturas diferentes. El más bajito de los niños es más alto que cinco niñas, el segundo niño más bajo es más alto que $6$ niñas, el tercer niño más bajo es más alto que $7$ niñas, y así sucesivamente, teniendo en cuenta que el niño más alto es también más alto que todas las niñas. ¿Cuántas niñas hay en esa clase?",
+        "difficulty": 1150,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "$12$",
+            "$14$",
+            "$16$",
+            "$18$",
+            "$20$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI10-UdeA1011_Taller2014_B4_Q4",
+        "content": "Cuatro amigos, Ariel, Beriel, Ceriel y Deriel, juegan cartas. Son $20$ cartas diferentes: cada carta tiene uno de cuatro colores (azul, amarillo, verde y rojo) y un número del $1$ al $5$. Cada amigo recibe $5$ cartas, de tal manera que todas las cartas se reparten. Ariel dice: «Tengo $4$ cartas con el mismo número». Beriel dice: «Tengo las $5$ rojas». Ceriel dice: «Mis cinco cartas tienen los colores verde y rojo». Deriel dice: «Tengo $3$ cartas de un número y dos cartas de otro número». Sabemos que solo una de las afirmaciones es falsa. ¿Quién hizo esa afirmación?",
+        "difficulty": 1400,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "veraces y mentirosos",
+        "options": [
+            "Ariel",
+            "Beriel",
+            "Ceriel",
+            "Deriel",
+            "No es posible definirlo"
+        ],
+        "correct_option": "Beriel",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "OLI10-SEM10-e619f5183a",
         "content": "Si $p$ es verdadera y $q$ es falsa, ¿cuál proposición es verdadera?",
         "difficulty": 650,
@@ -1329,6 +2013,24 @@
             "[General: Pensamiento Lateral]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI10-UdeA1011_2013_F1_Q10",
+        "content": "En un cajón hay medias negras y blancas. Si se sacan al azar dos medias, la probabilidad de que ambas sean blancas es $\\frac{1}{2}$. La cantidad total de medias y la cantidad de medias blancas que hay en el cajón son, respectivamente:",
+        "difficulty": 1150,
+        "topic": "Probabilidad clásica",
+        "subtopic": "espacio muestral y eventos",
+        "options": [
+            "$3$ y $1$",
+            "$4$ y $2$",
+            "$3$ y $2$",
+            "$4$ y $3$"
+        ],
+        "correct_option": "$4$ y $3$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
     },
     {
         "id": "OLI10-SEM10-3ddaa0e44a",
