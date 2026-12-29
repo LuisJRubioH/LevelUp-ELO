@@ -181,35 +181,11 @@ test.describe("Examen guardado (spec 006 FR-141)", () => {
     });
     // Diagnóstico (PR 377): deja en la consola si el clic llegó al botón y si se llamó a confirm().
     await page.addInitScript(() => {
-      const box = () => {
-        const b = [...document.querySelectorAll("button")].find((x) => x.textContent === "Descartar");
-        const r = b?.getBoundingClientRect();
-        return r ? `${Math.round(r.x)},${Math.round(r.y)} ${Math.round(r.width)}x${Math.round(r.height)}` : "sin botón";
-      };
-      for (const type of ["mousedown", "mouseup", "click"]) {
-        document.addEventListener(
-          type,
-          (e) => {
-            const m = e as MouseEvent;
-            const target = ((e.target as HTMLElement)?.textContent ?? "?").slice(0, 40);
-            console.log(
-              `diag: ${type} en «${target}» punto ${m.clientX},${m.clientY} botón ${box()} fuentes ${document.fonts.status} a ${Math.round(performance.now())} ms`,
-            );
-          },
-          true,
-        );
-      }
-      document.fonts.addEventListener("loadingdone", (e) =>
-        console.log(`diag: fuentes cargadas (${(e as FontFaceSetLoadEvent).fontfaces.map((f) => f.family).join(", ")}) botón ${box()} a ${Math.round(performance.now())} ms`),
+      document.addEventListener(
+        "click",
+        (e) => console.log(`diag: click en ${(e.target as HTMLElement)?.textContent ?? "?"} a ${Math.round(performance.now())} ms`),
+        true,
       );
-      new PerformanceObserver((list) => {
-        for (const entry of list.getEntries() as unknown as Array<{ startTime: number; value: number; sources?: Array<{ node?: Node; previousRect: DOMRectReadOnly; currentRect: DOMRectReadOnly }> }>) {
-          const moved = (entry.sources ?? [])
-            .map((src) => `«${(src.node?.textContent ?? "?").slice(0, 30)}» y ${Math.round(src.previousRect.y)}→${Math.round(src.currentRect.y)} x ${Math.round(src.previousRect.x)}→${Math.round(src.currentRect.x)}`)
-            .join("; ");
-          console.log(`diag: se movió a ${Math.round(entry.startTime)} ms: ${moved}`);
-        }
-      }).observe({ type: "layout-shift", buffered: true });
       const original = window.confirm.bind(window);
       window.confirm = (msg?: string) => {
         console.log(`diag: confirm() a ${Math.round(performance.now())} ms`);
