@@ -7,11 +7,11 @@ test.describe("Autenticación", () => {
     await mockStudentApi(page);
 
     await page.goto("/login");
-    await expect(page.getByRole("heading", { name: /Continúa tu ascenso/i })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Hola, qué bueno verte" })).toBeVisible();
 
     await page.getByLabel("Usuario o correo").fill("estudiante1");
     await page.getByLabel("Contraseña").fill("demo1234");
-    await page.getByRole("button", { name: /Entrar a Oulad/ }).click();
+    await page.getByRole("button", { name: "Entrar", exact: true }).click();
 
     await expect(page).toHaveURL("/student/courses");
   });
@@ -28,7 +28,7 @@ test.describe("Autenticación", () => {
     await page.goto("/login");
     await page.getByLabel("Usuario o correo").fill("estudiante1");
     await page.getByLabel("Contraseña").fill("incorrecto");
-    await page.getByRole("button", { name: /Entrar a Oulad/ }).click();
+    await page.getByRole("button", { name: "Entrar", exact: true }).click();
 
     await expect(page.getByText(/[Cc]redenciales|inválidas|error/i)).toBeVisible();
     await expect(page).toHaveURL("/login");
@@ -76,7 +76,7 @@ test.describe("Autenticación", () => {
     await page.goto("/login");
     await page.getByLabel("Usuario o correo").fill("profesor1");
     await page.getByLabel("Contraseña").fill("demo1234");
-    await page.getByRole("button", { name: /Entrar a Oulad/ }).click();
+    await page.getByRole("button", { name: "Entrar", exact: true }).click();
 
     await expect(page).toHaveURL("/teacher");
   });
@@ -97,8 +97,9 @@ test.describe("Autenticación", () => {
     );
     await page.goto("/login");
 
-    await expect(page.getByRole("button", { name: "Iniciar sesión", exact: true }).first()).toBeVisible();
-    await expect(page.getByTestId("registration-closed")).toContainText("Tu cuenta la crea tu colegio");
+    // Spec 004 FR-103: with nothing to switch to, the screen shows no tabs.
+    await expect(page.locator(".auth-tabs")).toHaveCount(0);
+    await expect(page.getByTestId("registration-closed")).toContainText("La crea tu colegio");
     await expect(page.getByRole("button", { name: "Crear cuenta", exact: true })).toHaveCount(0);
   });
 

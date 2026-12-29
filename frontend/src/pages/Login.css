@@ -125,7 +125,7 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 .lue-auth .auth-eyebrow::before { content: ""; width: 18px; height: 2px; background: var(--accent-2); }
 .lue-auth .auth-title { font-family: var(--font-display); font-weight: 700; letter-spacing: -.025em; line-height: 1.05; font-size: 30px; margin: 0 0 8px; }
 .lue-auth .auth-title .em { font-style: italic; font-weight: 600; color: var(--accent-2); }
-.lue-auth .auth-sub { color: var(--dim); font-size: 14px; line-height: 1.55; margin: 0 0 22px; max-width: 42ch; }
+.lue-auth .auth-sub { color: var(--dim); font-size: 16px; line-height: 1.55; margin: 0 0 22px; max-width: 42ch; }
 
 .lue-auth .fields { display: grid; gap: 13px; }
 .lue-auth .fields.two { grid-template-columns: 1fr 1fr; }
@@ -346,6 +346,8 @@ html.light .lue-auth .auth-logo-dark { display: none; }
   gap: 10px; margin-bottom: 28px;
 }
 .lue-auth .form-topbar .auth-lang { flex: none; margin-left: auto; }
+.lue-auth .auth-top-logo { display: none; }
+.lue-auth .auth-top-logo .auth-logo { height: 28px; }
 .lue-auth .auth-form { width: 100%; }
 
 /* ============================================================ RESPONSIVE */
@@ -368,6 +370,7 @@ html.light .lue-auth .auth-logo-dark { display: none; }
 @media (max-width: 980px) {
   .lue-auth .split { grid-template-columns: 1fr; }
   .lue-auth .brand-panel { display: none; }
+  .lue-auth .auth-top-logo { display: block; }
   .lue-auth .form-panel {
     min-height: 100dvh;
   }

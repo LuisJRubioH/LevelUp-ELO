@@ -136,7 +136,7 @@ test.describe("Spec 004 · estudiantes creados uno a uno y último día de acces
     await page.goto("/login");
     await page.getByLabel("Usuario o correo").fill("estudiante1");
     await page.getByLabel("Contraseña").fill("demo1234");
-    await page.getByRole("button", { name: /Entrar a Oulad/ }).click();
+    await page.getByRole("button", { name: "Entrar", exact: true }).click();
 
     await expect(page.getByRole("alert")).toHaveText(EXPIRED);
     await expect(page).toHaveURL("/login");

@@ -1514,5 +1514,74 @@
             "[Enfoque: Hacer]",
             "[Específica: Ecuaciones e Inecuaciones]"
         ]
+    },
+    {
+        "id": "Octavo_Algebra_2016_N2_Q6",
+        "content": "Si $x$ es un número mayor que 1, ¿cuál es el orden de mayor a menor de las expresiones $x$, $\\frac{1}{x}$, $\\sqrt{x}$, $x^2$ y $\\frac{1}{\\sqrt{x}}$?",
+        "difficulty": 800,
+        "topic": "Desigualdades",
+        "options": [
+            "$x^2,\\ \\sqrt{x},\\ x,\\ \\frac{1}{x},\\ \\frac{1}{\\sqrt{x}}$",
+            "$x,\\ x^2,\\ \\sqrt{x},\\ \\frac{1}{\\sqrt{x}},\\ \\frac{1}{x}$",
+            "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{x},\\ \\frac{1}{\\sqrt{x}}$",
+            "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{\\sqrt{x}},\\ \\frac{1}{x}$"
+        ],
+        "correct_option": "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{\\sqrt{x}},\\ \\frac{1}{x}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "Octavo_Algebra_2016_N2_Q7",
+        "content": "Ángela arma con cuadraditos iguales la sucesión de figuras que se muestra. Si continúa de la misma forma, ¿cuántos cuadraditos blancos tiene la figura 15?",
+        "difficulty": 950,
+        "topic": "Sucesiones",
+        "options": [
+            "60",
+            "14",
+            "40",
+            "56"
+        ],
+        "correct_option": "56",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q7.png"
+    },
+    {
+        "id": "Octavo_Algebra_2016_N2_Q17",
+        "content": "Si $a$, $b$, $c$ y $d$ son enteros positivos distintos tales que $a \\times b = 60$, $c \\times d = 60$ y $a - b = c + d$, ¿cuál es el valor de $a$?",
+        "difficulty": 900,
+        "topic": "Álgebra",
+        "options": [
+            "20",
+            "5",
+            "12",
+            "30"
+        ],
+        "correct_option": "20",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "Octavo_Algebra_2016_N2_Q19",
+        "content": "Los enteros positivos $a$, $b$ y $c$ cumplen $a \\times b = 14$, $b \\times c = 10$ y $c \\times a = 35$. ¿Cuál es el valor de $a + b + c$?",
+        "difficulty": 850,
+        "topic": "Sistemas de ecuaciones",
+        "options": [
+            "10",
+            "12",
+            "14",
+            "16"
+        ],
+        "correct_option": "14",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
     }
 ]

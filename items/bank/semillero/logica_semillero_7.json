@@ -84,7 +84,7 @@
             "5",
             "4"
         ],
-        "correct_option": "3",
+        "correct_option": "5",
         "image_url": "items/images/Septimo_Logica_2012_F1_Q3.png",
         "tags": [
             "[Enfoque: Saber]",
@@ -147,7 +147,7 @@
     },
     {
         "id": "Septimo_Logica_2013_F1_Q4",
-        "content": "Un grupo de chicas forma un círculo. Contando desde Martha, en sentido de las manecillas del reloj, Karla es la séptima niña. En cambio, en sentido opuesto a las manecillas del reloj, Karla es la octava niña. El número de chicas que hay en el grupo es:",
+        "content": "Un grupo de chicas forma un círculo. Contando desde Martha (ella es la primera), en sentido de las manecillas del reloj, Karla es la séptima niña. En cambio, en sentido opuesto a las manecillas del reloj, Karla es la octava niña. El número de chicas que hay en el grupo es:",
         "difficulty": 650,
         "topic": "Lógica",
         "options": [
@@ -210,7 +210,7 @@
             "132",
             "231"
         ],
-        "correct_option": "231",
+        "correct_option": "321",
         "image_url": "items/images/Septimo_Logica_2013_F1_Q13.png",
         "tags": [
             "[Enfoque: Saber]",
@@ -229,7 +229,7 @@
             "18",
             "19"
         ],
-        "correct_option": "16",
+        "correct_option": "18",
         "image_url": "items/images/Septimo_Logica_2013_F1_Q14.png",
         "tags": [
             "[Enfoque: Saber]",
@@ -324,7 +324,8 @@
         "tags": [
             "[Enfoque: Saber]",
             "[General: Inferencia y Deducción Lógica]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Septimo_Logica_2013_F2_Q9",

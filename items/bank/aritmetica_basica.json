@@ -3159,8 +3159,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-006-19.webp"
     },
     {
-        "id": "S59-2b3b243750",
-        "content": "2 2. Una fábrica de juguetes construye modelos de automóviles a escala. El largo del automóvil de juguete es 14 cm y el largo del automóvil real es 350 cm. La altura de la puerta del automóvil de juguete mide 4 cm. ¿Cuál es la altura de la puerta del automóvil real?",
+        "id": "S59-bfd3b0b3af",
+        "content": "Una fábrica de juguetes construye modelos de automóviles a escala. El largo del automóvil de juguete es 14 cm y el largo del automóvil real es 350 cm. La altura de la puerta del automóvil de juguete mide 4 cm. ¿Cuál es la altura de la puerta del automóvil real?",
         "difficulty": 900,
         "topic": "Aritmética Básica",
         "options": [
@@ -3176,8 +3176,8 @@
         ]
     },
     {
-        "id": "S59-90a526dafa",
-        "content": "2 3. Transcurridas 24 semanas desde el inicio de un proyecto de vivienda se han construido 24 casas. En las últimas 8 semanas se construyeron 2 casas por semana. ¿Cuántas casas se construyeron en las primeras 16 semanas desde el inicio del proyecto?",
+        "id": "S59-1bc6213c46",
+        "content": "Transcurridas 24 semanas desde el inicio de un proyecto de vivienda se han construido 24 casas. En las últimas 8 semanas se construyeron 2 casas por semana. ¿Cuántas casas se construyeron en las primeras 16 semanas desde el inicio del proyecto?",
         "difficulty": 900,
         "topic": "Aritmética Básica",
         "options": [
@@ -3334,17 +3334,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-007-40.webp"
     },
     {
-        "id": "S59-8ef297b939",
+        "id": "S59-75ebe618f2",
         "content": "Algunos números naturales que tienen k dígitos, son iguales a la suma de cada uno de sus dígitos elevados a la potencia k. Por ejemplo, 370 es un número que cumple esta condición, porque $k = 3$, entonces: 370 = $3^{3}$ + $7^{3}$ + $0^{3}$ $370 = 27 + 343 + 0$ $370 = 370$ ¿Cuál de los siguientes números cumple también esta condición?",
         "difficulty": 1000,
         "topic": "Aritmética Básica",
         "options": [
-            "19, porque 1(12) + 2(32) = 19",
-            "+ 2 32, porque $2^{3}$ = 32",
-            "153, porque 13 + 53 + 33 = 153",
-            "3 512, porque (5 + 1 + 2) = 512"
+            "19, porque $1(1^{2}) + 2(3^{2}) = 19$",
+            "32, porque $2^{3 + 2} = 32$",
+            "153, porque $1^{3} + 5^{3} + 3^{3} = 153$",
+            "512, porque $(5 + 1 + 2)^{3} = 512$"
         ],
-        "correct_option": "153, porque 13 + 53 + 33 = 153",
+        "correct_option": "153, porque $1^{3} + 5^{3} + 3^{3} = 153$",
         "tags": [
             "Argumentación",
             "Saber 9.º"
@@ -3743,6 +3743,24 @@
         ]
     },
     {
+        "id": "S59-2b3b243750",
+        "content": "2 2. Una fábrica de juguetes construye modelos de automóviles a escala. El largo del automóvil de juguete es 14 cm y el largo del automóvil real es 350 cm. La altura de la puerta del automóvil de juguete mide 4 cm. ¿Cuál es la altura de la puerta del automóvil real?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "25 cm.",
+            "87 cm.",
+            "100 cm.",
+            "150 cm."
+        ],
+        "correct_option": "100 cm.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "retired": true
+    },
+    {
         "id": "S59-6ed1cb77a2",
         "content": "Un escalador quiere subir un muro. En el primer intento subió 6,5 metros y resbaló 2. En el segundo intento alcanzó la parte más alta del muro subiendo 7,3 metros desde el punto donde quedó en el primer intento. ¿Cuál o cuáles de los siguientes procedimientos permiten determinar correctamente la altura h del muro? l. h = ( $6,5 + 7,3$ ) + (- 2) ll. h = ( 6,5 - 2 ) + 7,3",
         "difficulty": 900,
@@ -3776,6 +3794,42 @@
         "tags": [
             "Modelación",
             "Saber 5.º"
+        ],
+        "retired": true
+    },
+    {
+        "id": "S59-8ef297b939",
+        "content": "Algunos números naturales que tienen k dígitos, son iguales a la suma de cada uno de sus dígitos elevados a la potencia k. Por ejemplo, 370 es un número que cumple esta condición, porque $k = 3$, entonces: 370 = $3^{3}$ + $7^{3}$ + $0^{3}$ $370 = 27 + 343 + 0$ $370 = 370$ ¿Cuál de los siguientes números cumple también esta condición?",
+        "difficulty": 1000,
+        "topic": "Aritmética Básica",
+        "options": [
+            "19, porque 1(12) + 2(32) = 19",
+            "+ 2 32, porque $2^{3}$ = 32",
+            "153, porque 13 + 53 + 33 = 153",
+            "3 512, porque (5 + 1 + 2) = 512"
+        ],
+        "correct_option": "153, porque 13 + 53 + 33 = 153",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "retired": true
+    },
+    {
+        "id": "S59-90a526dafa",
+        "content": "2 3. Transcurridas 24 semanas desde el inicio de un proyecto de vivienda se han construido 24 casas. En las últimas 8 semanas se construyeron 2 casas por semana. ¿Cuántas casas se construyeron en las primeras 16 semanas desde el inicio del proyecto?",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "4",
+            "8",
+            "12",
+            "16"
+        ],
+        "correct_option": "8",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
         ],
         "retired": true
     }

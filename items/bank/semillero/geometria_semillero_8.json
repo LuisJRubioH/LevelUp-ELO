@@ -36,11 +36,12 @@
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]"
         ],
-        "image_url": "items/images/octavo_q15_centro_O.png"
+        "image_url": "items/images/octavo_q15_centro_O.png",
+        "retired": true
     },
     {
         "id": "Octavo_Geometria_2012_F1_Q4",
-        "content": "En la siguiente figura las áreas de los cuadrados son 20, 35 y 36. La suma de todas las cuatro áreas de la figura es:",
+        "content": "En la siguiente figura las áreas de tres de los rectángulos son 20, 35 y 36. La suma de todas las cuatro áreas de la figura es:",
         "difficulty": 750,
         "topic": "Geometría",
         "options": [
@@ -49,7 +50,7 @@
             "119",
             "154"
         ],
-        "correct_option": "119",
+        "correct_option": "154",
         "image_url": "items/images/Octavo_Geometria_2012_F1_Q4.png",
         "tags": [
             "[Enfoque: Hacer]",
@@ -67,7 +68,7 @@
             "$S_3 = S_2 = S_1 < S_4$",
             "$S_3 < S_2 = S_1 = S_4$"
         ],
-        "correct_option": "$S_3 = S_2 < S_1 = S_4$",
+        "correct_option": "$S_3 < S_2 = S_1 = S_4$",
         "image_url": "items/images/Octavo_Geometria_2012_F1_Q6.png",
         "tags": [
             "[Enfoque: Saber]",
@@ -77,7 +78,7 @@
     },
     {
         "id": "Octavo_Geometria_2012_F1_Q7",
-        "content": "Al doblar por las líneas se forma un cubo. La cara opuesta a la marcada con r es:",
+        "content": "Al doblar por las líneas se forma un cubo. La cara opuesta a la marcada con x es:",
         "difficulty": 700,
         "topic": "Geometría",
         "options": [
@@ -145,7 +146,8 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Específica: Perímetros y Áreas]"
-        ]
+        ],
+        "retired": true
     },
     {
         "id": "Octavo_Geometria_2013_F1_Q18",
@@ -237,5 +239,95 @@
             "[Fuente: Olimpiadas UdeA]"
         ],
         "image_url": "items/images/Octavo_Geometria_2012_F1_Q12.png"
+    },
+    {
+        "id": "Octavo_Geometria_2016_N2_Q9",
+        "content": "El diámetro $AB$ del círculo de la figura mide 15 cm y todos los rectángulos pequeños son iguales. ¿Cuál es el perímetro, en centímetros, de la figura sombreada?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "options": [
+            "16",
+            "20",
+            "25",
+            "30"
+        ],
+        "correct_option": "30",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q9.png"
+    },
+    {
+        "id": "Octavo_Geometria_2016_N2_Q10",
+        "content": "Un carpintero une varitas de madera para formar piezas iguales, que junta en un panel como el de la figura. Cada pieza tiene las medidas indicadas, en centímetros. Si el carpintero hace un panel con 20 metros de varita, ¿en cuál de los diseños termina el panel?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q10.png"
+    },
+    {
+        "id": "Octavo_Geometria_2016_N2_Q11",
+        "content": "En la figura, los valores corresponden a medidas de ángulos en grados. ¿Cuánto mide el ángulo $x$?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "options": [
+            "$50°$",
+            "$45°$",
+            "$60°$",
+            "$55°$"
+        ],
+        "correct_option": "$60°$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q11.png"
+    },
+    {
+        "id": "Octavo_Geometria_2016_N2_Q13",
+        "content": "Un cubo de 3 cm de lado está formado por 27 cubitos de 1 cm de lado. Se hacen túneles así: primero se quitan los seis cubitos del centro de cada cara y luego el cubito del centro del cubo, como en la figura. ¿Cuál es el área de la superficie de la figura que queda, en centímetros cuadrados?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "72",
+            "64",
+            "48",
+            "60"
+        ],
+        "correct_option": "72",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q13.png"
+    },
+    {
+        "id": "Octavo_Geometria_2016_N2_Q16",
+        "content": "En el triángulo equilátero $ABC$ de la figura, el segmento $\\overline{DA}$ mide el doble que $\\overline{DB}$, y el segmento $\\overline{EC}$ mide el doble que $\\overline{EA}$. Si el área del triángulo $ABC$ es $162\\ \\text{cm}^2$, ¿cuál es el área, en $\\text{cm}^2$, del cuadrilátero sombreado?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "126",
+            "135",
+            "140",
+            "144"
+        ],
+        "correct_option": "126",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q16.png"
     }
 ]
