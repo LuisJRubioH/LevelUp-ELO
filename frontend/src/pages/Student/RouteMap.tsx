@@ -13,6 +13,10 @@
  * el tramo recorrido va en violeta sólido y el resto punteado (FR-145); «Continuar mi ruta» queda
  * abajo y lleva al paso actual (FR-146); un índice de las unidades lleva a cada cartel (FR-147); en
  * una pantalla ancha la hoja de un paso se abre al lado del paso (FR-148).
+ *
+ * Delivery VB (boceto de entrada y ruta, «Pasarlo al código», 2026-12-28): un paso con candado ya
+ * no repite bajo su nombre que se abre al completar el anterior; al tocarlo, una hoja dice qué paso
+ * lo abre y lleva al paso en que va el estudiante (FR-163).
  */
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -153,6 +157,8 @@ export function RouteMap({
   const [open, setOpen] = useState<RouteStep | null>(null);
   // FR-148: en pantalla ancha, la hoja va al lado del nodo que la abrió.
   const [anchor, setAnchor] = useState<Anchor | null>(null);
+  // FR-163: el paso con candado que se tocó, para decir qué lo abre.
+  const [locked, setLocked] = useState<RouteStep | null>(null);
   // La escena abierta: la unidad (N1 … N4), su número en la ruta y su título.
   const [scene, setScene] = useState<{ unit: string; n: number; title: string } | null>(
     null,
@@ -251,7 +257,11 @@ export function RouteMap({
     goTo(document.querySelector(`button.lm-unit[data-unit="${CSS.escape(unit)}"]`));
 
   const openStep = (step: RouteStep, from?: HTMLElement) => {
-    if (step.state === "blocked") return; // FR-117: se abre al completar el anterior
+    // FR-117: no se abre; FR-163: una hoja dice qué paso lo abre.
+    if (step.state === "blocked") {
+      setLocked(step);
+      return;
+    }
     setScene(null);
     setAnchor(from ? sideAnchor(from) : null);
     if (step.kind === "lesson" && step.lesson) {
@@ -358,7 +368,7 @@ export function RouteMap({
                   <button
                     className={`node ${slot.step.state}${slot.step.kind === "lesson" ? " lesson" : ""}`}
                     onClick={(e) => openStep(slot.step, e.currentTarget)}
-                    disabled={slot.step.state === "blocked"}
+                    aria-disabled={slot.step.state === "blocked" ? true : undefined}
                     aria-label={`${slot.step.title}: ${t(`courseMap.state.${slot.step.state}`)}`}
                     title={slot.step.title}
                   >
@@ -393,10 +403,6 @@ export function RouteMap({
                         ` · ${t("courseMap.route.lessonTag")}`}
                     </span>
                     {short(slot.step.title)}
-                    {/* Spec 008 FR-143: a locked step says what opens it, where it is. */}
-                    {slot.step.state === "blocked" && (
-                      <span className="nl-lock">{t("courseMap.route.blockedHint")}</span>
-                    )}
                   </span>
                 </div>
               ),
@@ -452,6 +458,56 @@ export function RouteMap({
                 </motion.section>
               </motion.div>
             )}
+            {locked && (() => {
+              // FR-163: lo abre el paso anterior de su unidad; el botón lleva al paso actual.
+              const i = steps.findIndex((s) => s.step_id === locked.step_id);
+              const before = i > 0 && steps[i - 1].unit === locked.unit ? steps[i - 1] : null;
+              return (
+                <motion.div
+                  className="lm-sheet-scrim"
+                  onClick={() => setLocked(null)}
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                >
+                  <motion.section
+                    className="lm-sheet lm-locked"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label={t("courseMap.route.lockedAria")}
+                    onClick={(e) => e.stopPropagation()}
+                    initial={{ y: 40, opacity: 0 }}
+                    animate={{ y: 0, opacity: 1 }}
+                    exit={{ y: 40, opacity: 0 }}
+                    transition={{ type: "spring", stiffness: 420, damping: 34 }}
+                  >
+                    <span className="lm-sheet-k">{locked.unit_title}</span>
+                    <h2>{locked.title}</h2>
+                    <p>
+                      {before
+                        ? t("courseMap.route.opensWhen", { step: before.title })
+                        : t("courseMap.route.blockedHint")}
+                    </p>
+                    <div className="lm-sheet-actions">
+                      {current && (
+                        <button
+                          className="lm-sheet-btn primary"
+                          onClick={() => {
+                            setLocked(null);
+                            goToCurrent();
+                          }}
+                        >
+                          {t("courseMap.route.goToStep", { step: current.title })}
+                        </button>
+                      )}
+                      <button className="lm-sheet-btn ghost" onClick={() => setLocked(null)}>
+                        {t("courseMap.route.close")}
+                      </button>
+                    </div>
+                  </motion.section>
+                </motion.div>
+              );
+            })()}
             {open && (
               <motion.div
                 className={"lm-sheet-scrim" + (anchor ? " side" : "")}

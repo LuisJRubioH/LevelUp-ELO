@@ -104,8 +104,15 @@ test.describe("Ruta (spec 008 FR-143)", () => {
   test("abre en el paso actual y un paso bloqueado dice qué lo abre (FR-143)", async ({ page }) => {
     await routeMap(page);
     await expect(page.locator('.node-anchor[data-current="true"]')).toBeInViewport();
+    // Spec 008 FR-163: the lock says it under the label no more; a tap says which step opens it.
     const locked = page.locator(".node-anchor", { has: page.locator("button.node.blocked") }).first();
-    await expect(locked).toContainText("Se abre al completar el paso anterior");
+    await expect(locked).not.toContainText("Se abre al completar");
+    await locked.locator("button.node").click({ force: true });
+    const sheet = page.getByRole("dialog", { name: "Paso con candado" });
+    await expect(sheet).toContainText("Se abre cuando completes «Paso 27».");
+    await sheet.getByRole("button", { name: "Ir a Paso 26" }).click();
+    await expect(sheet).toHaveCount(0);
+    await expect(page.locator('.node-anchor[data-current="true"] button.node')).toBeFocused();
   });
 
   test("«Volver» deja el mapa y va a las materias, sin volver al mismo mapa (FR-143)", async ({ page }) => {
