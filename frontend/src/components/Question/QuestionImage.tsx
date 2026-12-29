@@ -5,20 +5,28 @@
  * Si la imagen falla a cargar (404, red caída, cold start del backend), muestra
  * un mensaje claro con botón de reintentar — antes solo se veía el `alt` ("Figura")
  * lo que confundía al estudiante.
+ *
+ * `size` (spec 008 FR-173): el ancho que eligió el docente que escribió la pregunta; sin él, la
+ * imagen va a su tamaño, como las del banco.
  */
 
 import { useState, useCallback } from "react";
 import { resolveImageUrl } from "../../api/client";
+import "./QuestionImage.css";
+
+export type ImageSize = "small" | "medium" | "wide";
 
 interface QuestionImageProps {
   imageUrl?: string | null;
-  alt?: string;
+  alt?: string | null;
+  size?: ImageSize | null;
   className?: string;
 }
 
 export function QuestionImage({
   imageUrl,
-  alt = "Diagrama del problema",
+  alt,
+  size,
   className,
 }: QuestionImageProps) {
   const resolved = resolveImageUrl(imageUrl ?? undefined);
@@ -57,9 +65,9 @@ export function QuestionImage({
     <img
       key={retryKey}
       src={resolved}
-      alt={alt}
+      alt={alt || "Diagrama del problema"}
       onError={() => setFailed(true)}
-      className={className ?? "mt-4 max-w-full rounded-lg"}
+      className={className ?? (size ? `qi-sized qi-${size}` : "mt-4 max-w-full rounded-lg")}
     />
   );
 }

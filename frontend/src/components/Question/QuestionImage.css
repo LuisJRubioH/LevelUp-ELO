@@ -1,0 +1,6 @@
+/* Spec 008 FR-173: el ancho que eligió quien escribió la pregunta; en el celular, nunca más que
+   la tarjeta. Los mismos tres anchos deciden si una imagen se verá borrosa (ImageAdjuster). */
+.qi-sized { display: block; height: auto; margin: 16px auto 0; border-radius: 10px; }
+.qi-small { width: min(100%, 220px); }
+.qi-medium { width: min(100%, 380px); }
+.qi-wide { width: 100%; }

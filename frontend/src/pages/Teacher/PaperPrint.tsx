@@ -73,7 +73,7 @@ export function PaperPrint() {
                   <span className="pp-n">{item.number}.</span>
                   <MathText text={item.content} />
                 </div>
-                {item.image_url && <img src={resolveImageUrl(item.image_url)} alt="" className="pp-img" />}
+                {item.image_url && <img src={resolveImageUrl(item.image_url)} alt="" className={`pp-img${item.image_size ? ` pp-${item.image_size}` : ""}`} />}
                 <ul className="pp-opts">
                   {item.options.map((option, k) => (
                     <li key={option}>

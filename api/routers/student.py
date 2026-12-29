@@ -1071,7 +1071,10 @@ def _build_standard_exam(repo, course_id: str, n: int) -> list[dict]:
 def _items_from_template(repo, template: dict) -> list[dict]:
     """Carga los items de una plantilla preservando el orden definido por el docente."""
     # Spec 008 FR-035: a template serves the items reserved for templates.
-    pool = repo.get_items_from_db(course_id=template["course_id"], include_reserved=True)
+    # Spec 008 FR-172: and its author's own questions.
+    pool = repo.get_items_from_db(
+        course_id=template["course_id"], include_reserved=True, owner_id=template["teacher_id"]
+    )
     by_id = {it["id"]: it for it in pool}
     return [by_id[i] for i in template["item_ids"] if i in by_id]
 
@@ -1097,6 +1100,8 @@ def _exam_item(it: dict, session_id: str | None = None) -> ItemResponse:
         topic=it["topic"],
         options=options,
         image_url=it.get("image_url"),
+        image_alt=it.get("image_alt"),
+        image_size=it.get("image_size"),
         tags=it.get("tags") or [],
     )
 

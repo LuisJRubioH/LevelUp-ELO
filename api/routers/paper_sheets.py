@@ -167,6 +167,7 @@ def _sheet_content(repo, sheet: dict, finalist: dict | None) -> dict:
                 "item_id": item_id,
                 "content": item["content"] if item else "Esta pregunta ya no está disponible.",
                 "image_url": item.get("image_url") if item else None,
+                "image_size": item.get("image_size") if item else None,
                 "options": option_order(item["options"], sheet["id"], item_id) if item else [],
             }
         )

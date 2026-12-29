@@ -42,6 +42,7 @@ from api.routers import (
     ai,
     auth,
     item_import,
+    own_items,
     meta,
     observer,
     paper_sheets,
@@ -202,6 +203,7 @@ app.include_router(auth.router, prefix="/api")
 app.include_router(student.router, prefix="/api")
 app.include_router(teacher.router, prefix="/api")
 app.include_router(paper_sheets.router, prefix="/api")  # spec 006 PA
+app.include_router(own_items.router, prefix="/api")  # spec 008 MB
 app.include_router(admin.router, prefix="/api")
 app.include_router(admin_import.router, prefix="/api")
 app.include_router(item_import.router, prefix="/api")

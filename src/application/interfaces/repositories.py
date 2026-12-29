@@ -26,7 +26,7 @@ class IStudentRepository(Protocol):
 
     # ── Selección de ítems ────────────────────────────────────────────────────
     def get_items_from_db(
-        self, topic=None, course_id=None, block=None, include_reserved=False
+        self, topic=None, course_id=None, block=None, include_reserved=False, owner_id=None
     ) -> list: ...
     def get_answered_item_ids(self, user_id) -> list: ...
 

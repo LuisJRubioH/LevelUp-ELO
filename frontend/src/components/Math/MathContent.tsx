@@ -1,6 +1,7 @@
 import { Fragment, useMemo } from "react";
 import katex from "katex";
 import "katex/dist/katex.min.css";
+import { MATH_TOKENS, normalizeLatex, SPANISH_MACROS } from "./latex";
 import "./MathContent.css";
 
 type MathFormulaProps = {
@@ -9,30 +10,6 @@ type MathFormulaProps = {
   ariaLabel?: string;
   className?: string;
 };
-
-/** Corrige escapes duplicados frecuentes al atravesar JSON, sin alterar saltos LaTeX. */
-function normalizeLatex(source: string): string {
-  let value = source.trim();
-  if (value.startsWith("$$") && value.endsWith("$$")) value = value.slice(2, -2);
-  else if (value.startsWith("$") && value.endsWith("$")) value = value.slice(1, -1);
-  else if (
-    (value.startsWith("\\(") && value.endsWith("\\)")) ||
-    (value.startsWith("\\[") && value.endsWith("\\]"))
-  ) {
-    value = value.slice(2, -2);
-  }
-
-  // «30°» escrito con el signo ° del teclado: KaTeX lo deja como un símbolo suelto y en
-  // pantalla queda separado del número («30 °»). Como exponente queda pegado, igual que
-  // `30^\circ`. Dentro de un \text{…} no se toca: ahí un exponente no es válido.
-  if (!/\\text\{[^}]*°/.test(value)) value = value.replace(/°/g, "{}^{\\circ}");
-
-  return value
-    .replace(/\\\\(?=[A-Za-z])/g, "\\")
-    .replace(/\\(mathbb|mathbf|mathrm)([A-Z0-9])\b/g, "\\$1{$2}")
-    .replace(/\\text\{✸\}|✸/g, "\\star")
-    .replace(/○/g, "\\bigcirc");
-}
 
 /**
  * Un slot de fórmula al que le llega PROSA con `$...$` intercalado (pasa cuando
@@ -57,6 +34,7 @@ function Katex({ math, display = false, ariaLabel, className = "" }: MathFormula
           throwOnError: true,
           strict: "warn",
           trust: false,
+          macros: { ...SPANISH_MACROS },
           output: "htmlAndMathml",
         }),
         failed: false,
@@ -202,9 +180,7 @@ export function MathText({ text, className = "" }: MathTextProps) {
     );
   }
   // Un \$ dentro de la expresión es moneda, no el delimitador de cierre.
-  const tokens = text.split(
-    /(\$\$(?:\\\$|[\s\S])*?\$\$|\\\[[\s\S]+?\\\]|(?<!\\)\$(?:\\\$|[^$\n])+?(?<!\\)\$|\\\([\s\S]+?\\\))/g,
-  );
+  const tokens = text.split(MATH_TOKENS);
   return (
     <span className={className}>
       {tokens.map((token, index) => {

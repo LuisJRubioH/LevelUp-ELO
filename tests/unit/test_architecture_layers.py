@@ -125,11 +125,13 @@ def test_spec003_router_names_no_path_node():
 # ── Spec 008 L (FR-030, constitution II): one place decides «in circulation» ──
 
 _SERVING_READS = {"get_items_from_db", "get_course_blocks", "retire_orphan_items"}
+# Spec 008 MB: the teacher's own bank — what is in it, the topics it may use, its edits.
+_OWN_BANK = {"list_own_items", "list_course_topics", "save_own_item", "retire_own_item"}
 
 
 def test_spec008_l_only_serving_reads_filter_retired_items():
     """Only the reads that serve items (and the orphan repair, which counts the items still in
-    circulation) filter `retired_at IS NULL`, in both repositories; every read of history keeps a
+    circulation, and a teacher's own bank, which is what they have not deleted) filter `retired_at IS NULL`, in both repositories; every read of history keeps a
     retired item (plan-l.md O-IL1, O-IL2)."""
     persistence = _SRC / "infrastructure" / "persistence"
     found = {}
@@ -142,6 +144,6 @@ def test_spec008_l_only_serving_reads_filter_retired_items():
                 found.setdefault(name, set()).add(node.name)
 
     assert found == {
-        "sqlite_repository.py": _SERVING_READS,
-        "postgres_repository.py": _SERVING_READS,
+        "sqlite_repository.py": _SERVING_READS | _OWN_BANK,
+        "postgres_repository.py": _SERVING_READS | _OWN_BANK,
     }

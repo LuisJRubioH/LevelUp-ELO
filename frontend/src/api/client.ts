@@ -209,6 +209,7 @@ async function request<T>(
 async function requestForm<T>(
   path: string,
   formData: FormData,
+  method: "POST" | "PUT" = "POST",
   allowRefresh = true,
 ): Promise<T> {
   const { useAuthStore } = await import("../stores/authStore");
@@ -219,7 +220,7 @@ async function requestForm<T>(
   // No establecer Content-Type — el navegador lo hace automáticamente con el boundary
 
   const res = await safeFetchWithRetry(`${API_BASE}${path}`, {
-    method: "POST",
+    method,
     headers,
     credentials: "include",
     body: formData,
@@ -227,7 +228,7 @@ async function requestForm<T>(
 
   if (res.status === 401 && token && allowRefresh) {
     const renewed = await refreshAccessToken();
-    if (renewed) return requestForm<T>(path, formData, false);
+    if (renewed) return requestForm<T>(path, formData, method, false);
   }
 
   if (!res.ok) {
@@ -258,6 +259,7 @@ export const api = {
   put: <T>(path: string, body?: unknown) => request<T>("PUT", path, body),
   delete: <T>(path: string) => request<T>("DELETE", path),
   postForm: <T>(path: string, formData: FormData) => requestForm<T>(path, formData),
+  putForm: <T>(path: string, formData: FormData) => requestForm<T>(path, formData, "PUT"),
 };
 
 // Alias para uso directo en componentes sin importar `api`
@@ -267,6 +269,7 @@ export const apiClient = api;
  * Resuelve la URL de una imagen de item del banco.
  * - "" o null → undefined (sin imagen)
  * - "http://…" o "https://…" → tal cual (URL absoluta)
+ * - "blob:…" → tal cual (una imagen elegida y todavía sin subir)
  * - "items/images/foo.png" → "${API_BASE}/items/images/foo.png"
  * - "/items/images/foo.png" → "${API_BASE}/items/images/foo.png"
  */
@@ -274,7 +277,7 @@ export function resolveImageUrl(url: string | null | undefined): string | undefi
   if (!url) return undefined;
   const trimmed = url.trim();
   if (!trimmed) return undefined;
-  if (/^https?:\/\//i.test(trimmed)) return trimmed;
+  if (/^(https?:\/\/|blob:)/i.test(trimmed)) return trimmed;
   const path = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
   return `${API_BASE}${path}`;
 }

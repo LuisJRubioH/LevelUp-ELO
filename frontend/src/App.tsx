@@ -87,6 +87,9 @@ const TeacherProcedures = lazy(() =>
 const TeacherExport = lazy(() =>
   import("./pages/Teacher/Export").then((m) => ({ default: m.TeacherExport }))
 );
+const TeacherMyItems = lazy(() =>
+  import("./pages/Teacher/MyItems").then((m) => ({ default: m.TeacherMyItems }))
+);
 const TeacherExams = lazy(() =>
   import("./pages/Teacher/Exams").then((m) => ({ default: m.TeacherExams }))
 );
@@ -331,6 +334,10 @@ export default function App() {
               <Route
                 path="/teacher/export"
                 element={<TeacherRoute><TeacherExport /></TeacherRoute>}
+              />
+              <Route
+                path="/teacher/my-items"
+                element={<TeacherRoute><TeacherMyItems /></TeacherRoute>}
               />
               <Route
                 path="/teacher/exams"

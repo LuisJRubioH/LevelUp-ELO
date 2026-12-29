@@ -8,11 +8,14 @@
 
 import { Icon } from "../../components/ui/Icon";
 import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { MathText } from "../../components/Math/MathContent";
+import { resolveImageUrl } from "../../api/client";
 import { OpenAnswersDrawer } from "./OpenAnswersDrawer";
 import { ClassificationDrawer } from "./ClassificationDrawer";
 import { OrganizersDialog } from "./OrganizersDialog";
 import { PaperDrawer } from "./PaperDrawer";
+import "./MyItems.css";
 import { useAuthStore } from "../../stores/authStore";
 import {
   teacherApi,
@@ -245,6 +248,8 @@ export function TeacherExams() {
   // As with the templates: the catalog is loading until the form's course is the one that arrived.
   const [catalogFor, setCatalogFor] = useState<string | null>(null);
   const [filterTopic, setFilterTopic] = useState("");
+  // Spec 008 FR-172: the catalogue shows Oulad's bank or the teacher's own questions.
+  const [ownBank, setOwnBank] = useState(false);
   const [saving, setSaving] = useState(false);
 
   const [assigningTo, setAssigningTo] = useState<ExamTemplate | null>(null);
@@ -320,16 +325,21 @@ export function TeacherExams() {
     };
   }, [formCourseId]);
 
+  const bank = useMemo(() => catalog.filter((it) => !!it.own === ownBank), [catalog, ownBank]);
   const topics = useMemo(() => {
     const s = new Set<string>();
-    catalog.forEach((it) => s.add(it.topic));
+    bank.forEach((it) => s.add(it.topic));
     return Array.from(s).sort();
-  }, [catalog]);
+  }, [bank]);
 
   const filteredCatalog = useMemo(
-    () => (filterTopic ? catalog.filter((it) => it.topic === filterTopic) : catalog),
-    [catalog, filterTopic]
+    () => (filterTopic ? bank.filter((it) => it.topic === filterTopic) : bank),
+    [bank, filterTopic]
   );
+  const ownChosen = useMemo(() => {
+    const own = new Set(catalog.filter((it) => it.own).map((it) => it.id));
+    return formItemIds.filter((id) => own.has(id)).length;
+  }, [catalog, formItemIds]);
 
   const toggleItem = (id: string) =>
     setFormItemIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
@@ -389,6 +399,7 @@ export function TeacherExams() {
     setFormItemIds([]);
     setFormOpen([]);
     setFilterTopic("");
+    setOwnBank(false);
     setBaseline(
       formSnapshot({
         course,
@@ -430,6 +441,7 @@ export function TeacherExams() {
     setFormItemIds(tpl.item_ids);
     setFormOpen(open);
     setFilterTopic("");
+    setOwnBank(false);
     setBaseline(
       formSnapshot({
         course: tpl.course_id,
@@ -983,6 +995,8 @@ export function TeacherExams() {
 
             <div className="ex-selected">
               Preguntas seleccionadas: <b>{formItemIds.length}</b>
+              {ownChosen > 0 &&
+                ` · ${formItemIds.length - ownChosen} de Oulad y ${ownChosen} ${ownChosen === 1 ? "tuya" : "tuyas"}`}
               {formItemIds.length === 0 && <span className="warn">Selecciona al menos una pregunta del catálogo.</span>}
             </div>
 
@@ -1098,10 +1112,35 @@ export function TeacherExams() {
                 </select>
               )}
             </div>
+            <div className="mi-seg ex-bank-tabs" role="group" aria-label="De qué banco">
+              {[false, true].map((own) => (
+                <button
+                  key={String(own)}
+                  type="button"
+                  className={own === ownBank ? "on" : ""}
+                  aria-pressed={own === ownBank}
+                  onClick={() => {
+                    setOwnBank(own);
+                    setFilterTopic("");
+                  }}
+                >
+                  {own ? "Mis preguntas" : "Banco de Oulad"}
+                </button>
+              ))}
+            </div>
             {catalogLoading ? (
               <p style={{ color: "var(--mute)", fontSize: 13 }}>Cargando…</p>
             ) : filteredCatalog.length === 0 ? (
-              <p style={{ color: "var(--mute)", fontSize: 13 }}>Sin preguntas para este curso.</p>
+              <p style={{ color: "var(--mute)", fontSize: 13 }}>
+                {ownBank ? (
+                  <>
+                    Todavía no tienes preguntas completas de este curso.{" "}
+                    <Link to="/teacher/my-items" target="_blank" rel="noopener">Abrir Mis preguntas</Link>
+                  </>
+                ) : (
+                  "Sin preguntas para este curso."
+                )}
+              </p>
             ) : (
               <div className="ex-cat-list">
                 {filteredCatalog.map((it) => {
@@ -1119,9 +1158,14 @@ export function TeacherExams() {
                         </span>
                         {order && <span className="ex-item-order">#{order}</span>}
                       </div>
-                      <p>
-                        <MathText text={it.content} />
-                      </p>
+                      <div className={it.image_url ? "ex-item-own" : undefined}>
+                        <p>
+                          <MathText text={it.content} />
+                        </p>
+                        {it.image_url && (
+                          <img className="mi-thumb" src={resolveImageUrl(it.image_url)} alt="" loading="lazy" />
+                        )}
+                      </div>
                     </div>
                   );
                 })}

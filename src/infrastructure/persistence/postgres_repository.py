@@ -1373,6 +1373,7 @@ class PostgresRepository:
         self._add_imported_items(cursor)
         self._create_exam_template_organizers(cursor)
         self._add_paper_sheets(cursor)
+        self._add_own_items(cursor)
 
     def _add_imported_items(self, cursor):
         """Spec 008 IM (FR-050 … FR-055): the unseen questions the admin imports — `imported_at` and
@@ -1391,6 +1392,17 @@ class PostgresRepository:
             )
             """
         )
+
+    def _add_own_items(self, cursor):
+        """Spec 008 MB (FR-170 … FR-175): a teacher's own questions — whose they are (NULL for
+        every bank or imported item), whether one is still a draft and what each marks as correct
+        while it is, and how its image is described and how wide it is shown."""
+        self._add_column_if_not_exists(cursor, "items", "owner_id", "INTEGER")
+        self._add_column_if_not_exists(cursor, "items", "own_draft", "INTEGER NOT NULL DEFAULT 0")
+        self._add_column_if_not_exists(cursor, "items", "own_correct_index", "INTEGER")
+        self._add_column_if_not_exists(cursor, "items", "image_alt", "TEXT")
+        self._add_column_if_not_exists(cursor, "items", "image_size", "TEXT")
+        cursor.execute("CREATE INDEX IF NOT EXISTS idx_items_owner ON items(owner_id)")
 
     def _add_paper_sheets(self, cursor):
         """Spec 006 PA (FR-117 … FR-122): a finalist's sheet on paper — the session a teacher
@@ -6876,13 +6888,20 @@ class PostgresRepository:
 
     @_timing
     @_read_only
-    def get_items_from_db(self, topic=None, course_id=None, block=None, include_reserved=False):
+    def get_items_from_db(
+        self, topic=None, course_id=None, block=None, include_reserved=False, owner_id=None
+    ):
         """Obtiene ítems desde la base de datos.
         Only items in circulation: every serving path reads here, so a retired item is never
         served (spec 008 FR-030, O-IL1); history reads use get_item_by_id and joins. A reserved
         item is left out too unless `include_reserved` — only a teacher's template asks for it
-        (spec 008 FR-035). `subtopic` finds the item's ficha (spec 008 FC)."""
+        (spec 008 FR-035). A teacher's own question is left out unless `owner_id` is that
+        teacher, and a draft always (spec 008 FR-171). `subtopic` finds the item's ficha
+        (spec 008 FC)."""
         open_only = "" if include_reserved else " AND reserved_at IS NULL"
+        # An int, never text from a request: it goes in the statement as a literal.
+        own = f" OR owner_id = {int(owner_id)}" if owner_id is not None else ""
+        open_only += f" AND own_draft = 0 AND (owner_id IS NULL{own})"
         conn = self.get_connection()
         try:
             cursor = conn.cursor(cursor_factory=RealDictCursor)
@@ -6890,25 +6909,25 @@ class PostgresRepository:
 
             if course_id and block:
                 cursor.execute(
-                    "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic FROM items WHERE course_id = %s AND block = %s"
+                    "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic, owner_id, image_alt, image_size FROM items WHERE course_id = %s AND block = %s"
                     " AND retired_at IS NULL" + open_only,
                     (course_id, block),
                 )
             elif course_id:
                 cursor.execute(
-                    "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic FROM items WHERE course_id = %s"
+                    "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic, owner_id, image_alt, image_size FROM items WHERE course_id = %s"
                     " AND retired_at IS NULL" + open_only,
                     (course_id,),
                 )
             elif topic and topic != "Todos":
                 cursor.execute(
-                    "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic FROM items WHERE topic = %s"
+                    "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic, owner_id, image_alt, image_size FROM items WHERE topic = %s"
                     " AND retired_at IS NULL" + open_only,
                     (topic,),
                 )
             else:
                 cursor.execute(
-                    "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic FROM items"
+                    "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, subtopic, owner_id, image_alt, image_size FROM items"
                     " WHERE retired_at IS NULL" + open_only
                 )
 
@@ -6928,6 +6947,9 @@ class PostgresRepository:
                         "image_url": r["image_url"],
                         "tags": json.loads(r["tags"]) if r["tags"] else [],
                         "subtopic": r["subtopic"],
+                        "owner_id": r["owner_id"],
+                        "image_alt": r["image_alt"],
+                        "image_size": r["image_size"],
                     }
                 )
             return items
@@ -7166,6 +7188,175 @@ class PostgresRepository:
         finally:
             self.put_connection(conn)
 
+    # ── Spec 008 MB: a teacher's own questions (FR-170 … FR-175) ────────────────
+
+    def list_own_items(self, owner_id: int) -> list[dict]:
+        """Spec 008 MB (FR-170): the teacher's own questions in circulation, drafts included, the
+        latest first, with the option each marks as correct (only its owner reads this)."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT id, course_id, topic, content, options, own_correct_index, difficulty,"
+                    " image_url, image_alt, image_size, own_draft FROM items"
+                    " WHERE owner_id = %s AND retired_at IS NULL ORDER BY created_at DESC, id",
+                    (owner_id,),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [
+            {
+                "id": r["id"],
+                "course_id": r["course_id"],
+                "topic": r["topic"],
+                "content": r["content"],
+                "options": json.loads(r["options"]),
+                "correct_index": r["own_correct_index"],
+                "difficulty": int(r["difficulty"]),
+                "image_url": r["image_url"],
+                "image_alt": r["image_alt"],
+                "image_size": r["image_size"],
+                "draft": bool(r["own_draft"]),
+            }
+            for r in rows
+        ]
+
+    def list_course_topics(self, course_id: str) -> list[str]:
+        """Spec 008 MB (FR-170): the topics a course's questions in circulation have."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT DISTINCT topic FROM items WHERE course_id = %s AND topic <> ''"
+                    " AND retired_at IS NULL AND owner_id IS NULL",
+                    (course_id,),
+                )
+                topics = [r["topic"] for r in cursor.fetchall()]
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return sorted(topics)
+
+    def save_own_item(self, owner_id: int, item: dict, image: tuple | None, create: bool) -> bool:
+        """Spec 008 MB (FR-170, FR-173): stores a teacher's question, or changes one of theirs, in
+        one transaction with its image (`image`: token, content type, bytes; None keeps what
+        `item["image_url"]` says). Always reserved for templates (FR-035). An image no question
+        shows any more is dropped. False when `item["id"]` is not theirs to change."""
+        values = (
+            item["course_id"],
+            item["topic"],
+            item["content"],
+            json.dumps(item["options"]),
+            item["correct_option"],
+            item["correct_index"],
+            item["difficulty"],
+            item["difficulty"],
+            item["image_url"],
+            item["image_alt"],
+            item["image_size"],
+            1 if item["draft"] else 0,
+        )
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                previous = None
+                if create:
+                    cursor.execute(
+                        "INSERT INTO items (course_id, topic, content, options, correct_option,"
+                        " own_correct_index, difficulty, bank_difficulty, image_url, image_alt,"
+                        " image_size, own_draft, id, owner_id, rating_deviation, tags, block,"
+                        " reserved_at) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s,"
+                        " %s, 350.0, '[]', '', CURRENT_TIMESTAMP)",
+                        (*values, item["id"], owner_id),
+                    )
+                else:
+                    cursor.execute(
+                        "SELECT image_url FROM items WHERE id = %s AND owner_id = %s"
+                        " AND retired_at IS NULL FOR UPDATE",
+                        (item["id"], owner_id),
+                    )
+                    row = cursor.fetchone()
+                    if row is None:
+                        conn.rollback()
+                        return False
+                    previous = row["image_url"]
+                    cursor.execute(
+                        "UPDATE items SET course_id = %s, topic = %s, content = %s, options = %s,"
+                        " correct_option = %s, own_correct_index = %s, difficulty = %s,"
+                        " bank_difficulty = %s, image_url = %s, image_alt = %s, image_size = %s,"
+                        " own_draft = %s WHERE id = %s AND owner_id = %s",
+                        (*values, item["id"], owner_id),
+                    )
+                if image is not None:
+                    token, content_type, data = image
+                    cursor.execute(
+                        "INSERT INTO imported_item_images (token, item_id, content_type, data)"
+                        " VALUES (%s, %s, %s, %s) ON CONFLICT (token) DO NOTHING",
+                        (token, item["id"], content_type, psycopg2.Binary(data)),
+                    )
+                if previous and previous != item["image_url"]:
+                    cursor.execute(
+                        "DELETE FROM imported_item_images WHERE token = %s"
+                        " AND NOT EXISTS (SELECT 1 FROM items WHERE image_url = %s)",
+                        (previous.rsplit("/", 1)[-1], previous),
+                    )
+            conn.commit()
+            return True
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
+    def retire_own_item(self, owner_id: int, item_id: str) -> bool:
+        """Spec 008 MB (FR-174): takes a teacher's question out of their bank; the exams already
+        taken keep it (FR-030's meaning). False when it is not theirs."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "UPDATE items SET retired_at = CURRENT_TIMESTAMP"
+                    " WHERE id = %s AND owner_id = %s AND retired_at IS NULL",
+                    (item_id, owner_id),
+                )
+                changed = cursor.rowcount > 0
+            conn.commit()
+            return changed
+        except Exception:
+            conn.rollback()
+            raise
+        finally:
+            self.put_connection(conn)
+
+    def list_template_item_uses(self, teacher_id: int) -> list[dict]:
+        """Spec 008 MB (FR-174): the teacher's templates — title, items, whether archived and
+        whether any student has started it (spec 006 FR-031)."""
+        conn = self.get_connection()
+        try:
+            with conn.cursor(cursor_factory=RealDictCursor) as cursor:
+                cursor.execute(
+                    "SELECT t.title, t.item_ids, t.archived,"
+                    " (EXISTS (SELECT 1 FROM active_exam_sessions a WHERE a.exam_template_id = t.id)"
+                    " OR EXISTS (SELECT 1 FROM exam_sessions s WHERE s.exam_template_id = t.id))"
+                    " AS started FROM exam_templates t WHERE t.teacher_id = %s ORDER BY t.id",
+                    (teacher_id,),
+                )
+                rows = cursor.fetchall()
+            conn.commit()
+        finally:
+            self.put_connection(conn)
+        return [
+            {
+                "title": r["title"],
+                "item_ids": json.loads(r["item_ids"]) if r["item_ids"] else [],
+                "archived": bool(r["archived"]),
+                "started": bool(r["started"]),
+            }
+            for r in rows
+        ]
+
     def retire_orphan_items(self, apply: bool = False) -> int:
         """Spec 008 FR-034 (O-IL4): the items in circulation that no bank file carries (an
         older bank's ids, e.g. `albS*`). Counts them; with `apply`, stamps their `retired_at`.
@@ -7176,8 +7367,12 @@ class PostgresRepository:
         conn = self.get_connection()
         try:
             cursor = conn.cursor(cursor_factory=RealDictCursor)
-            # Spec 008 IM: an imported question is in no bank file by design.
-            cursor.execute("SELECT id FROM items WHERE retired_at IS NULL AND imported_at IS NULL")
+            # Spec 008 IM: an imported question is in no bank file by design; nor is a
+            # teacher's own (spec 008 MB).
+            cursor.execute(
+                "SELECT id FROM items WHERE retired_at IS NULL AND imported_at IS NULL"
+                " AND owner_id IS NULL"
+            )
             orphans = sorted(r["id"] for r in cursor.fetchall() if r["id"] not in bank_ids)
             if apply and orphans:
                 cursor.execute(
@@ -7565,7 +7760,7 @@ class PostgresRepository:
         try:
             cursor = conn.cursor(cursor_factory=RealDictCursor)
             cursor.execute(
-                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, course_id, reserved_at "
+                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, course_id, reserved_at, owner_id, image_alt, image_size "
                 "FROM items WHERE id = %s",
                 (item_id,),
             )
@@ -7592,6 +7787,9 @@ class PostgresRepository:
                 ),
                 "course_id": r.get("course_id"),
                 "reserved_at": r.get("reserved_at"),
+                "owner_id": r.get("owner_id"),
+                "image_alt": r.get("image_alt"),
+                "image_size": r.get("image_size"),
             }
         finally:
             self.put_connection(conn)
@@ -10685,7 +10883,7 @@ class PostgresRepository:
                 """
                 SELECT et.id, et.title, et.course_id, et.item_ids,
                        et.time_limit_min, et.created_at,
-                       MAX(ea.ends_at) AS window_ends_at
+                       MAX(ea.ends_at) AS window_ends_at, et.teacher_id
                 FROM exam_templates et
                 LEFT JOIN exam_assignments ea
                     ON ea.template_id = et.id
@@ -10723,6 +10921,7 @@ class PostgresRepository:
                     "item_ids": json.loads(r["item_ids"]) if r["item_ids"] else [],
                     "time_limit_min": r["time_limit_min"],
                     "created_at": str(r["created_at"]),
+                    "teacher_id": r["teacher_id"],
                     "window_ends_at": (str(r["window_ends_at"]) if r["window_ends_at"] else None),
                 }
                 for r in rows

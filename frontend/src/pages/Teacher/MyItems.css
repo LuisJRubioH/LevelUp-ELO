@@ -1,0 +1,175 @@
+/* Mis preguntas (spec 008, entrega MB), con los tokens de la consola docente: un solo acento, el
+   violeta de la marca; la escala de letra de la consola; objetivos de 44 px. */
+.lue-tc .mi-note { font-size: 14px; color: var(--dim); }
+.lue-tc .mi-label { display: block; font-size: 14px; font-weight: 400; color: var(--dim); margin: 0 0 8px; padding: 0; }
+.lue-tc .mi-link {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 4px; cursor: pointer;
+  font-family: var(--font-body); font-size: 14px; font-weight: 600; color: var(--accent-2-soft); background: none; border: none;
+}
+.lue-tc .mi-link:hover { color: var(--text); }
+.lue-tc .mi-link.danger { color: var(--color-wrong); margin-top: 16px; }
+.lue-tc .mi-input {
+  width: 100%; min-height: 48px; padding: 0 14px; font-family: var(--font-body); font-size: 16px; color: var(--text);
+  background: var(--surface); border: 1px solid var(--border-strong); border-radius: 12px;
+}
+.lue-tc .mi-input::placeholder { color: var(--mute); }
+.lue-tc .mi-seg {
+  display: inline-flex; gap: 4px; padding: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+}
+.lue-tc .mi-seg button {
+  flex: 1; min-height: 44px; padding: 0 24px; cursor: pointer; border: none; border-radius: 10px; background: none;
+  font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--dim);
+}
+.lue-tc .mi-seg button.on { background: var(--surface-3); color: var(--text); box-shadow: inset 0 0 0 1px var(--border-strong); }
+
+/* ── La lista ── */
+.lue-tc .mi-bar { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 20px; }
+.lue-tc .mi-courses { margin: 0; max-width: 100%; overflow-x: auto; }
+.lue-tc .mi-courses button { flex: none; white-space: nowrap; }
+.lue-tc .mi-course { flex: 1; min-width: 220px; min-height: 52px; }
+.lue-tc .mi-search { flex: 1; min-width: 220px; }
+.lue-tc .mi-search input { width: 100%; height: 100%; min-height: 52px; font-size: 16px; padding-left: 40px; border-radius: 12px; }
+.lue-tc .mi-list { list-style: none; margin: 0; padding: 0; }
+.lue-tc .mi-row { display: flex; align-items: center; gap: 20px; padding: 18px; }
+.lue-tc .mi-row + .mi-row { border-top: 1px solid var(--border); }
+.lue-tc .mi-thumb { flex: none; width: 104px; max-height: 80px; object-fit: contain; background: #fff; border-radius: 10px; }
+.lue-tc .mi-body { flex: 1; min-width: 0; }
+.lue-tc .mi-text { font-size: 16px; line-height: 1.6; overflow-wrap: anywhere; }
+.lue-tc .mi-text em { color: var(--mute); }
+.lue-tc .mi-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.lue-tc .mi-chip { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; color: var(--text); background: var(--surface-3); }
+.lue-tc .mi-chip.topic { color: var(--accent-2-soft); background: color-mix(in srgb, var(--accent) 20%, transparent); }
+.lue-tc .mi-chip.warn { color: var(--gold); background: color-mix(in srgb, var(--gold) 16%, transparent); }
+html.light .lue-tc .mi-chip.warn { color: #7a5200; }
+.lue-tc .mi-edit {
+  flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; cursor: pointer;
+  font-family: var(--font-body); font-weight: 600; font-size: 14px; color: var(--accent-2-soft); background: none; border: none; border-radius: 10px;
+}
+.lue-tc .mi-edit:hover { background: var(--surface-3); color: var(--text); }
+
+/* ── El editor ── */
+.lue-tc .mie-back { margin: -12px 0 4px -4px; }
+.lue-tc .mie-head { margin-bottom: 20px; }
+.lue-tc .mie-views { display: none; }
+.lue-tc .mie-msg { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5; padding: 12px 16px; margin: 0 0 16px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); }
+.lue-tc .mie-msg svg { flex: none; }
+.lue-tc .mie-msg.error { border-color: var(--color-wrong); }
+.lue-tc .mie-msg.ok { border-color: var(--color-correct); }
+.lue-tc .mie-msg.warn { border-color: color-mix(in srgb, var(--gold) 55%, transparent); }
+.lue-tc .mie-msg.warn svg { color: var(--gold); }
+html.light .lue-tc .mie-msg.warn svg, html.light .lue-tc .ia-note svg, html.light .lue-tc .lf-problem { color: #7a5200; }
+.lue-tc .mie-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.lue-tc .mie-write { border-radius: 14px; }
+.lue-tc .mie-write.over { outline: 2px dashed var(--accent); outline-offset: 10px; }
+.lue-tc .mie-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.lue-tc .mie-keys { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.lue-tc .mie-keys button {
+  min-width: 44px; height: 44px; padding: 0 10px; display: grid; place-items: center; cursor: pointer;
+  font-size: 14px; color: var(--text); background: var(--surface-3); border: 1px solid var(--border); border-radius: 10px;
+}
+.lue-tc .mie-keys button:hover { border-color: var(--border-strong); }
+
+/* La capa pintada y el textarea comparten letra, medidas y saltos: si no, el color se corre. */
+.lue-tc .lf-box { position: relative; background: var(--surface); border: 1px solid var(--border-strong); border-radius: 12px; }
+.lue-tc .lf-box:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.lue-tc .lf.bad .lf-box { border-color: var(--gold); }
+.lue-tc .lf-paint, .lue-tc .lf textarea {
+  display: block; width: 100%; margin: 0; padding: 12px 14px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 16px; line-height: 1.6; letter-spacing: 0; tab-size: 2; white-space: pre-wrap; overflow-wrap: break-word; word-break: normal;
+}
+.lue-tc .lf-paint { position: absolute; inset: 0; color: var(--text); pointer-events: none; overflow: hidden; }
+.lue-tc .lf-math { color: var(--accent-2-soft); }
+.lue-tc .lf textarea {
+  position: relative; min-height: 104px; resize: none; overflow: hidden; border: none; outline: none; box-shadow: none;
+  background: none; color: transparent; caret-color: var(--text);
+}
+.lue-tc .lf.single textarea { min-height: 48px; padding-block: 11px; }
+.lue-tc .lf.single .lf-paint { padding-block: 11px; }
+.lue-tc .lf textarea::placeholder { color: var(--mute); font-family: var(--font-body); }
+.lue-tc .lf textarea::selection { background: color-mix(in srgb, var(--accent) 45%, transparent); color: transparent; }
+.lue-tc .lf-problem { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 0; font-size: 14px; color: var(--gold); }
+.lue-tc .lf-problem button { min-height: 44px; padding: 0 8px; cursor: pointer; font: inherit; font-weight: 600; color: var(--accent-2-soft); background: none; border: none; text-decoration: underline; }
+
+.lue-tc .mie-image {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; width: 100%; min-height: 64px; margin: 16px 0 24px; padding: 10px;
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px; color: var(--dim); font-family: var(--font-body); font-size: 14px;
+}
+.lue-tc .mie-image img { width: 104px; max-height: 80px; object-fit: contain; background: #fff; border-radius: 10px; }
+.lue-tc .mie-image.empty { cursor: pointer; flex-wrap: nowrap; gap: 14px; padding: 12px 16px; text-align: left; border: 1px dashed var(--border-strong); }
+.lue-tc .mie-image.empty svg { flex: none; }
+.lue-tc .mie-image.empty b { display: block; color: var(--text); }
+.lue-tc .mie-image.empty:hover { border-color: var(--accent); }
+
+.lue-tc .mie-options { border: none; margin: 0 0 16px; padding: 0; min-width: 0; }
+.lue-tc .mie-option { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 10px; align-items: start; margin-bottom: 8px; }
+.lue-tc .mie-key {
+  width: 44px; height: 44px; margin-top: 2px; display: grid; place-items: center; cursor: pointer; border-radius: 50%;
+  font-family: var(--font-display); font-weight: 700; font-size: 16px; color: var(--text); background: none; border: 2px solid var(--border-strong);
+}
+.lue-tc .mie-key:hover { border-color: var(--color-correct); }
+.lue-tc .mie-key.on { background: #6ee7b7; border-color: #6ee7b7; color: #064e3b; }
+.lue-tc .mie-drop { width: 44px; height: 44px; margin-top: 2px; display: grid; place-items: center; cursor: pointer; color: var(--mute); background: none; border: none; border-radius: 10px; }
+.lue-tc .mie-drop:hover { color: var(--text); background: var(--surface-3); }
+.lue-tc .mie-level { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.lue-tc .mie-level .mi-label { margin: 0; }
+.lue-tc .mie-see { position: sticky; top: 24px; padding: 20px; }
+.lue-tc .mie-see .sp-card { padding: 0; background: none; border: none; box-shadow: none; }
+.lue-tc .mie-see .mi-note { margin: 16px 0 0; }
+
+/* ── Ajustar la imagen ── */
+.lue-tc .ia {
+  width: min(720px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); margin: auto; padding: 28px; overflow-y: auto;
+  color: var(--text); background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: 18px;
+}
+.lue-tc .ia::backdrop { background: rgba(5, 5, 10, .72); }
+.lue-tc .ia h2 { font-family: var(--font-display); font-weight: 700; font-size: 20px; margin: 0 0 16px; }
+.lue-tc .ia-stage { display: grid; place-items: center; padding: 20px; margin-bottom: 20px; background: #d8dbe4; border-radius: 12px; }
+.lue-tc .ia-frame { position: relative; overflow: hidden; background: #fff; touch-action: none; user-select: none; padding: 0; }
+.lue-tc .ia-frame img { display: block; max-width: 100%; max-height: min(46dvh, 380px); }
+.lue-tc .ia-crop { position: absolute; cursor: move; border: 2px solid var(--accent-strong); box-shadow: 0 0 0 2000px rgba(200, 204, 216, .72); touch-action: none; }
+.lue-tc .ia-grip { position: absolute; width: 44px; height: 44px; padding: 0; background: none; border: none; touch-action: none; }
+.lue-tc .ia-grip::after { content: ""; position: absolute; width: 16px; height: 16px; background: var(--accent-strong); border: 3px solid #fff; border-radius: 50%; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+.lue-tc .ia-grip.lt { left: -2px; top: -2px; cursor: nwse-resize; }
+.lue-tc .ia-grip.rt { right: -2px; top: -2px; cursor: nesw-resize; }
+.lue-tc .ia-grip.lb { left: -2px; bottom: -2px; cursor: nesw-resize; }
+.lue-tc .ia-grip.rb { right: -2px; bottom: -2px; cursor: nwse-resize; }
+.lue-tc .ia-grip.lt::after { left: 0; top: 0; }
+.lue-tc .ia-grip.rt::after { right: 0; top: 0; }
+.lue-tc .ia-grip.lb::after { left: 0; bottom: 0; }
+.lue-tc .ia-grip.rb::after { right: 0; bottom: 0; }
+.lue-tc .ia-note { display: flex; gap: 10px; margin: 0 0 16px; font-size: 14px; line-height: 1.5; color: var(--text); }
+.lue-tc .ia-note svg { flex: none; color: var(--gold); }
+.lue-tc .ia-note button { font: inherit; font-weight: 600; color: var(--accent-2-soft); background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline; }
+.lue-tc .ia .mi-seg { display: flex; margin-bottom: 20px; }
+.lue-tc .ia-foot { display: flex; align-items: center; gap: 20px; margin-top: 20px; }
+
+/* ── El catálogo del examen ── */
+.lue-tc .ex-bank-tabs { display: flex; margin-bottom: 14px; }
+.lue-tc .ex-bank-tabs button { padding: 0 10px; }
+.lue-tc .ex-item-own { display: flex; align-items: center; gap: 12px; }
+.lue-tc .ex-item-own p { flex: 1; min-width: 0; }
+.lue-tc .ex-item-own .mi-thumb { width: 84px; max-height: 56px; }
+
+@media (max-width: 1024px) {
+  .lue-tc .mie-views { display: flex; margin-bottom: 20px; }
+  .lue-tc .mie-cols { grid-template-columns: minmax(0, 1fr); }
+  .lue-tc .mie-cols.write .mie-see, .lue-tc .mie-cols.see .mie-write { display: none; }
+  .lue-tc .mie-see { position: static; }
+}
+@media (max-width: 640px) {
+  .lue-tc .mi-row { flex-wrap: wrap; gap: 12px; padding: 16px; }
+  .lue-tc .mi-body { flex-basis: 100%; }
+  .lue-tc .mi-edit { margin-left: -12px; }
+  /* Como en el boceto: en el celular se guarda al terminar, abajo. */
+  .lue-tc .mie { display: flex; flex-direction: column; }
+  .lue-tc .mie-back { align-self: flex-start; }
+  .lue-tc .mie-head { display: contents; }
+  .lue-tc .mie-head .ttl { margin-bottom: 20px; }
+  .lue-tc .mie-head .head-side { order: 1; flex-wrap: wrap; margin-top: 24px; }
+  .lue-tc .mie-head .head-side button { flex: 1; justify-content: center; white-space: nowrap; }
+  .lue-tc .mie-pair { grid-template-columns: 1fr; }
+  .lue-tc .mie-level .mi-seg { width: 100%; }
+  .lue-tc .mi-seg button { padding: 0 10px; }
+  .lue-tc .ia { padding: 20px 16px; }
+  .lue-tc .ia-stage { padding: 12px; }
+}

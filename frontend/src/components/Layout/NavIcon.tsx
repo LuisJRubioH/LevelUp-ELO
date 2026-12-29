@@ -7,7 +7,7 @@ import { Icon } from "../ui/Icon";
 
 export type NavIconName =
   | "practice" | "courses" | "progress" | "league" | "exams" | "katia" | "map"
-  | "dashboard" | "groups" | "procedures" | "export";
+  | "dashboard" | "groups" | "procedures" | "export" | "bank";
 
 export function NavIcon({ name }: { name: NavIconName }) {
   return <Icon name={name} className="nav-svg" />;

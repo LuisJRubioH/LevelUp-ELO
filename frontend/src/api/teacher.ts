@@ -903,7 +903,7 @@ export interface PaperSheet {
   institution: string;
   code: string;
   captured: boolean;
-  items: { number: number; item_id: string; content: string; image_url: string | null; options: string[] }[];
+  items: { number: number; item_id: string; content: string; image_url: string | null; image_size?: "small" | "medium" | "wide" | null; options: string[] }[];
   short_questions: { id: number; statement: string }[];
   procedures: { id: number; statement: string; code: string; has_photo: boolean }[];
 }
@@ -1093,6 +1093,10 @@ export interface ItemCatalogEntry {
   difficulty: number;
   topic: string;
   tags: string[];
+  /** Spec 008 FR-172: written by the teacher who reads the catalogue. */
+  own?: boolean;
+  /** Solo de las preguntas propias. */
+  image_url?: string | null;
 }
 
 /** Spec 008 IM: one question of the committee's file, as reviewed. */
