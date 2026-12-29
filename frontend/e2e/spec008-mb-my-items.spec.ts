@@ -3,7 +3,7 @@ import type { Page } from "@playwright/test";
 import { injectAuth, MOCK_TEACHER } from "./helpers/auth";
 
 /**
- * Spec 008 delivery MB (US33; FR-170 … FR-175): the teacher writes their own questions one by one
+ * Spec 008 deliveries MB and MC (US33; FR-170 … FR-176): the teacher writes their own questions one by one
  * — LaTeX with buttons, an image cut in the browser, the correct option marked — sees each as the
  * student will, and draws an exam from them.
  */
@@ -211,6 +211,62 @@ test("una imagen muy pequeña avisa que se verá borrosa (spec 008 FR-173)", asy
     .getByLabel("Imagen de la pregunta")
     .setInputFiles({ name: "rota.png", mimeType: "image/png", buffer: Buffer.from("no es una imagen") });
   await expect(page.getByText(/No pudimos leer esa imagen/)).toBeVisible();
+});
+
+test("una opción puede ser una imagen, y se ve como en el examen (spec 008 FR-176)", async ({ page }) => {
+  const kept = `api/item-images/${"a".repeat(32)}`;
+  await page.route("**/api/item-images/**", async (route) =>
+    route.fulfill({ contentType: "image/png", body: await figure(page, 600, 400) }),
+  );
+  const drawn = { ...ITEM, options: [`![Una recta](${kept})`, "$2x$", "![x](https://example.com/a.png)"], correct_index: 0 };
+  const sent = await open(page, [drawn]);
+  await page.getByRole("button", { name: "Trigonometría · 1" }).click();
+  await page.getByRole("button", { name: /^Editar/ }).click();
+  const preview = page.getByRole("region", { name: "Así la ve el estudiante" });
+  await expect(preview.getByRole("img", { name: "Una recta" })).toBeVisible();
+  // Una dirección de otro sitio es texto: no carga nada.
+  await expect(preview).toContainText("![x](https://example.com/a.png)");
+  await page.getByRole("button", { name: "Quitar la opción C" }).click();
+
+  // La imagen de una opción no elige ancho; la del enunciado sigue aparte.
+  const choosing = page.waitForEvent("filechooser");
+  await page.getByRole("button", { name: "Poner una imagen en la opción B" }).click();
+  await (await choosing).setFiles({ name: "b.png", mimeType: "image/png", buffer: await figure(page) });
+  const dialog = page.getByRole("dialog", { name: "Ajustar la imagen" });
+  await expect(dialog.getByRole("button", { name: "Pequeña" })).toHaveCount(0);
+  await dialog.getByLabel("Descríbela para quien no puede verla").fill("Un [rectángulo]");
+  await dialog.getByRole("button", { name: "Usar esta imagen" }).click();
+  await expect(preview.getByRole("img", { name: "Un rectángulo" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Poner una imagen", exact: false }).filter({ hasText: "arrastrarla" })).toBeVisible();
+
+  await page.getByRole("button", { name: "Guardar", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Mis preguntas" })).toBeVisible();
+  expect(sent[0].question).toMatchObject({
+    options: [`![Una recta](${kept})`, "![Un rectángulo](nueva:0)"],
+    correct_index: 0,
+    undrawn: false,
+  });
+  expect(sent[0].image).toEqual({ width: 1200, height: 600 });
+});
+
+test("la imagen pegada en una opción es de esa opción, y se quita sola (spec 008 FR-176)", async ({ page }) => {
+  await open(page, []);
+  await page.getByRole("button", { name: "Crear pregunta" }).click();
+  const field = page.getByRole("textbox", { name: "Opción C" });
+  await field.evaluate(async (node) => {
+    const canvas = document.createElement("canvas");
+    canvas.width = canvas.height = 400;
+    const blob = await new Promise<Blob>((done) => canvas.toBlob((b) => done(b!)));
+    const data = new DataTransfer();
+    data.items.add(new File([blob], "c.png", { type: "image/png" }));
+    node.dispatchEvent(new ClipboardEvent("paste", { clipboardData: data, bubbles: true, cancelable: true }));
+  });
+  await page.getByRole("button", { name: "Usar esta imagen" }).click();
+  await expect(field).toHaveCount(0);
+  await page.getByRole("button", { name: "Ajustar la imagen de la opción C" }).click();
+  await page.getByRole("button", { name: "Cancelar" }).click();
+  await page.getByRole("button", { name: "Quitar la imagen de la opción C" }).click();
+  await expect(field).toHaveValue("");
 });
 
 test("en el celular se escribe y se ve en dos pestañas, sin salirse del ancho (spec 008 FR-175)", async ({ page }) => {

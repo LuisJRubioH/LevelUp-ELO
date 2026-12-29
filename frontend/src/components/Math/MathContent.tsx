@@ -1,6 +1,8 @@
 import { Fragment, useMemo } from "react";
 import katex from "katex";
 import "katex/dist/katex.min.css";
+import { OptionImage } from "../Question/OptionImage";
+import { optionImage } from "../Question/optionText";
 import { MATH_TOKENS, normalizeLatex, SPANISH_MACROS } from "./latex";
 import "./MathContent.css";
 
@@ -161,6 +163,8 @@ function MathTable({ block }: { block: string }) {
 
 /** Renderiza texto mixto con $, $$, \(...\) y \[...\] desde una sola implementación. */
 export function MathText({ text, className = "" }: MathTextProps) {
+  const image = optionImage(text);
+  if (image) return <OptionImage key={image.url} {...image} />;
   // Un texto con una tabla se parte en párrafos (renglón en blanco): cada tabla se dibuja como
   // tabla y cada párrafo como texto mixto. Un texto sin tabla sigue exactamente igual.
   const blocks = text.split(/\n\s*\n/);

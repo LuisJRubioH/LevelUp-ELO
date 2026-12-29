@@ -7,6 +7,7 @@
  */
 import { MathText } from "../Math/MathContent";
 import { displayFractions } from "../Math/displayFractions";
+import { optionImage } from "./optionText";
 import { QuestionImage, type ImageSize } from "./QuestionImage";
 
 interface ExamQuestionProps {
@@ -38,7 +39,7 @@ export function ExamQuestion({
         <QuestionImage imageUrl={imageUrl} alt={imageAlt} size={imageSize} />
       </div>
 
-      <div className="space-y-3">
+      <div className={options.some(optionImage) ? "qi-options" : "space-y-3"}>
         {options.map((opt, index) => {
           const className = [
             "block w-full text-left px-4 py-3 rounded-xl border text-sm transition-all",

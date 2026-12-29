@@ -54,9 +54,9 @@ wrong item can be taken out of circulation without losing anyone's history.
 - `api/routers/item_import.py` — the admin's import, the imported questions and their images
   (delivery IM)
 - `frontend/src/pages/Admin/Items.tsx` — the admin's «Preguntas inéditas» screen (delivery IM)
-- `src/domain/bank/own_items.py` — what a teacher's own question lacks and what is refused
-  (delivery MB)
-- `api/routers/own_items.py` — the teacher's bank (delivery MB)
+- `src/domain/bank/own_items.py` — what a teacher's own question lacks and what is refused, and
+  how an option names its image (deliveries MB, MC)
+- `api/routers/own_items.py` — the teacher's bank (deliveries MB, MC)
 - `api/item_images.py` — a question's image as the API keeps it (deliveries IM, MB)
 - `frontend/src/pages/Teacher/MyItems.tsx`, `frontend/src/pages/Teacher/MyItemEditor.tsx`,
   `frontend/src/pages/Teacher/ImageAdjuster.tsx`, `frontend/src/pages/Teacher/LatexField.tsx`,
@@ -66,6 +66,8 @@ wrong item can be taken out of circulation without losing anyone's history.
   keeps a formula from being drawn (delivery MB)
 - `frontend/src/components/Question/ExamQuestion.tsx` — an exam's question as the student sees it,
   shared by the exam and the editor (delivery MB; shared with spec 006)
+- `frontend/src/components/Question/optionText.ts`,
+  `frontend/src/components/Question/OptionImage.tsx` — an option that is an image (delivery MC)
 - `scripts/draft_olympiad_items.py` — drafts of questions for the committee from the extracted
   textbook statements (delivery BR)
 - `items/drafts/olimpiada_8/` — the drafts it wrote, waiting for the committee's review (delivery
@@ -164,7 +166,8 @@ request that completes a delivery marks it closed and fills all its rows.
 | **SM** | The twelve Semillero courses of 10.° and 11.° (one per subject, 1–4 items each) filled: at least 12 new questions per course written by the planner on closed topic lists of two coarse topics per course, in the map's template (demand, named errors, solution), every key checked by computation; the hand-written items kept first and as written, the new ones a generator's output with id `SEM<g>-<hash>` that CI checks byte for byte; Olimpiada 10.° and 11.° copy them; nothing of the olympiad's own practice (OP) | closed |
 | **EN** | Every topic of the 10.° and 11.° maps opens with an entry lesson (owner, 2026-12-11: «escribir las lecciones de 10.° y 11.°»): nine more lessons in LE's format — six of 10.° and three of 11.° (Funciones, La derivada, Aplicaciones de la derivada) — each an «Apartado» row of `MAPA_CONTENIDO_10_11.md` § 3 right before its topic's first subtopic; text only, no code change | closed |
 | **IM** | The olympiad's unseen questions imported by the admin from the committee's JSON file and images, without a change to the repository: each in the olympiad course of its grade, reserved; reviewed before anything is stored; stored in one transaction, the same file twice storing nothing; additive `items.imported_at`, `items.imported_by` and `imported_item_images` (both engines, `SCHEMA_VERSION` 18) | closed |
-| **MB** | A teacher's own question bank (the team's teacher, 2026-12-29, for a colleague testing the teacher console: «poder subir preguntas de manera individual utilizando latex para poner las fórmulas matemáticas y cargar imágenes y con eso montar un banco propio», for «cada materia que tenga a cargo»; after approving the sketch, «Pasarlo al código»): «Mis preguntas» in the console, private to its teacher, by the courses of their groups; an editor with LaTeX buttons, an image cut in the browser and the student's own view beside it; an incomplete question kept as a draft; the exam form draws on Oulad's bank and on theirs; additive `items.owner_id`, `own_draft`, `own_correct_index`, `image_alt` and `image_size` (both engines, `SCHEMA_VERSION` 21). Images in the options come in a later delivery | closed |
+| **MB** | A teacher's own question bank (the team's teacher, 2026-12-29, for a colleague testing the teacher console: «poder subir preguntas de manera individual utilizando latex para poner las fórmulas matemáticas y cargar imágenes y con eso montar un banco propio», for «cada materia que tenga a cargo»; after approving the sketch, «Pasarlo al código»): «Mis preguntas» in the console, private to its teacher, by the courses of their groups; an editor with LaTeX buttons, an image cut in the browser and the student's own view beside it; an incomplete question kept as a draft; the exam form draws on Oulad's bank and on theirs; additive `items.owner_id`, `own_draft`, `own_correct_index`, `image_alt` and `image_size` (both engines, `SCHEMA_VERSION` 21) | closed |
+| **MC** | Images in the options of a teacher's own questions (in the sketch the team's teacher approved, 2026-12-29): each option is a text or an image, put, cut and described as the statement's; it is stored inside the option's own text, so the exam, its grading, its results and its printed sheet need no other change; no schema change | closed |
 | **ES** | Two Colegio courses, «Estadística 10.°» and «Estadística 11.°», on the closed lists of `Implementacion/MAPA_ESTADISTICA_10_11.md` (8 topics, 29 subtopics): 107 items of `saber11_matematicas` and `probabilidad` copied under `ES<g>-<source id>` (the sources keep theirs) and 132 new questions written by the planner in the map's template, every numeric key checked by computation; both banks a generator's output that CI checks byte for byte; one demand tag per item, at most half routine per subtopic; one ficha per subtopic; the trail walks the statistics map's route | closed |
 | **EE** | Every topic of the two statistics courses opens with an entry lesson too (owner, 2026-12-11, through the coordinator: the statistics lessons, as EN wrote 10.° and 11.°'s): eight lessons in LE's format — E10.M0, C0, D0, P0 and E11.E0, T0, P0, R0 — each an «Apartado» row of `MAPA_ESTADISTICA_10_11.md` § 3 right before its topic's first subtopic; FR-102 extended to both courses; text and one test only, no code change | closed |
 | **LI** | Every entry lesson of 10.° and 11.° (map and statistics) carries a slot for KatIA's picture at its head (owner, 2026-12-11: «¿dejaste los espacios para las imágenes de KatIA?»): a lesson may hold a picture line, read as an image block; the API leaves out a picture whose WebP is not in `frontend/public/` yet; nine new prompts for the map's new lessons, the statistics lessons reuse their unit's image | closed |
@@ -650,6 +653,11 @@ request that completes a delivery marks it closed and fills all its rows.
   diagnostic, the League and the map never serve them, and they rate no one.
 - Q: What happens to a question a student has already met? → it does not change, as a started
   template keeps its items (spec 006 FR-031): the teacher makes a copy and changes that.
+- Q: How is an option that is an image stored (MC)? → as a text, `![description](address)`, with
+  the address of an image in FR-054's store. The answer a student marks is an option's text, and
+  every reader compares it as such; a second list of images beside the options would have to be
+  kept in step with it in each of them.
+- Q: May an option carry text and an image? → no: one or the other, as in the approved sketch.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -1119,6 +1127,9 @@ it, no other teacher's does; a student of their group answers it in the exam.
 4. **US33-AS4** — **Given** an exam with questions of the bank and of the teacher, **When** a
    student of their group takes it, **Then** both kinds are served and graded alike; from then on
    the teacher's question is not edited, but copied.
+5. **US33-AS5** — **Given** a question whose options are graphs, **When** the teacher puts an
+   image in each option and marks the correct one, **Then** the student of their group chooses
+   among the images, and the answer is graded and shown in the results as any other.
 
 ### Edge Cases
 
@@ -1673,6 +1684,12 @@ Delivery UC — the screens before class:
   component the exam uses, offer buttons that write the usual formulas where the cursor is, accept
   `\sen`, `\tg`, `\arcsen` and `\arctg`, and name the first formula that cannot be drawn,
   closing it on request when a brace or a `$` is what it lacks.
+- **FR-176** [CHANGE] (MC): Each option of a teacher's question shall be a text or an image, put,
+  cut, described and stored as the statement's (FR-173) but with no width to choose; two options
+  with the same image shall count as equal (FR-171). An option shall name only an image of the
+  API's own store, and only one of that teacher's bank; any other address shall be shown as text.
+  The image shall be drawn wherever the option is: the exam, the editor's view, the results, the
+  printed sheet and its transcription.
 
 **The statistics courses of 10.° and 11.° (ES)**
 
@@ -1997,7 +2014,8 @@ Decided by the owner on 2026-10-20 (second round); see § Clarifications.
 - Editing an imported question in place (IM): a correction is retired and imported again, so the
   question students saw keeps its text in their history.
 - Sharing a teacher's questions with colleagues, moving one into Oulad's bank, and checking its key
-  with AI (MB); images in the options come in a later delivery.
+  with AI (MB); an option with both text and an image, and images in the options of Oulad's bank
+  files (MC).
 
 ## Traceability *(mandatory)*
 
@@ -2049,6 +2067,7 @@ closes their delivery.
 | US33-AS2 | MB | `tests/integration/test_spec008_mb_own_items.py::test_spec008_mb_a_draft_waits_out_of_the_exams`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › la fórmula sin cerrar avisa y se cierra; incompleta queda en borrador (spec 008 FR-171, FR-175)` |
 | US33-AS3 | MB | `tests/integration/test_spec008_mb_own_items.py::test_spec008_mb_the_image_travels_with_the_question`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › la imagen se recorta en el navegador, con su tamaño y su descripción (spec 008 FR-173)` |
 | US33-AS4 | MB | `tests/integration/test_spec008_mb_own_items.py::test_spec008_mb_an_exam_of_the_bank_and_their_own`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › el examen toma preguntas de Oulad y propias (spec 008 FR-172)` |
+| US33-AS5 | MC | `tests/integration/test_spec008_mb_own_items.py::test_spec008_mc_an_exam_with_images_in_the_options`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › una opción puede ser una imagen, y se ve como en el examen (spec 008 FR-176)` |
 | US2-AS1 | V | `tests/unit/scripts/test_validate_bank.py::test_spec008_v_a_difficulty_outside_400_2000_or_not_an_integer_fails`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_v_an_integer_difficulty_in_400_2000_passes` |
 | US2-AS2 | V | `tests/unit/scripts/test_validate_bank.py::test_spec008_v_an_id_whose_course_changed_fails_naming_both_values`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_v_an_id_whose_topic_changed_fails_naming_both_values`<br>`tests/unit/scripts/test_validate_bank.py::test_spec008_v_a_new_id_fails_until_the_script_adds_it`<br>`tests/unit/scripts/test_id_manifest.py::test_spec008_v_the_script_only_appends` |
 | US2-AS3 | V | `tests/unit/scripts/test_build_epa8_bank.py::test_spec008_v_a_hand_edited_epa8_bank_fails_the_check`<br>`tests/unit/scripts/test_build_epa8_bank.py::test_spec008_v_the_committed_epa8_bank_passes_the_check` |
@@ -2094,6 +2113,7 @@ closes their delivery.
 | FR-173 | MB | `tests/integration/test_spec008_mb_own_items.py::test_spec008_mb_the_image_travels_with_the_question`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › la imagen se recorta en el navegador, con su tamaño y su descripción (spec 008 FR-173)`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › una imagen muy pequeña avisa que se verá borrosa (spec 008 FR-173)` |
 | FR-174 | MB | `tests/integration/test_spec008_mb_own_items.py::test_spec008_mb_an_exam_of_the_bank_and_their_own`<br>`tests/integration/test_spec008_mb_own_items.py::test_spec008_mb_a_question_leaves_the_bank`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › descartar cambios se confirma, y borrar una pregunta la saca de la lista (spec 008 FR-174)` |
 | FR-175 | MB | `tests/unit/domain/test_spec008_mb_own_items.py::test_spec008_mb_formulas_and_money`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › se escribe con los botones de fórmula y se ve como el estudiante (spec 008 FR-175)`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › la fórmula sin cerrar avisa y se cierra; incompleta queda en borrador (spec 008 FR-171, FR-175)`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › en el celular se escribe y se ve en dos pestañas, sin salirse del ancho (spec 008 FR-175)` |
+| FR-176 | MC | `tests/unit/domain/test_spec008_mb_own_items.py::test_spec008_mc_an_option_image_is_a_text_and_back`<br>`tests/unit/domain/test_spec008_mb_own_items.py::test_spec008_mc_the_same_image_twice_is_a_repeated_option`<br>`tests/integration/test_spec008_mb_own_items.py::test_spec008_mc_the_options_are_images`<br>`tests/integration/test_spec008_mb_own_items.py::test_spec008_mc_an_exam_with_images_in_the_options`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › una opción puede ser una imagen, y se ve como en el examen (spec 008 FR-176)`<br>`frontend/e2e/spec008-mb-my-items.spec.ts › la imagen pegada en una opción es de esa opción, y se quita sola (spec 008 FR-176)` |
 | FR-033 | L | `tests/unit/scripts/test_validate_bank.py::test_spec008_l_an_unretired_item_keeps_its_manifest_binding`<br>`tests/integration/test_spec008_l_item_life.py::test_spec008_l_removing_the_mark_serves_it_again` |
 | US9-AS1 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_a_draft_is_a_question_in_the_import_format`<br>`tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_committed_drafts_are_whole_and_wait_for_review` |
 | US9-AS2 | BR | `tests/unit/scripts/test_spec008_br_drafts.py::test_spec008_br_the_import_refuses_a_draft` |

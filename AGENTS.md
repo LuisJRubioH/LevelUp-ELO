@@ -893,12 +893,14 @@ the 10.° one `python scripts/build_olympiad_bank.py` (Olimpiada 10.° and 11.°
   bank file and no manifest: the sync never touches them and `retire_orphan_items` skips them. A
   wrong one is retired from the screen and imported corrected — never edited in place. The import
   inserts a difficulty; it never changes one.
-- **A teacher's own questions** (spec 008 MB, FR-170 … FR-175): written one by one in «Mis
+- **A teacher's own questions** (spec 008 MB and MC, FR-170 … FR-176): written one by one in «Mis
   preguntas» (`/teacher/my-items`, `api/routers/own_items.py`), in the database only, with
   `items.owner_id`, id `DOC-<random>`, always reserved. `get_items_from_db` leaves them out unless
   it is asked with `owner_id` = their author: the catalogue and the templates of that teacher ask
   so, nothing else may. A draft (`own_draft = 1`) is in no read but its owner's list. One a
-  student has met is never edited: the teacher copies it. Its image is cut in the browser.
+  student has met is never edited: the teacher copies it. Its images are cut in the browser; an
+  option that is an image is the text `![description](api/item-images/<token>)`, drawn by
+  `MathText`, so nothing that reads options as text changes.
 - **Drafts for the committee** (spec 008 BR, FR-056 … FR-059): `python scripts/draft_olympiad_items.py`
   turns the extracted grade-8 textbook statements with one checkable answer (`items/source/caminos8`,
   `hipertexto8`) into questions in the import format, each with three wrong options from named
