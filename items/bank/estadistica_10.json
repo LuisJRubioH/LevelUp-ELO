@@ -4204,8 +4204,8 @@
         ]
     },
     {
-        "id": "ES10-deba2b9ee6",
-        "content": "Un grupo de amigos juega “Lanza y acierta”. Cada jugador en su turno: 1 oca tres fichas en casillas distintas en un tablero como el siguiente: $\\frac{.Col}{2}$ 3 4 5 6 7 8 9 10 11 12 2. Lanza dos dados y suma el número de puntos de las caras superiores 3. Se anota un punto si el resultado anterior coincide con el número de una de las casillas donde colocó las fichas. ¿Cuáles son las casillas que un jugador debe escoger para tener mayor probabilidad de ganar un punto?",
+        "id": "ES10-0cbad341c5",
+        "content": "Un grupo de amigos juega “Lanza y acierta”. Cada jugador en su turno: 1. Coloca tres fichas en casillas distintas de un tablero numerado del 2 al 12. 2. Lanza dos dados y suma el número de puntos de las caras superiores. 3. Se anota un punto si el resultado anterior coincide con el número de una de las casillas donde colocó las fichas. ¿Cuáles son las casillas que un jugador debe escoger para tener mayor probabilidad de ganar un punto?",
         "difficulty": 1000,
         "topic": "Probabilidad y experimentos aleatorios",
         "subtopic": "espacio muestral y probabilidad clásica",
@@ -5081,6 +5081,24 @@
         "correct_option": "Los pesos se apartan de $30$ g unos $2$ g en promedio; algunas galletas pueden apartarse más",
         "tags": [
             "Interpretación"
+        ],
+        "retired": true
+    },
+    {
+        "id": "ES10-deba2b9ee6",
+        "content": "Un grupo de amigos juega “Lanza y acierta”. Cada jugador en su turno: 1 oca tres fichas en casillas distintas en un tablero como el siguiente: $\\frac{.Col}{2}$ 3 4 5 6 7 8 9 10 11 12 2. Lanza dos dados y suma el número de puntos de las caras superiores 3. Se anota un punto si el resultado anterior coincide con el número de una de las casillas donde colocó las fichas. ¿Cuáles son las casillas que un jugador debe escoger para tener mayor probabilidad de ganar un punto?",
+        "difficulty": 1000,
+        "topic": "Probabilidad y experimentos aleatorios",
+        "subtopic": "espacio muestral y probabilidad clásica",
+        "options": [
+            "2, 3 y 4",
+            "2, 7 y 12",
+            "6, 7 y 8",
+            "10, 11 y 12"
+        ],
+        "correct_option": "6, 7 y 8",
+        "tags": [
+            "Modelación"
         ],
         "retired": true
     }
