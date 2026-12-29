@@ -184,6 +184,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **DE** | The entry diagnostic of 10.° and 11.° (owner, 2026-12-24: «Las 3», then «Apruebo todas» after reviewing the 24 questions in a sheet, with «cuidado con cortar los =» and «alinear … con respecto al =»): what a student brings from the grade before, 12 questions per course in four «Entrada» areas, three each, every key checked by computation; they are items reserved for a teacher's template (FR-035), so the teacher gives them through «Exámenes» as a practice test, one copy per group, and reads each group's results by question, area and student; the course's map, route, practice and ratings do not change | closed |
 | **VA** | The practice and courses screens as in the sketch (the team's teacher, 2026-12-28: after a design critique of entrada, Mis cursos, ruta and práctica she chose «mostremos la respuesta correcta antes de pasar a la siguiente», asked to see the fixes before any code — «solo con descripcion verbal no es suficiente» — and, after approving the sketch, said «Pasarlo al código»; the correct option itself is spec 001 UZ): the route step bar is one compact row, a route course in «Materias» has one main button, the question card holds only its statement, and a missed answer's card names the correct option in a calm tone, with «Siguiente pregunta» first and «¿Por qué? Pregúntale a KatIA» below; the topic's rating stays as it was | closed |
 | **VB** | The route on the phone as in the sketch (the team's teacher, 2026-12-28: after a design critique of entrada, Mis cursos, ruta and práctica she asked «con los cambios que teniamos pendientes, pódemos ir adelantando?», saw a sketch of the entry and route fixes drawn with her course's rule of avoiding redundant texts, and said «Pasarlo al código»): the course bar stays at the top with the course and its progress, «Continuar mi ruta» is the route's main button over a fading band and the map leaves room at its end, and a locked step no longer repeats under its label what opens it: a tap says which step opens it | closed |
+| **VC** | The route's main button opens the current step (the team's teacher, 2026-12-29, on her phone: «El botón de comenzar mi ruta no funciona»; the route already opens at the current step (FR-143), so a button that only scrolled there changed nothing on the screen, above all on a student's first step): «Continuar mi ruta» takes the student to the current step and opens it as a tap on it does | closed |
 
 ## Clarifications
 
@@ -1215,6 +1216,11 @@ Delivery VB — the route on the phone as in the sketch:
   open the step (FR-117) but a sheet that names the step before it in its unit («Se abre cuando
   completes «…».») and offers to go to the student's current step.
 
+Delivery VC — the route's main button opens the current step:
+
+- **FR-164** [CHANGE]: «Continuar mi ruta» (FR-146) shall take the student to the current step and
+  open it as a tap on it does: the step's sheet for a subtopic, the lesson for a lesson step.
+
 Delivery UX — the student app with the design rules:
 
 - **FR-150** [CHANGE]: The student app (its shell, courses, entry, league, card and stats screens)
@@ -2051,6 +2057,7 @@ closes their delivery.
 | FR-161 | VA | `frontend/e2e/practice-correct-answer.spec.ts › la pregunta lleva solo el enunciado y, tras fallar, «Siguiente pregunta» va antes de «¿Por qué? Pregúntale a KatIA» (FR-161)` |
 | FR-162 | VB | `frontend/e2e/entry-route-sketch.spec.ts › la barra del curso queda arriba con su avance y «Continuar mi ruta» es el botón principal (FR-162)`<br>`frontend/e2e/route-map-design.spec.ts › «Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)` |
 | FR-163 | VB | `frontend/e2e/student-functions.spec.ts › abre en el paso actual y un paso bloqueado dice qué lo abre (FR-143)`<br>`frontend/e2e/route-map.spec.ts › el cartel abre la escena de la unidad y un paso bloqueado no se abre (spec 008 FR-117, FR-119)` |
+| FR-164 | VC | `frontend/e2e/route-continue.spec.ts › en el primer paso, tocarlo abre el paso para practicar (FR-164)`<br>`frontend/e2e/route-continue.spec.ts › si el paso actual es una lección, la abre (FR-164)` |
 | FR-145 | UR | `frontend/e2e/route-map-design.spec.ts › el tramo recorrido va en violeta sólido y lo que falta, punteado (FR-145)` |
 | FR-146 | UR | `frontend/e2e/route-map-design.spec.ts › «Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)`<br>`frontend/e2e/route-map-design.spec.ts › sin paso actual no aparece «Continuar mi ruta» (FR-146)` |
 | FR-147 | UR | `frontend/e2e/route-map-design.spec.ts › el índice de unidades marca la del paso actual y lleva a cada cartel (FR-147)` |
