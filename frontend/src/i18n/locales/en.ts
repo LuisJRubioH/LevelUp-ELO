@@ -169,6 +169,10 @@ const en: TranslationKeys = {
     katiaCorrect: "Excellent! Want to explore more with KatIA?",
     katiaWrong: "Don't give up! KatIA can help you understand this problem.",
     changeCourseSelector: "Change course",
+    // Spec 001 FR-014 (delivery UZ): after answering, practice shows the correct option.
+    feedbackWasOption: "It was {{letter}}",
+    feedbackYourOption: "Your answer was {{letter}}.",
+    katiaWhy: "Why? Ask KatIA",
   },
 
   // ── Statistics ────────────────────────────────────────────────────────────────
@@ -214,8 +218,13 @@ const en: TranslationKeys = {
     eyebrow: "Your catalog",
     intro: "Pick a subject to practice or open its content map.",
     tabExplore: "Explore",
-    tabEnrolled: "My enrollments",
-    tabCode: "Access code",
+    tabEnrolled: "My courses",
+    tabCode: "Code",
+    // Spec 008 delivery VA: a course with a route (grades 10 and 11) opens by its route.
+    introRoute: "Tap «Continue my route» to pick up where you left off.",
+    continueRoute: "Continue my route",
+    startRoute: "Start my route",
+    practiceFree: "Free practice",
     exploreIntro: "Pick a course to practice. If you're not enrolled yet, enroll first.",
     enrolledIntro: "Manage your enrollments. You can drop a course any time.",
     codeIntro: "Use the invitation code your teacher gave you to join their group, even if the course is from another level. Each code is personal: it works only once.",
@@ -322,6 +331,8 @@ const en: TranslationKeys = {
       backToRouteButton: "Back to the route",
       stepDoneTitle: "Step done!",
       doneRuleShort: "Done with 4 right in 5 answers in a row.",
+      stepDots: "{{correct}} of 4 right",
+      stepDotsAria: "In your last {{answers}} answers of this practice you have {{correct}} right. The step is done with 4 right in 5 answers in a row.",
       goNext: "Next step: {{step}}",
       keepPracticing: "Keep practising this step",
       practiceSubtitle: "Optional practice of a whole topic, with your rating in each.",
@@ -357,6 +368,9 @@ const en: TranslationKeys = {
     option: "Option {{letter}}",
     correctSuffix: "— Correct",
     incorrectSuffix: "— Incorrect",
+    correctTag: "Correct",
+    yourAnswerTag: "Your answer",
+    correctOptionSuffix: "— The correct one",
   },
 
   // ── Inline procedure section (in Practice) ─────────────────────────────────

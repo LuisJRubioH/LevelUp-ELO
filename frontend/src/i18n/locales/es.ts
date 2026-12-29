@@ -167,6 +167,10 @@ const es = {
     katiaCorrect: "¡Excelente! ¿Quieres explorar más con KatIA?",
     katiaWrong: "¡No te rindas! KatIA puede ayudarte a entender este problema.",
     changeCourseSelector: "Cambiar materia",
+    // Spec 001 FR-014 (entrega UZ): tras responder, la práctica muestra la opción correcta.
+    feedbackWasOption: "Era la {{letter}}",
+    feedbackYourOption: "Tu respuesta fue la {{letter}}.",
+    katiaWhy: "¿Por qué? Pregúntale a KatIA",
   },
 
   // ── Estadísticas ──────────────────────────────────────────────────────────────
@@ -212,8 +216,13 @@ const es = {
     eyebrow: "Tu catálogo",
     intro: "Elige una materia para practicar o abrir su mapa de contenido.",
     tabExplore: "Explorar",
-    tabEnrolled: "Mis matrículas",
-    tabCode: "Código de acceso",
+    tabEnrolled: "Mis materias",
+    tabCode: "Código",
+    // Spec 008 entrega VA: una materia con ruta (10.° y 11.°) abre por su ruta.
+    introRoute: "Toca «Continuar mi ruta» para seguir donde ibas.",
+    continueRoute: "Continuar mi ruta",
+    startRoute: "Empezar mi ruta",
+    practiceFree: "Practicar libre",
     exploreIntro: "Elige una materia para practicar. Si aún no estás matriculado, inscríbete primero.",
     enrolledIntro: "Gestiona tus matrículas. Puedes darte de baja de una materia en cualquier momento.",
     codeIntro: "Usa el código de invitación que te dio tu docente para unirte a su grupo, aunque la materia sea de otro nivel. Cada código es personal: sirve una sola vez.",
@@ -320,6 +329,8 @@ const es = {
       backToRouteButton: "Volver a la ruta",
       stepDoneTitle: "¡Paso completado!",
       doneRuleShort: "Se completa con 4 aciertos en 5 respuestas seguidas.",
+      stepDots: "{{correct}} de 4 aciertos",
+      stepDotsAria: "En tus últimas {{answers}} respuestas de esta práctica llevas {{correct}} aciertos. El paso se completa con 4 aciertos en 5 respuestas seguidas.",
       goNext: "Siguiente paso: {{step}}",
       keepPracticing: "Seguir practicando este paso",
       practiceSubtitle: "Refuerzo opcional por tema completo, con tu ELO de cada tema.",
@@ -355,6 +366,9 @@ const es = {
     option: "Opción {{letter}}",
     correctSuffix: "— Correcto",
     incorrectSuffix: "— Incorrecto",
+    correctTag: "Correcta",
+    yourAnswerTag: "Tu respuesta",
+    correctOptionSuffix: "— Era la correcta",
   },
 
   // ── Sección de procedimiento inline (en Practice) ──────────────────────────

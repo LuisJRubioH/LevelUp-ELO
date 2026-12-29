@@ -36,7 +36,11 @@ interface PracticeState {
     deltaElo: number;
     /** false: no contó para el ELO (respuesta muy rápida o muy lenta). */
     eloValid: boolean;
+    /** Spec 001 FR-014 (entrega UZ): la opción correcta que el servidor manda al responder. */
+    correctOption: string | null;
   } | null;
+  /** Aciertos y fallos de esta sesión, en orden (los puntos del paso de la ruta). */
+  sessionResults: boolean[];
 
   // Estado UI
   isLoading: boolean;
@@ -53,6 +57,7 @@ interface PracticeState {
     eloAfter: number,
     deltaElo: number,
     eloValid?: boolean,
+    correctOption?: string | null,
   ) => void;
   setLoading: (loading: boolean) => void;
   setPhase: (phase: PracticeState["phase"]) => void;
@@ -73,6 +78,7 @@ export const usePracticeStore = create<PracticeState>()(
       sessionQuestionsCount: 0,
       questionStartTime: null,
       lastAnswer: null,
+      sessionResults: [],
       isLoading: false,
       phase: "loading",
 
@@ -89,6 +95,7 @@ export const usePracticeStore = create<PracticeState>()(
           sessionQuestionsCount: 0,
           questionStartTime: null,
           lastAnswer: null,
+          sessionResults: [],
           phase: "loading",
         }),
 
@@ -101,7 +108,16 @@ export const usePracticeStore = create<PracticeState>()(
           lastAnswer: null,
         }),
 
-      recordAnswer: (itemId, isCorrect, selectedOption, eloBefore, eloAfter, deltaElo, eloValid = true) =>
+      recordAnswer: (
+        itemId,
+        isCorrect,
+        selectedOption,
+        eloBefore,
+        eloAfter,
+        deltaElo,
+        eloValid = true,
+        correctOption = null,
+      ) =>
         set((state) => {
           const count = state.sessionQuestionsCount + 1;
           const newCorrectIds = isCorrect
@@ -122,7 +138,9 @@ export const usePracticeStore = create<PracticeState>()(
               eloAfter,
               deltaElo,
               eloValid,
+              correctOption,
             },
+            sessionResults: [...state.sessionResults, isCorrect],
             phase: "feedback",
           };
         }),
@@ -143,6 +161,7 @@ export const usePracticeStore = create<PracticeState>()(
           sessionQuestionsCount: 0,
           questionStartTime: null,
           lastAnswer: null,
+          sessionResults: [],
           isLoading: false,
           phase: "loading",
         }),

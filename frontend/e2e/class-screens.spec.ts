@@ -96,7 +96,7 @@ test.describe("Pantallas para la clase — estudiante (spec 008 UC)", () => {
     await expect(bar).toContainText("Se completa con 4 aciertos en 5 respuestas seguidas.");
     await expect(page.getByText("← Cambiar materia")).toHaveCount(0);
 
-    await bar.getByRole("button", { name: "← Volver a la ruta" }).click();
+    await bar.getByRole("button", { name: "Volver a la ruta", exact: true }).click();
     await expect(page).toHaveURL("/student/course/trigonometria/map");
   });
 
@@ -159,7 +159,7 @@ test.describe("Pantallas para la clase — estudiante (spec 008 UC)", () => {
     await mockRouteStudent(page);
     await page.goto("/student/courses");
 
-    await page.locator("article").filter({ hasText: "Trigonometría" }).getByRole("button", { name: /Practicar/ }).click();
+    await page.locator("article").filter({ hasText: "Trigonometría" }).getByRole("button", { name: "Continuar mi ruta" }).click();
 
     await expect(page).toHaveURL("/student/course/trigonometria/map");
     await expect(page.getByText(/Diagnóstico de .* completado/)).toHaveCount(0);
@@ -176,7 +176,7 @@ test.describe("Materias para la clase (spec 001 UC)", () => {
     await injectAuth(page);
     await page.goto("/student/courses");
 
-    await expect(page.getByRole("button", { name: /Mis matrículas/ })).toHaveClass(/on/);
+    await expect(page.getByRole("button", { name: /Mis materias/ })).toHaveClass(/on/);
     await expect(page.locator("article").filter({ hasText: "Geometría" })).toHaveCount(0);
 
     await json(page, "**/api/student/courses", [

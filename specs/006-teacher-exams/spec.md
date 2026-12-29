@@ -1557,7 +1557,7 @@ closes their delivery.
 | FR-137 | UF | `frontend/e2e/screens-fixes.spec.ts › la pestaña del formulario vuelve al examen que estabas editando, tal como iba (FR-137)`<br>`frontend/e2e/screens-fixes.spec.ts › «Cancelar» con cambios sin guardar pregunta antes de descartarlos (FR-137)`<br>`frontend/e2e/screens-fixes.spec.ts › sin cambios, «Cancelar» cierra sin preguntar (FR-137)` |
 | FR-136 | UC | `frontend/e2e/class-screens.spec.ts › la lista abre con quien necesita atención primero (FR-136)` |
 | US1-AS1 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
-| US1-AS2 | A | `tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_exam_submission_changes_no_rating` |
+| US1-AS2 | A | `tests/api/test_spec001_answer_pins.py::test_spec001_exam_responses_never_carry_the_correct_option`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_exam_submission_changes_no_rating` |
 | US1-AS3 | A | `tests/api/test_teacher_resource_access.py::test_student_routes_require_current_teacher_relationship` |
 | US1-AS4 | A | `tests/integration/test_teacher_export_cells.py::test_the_workbook_keeps_typed_text_as_text`<br>`tests/integration/test_teacher_export_cells.py::test_the_csv_neutralises_formulas_and_declares_utf8` |
 | US2-AS1 | X1 | `tests/integration/test_spec006_x1_exams.py::test_only_enrolled_students_reach_exams` |
@@ -1625,7 +1625,7 @@ closes their delivery.
 | US20-AS1 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_the_author_adds_colleagues_to_several_templates`<br>`frontend/e2e/spec006-or-organizers.spec.ts › una coorganizadora ve de quién es la prueba, la revisa sin editarla y puede dejarla` |
 | US20-AS2 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_a_coorganiser_grades_and_sees_but_never_edits` |
 | US20-AS3 | OR | `tests/integration/test_spec006_or_organizers.py::test_spec006_or_a_coorganiser_grades_and_sees_but_never_edits`<br>`frontend/e2e/spec006-or-organizers.spec.ts › una coorganizadora ve de quién es la prueba, la revisa sin editarla y puede dejarla` |
-| FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_no_response_carries_the_correct_option` |
+| FR-001 | A | `tests/api/test_student.py::TestExamMode::test_exam_start`<br>`tests/api/test_spec001_answer_pins.py::test_spec001_exam_responses_never_carry_the_correct_option` |
 | FR-002 | A | `tests/api/test_student.py::TestExamMode::test_exam_submit_empty` |
 | FR-003 | A | `tests/integration/test_exam_submit_deadline.py::test_a_submission_just_after_the_limit_is_graded`<br>`tests/integration/test_exam_submit_deadline.py::test_a_submission_long_after_the_limit_is_refused`<br>`frontend/e2e/exam-deadline.spec.ts › se envía al vencer el tiempo aunque el navegador haya frenado el temporizador`<br>`frontend/e2e/exam-deadline.spec.ts › un rechazo del servidor no se reintenta y muestra su motivo` |
 | FR-004 | A | `tests/api/test_spec001_answer_pins.py::test_spec001_exam_submission_changes_no_rating` |

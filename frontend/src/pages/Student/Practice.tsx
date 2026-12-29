@@ -1,8 +1,13 @@
 /**
  * pages/Student/Practice.tsx
  * ===========================
- * Sala de práctica adaptativa: pregunta + opciones + feedback KatIA + timer.
+ * Sala de práctica adaptativa: pregunta + opciones + feedback KatIA.
  * Flujo: seleccionar opción → botón "Enviar respuesta" → feedback + KatIA.
+ *
+ * Crítica de diseño (diciembre de 2026, boceto aprobado por la docente: «Pasarlo al código»):
+ * tras responder, la opción correcta se ve antes de la siguiente pregunta (spec 001 FR-014, entrega
+ * UZ); tras fallar, la tarjeta dice «Era la A» sin teñirse de rojo, el botón principal es «Siguiente
+ * pregunta» y debajo va «¿Por qué? Pregúntale a KatIA». El ELO del tema se sigue viendo como antes.
  */
 
 import { useCallback, useEffect, useState } from "react";
@@ -18,13 +23,13 @@ import { RankBadge } from "../../components/ELO/RankBadge";
 import { Button } from "../../components/ui/Button";
 import { StreakToast } from "../../components/ui/StreakToast";
 import { useStudentSession } from "../../hooks/useStudentSession";
-import { useTimer } from "../../hooks/useTimer";
 import { usePracticeStore } from "../../stores/practiceStore";
 import { useSettingsStore } from "../../stores/settingsStore";
 import { ProcedureSection } from "../../components/Procedure/ProcedureSection";
 import { FichaReview } from "../../components/Ficha/FichaReview";
 import { formatDecimal } from "../../lib/formatDecimal";
 import { RouteStepBar } from "./RouteStepBar";
+import { Icon } from "../../components/ui/Icon";
 import { useRouteStep } from "./routeStep";
 import "./StudentContent.css";
 
@@ -61,9 +66,6 @@ export function Practice() {
   const [consecutiveCorrect, setConsecutiveCorrect] = useState(0);
   const [streakToast, setStreakToast] = useState<number | null>(null);
 
-  // Timer por pregunta — se resetea al cargar la nueva pregunta
-  const timer = useTimer({ autoStart: true });
-
   // Cargar ELO global al montar (para el header RankBadge)
   useEffect(() => {
     studentApi.stats()
@@ -94,8 +96,6 @@ export function Practice() {
   const [resetForItemId, setResetForItemId] = useState<string | null>(null);
   if (phase === "question" && currentItem && currentItem.id !== resetForItemId) {
     setResetForItemId(currentItem.id);
-    timer.reset();
-    timer.start();
     setSelectedOption(null);
     setSubmitted(false);
     setSubmitting(false);
@@ -110,7 +110,6 @@ export function Practice() {
 
   const handleSubmit = async () => {
     if (!selectedOption || submitted) return;
-    timer.stop();
     setSubmitted(true);
     setSubmitting(true);
     await submitAnswer(selectedOption);
@@ -252,11 +251,7 @@ export function Practice() {
       {/* Tarjeta de pregunta */}
       <QuestionCard
         content={currentItem.content}
-        topic={currentItem.topic}
-        difficulty={currentItem.difficulty}
-        tags={currentItem.tags}
         imageUrl={currentItem.image_url}
-        timerFormatted={timer.formatted}
         // QA #17: al responder, recordAnswer ya sumó la pregunta al contador;
         // en «feedback» la pregunta en pantalla es la última contada.
         questionNumber={phase === "feedback" ? sessionQuestionsCount : sessionQuestionsCount + 1}
@@ -267,6 +262,7 @@ export function Practice() {
         options={currentItem.options}
         selectedOption={selectedOption}
         isCorrect={answerReceived ? (lastAnswer?.isCorrect ?? null) : null}
+        correctOption={answerReceived ? (lastAnswer?.correctOption ?? null) : null}
         onSelect={handleSelectOption}
         disabled={submitted}
       />
@@ -330,105 +326,135 @@ export function Practice() {
         </div>
       )}
 
-      {/* Feedback post-respuesta: una sola tarjeta con KatIA, el resultado y el ELO del tema;
-          debajo, las ayudas lado a lado (ficha y KatIA) y el botón principal a todo el ancho. */}
-      {answerReceived && lastAnswer && (
-        <div className="fade-in space-y-3">
-          <div
-            className={`flex items-start gap-3 rounded-xl p-4 border ${
-              lastAnswer.isCorrect
-                ? "border-green-600 bg-green-900/30"
-                : "border-red-600 bg-red-900/30"
-            }`}
-          >
-            <img
-              src={lastAnswer.isCorrect ? "/katia/correcto_compressed.webp" : "/katia/errores_compressed.webp"}
-              alt="KatIA"
-              className="h-14 w-14 flex-none rounded-full border border-slate-600 object-cover"
-              style={{ objectPosition: "54% 22%" }}
-            />
-            <div className="min-w-0 space-y-1">
-              <p className="text-sm font-semibold">
-                {lastAnswer.isCorrect ? t("practice.feedbackCorrect") : t("practice.feedbackWrong")}
-              </p>
-              <p className="text-sm text-slate-300">
-                <span className="font-medium text-violet-400">KatIA: </span>
-                {lastAnswer.isCorrect ? t("practice.katiaCorrect") : t("practice.katiaWrong")}
-              </p>
-              {lastAnswer.eloValid === false && (
-                <p className="text-xs text-amber-300" data-testid="elo-not-counted">
-                  {t("practice.eloNotCounted")}
-                </p>
+      {/* Feedback post-respuesta: una sola tarjeta con el resultado y el ELO del tema; debajo, el
+          botón principal a todo el ancho y luego las ayudas (ficha y KatIA). Tras fallar con la
+          opción correcta a la vista, la tarjeta dice cuál era, en un tono neutro (no todo rojo). */}
+      {answerReceived && lastAnswer && (() => {
+        const letterOf = (option: string | null) => {
+          const i = option ? currentItem.options.indexOf(option) : -1;
+          return i >= 0 ? (["A", "B", "C", "D"][i] ?? String(i + 1)) : null;
+        };
+        const correctLetter = letterOf(lastAnswer.correctOption);
+        const chosenLetter = letterOf(lastAnswer.selectedOption);
+        const revealed = !lastAnswer.isCorrect && !!correctLetter;
+        const offerFicha = !lastAnswer.isCorrect && !!currentItem.ficha && !!courseId;
+        return (
+          <div className="fade-in space-y-3" data-testid="answer-feedback">
+            <div
+              className={`flex items-start gap-3 rounded-xl p-4 border ${
+                lastAnswer.isCorrect
+                  ? "border-green-600 bg-green-900/30"
+                  : revealed
+                    ? "sp-card"
+                    : "border-red-600 bg-red-900/30"
+              }`}
+            >
+              {!revealed && (
+                <img
+                  src={lastAnswer.isCorrect ? "/katia/correcto_compressed.webp" : "/katia/errores_compressed.webp"}
+                  alt="KatIA"
+                  className="h-14 w-14 flex-none rounded-full border border-slate-600 object-cover"
+                  style={{ objectPosition: "54% 22%" }}
+                />
               )}
-              <p className="text-xs text-slate-400">
-                {t("practice.topicEloLabel")} ({currentItem.topic}):{" "}
-                {Math.round(lastAnswer.eloBefore)} →{" "}
-                <span
-                  className={
-                    lastAnswer.deltaElo === 0
-                      ? "text-slate-300"
-                      : lastAnswer.deltaElo > 0
-                        ? "text-green-400"
-                        : "text-red-400"
-                  }
-                >
-                  {Math.round(lastAnswer.eloAfter)}
-                </span>{" "}
-                ({lastAnswer.deltaElo >= 0 ? "+" : ""}
-                {formatDecimal(lastAnswer.deltaElo)})
-              </p>
-            </div>
-          </div>
-
-          {/* Spec 008 FR-088: tras fallar, «Repasa la ficha» junto a la ayuda de KatIA. En el
-              celular van una debajo de la otra, a todo el ancho. */}
-          {(() => {
-            const offerFicha = !lastAnswer.isCorrect && !!currentItem.ficha && !!courseId;
-            return (
-              <div className={`grid gap-2 ${offerFicha ? "sm:grid-cols-2" : ""}`}>
-                {offerFicha && (
-                  <Button
-                    variant="secondary"
-                    size="sm"
-                    className="whitespace-normal text-center"
-                    onClick={() => setFichaOpen((v) => !v)}
-                    aria-expanded={fichaOpen}
-                  >
-                    {fichaOpen ? t("ficha.hide") : t("ficha.review", { title: currentItem.ficha!.title })}
-                  </Button>
+              <div className="min-w-0 space-y-1">
+                {revealed ? (
+                  <>
+                    <p style={{ margin: 0, fontSize: 16, fontWeight: 600, color: "var(--text)" }}>
+                      {t("practice.feedbackWasOption", { letter: correctLetter })}
+                    </p>
+                    {chosenLetter && (
+                      <p className="text-sm sp-dim" style={{ margin: 0 }}>
+                        {t("practice.feedbackYourOption", { letter: chosenLetter })}
+                      </p>
+                    )}
+                  </>
+                ) : (
+                  <>
+                    <p className="text-sm font-semibold">
+                      {lastAnswer.isCorrect ? t("practice.feedbackCorrect") : t("practice.feedbackWrong")}
+                    </p>
+                    <p className="text-sm text-slate-300">
+                      <span className="font-medium text-violet-400">KatIA: </span>
+                      {lastAnswer.isCorrect ? t("practice.katiaCorrect") : t("practice.katiaWrong")}
+                    </p>
+                  </>
                 )}
+                {lastAnswer.eloValid === false && (
+                  <p className="text-xs text-amber-300" data-testid="elo-not-counted">
+                    {t("practice.eloNotCounted")}
+                  </p>
+                )}
+                <p className="text-xs text-slate-400">
+                  {t("practice.topicEloLabel")} ({currentItem.topic}):{" "}
+                  {Math.round(lastAnswer.eloBefore)} →{" "}
+                  <span
+                    className={
+                      lastAnswer.deltaElo === 0
+                        ? "text-slate-300"
+                        : lastAnswer.deltaElo > 0
+                          ? "text-green-400"
+                          : "text-red-400"
+                    }
+                  >
+                    {Math.round(lastAnswer.eloAfter)}
+                  </span>{" "}
+                  ({lastAnswer.deltaElo >= 0 ? "+" : ""}
+                  {formatDecimal(lastAnswer.deltaElo)})
+                </p>
+              </div>
+            </div>
+
+            <Button onClick={handleNext} size="lg" className="w-full">
+              {t("practice.nextQuestion")}
+            </Button>
+
+            {/* Spec 008 FR-088: tras fallar, «Repasa la ficha» junto a la ayuda de KatIA. En el
+                celular van una debajo de la otra, a todo el ancho. */}
+            <div className={`grid gap-2 ${offerFicha ? "sm:grid-cols-2" : ""}`}>
+              {offerFicha && (
                 <Button
                   variant="secondary"
                   size="sm"
                   className="whitespace-normal text-center"
-                  onClick={() => setShowChat((v) => !v)}
-                  aria-expanded={showChat}
+                  onClick={() => setFichaOpen((v) => !v)}
+                  aria-expanded={fichaOpen}
                 >
-                  {showChat ? t("practice.hideChat") : t("practice.katiaHelp")}
+                  {fichaOpen ? t("ficha.hide") : t("ficha.review", { title: currentItem.ficha!.title })}
                 </Button>
-              </div>
-            );
-          })()}
+              )}
+              <Button
+                variant="secondary"
+                size="sm"
+                className="whitespace-normal text-center"
+                onClick={() => setShowChat((v) => !v)}
+                aria-expanded={showChat}
+              >
+                <Icon name="katia" size={18} />
+                {showChat
+                  ? t("practice.hideChat")
+                  : lastAnswer.isCorrect
+                    ? t("practice.katiaHelp")
+                    : t("practice.katiaWhy")}
+              </Button>
+            </div>
 
-          {fichaOpen && !lastAnswer.isCorrect && currentItem.ficha && courseId && (
-            <FichaReview key={currentItem.id} courseId={courseId} ficha={currentItem.ficha} />
-          )}
+            {fichaOpen && !lastAnswer.isCorrect && currentItem.ficha && courseId && (
+              <FichaReview key={currentItem.id} courseId={courseId} ficha={currentItem.ficha} />
+            )}
 
-          {showChat && (
-            <SocraticChat
-              itemId={currentItem.id}
-              itemContent={currentItem.content}
-              courseId={courseId ?? ""}
-              apiKey={apiKey}
-              selectedOption={selectedOption}
-            />
-          )}
-
-          <Button onClick={handleNext} size="lg" className="w-full">
-            {t("practice.nextQuestion")}
-          </Button>
-        </div>
-      )}
+            {showChat && (
+              <SocraticChat
+                itemId={currentItem.id}
+                itemContent={currentItem.content}
+                courseId={courseId ?? ""}
+                apiKey={apiKey}
+                selectedOption={selectedOption}
+              />
+            )}
+          </div>
+        );
+      })()}
 
       {/* Procedimiento manuscrito — vinculado a la pregunta actual (como V1) */}
       <ProcedureSection

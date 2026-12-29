@@ -6,6 +6,10 @@
 import { useQuery } from "@tanstack/react-query";
 import { studentApi, type RouteStep } from "../../api/student";
 
+/** Cursos con ruta (api/ruta.py ROUTE_COURSES): 10.° y 11.°. */
+const ROUTE_COURSES = new Set(["trigonometria", "precalculo_calculo", "estadistica_10", "estadistica_11"]);
+export const isRouteCourse = (courseId: string) => ROUTE_COURSES.has(courseId);
+
 /** El paso de la ruta que practica la sesión: el subtema de su tema. */
 export function findRouteStep(
   route: RouteStep[] | undefined,
