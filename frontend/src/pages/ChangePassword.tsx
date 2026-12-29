@@ -14,6 +14,7 @@ import { authApi } from "../api/auth";
 import { homeFor, useAuthStore } from "../stores/authStore";
 import { resetClientAccountState } from "../lib/accountCleanup";
 import { useQueryClient } from "@tanstack/react-query";
+import { Icon } from "../components/ui/Icon";
 import "./Login.css";
 import "./ChangePassword.css";
 
@@ -156,7 +157,7 @@ function PasswordField({
     <div className="field">
       <label htmlFor={id}>{label}</label>
       <div className="input-wrap">
-        <span className="lead">🔒</span>
+        <span className="lead"><Icon name="lock" size={18} /></span>
         <input
           id={id}
           type={show ? "text" : "password"}
