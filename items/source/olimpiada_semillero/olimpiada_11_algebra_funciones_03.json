@@ -495,7 +495,7 @@
         "$6\\,078$"
       ],
       "correct_option": "$7\\,091$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$14\\,182$": "Simplifica 1013² entre 1013 y olvida el 2 del denominador",
         "$3\\,039$": "Cree que la fracción da el número más grande",
@@ -516,7 +516,7 @@
         "$2\\cdot2027^2$"
       ],
       "correct_option": "$2028^2$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$2027^2$": "Olvida los sumandos distintos del producto",
         "$2027^2+2$": "Cree que 2027 : 2027 vale 0 y 2027 + 2027 vale 2",

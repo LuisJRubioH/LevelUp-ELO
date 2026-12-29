@@ -12,7 +12,7 @@
         "$60$ m$^3$"
       ],
       "correct_option": "$30$ m$^3$",
-      "difficulty": 1150,
+      "difficulty": 1300,
       "distractores": {
         "$31$ m$^3$": "Suma las tres áreas",
         "$900$ m$^3$": "Multiplica las áreas sin sacar la raíz",
@@ -264,7 +264,7 @@
         "$90^\\circ$"
       ],
       "correct_option": "$108^\\circ$",
-      "difficulty": 1000,
+      "difficulty": 1150,
       "distractores": {
         "$135^\\circ$": "Divide 540 entre 4",
         "$120^\\circ$": "Usa la suma de un hexágono",

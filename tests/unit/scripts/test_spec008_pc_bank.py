@@ -9,6 +9,7 @@ import pytest
 
 from scripts import build_precalculo_bank as script
 from src.domain.bank.mapa_10_11 import PRECALCULO_TOPICS, map_problem
+from src.domain.bank.option_order import shown_order
 from src.domain.bank.pensamiento import VARIACIONAL, pensamiento_of
 from src.domain.bank.precalculo import (
     COURSE_ID,
@@ -125,14 +126,16 @@ def test_spec008_pc_a_new_question_enters_with_its_demand():
     bank, problems, waiting = _compose(batches=[("reales_01.json", [_question(), other])])
     assert problems == [] and waiting == []
     question = _question()
+    item_id = new_id(question["topic"], question["content"], question["options"])
     assert bank == [
         {
-            "id": new_id(question["topic"], question["content"], question["options"]),
+            "id": item_id,
             "content": question["content"],
             "difficulty": 950,
             "topic": "Números reales y desigualdades",
             "subtopic": "intervalos",
-            "options": question["options"],
+            # The id hashes the source order; the bank shows a fixed shuffle of it.
+            "options": shown_order(item_id, question["options"]),
             "correct_option": "$[1,7)$",
             "tags": ["Rutina"],
         }

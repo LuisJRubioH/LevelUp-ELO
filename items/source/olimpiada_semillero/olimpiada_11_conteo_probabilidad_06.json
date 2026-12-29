@@ -12,7 +12,7 @@
         "$94$"
       ],
       "correct_option": "$48$",
-      "difficulty": 1050,
+      "difficulty": 1150,
       "distractores": {
         "$47$": "Iguala equipos y partidos",
         "$64$": "Supone una potencia de 2",
@@ -412,6 +412,7 @@
       ],
       "correct_option": "$5$",
       "difficulty": 1450,
+      "retired": true,
       "distractores": {
         "$4$": "Da el número de tipos de paridad",
         "$3$": "Usa solo la paridad de una coordenada",

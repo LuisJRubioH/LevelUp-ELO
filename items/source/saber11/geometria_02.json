@@ -123,7 +123,7 @@
         "$(-1,0)$"
       ],
       "correct_option": "$(1,0)$",
-      "difficulty": 1300,
+      "difficulty": 1050,
       "competencia": "formulacion",
       "contexto": "comunitario",
       "generico": true,

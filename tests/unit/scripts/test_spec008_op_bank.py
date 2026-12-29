@@ -11,6 +11,7 @@ import pytest
 
 from scripts import build_olympiad_bank as script
 from src.domain.bank.olympiad import compose
+from src.domain.bank.option_order import shown_order
 from src.domain.bank.olympiad_practice import (
     PRACTICE_TOPICS,
     practice_file,
@@ -75,15 +76,15 @@ def test_spec008_op_a_practice_question_enters_its_grades_olympiad():
     assert problems == waiting == found == []
     assert [item["id"] for item in bank][0] == "OLI10-trig1"
     item = bank[1]
+    item_id = practice_id("10", "Teoría de números", _question()["content"], _question()["options"])
     assert item == {
-        "id": practice_id(
-            "10", "Teoría de números", _question()["content"], _question()["options"]
-        ),
+        "id": item_id,
         "content": "¿Cuál es la última cifra de $7^{2027}$?",
         "difficulty": 1350,
         "topic": "Teoría de números",
         "subtopic": "residuos y congruencias",
-        "options": ["$1$", "$3$", "$7$", "$9$"],
+        # The id hashes the source order; the bank shows a fixed shuffle of it.
+        "options": shown_order(item_id, ["$1$", "$3$", "$7$", "$9$"]),
         "correct_option": "$3$",
         "image_url": "items/assets/olimpiada/olimpiada_10_teoria_numeros_01_01.webp",
     }
@@ -250,7 +251,9 @@ def test_spec008_op_the_committed_banks_hold_every_reviewed_question():
         practice, problems, _ = practice_items(grade, batches, images)
         assert problems == []
         held = _committed_practice(grade)
-        assert [i for i in held if not i.get("retired")] == practice
+        assert [i for i in held if not i.get("retired")] == [
+            i for i in practice if not i.get("retired")
+        ]
         lists = dict(PRACTICE_TOPICS.values())
         assert all(i["subtopic"] in lists[i["topic"]] for i in held)
         assert not any(i.get("reserved") for i in held)

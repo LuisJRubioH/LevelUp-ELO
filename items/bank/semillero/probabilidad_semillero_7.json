@@ -26,7 +26,7 @@
             "$\\frac{4}{13}$",
             "$\\frac{3}{13}$",
             "$\\frac{1}{4}$",
-            "$\\frac{16}{52}$"
+            "$\\frac{5}{13}$"
         ],
         "correct_option": "$\\frac{4}{13}$",
         "tags": [
@@ -57,7 +57,7 @@
     {
         "id": "Taller2014_Nivel1_Estadistica_Q1",
         "content": "En una fiesta, el número de personas que bailan es igual al 25% de las personas que no bailan. ¿Cuál es el porcentaje del total de personas en la fiesta que no bailan?",
-        "difficulty": 700,
+        "difficulty": 850,
         "topic": "Estadística",
         "options": [
             "50%",

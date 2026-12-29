@@ -222,7 +222,7 @@
         "$450$"
       ],
       "correct_option": "$775$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$125$": "Cuenta los que tienen todas las cifras impares",
         "$875$": "Incluye números que empiezan en cero",
@@ -285,7 +285,7 @@
         "$5$"
       ],
       "correct_option": "$3$",
-      "difficulty": 1050,
+      "difficulty": 1150,
       "distractores": {
         "$4$": "Divide 22 entre 6 y redondea hacia arriba",
         "$2$": "Deja demasiados puntos a los otros dados",
@@ -327,7 +327,7 @@
         "$13$"
       ],
       "correct_option": "$10$",
-      "difficulty": 1100,
+      "difficulty": 1200,
       "distractores": {
         "$9$": "Llega al peor caso pero no saca la ficha que lo rompe",
         "$4$": "Cree que cuatro fichas bastan",
@@ -411,7 +411,7 @@
         "$5$"
       ],
       "correct_option": "$4$",
-      "difficulty": 1100,
+      "difficulty": 1300,
       "distractores": {
         "$3$": "Divide 37 entre 12 y redondea hacia abajo",
         "$12$": "Confunde el número de meses con la respuesta",

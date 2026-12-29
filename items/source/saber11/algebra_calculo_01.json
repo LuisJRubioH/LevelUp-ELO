@@ -67,7 +67,7 @@
     "$9$ m"
    ],
    "correct_option": "$9$ m",
-   "difficulty": 1100,
+   "difficulty": 850,
    "image": "algebra_calculo_01_04.png",
    "competencia": "interpretacion",
    "contexto": "matematico",
@@ -176,7 +176,7 @@
     "$7{,}4\\times10^3$"
    ],
    "correct_option": "$1{,}2\\times10^4$",
-   "difficulty": 1100,
+   "difficulty": 900,
    "competencia": "formulacion",
    "contexto": "laboral",
    "generico": true,
@@ -302,7 +302,7 @@
     "Es verdadero: el descuento se calcula sobre el precio inicial."
    ],
    "correct_option": "Es falso: el precio final es el $96\\,\\%$ del inicial, porque $1{,}2\\cdot0{,}8=0{,}96$.",
-   "difficulty": 1200,
+   "difficulty": 1000,
    "competencia": "argumentacion",
    "contexto": "personal",
    "generico": true,

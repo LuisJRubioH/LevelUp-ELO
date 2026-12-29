@@ -327,7 +327,7 @@
         "$\\sqrt3$"
       ],
       "correct_option": "$1$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$\\frac12$": "Suma los ángulos y toma sen² 90° dividido entre 2",
         "$2$": "Cree que cada seno al cuadrado vale 1",

@@ -51,7 +51,8 @@
             "[Enfoque: Hacer]",
             "[Específica: Conteo y Combinatoria]"
         ],
-        "image_url": ""
+        "image_url": "",
+        "retired": true
     },
     {
         "id": "ccs_8_04",
@@ -131,7 +132,7 @@
     {
         "id": "Octavo_Conteo_2013_F1_Q16",
         "content": "Un número se llama 'Cuatreado' si al multiplicar sus cifras el resultado es un número que es múltiplo de 4. La cantidad de números de dos cifras que NO son 'cuatreados' es:",
-        "difficulty": 850,
+        "difficulty": 1000,
         "topic": "Conteo y combinatoria",
         "options": [
             "35",
@@ -139,7 +140,7 @@
             "50",
             "45"
         ],
-        "correct_option": "55",
+        "correct_option": "45",
         "image_url": "",
         "tags": [
             "[Enfoque: Hacer]",

@@ -12,7 +12,7 @@
         "$18$"
       ],
       "correct_option": "$54$",
-      "difficulty": 1150,
+      "difficulty": 1250,
       "distractores": {
         "$81$": "Olvida la condición sobre f(1) y f(2)",
         "$24$": "Exige que ninguna imagen repita la de f(1)",
@@ -181,6 +181,7 @@
       ],
       "correct_option": "$56$",
       "difficulty": 1500,
+      "retired": true,
       "distractores": {
         "$120$": "Olvida la condición de no ser consecutivos",
         "$64$": "Cuenta los que sí tienen dos consecutivos",

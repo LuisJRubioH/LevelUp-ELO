@@ -67,7 +67,7 @@
       "grade": 11,
       "topic": "Geometría",
       "subtopic": "áreas y perímetros",
-      "content": "Un cuadrado se divide en $16$ cuadrados más pequeños: $15$ de ellos tienen lado $1$ y el otro es más grande. ¿Cuál es el área del cuadrado grande?",
+      "content": "Un cuadrado se divide en $16$ cuadrados más pequeños: $15$ de ellos tienen lado $1$ y el otro es más grande. ¿Cuál es el área del cuadrado que se dividió?",
       "options": [
         "$64$",
         "$16$",
@@ -222,7 +222,7 @@
         "$12^\\circ$"
       ],
       "correct_option": "$15^\\circ$",
-      "difficulty": 1100,
+      "difficulty": 1250,
       "distractores": {
         "$45^\\circ$": "Da el ángulo de una porción",
         "$90^\\circ$": "Da todo el hueco junto",
