@@ -179,21 +179,6 @@ test.describe("Examen guardado (spec 006 FR-141)", () => {
         }),
       );
     });
-    // Diagnóstico (PR 377): deja en la consola si el clic llegó al botón y si se llamó a confirm().
-    await page.addInitScript(() => {
-      document.addEventListener(
-        "click",
-        (e) => console.log(`diag: click en ${(e.target as HTMLElement)?.textContent ?? "?"} a ${Math.round(performance.now())} ms`),
-        true,
-      );
-      const original = window.confirm.bind(window);
-      window.confirm = (msg?: string) => {
-        console.log(`diag: confirm() a ${Math.round(performance.now())} ms`);
-        const answer = original(msg);
-        console.log(`diag: confirm() devolvió ${answer}`);
-        return answer;
-      };
-    });
     await page.goto("/student/exam");
 
     const discard = page.getByRole("button", { name: "Descartar" });
