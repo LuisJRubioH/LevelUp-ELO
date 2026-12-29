@@ -546,7 +546,8 @@
             "correct_option": "la hora 3,5 y la hora 4,5",
             "difficulty": 800,
             "demanda": "modelacion",
-            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 4 (BAS-9-006-04)"
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 4 (BAS-9-006-04)",
+            "image": "BAS-9-006-contexto-04.webp"
         },
         {
             "grade": "9",
@@ -560,7 +561,8 @@
             "correct_option": "v = $\\frac{t}{2}$",
             "difficulty": 800,
             "demanda": "interpretacion",
-            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 5 (BAS-9-006-05)"
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 5 (BAS-9-006-05)",
+            "image": "BAS-9-006-contexto-04.webp"
         },
         {
             "grade": "9",
@@ -574,7 +576,8 @@
             "correct_option": "0,5 horas.",
             "difficulty": 800,
             "demanda": "modelacion",
-            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 6 (BAS-9-006-06)"
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 6 (BAS-9-006-06)",
+            "image": "BAS-9-006-contexto-04.webp"
         },
         {
             "grade": "9",
@@ -1219,7 +1222,7 @@
             "demanda": "interpretacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 20 (SABER9-2003-20)",
             "clave": "por resolución",
-            "image": "SABER9-2003-20.webp"
+            "image": "SABER9-2003-contexto-20.webp"
         },
         {
             "grade": "9",
@@ -1235,7 +1238,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 21 (SABER9-2003-21)",
             "clave": "por resolución",
-            "image": "SABER9-2003-21.webp"
+            "image": "SABER9-2003-contexto-20.webp"
         },
         {
             "grade": "9",
@@ -1251,7 +1254,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 22 (SABER9-2003-22)",
             "clave": "por resolución",
-            "image": "SABER9-2003-22.webp"
+            "image": "SABER9-2003-contexto-20.webp"
         },
         {
             "grade": "9",
@@ -1267,7 +1270,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 24 (SABER9-2003-24)",
             "clave": "por resolución",
-            "image": "SABER9-2003-24.webp"
+            "image": "SABER9-2003-contexto-24.webp"
         },
         {
             "grade": "9",
@@ -1283,7 +1286,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 25 (SABER9-2003-25)",
             "clave": "por resolución",
-            "image": "SABER9-2003-25.webp"
+            "image": "SABER9-2003-contexto-24.webp"
         },
         {
             "grade": "9",
@@ -1299,7 +1302,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 26 (SABER9-2003-26)",
             "clave": "por resolución",
-            "image": "SABER9-2003-26.webp"
+            "image": "SABER9-2003-contexto-24.webp"
         },
         {
             "grade": "5",

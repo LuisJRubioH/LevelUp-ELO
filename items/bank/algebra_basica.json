@@ -1996,7 +1996,8 @@
         "tags": [
             "Modelación",
             "Saber 9.º"
-        ]
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-contexto-04.webp"
     },
     {
         "id": "S59-d3bdca07fc",
@@ -2013,7 +2014,8 @@
         "tags": [
             "Interpretación",
             "Saber 9.º"
-        ]
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-contexto-04.webp"
     },
     {
         "id": "S59-55a1290dd2",
@@ -2030,7 +2032,8 @@
         "tags": [
             "Modelación",
             "Saber 9.º"
-        ]
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-contexto-04.webp"
     },
     {
         "id": "S59-8e6ea1640b",
@@ -2799,7 +2802,7 @@
             "Interpretación",
             "Saber 9.º"
         ],
-        "image_url": "items/assets/saber_5_9/SABER9-2003-20.webp"
+        "image_url": "items/assets/saber_5_9/SABER9-2003-contexto-20.webp"
     },
     {
         "id": "S59-6d6de6e7d0",
@@ -2817,7 +2820,7 @@
             "Modelación",
             "Saber 9.º"
         ],
-        "image_url": "items/assets/saber_5_9/SABER9-2003-21.webp"
+        "image_url": "items/assets/saber_5_9/SABER9-2003-contexto-20.webp"
     },
     {
         "id": "S59-59a598dc68",
@@ -2835,7 +2838,7 @@
             "Modelación",
             "Saber 9.º"
         ],
-        "image_url": "items/assets/saber_5_9/SABER9-2003-22.webp"
+        "image_url": "items/assets/saber_5_9/SABER9-2003-contexto-20.webp"
     },
     {
         "id": "S59-42cda94a9d",
@@ -2853,7 +2856,7 @@
             "Modelación",
             "Saber 9.º"
         ],
-        "image_url": "items/assets/saber_5_9/SABER9-2003-24.webp"
+        "image_url": "items/assets/saber_5_9/SABER9-2003-contexto-24.webp"
     },
     {
         "id": "S59-b9b6090eb5",
@@ -2871,7 +2874,7 @@
             "Modelación",
             "Saber 9.º"
         ],
-        "image_url": "items/assets/saber_5_9/SABER9-2003-25.webp"
+        "image_url": "items/assets/saber_5_9/SABER9-2003-contexto-24.webp"
     },
     {
         "id": "S59-49de7a5b6f",
@@ -2889,7 +2892,7 @@
             "Modelación",
             "Saber 9.º"
         ],
-        "image_url": "items/assets/saber_5_9/SABER9-2003-26.webp"
+        "image_url": "items/assets/saber_5_9/SABER9-2003-contexto-24.webp"
     },
     {
         "id": "S59-2113d636ca",
