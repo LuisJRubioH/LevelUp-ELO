@@ -1724,9 +1724,9 @@
         "subtopic": "cálculo de límites",
         "options": [
             "$5$",
-            "$3$",
             "$4$",
-            "No existe, porque la función tiene un salto en $x=2$"
+            "No existe, porque la función tiene un salto en $x=2$",
+            "$3$"
         ],
         "correct_option": "$5$",
         "tags": [
@@ -1740,9 +1740,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
+            "El límite no existe, porque $h(1)$ no coincide con los laterales",
             "Pedro se equivoca: los dos límites laterales valen $1$, así que $\\displaystyle\\lim_{x\\to1}h(x)=1$, aunque $h(1)=5$",
             "Pedro tiene razón: el límite es el valor de la función en el punto",
-            "El límite no existe, porque $h(1)$ no coincide con los laterales",
             "El límite vale $3$, el promedio de $1$ y $5$"
         ],
         "correct_option": "Pedro se equivoca: los dos límites laterales valen $1$, así que $\\displaystyle\\lim_{x\\to1}h(x)=1$, aunque $h(1)=5$",
@@ -1758,9 +1758,9 @@
         "subtopic": "cálculo de límites",
         "options": [
             "$2$",
+            "No existe",
             "$3$",
-            "$2{,}9$",
-            "No existe"
+            "$2{,}9$"
         ],
         "correct_option": "$2$",
         "tags": [
@@ -1774,10 +1774,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "$\\$6000$ y $\\$9000$",
-            "$\\$6000$ y $\\$6000$",
+            "$\\$6000$ y $\\$7500$",
             "$\\$9000$ y $\\$9000$",
-            "$\\$6000$ y $\\$7500$"
+            "$\\$6000$ y $\\$6000$",
+            "$\\$6000$ y $\\$9000$"
         ],
         "correct_option": "$\\$6000$ y $\\$9000$",
         "tags": [
@@ -1793,8 +1793,8 @@
         "options": [
             "$k=1$",
             "$k=3$",
-            "$k=-1$",
-            "Para ningún valor de $k$"
+            "Para ningún valor de $k$",
+            "$k=-1$"
         ],
         "correct_option": "$k=1$",
         "tags": [
@@ -1808,10 +1808,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "$\\dfrac52$",
+            "$\\dfrac25$",
             "$1$",
             "$5$",
-            "$\\dfrac25$"
+            "$\\dfrac52$"
         ],
         "correct_option": "$\\dfrac52$",
         "tags": [
@@ -1825,10 +1825,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "$\\dfrac23$",
-            "$1$",
+            "No existe, porque da $\\frac00$",
             "$\\dfrac32$",
-            "No existe, porque da $\\frac00$"
+            "$1$",
+            "$\\dfrac23$"
         ],
         "correct_option": "$\\dfrac23$",
         "tags": [
@@ -1842,10 +1842,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "Su calculadora está en grados; el límite $\\dfrac{\\sin x}{x}\\to1$ vale con $x$ en radianes",
             "Ana tiene razón: el límite vale $0{,}01745$",
+            "El límite vale $0$, porque $\\sin x$ se hace $0$",
             "El límite no existe, porque $\\sin 0=0$",
-            "El límite vale $0$, porque $\\sin x$ se hace $0$"
+            "Su calculadora está en grados; el límite $\\dfrac{\\sin x}{x}\\to1$ vale con $x$ en radianes"
         ],
         "correct_option": "Su calculadora está en grados; el límite $\\dfrac{\\sin x}{x}\\to1$ vale con $x$ en radianes",
         "tags": [
@@ -1859,9 +1859,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
+            "$\\dfrac12$",
             "$0$",
             "$1$",
-            "$\\dfrac12$",
             "No existe, porque da $\\frac00$"
         ],
         "correct_option": "$0$",
@@ -1876,10 +1876,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "$\\pi$",
+            "Crece sin límite, porque $n$ crece",
             "$1$",
-            "$2\\pi$",
-            "Crece sin límite, porque $n$ crece"
+            "$\\pi$",
+            "$2\\pi$"
         ],
         "correct_option": "$\\pi$",
         "tags": [
@@ -1893,10 +1893,10 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "$-\\dfrac{x}{y}$",
-            "$\\dfrac{x}{y}$",
             "$-\\dfrac{y}{x}$",
-            "$-x$"
+            "$\\dfrac{x}{y}$",
+            "$-x$",
+            "$-\\dfrac{x}{y}$"
         ],
         "correct_option": "$-\\dfrac{x}{y}$",
         "tags": [
@@ -1910,10 +1910,10 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "$-\\dfrac45$",
             "$-1$",
-            "$\\dfrac45$",
-            "$-\\dfrac54$"
+            "$-\\dfrac54$",
+            "$-\\dfrac45$",
+            "$\\dfrac45$"
         ],
         "correct_option": "$-\\dfrac45$",
         "tags": [
@@ -1927,10 +1927,10 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "$y'=\\dfrac1x$",
             "$y'=\\ln x$",
+            "$y'=e^{-x}$",
             "$y'=x$",
-            "$y'=e^{-x}$"
+            "$y'=\\dfrac1x$"
         ],
         "correct_option": "$y'=\\dfrac1x$",
         "tags": [
@@ -1944,10 +1944,10 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "Le falta el factor $y'$: debía escribir $3y^2\\,y'+1=0$",
+            "El error es que $x$ debía derivarse como $0$",
             "Está bien: de $3y^2+1=0$ se despeja $y'$",
-            "El error es que la derivada de $2$ es $2$",
-            "El error es que $x$ debía derivarse como $0$"
+            "Le falta el factor $y'$: debía escribir $3y^2\\,y'+1=0$",
+            "El error es que la derivada de $2$ es $2$"
         ],
         "correct_option": "Le falta el factor $y'$: debía escribir $3y^2\\,y'+1=0$",
         "tags": [
@@ -1962,9 +1962,9 @@
         "subtopic": "regla de la cadena",
         "options": [
             "En $(1,\\ 0)$ y $(-1,\\ 0)$",
-            "En $(0,\\ 1)$ y $(0,\\ -1)$",
+            "En $(1,\\ 1)$",
             "En ninguno, porque $y'$ siempre existe",
-            "En $(1,\\ 1)$"
+            "En $(0,\\ 1)$ y $(0,\\ -1)$"
         ],
         "correct_option": "En $(1,\\ 0)$ y $(-1,\\ 0)$",
         "tags": [
@@ -1978,9 +1978,9 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
-            "$6x-8$",
-            "$3x^2-8x$",
             "$6x$",
+            "$3x^2-8x$",
+            "$6x-8$",
             "$6x-8+5$"
         ],
         "correct_option": "$6x-8$",
@@ -1995,9 +1995,9 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
+            "$-\\sin x$",
             "$-\\cos x$",
             "$\\cos x$",
-            "$-\\sin x$",
             "$\\sin x$"
         ],
         "correct_option": "$-\\cos x$",
@@ -2012,10 +2012,10 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
+            "$e^{2x}$",
             "$32\\,e^{2x}$",
             "$10\\,e^{2x}$",
-            "$2\\,e^{2x}$",
-            "$e^{2x}$"
+            "$2\\,e^{2x}$"
         ],
         "correct_option": "$32\\,e^{2x}$",
         "tags": [
@@ -2030,9 +2030,9 @@
         "subtopic": "reglas de derivación",
         "options": [
             "Tiene razón: la cuarta derivada es constante y la quinta es $0$",
+            "No: las derivadas de un polinomio nunca dan $0$",
             "No: la quinta derivada es una constante distinta de $0$",
-            "Solo es cierto si el coeficiente de $x^4$ es $1$",
-            "No: las derivadas de un polinomio nunca dan $0$"
+            "Solo es cierto si el coeficiente de $x^4$ es $1$"
         ],
         "correct_option": "Tiene razón: la cuarta derivada es constante y la quinta es $0$",
         "tags": [
@@ -2046,10 +2046,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "movimiento y razón de cambio",
         "options": [
-            "$-6\\ \\text{m/s}^2$",
-            "$0\\ \\text{m/s}^2$",
+            "$6\\ \\text{m/s}^2$",
             "$4\\ \\text{m}$",
-            "$6\\ \\text{m/s}^2$"
+            "$0\\ \\text{m/s}^2$",
+            "$-6\\ \\text{m/s}^2$"
         ],
         "correct_option": "$-6\\ \\text{m/s}^2$",
         "tags": [
@@ -2064,9 +2064,9 @@
         "subtopic": "coordenadas polares",
         "options": [
             "$(0,\\ 3\\sqrt3,\\ 3)$",
+            "$(0,\\ 6,\\ 3)$",
             "$(3\\sqrt3,\\ 0,\\ 3)$",
-            "$(0,\\ 3,\\ 3\\sqrt3)$",
-            "$(0,\\ 6,\\ 3)$"
+            "$(0,\\ 3,\\ 3\\sqrt3)$"
         ],
         "correct_option": "$(0,\\ 3\\sqrt3,\\ 3)$",
         "tags": [
@@ -2080,10 +2080,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "$\\rho=5$, $\\varphi=\\pi$",
+            "$\\rho=5$, $\\varphi=\\tfrac{\\pi}{2}$",
             "$\\rho=-5$, $\\varphi=0$",
-            "$\\rho=5$, $\\varphi=0$",
-            "$\\rho=5$, $\\varphi=\\tfrac{\\pi}{2}$"
+            "$\\rho=5$, $\\varphi=\\pi$",
+            "$\\rho=5$, $\\varphi=0$"
         ],
         "correct_option": "$\\rho=5$, $\\varphi=\\pi$",
         "tags": [
@@ -2097,10 +2097,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "Una esfera de radio $3$ con centro en el origen",
-            "Una circunferencia de radio $3$ en el plano $xy$",
             "El plano $z=3$",
-            "Un cono con vértice en el origen"
+            "Un cono con vértice en el origen",
+            "Una esfera de radio $3$ con centro en el origen",
+            "Una circunferencia de radio $3$ en el plano $xy$"
         ],
         "correct_option": "Una esfera de radio $3$ con centro en el origen",
         "tags": [
@@ -2115,9 +2115,9 @@
         "subtopic": "coordenadas polares",
         "options": [
             "Un cono con vértice en el origen que se abre hacia arriba alrededor del eje $z$",
+            "Una esfera de radio $\\tfrac{\\pi}{4}$",
             "Un plano que pasa por el origen",
-            "La recta $y=x$",
-            "Una esfera de radio $\\tfrac{\\pi}{4}$"
+            "La recta $y=x$"
         ],
         "correct_option": "Un cono con vértice en el origen que se abre hacia arriba alrededor del eje $z$",
         "tags": [
@@ -2131,9 +2131,9 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "$50$ m",
-            "$86{,}6$ m",
             "$100$ m",
+            "$86{,}6$ m",
+            "$50$ m",
             "$70{,}7$ m"
         ],
         "correct_option": "$50$ m",
@@ -2150,9 +2150,9 @@
         "subtopic": "coordenadas polares",
         "options": [
             "Tiene razón: con $\\varphi=\\tfrac\\pi2$, $z=\\rho\\cos\\varphi=0$ y la distancia al eje $z$ es $\\rho\\sin\\varphi=2$",
-            "No: con $\\varphi=\\tfrac\\pi2$ el punto está sobre el eje $z$",
             "No: en esféricas $\\rho$ siempre es mayor que $r$, así que $r$ no puede ser $2$",
-            "Solo sería cierto si $\\theta=\\tfrac\\pi2$"
+            "Solo sería cierto si $\\theta=\\tfrac\\pi2$",
+            "No: con $\\varphi=\\tfrac\\pi2$ el punto está sobre el eje $z$"
         ],
         "correct_option": "Tiene razón: con $\\varphi=\\tfrac\\pi2$, $z=\\rho\\cos\\varphi=0$ y la distancia al eje $z$ es $\\rho\\sin\\varphi=2$",
         "tags": [
@@ -2166,10 +2166,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "crecimiento y concavidad",
         "options": [
-            "Solo en $x = 3$, un mínimo",
             "En $x = 0$ y en $x = 3$",
-            "En ninguno: $f'$ es positiva, así que $f$ siempre crece",
-            "En $x = 2$, un mínimo, donde la gráfica tiene su punto más bajo"
+            "Solo en $x = 3$, un mínimo",
+            "En $x = 2$, un mínimo, donde la gráfica tiene su punto más bajo",
+            "En ninguno: $f'$ es positiva, así que $f$ siempre crece"
         ],
         "correct_option": "Solo en $x = 3$, un mínimo",
         "tags": [
@@ -2185,9 +2185,9 @@
         "subtopic": "crecimiento y concavidad",
         "options": [
             "Tiene razón: todo punto donde $f' = 0$ es un máximo o un mínimo",
+            "Se equivoca: $f'(x) = 3(x - 1)^2$ no cambia de signo en $1$; $f$ crece a los dos lados y no hay extremo",
             "Tiene razón: como $f' \\geq 0$, $f$ es cóncava hacia arriba y en $1$ hay un mínimo",
-            "Se equivoca: el extremo está en $x = 0$, donde $f$ pasa de negativa a positiva",
-            "Se equivoca: $f'(x) = 3(x - 1)^2$ no cambia de signo en $1$; $f$ crece a los dos lados y no hay extremo"
+            "Se equivoca: el extremo está en $x = 0$, donde $f$ pasa de negativa a positiva"
         ],
         "correct_option": "Se equivoca: $f'(x) = 3(x - 1)^2$ no cambia de signo en $1$; $f$ crece a los dos lados y no hay extremo",
         "tags": [
@@ -2201,10 +2201,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "crecimiento y concavidad",
         "options": [
-            "$C'(t) > 0$ y $C''(t) > 0$",
             "$C(t) > 0$ y $C'(t) < 0$",
-            "$C'(t) > 0$ y $C''(t) < 0$",
-            "$C'(t) > 0$, y de $C''(t)$ no se puede decir nada"
+            "$C'(t) > 0$ y $C''(t) > 0$",
+            "$C'(t) > 0$, y de $C''(t)$ no se puede decir nada",
+            "$C'(t) > 0$ y $C''(t) < 0$"
         ],
         "correct_option": "$C'(t) > 0$ y $C''(t) < 0$",
         "tags": [
@@ -2218,10 +2218,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "extremos y optimización",
         "options": [
+            "Se equivoca: lo que se pide es el valor de $x$, así que la respuesta es $-2$",
             "Tiene razón: $f''(-2) < 0$ garantiza que $f(-2)$ es el mayor valor de $f$",
-            "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$",
             "Tiene razón: $f(-2) = 16$ es mayor que $f(2) = -16$, el otro punto crítico",
-            "Se equivoca: lo que se pide es el valor de $x$, así que la respuesta es $-2$"
+            "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$"
         ],
         "correct_option": "Se equivoca: en $x = -2$ hay un máximo local, pero en el extremo $x = 5$, $f(5) = 65$; el máximo en $[-3, 5]$ es $65$",
         "tags": [
@@ -2236,9 +2236,9 @@
         "subtopic": "extremos y optimización",
         "options": [
             "$593$ cm$^3$",
-            "$1500$ cm$^3$",
             "$3{,}3$ cm",
-            "$178$ cm$^2$"
+            "$178$ cm$^2$",
+            "$1500$ cm$^3$"
         ],
         "correct_option": "$593$ cm$^3$",
         "tags": [
@@ -2253,10 +2253,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "movimiento y razón de cambio",
         "options": [
-            "Tiene razón: aceleración negativa significa que frena",
+            "Se equivoca: en $t = 3$ s, $v = -6$ m/s y $a = -2$ m/s$^2$ tienen el mismo signo, así que su rapidez aumenta",
             "Se equivoca: en $t = 3$ s la aceleración es $-6$ m/s$^2$, pero sí está frenando",
-            "Tiene razón: en $t = 3$ s la velocidad es $s(3) = 1$ m/s, positiva, y con aceleración negativa frena",
-            "Se equivoca: en $t = 3$ s, $v = -6$ m/s y $a = -2$ m/s$^2$ tienen el mismo signo, así que su rapidez aumenta"
+            "Tiene razón: aceleración negativa significa que frena",
+            "Tiene razón: en $t = 3$ s la velocidad es $s(3) = 1$ m/s, positiva, y con aceleración negativa frena"
         ],
         "correct_option": "Se equivoca: en $t = 3$ s, $v = -6$ m/s y $a = -2$ m/s$^2$ tienen el mismo signo, así que su rapidez aumenta",
         "tags": [
@@ -2272,8 +2272,8 @@
         "options": [
             "Entre $t = 0$ y $t = 4$ s recorre $0$ m, porque termina donde empezó",
             "Entre $t = 2$ y $t = 4$ s va frenando, porque su velocidad es negativa",
-            "Entre $t = 0$ y $t = 4$ s recorre $8$ m, aunque termina en el punto de partida",
-            "En $t = 2$ s está de vuelta en el punto de partida, porque la gráfica corta el eje"
+            "En $t = 2$ s está de vuelta en el punto de partida, porque la gráfica corta el eje",
+            "Entre $t = 0$ y $t = 4$ s recorre $8$ m, aunque termina en el punto de partida"
         ],
         "correct_option": "Entre $t = 0$ y $t = 4$ s recorre $8$ m, aunque termina en el punto de partida",
         "tags": [
@@ -2308,8 +2308,8 @@
         "options": [
             "Tiene razón: una recta tangente toca la curva en un solo punto",
             "Tiene razón: la tangente en $x = 1$ es $y = x$, con pendiente $f(1) = 1$",
-            "Se equivoca: $y = 3x - 2$ sí es la tangente; cortar la curva lejos de $x = 1$ no lo impide",
-            "Tiene razón: la tangente en $x = 1$ es $y = 3x^2(x - 1) + 1$"
+            "Tiene razón: la tangente en $x = 1$ es $y = 3x^2(x - 1) + 1$",
+            "Se equivoca: $y = 3x - 2$ sí es la tangente; cortar la curva lejos de $x = 1$ no lo impide"
         ],
         "correct_option": "Se equivoca: $y = 3x - 2$ sí es la tangente; cortar la curva lejos de $x = 1$ no lo impide",
         "tags": [
@@ -2324,9 +2324,9 @@
         "subtopic": "definición y recta tangente",
         "options": [
             "Tiene razón: toda función continua en un punto es derivable allí",
-            "Se equivoca: las pendientes laterales en $1$ son $2$ y $3$; no es derivable allí",
             "Tiene razón: la tangente es $y = x$, con pendiente $f(1) = 1$",
-            "Tiene razón: por la izquierda la pendiente es $2$, así que la tangente es $y = 2x - 1$"
+            "Tiene razón: por la izquierda la pendiente es $2$, así que la tangente es $y = 2x - 1$",
+            "Se equivoca: las pendientes laterales en $1$ son $2$ y $3$; no es derivable allí"
         ],
         "correct_option": "Se equivoca: las pendientes laterales en $1$ son $2$ y $3$; no es derivable allí",
         "tags": [
@@ -2340,10 +2340,10 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
-            "$-\\dfrac{19}{16}$",
-            "$-\\dfrac{1}{5}$",
             "$\\dfrac{19}{16}$",
-            "$-19$"
+            "$-\\dfrac{1}{5}$",
+            "$-19$",
+            "$-\\dfrac{19}{16}$"
         ],
         "correct_option": "$-\\dfrac{19}{16}$",
         "tags": [
@@ -2357,10 +2357,10 @@
         "topic": "La derivada",
         "subtopic": "reglas de derivación",
         "options": [
-            "Tiene razón: se deriva el denominador y se deja la fracción",
-            "Se equivoca: $y' = x^{-4}$",
+            "Se equivoca: como $\\dfrac{1}{x^3}=x^{-3}$, $y'=-\\dfrac{3}{x^4}$",
             "Se equivoca: $y' = 0$, porque la derivada del numerador es $0$",
-            "Se equivoca: como $\\dfrac{1}{x^3}=x^{-3}$, $y'=-\\dfrac{3}{x^4}$"
+            "Tiene razón: se deriva el denominador y se deja la fracción",
+            "Se equivoca: $y' = x^{-4}$"
         ],
         "correct_option": "Se equivoca: como $\\dfrac{1}{x^3}=x^{-3}$, $y'=-\\dfrac{3}{x^4}$",
         "tags": [
@@ -2391,10 +2391,10 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "Está bien: ya derivó el cuadrado y el seno",
             "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
-            "Se equivoca: $y' = 6\\cos(3x)$",
-            "Se equivoca: $y' = 2\\sin(3x) + \\cos(3x) + 3$"
+            "Está bien: ya derivó el cuadrado y el seno",
+            "Se equivoca: $y' = 2\\sin(3x) + \\cos(3x) + 3$",
+            "Se equivoca: $y' = 6\\cos(3x)$"
         ],
         "correct_option": "Le falta un factor $3$, la derivada de $3x$: $y' = 6\\sin(3x)\\cos(3x)$",
         "tags": [
@@ -2408,10 +2408,10 @@
         "topic": "La derivada",
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
-            "$\\dfrac{1}{2}$",
-            "$\\dfrac{1}{4}$",
             "$\\ln 4 \\approx 1{,}39$",
-            "$2$"
+            "$2$",
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{1}{4}$"
         ],
         "correct_option": "$\\dfrac{1}{2}$",
         "tags": [
@@ -2426,10 +2426,10 @@
         "topic": "La derivada",
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
-            "Tiene razón",
-            "Se equivoca: con la regla del cociente y $(\\cos x)' = \\sin x$ queda $\\dfrac{\\cos^2 x - \\sin^2 x}{\\cos^2 x}$, que en $\\dfrac{\\pi}{4}$ vale $0$",
             "Se equivoca: $(\\tan x)' = \\sec^2 x$, y con $\\dfrac{\\pi}{4} \\approx 45$ la pendiente es $\\sec^2 45 \\approx 3{,}6$",
-            "Se equivoca: $(\\tan x)' = \\sec^2 x$, que en $\\dfrac{\\pi}{4}$ vale $2$"
+            "Se equivoca: $(\\tan x)' = \\sec^2 x$, que en $\\dfrac{\\pi}{4}$ vale $2$",
+            "Tiene razón",
+            "Se equivoca: con la regla del cociente y $(\\cos x)' = \\sin x$ queda $\\dfrac{\\cos^2 x - \\sin^2 x}{\\cos^2 x}$, que en $\\dfrac{\\pi}{4}$ vale $0$"
         ],
         "correct_option": "Se equivoca: $(\\tan x)' = \\sec^2 x$, que en $\\dfrac{\\pi}{4}$ vale $2$",
         "tags": [
@@ -2444,9 +2444,9 @@
         "subtopic": "derivadas de funciones trascendentes",
         "options": [
             "Tiene razón: la derivada de $\\ln u$ es $\\dfrac{1}{u}$",
-            "Se equivoca: falta multiplicar por $(\\cos x)' = \\sin x$, así que $y' = \\tan x$",
             "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$, así que $y' = -\\tan x$",
-            "Se equivoca: $y' = \\ln(\\cos x)\\cdot(-\\sin x)$"
+            "Se equivoca: $y' = \\ln(\\cos x)\\cdot(-\\sin x)$",
+            "Se equivoca: falta multiplicar por $(\\cos x)' = \\sin x$, así que $y' = \\tan x$"
         ],
         "correct_option": "Se equivoca: falta multiplicar por $(\\cos x)' = -\\sin x$, así que $y' = -\\tan x$",
         "tags": [
@@ -2460,10 +2460,10 @@
         "topic": "La derivada",
         "subtopic": "regla de la cadena",
         "options": [
-            "$-6{,}1$ °C por minuto",
+            "$-16{,}25$ °C por minuto",
             "$-2{,}6$ °C por minuto",
             "$-6{,}5$ °C por minuto",
-            "$-16{,}25$ °C por minuto"
+            "$-6{,}1$ °C por minuto"
         ],
         "correct_option": "$-2{,}6$ °C por minuto",
         "tags": [
@@ -2477,10 +2477,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "Dominio $[-3, 3]$ y rango $[-3, 3]$",
+            "Dominio $[-3, 3]$ y rango $[1, 4]$",
             "Dominio $(-\\infty, 3]$ y rango $[1, 4]$",
             "Dominio $(-3, 3)$ y rango $(1, 4]$",
-            "Dominio $[-3, 3]$ y rango $[1, 4]$"
+            "Dominio $[-3, 3]$ y rango $[-3, 3]$"
         ],
         "correct_option": "Dominio $[-3, 3]$ y rango $[1, 4]$",
         "tags": [
@@ -2495,8 +2495,8 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "Tiene razón: si $g$ se puede calcular para todo $x$, toma todos los valores",
             "Tiene razón: el rango es el conjunto de los $x$ donde se puede calcular $g$",
+            "Tiene razón: si $g$ se puede calcular para todo $x$, toma todos los valores",
             "Se equivoca: eso dice que el dominio es $\\mathbb{R}$; como $x^2 + 1 \\geq 1$, $g$ toma los valores de $(0, 4]$",
             "Se equivoca: como $x^2 + 1 \\geq 1$, el rango es $[1, \\infty)$"
         ],
@@ -2512,10 +2512,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
-            "No es una función, porque una recta horizontal corta su gráfica tres veces",
             "Es impar y no es inyectiva",
+            "Es decreciente, porque su fórmula tiene el término $-3x$",
             "Es par, porque $f(-\\sqrt{3}) = f(\\sqrt{3}) = 0$",
-            "Es decreciente, porque su fórmula tiene el término $-3x$"
+            "No es una función, porque una recta horizontal corta su gráfica tres veces"
         ],
         "correct_option": "Es impar y no es inyectiva",
         "tags": [
@@ -2530,10 +2530,10 @@
         "topic": "Funciones",
         "subtopic": "clasificación y propiedades",
         "options": [
+            "Tiene razón, y por eso $g$ no es una función: toma el mismo valor en $1$ y en $-1$",
             "Se equivoca: un valor no basta; $g(2) = 10$ y $g(-2) = -2$, así que $g$ no es par (ni impar)",
             "Tiene razón: si $g(-a) = g(a)$ para un valor $a$, la función es par",
-            "Se equivoca: $g$ es impar, porque es $x$ por otra función y $x$ es impar",
-            "Tiene razón, y por eso $g$ no es una función: toma el mismo valor en $1$ y en $-1$"
+            "Se equivoca: $g$ es impar, porque es $x$ por otra función y $x$ es impar"
         ],
         "correct_option": "Se equivoca: un valor no basta; $g(2) = 10$ y $g(-2) = -2$, así que $g$ no es par (ni impar)",
         "tags": [
@@ -2547,10 +2547,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$5$",
             "$\\dfrac{9}{4}$",
             "$6$",
-            "$4$"
+            "$4$",
+            "$5$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -2564,10 +2564,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
+            "Tiene razón, y el dominio de $h^{-1}$ es $\\mathbb{R}$, el mismo de $h$",
             "Tiene razón: toda función tiene inversa; basta despejar $x$",
-            "Se equivoca: la inversa de $x^2$ es $\\dfrac{1}{x^2}$",
             "Se equivoca: $h(-3) = h(3) = 9$, así que $h$ no es inyectiva en $\\mathbb{R}$; restringida a $[0, \\infty)$ sí tiene inversa, $\\sqrt{x}$",
-            "Tiene razón, y el dominio de $h^{-1}$ es $\\mathbb{R}$, el mismo de $h$"
+            "Se equivoca: la inversa de $x^2$ es $\\dfrac{1}{x^2}$"
         ],
         "correct_option": "Se equivoca: $h(-3) = h(3) = 9$, así que $h$ no es inyectiva en $\\mathbb{R}$; restringida a $[0, \\infty)$ sí tiene inversa, $\\sqrt{x}$",
         "tags": [
@@ -2581,10 +2581,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "cálculo de límites",
         "options": [
-            "$\\lim\\limits_{x \\to 2} f(x) = 1$ y $f(2) = 1$",
-            "$\\lim\\limits_{x \\to 2} f(x) = 3$ y $f(2) = 1$",
             "El límite no existe, porque al sustituir $x = 2$ queda $\\dfrac{0}{0}$; y $f(2) = 1$",
-            "$\\lim\\limits_{x \\to 2} f(x) = 0$, porque el numerador vale $0$ en $x = 2$; y $f(2) = 1$"
+            "$\\lim\\limits_{x \\to 2} f(x) = 0$, porque el numerador vale $0$ en $x = 2$; y $f(2) = 1$",
+            "$\\lim\\limits_{x \\to 2} f(x) = 1$ y $f(2) = 1$",
+            "$\\lim\\limits_{x \\to 2} f(x) = 3$ y $f(2) = 1$"
         ],
         "correct_option": "$\\lim\\limits_{x \\to 2} f(x) = 3$ y $f(2) = 1$",
         "tags": [
@@ -2601,8 +2601,8 @@
         "options": [
             "Se equivoca: solo miró $x > 0$; por la izquierda $f$ se acerca a $-2$, así que el límite no existe porque los límites laterales son distintos",
             "Tiene razón: los valores de la tabla se acercan a $2$",
-            "Se equivoca: el límite es $0$, porque en $x = 0$ el numerador $2|x|$ vale $0$",
-            "Se equivoca: el límite no existe, porque al sustituir $x = 0$ en $\\dfrac{2|x|}{x}$ queda $\\dfrac{0}{0}$"
+            "Se equivoca: el límite no existe, porque al sustituir $x = 0$ en $\\dfrac{2|x|}{x}$ queda $\\dfrac{0}{0}$",
+            "Se equivoca: el límite es $0$, porque en $x = 0$ el numerador $2|x|$ vale $0$"
         ],
         "correct_option": "Se equivoca: solo miró $x > 0$; por la izquierda $f$ se acerca a $-2$, así que el límite no existe porque los límites laterales son distintos",
         "tags": [
@@ -2616,10 +2616,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "límites al infinito y asíntotas",
         "options": [
-            "Tiene razón: los dos términos crecen sin límite y se restan",
             "Se equivoca en la razón, pero no en el resultado: racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, y con grados iguales el límite es $0$",
-            "Se equivoca: racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, y como $6x \\to \\infty$ el límite es $\\infty$",
-            "Se equivoca: $\\infty - \\infty$ no es un número; racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, que tiende a $3$"
+            "Se equivoca: $\\infty - \\infty$ no es un número; racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, que tiende a $3$",
+            "Tiene razón: los dos términos crecen sin límite y se restan",
+            "Se equivoca: racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, y como $6x \\to \\infty$ el límite es $\\infty$"
         ],
         "correct_option": "Se equivoca: $\\infty - \\infty$ no es un número; racionalizando queda $\\dfrac{6x}{\\sqrt{x^2 + 6x} + x}$, que tiende a $3$",
         "tags": [
@@ -2633,10 +2633,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "límites al infinito y asíntotas",
         "options": [
-            "$y = 2$ no es asíntota, porque la gráfica la corta",
-            "La asíntota horizontal es $y = 0$, porque el numerador y el denominador tienen el mismo grado",
             "$y = 2$ es asíntota horizontal de $f$, y la gráfica la corta en $x = 2$",
-            "No tiene asíntota horizontal sino oblicua, $y = 2x + 1$, que sale de dividir el numerador entre $x$"
+            "No tiene asíntota horizontal sino oblicua, $y = 2x + 1$, que sale de dividir el numerador entre $x$",
+            "La asíntota horizontal es $y = 0$, porque el numerador y el denominador tienen el mismo grado",
+            "$y = 2$ no es asíntota, porque la gráfica la corta"
         ],
         "correct_option": "$y = 2$ es asíntota horizontal de $f$, y la gráfica la corta en $x = 2$",
         "tags": [
@@ -2652,8 +2652,8 @@
         "subtopic": "continuidad",
         "options": [
             "En $x = 1$, porque allí existe el límite",
-            "Solo en $x = 3$",
             "En $x = -2$, porque $f(-2)$ está definida (el punto lleno)",
+            "Solo en $x = 3$",
             "En los tres, porque cada trozo de la gráfica es una línea sin cortes"
         ],
         "correct_option": "Solo en $x = 3$",
@@ -2669,10 +2669,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "continuidad",
         "options": [
-            "Se equivoca: el límite existe y vale $5$, pero $f(3) = 2$; como no coinciden, hay una discontinuidad evitable",
-            "Tiene razón: si existe el límite en un punto, la función es continua allí",
             "Tiene razón: $f(3)$ está definida, así que $f$ es continua en $3$",
-            "Tiene razón: los dos trozos de $f$ son continuos, así que $f$ también"
+            "Tiene razón: los dos trozos de $f$ son continuos, así que $f$ también",
+            "Tiene razón: si existe el límite en un punto, la función es continua allí",
+            "Se equivoca: el límite existe y vale $5$, pero $f(3) = 2$; como no coinciden, hay una discontinuidad evitable"
         ],
         "correct_option": "Se equivoca: el límite existe y vale $5$, pero $f(3) = 2$; como no coinciden, hay una discontinuidad evitable",
         "tags": [
@@ -2687,8 +2687,8 @@
         "subtopic": "tasa media e instantánea",
         "options": [
             "$19{,}6$ m/s",
-            "$39{,}2$ m/s",
             "$0{,}05$ s/m",
+            "$39{,}2$ m/s",
             "$24{,}5$ m/s"
         ],
         "correct_option": "$19{,}6$ m/s",
@@ -2703,10 +2703,10 @@
         "topic": "La derivada",
         "subtopic": "tasa media e instantánea",
         "options": [
-            "$29{,}89$ m/s",
             "$29{,}4$ m/s",
-            "$44{,}1$ m/s",
-            "$0$ m/s"
+            "$29{,}89$ m/s",
+            "$0$ m/s",
+            "$44{,}1$ m/s"
         ],
         "correct_option": "$29{,}4$ m/s",
         "tags": [
@@ -2721,9 +2721,9 @@
         "subtopic": "tasa media e instantánea",
         "options": [
             "Vale $-60$ L/min: el tanque pierde $60$ L por minuto.",
-            "Vale $15$ L/min: en promedio, el tanque gana $15$ L por minuto.",
             "Vale $-15$ L/min: en promedio, el tanque pierde $15$ L por minuto.",
-            "Vale $-0{,}067$ min/L: tarda $0{,}067$ min en perder cada litro."
+            "Vale $-0{,}067$ min/L: tarda $0{,}067$ min en perder cada litro.",
+            "Vale $15$ L/min: en promedio, el tanque gana $15$ L por minuto."
         ],
         "correct_option": "Vale $-15$ L/min: en promedio, el tanque pierde $15$ L por minuto.",
         "tags": [
@@ -2737,10 +2737,10 @@
         "topic": "La derivada",
         "subtopic": "tasa media e instantánea",
         "options": [
-            "Tiene razón en parte: como en un instante no pasa tiempo, la velocidad en $t=2$ es $0$ m/s.",
             "Sí se puede: es $s(2)=8$ m/s.",
-            "Sí se puede: es la velocidad media entre $t=2$ y $t=3$, $19$ m/s.",
-            "Sí se puede: es el valor al que se acercan las velocidades medias en $[2,\\,2+h]$ cuando $h$ se acerca a $0$, y vale $12$ m/s."
+            "Tiene razón en parte: como en un instante no pasa tiempo, la velocidad en $t=2$ es $0$ m/s.",
+            "Sí se puede: es el valor al que se acercan las velocidades medias en $[2,\\,2+h]$ cuando $h$ se acerca a $0$, y vale $12$ m/s.",
+            "Sí se puede: es la velocidad media entre $t=2$ y $t=3$, $19$ m/s."
         ],
         "correct_option": "Sí se puede: es el valor al que se acercan las velocidades medias en $[2,\\,2+h]$ cuando $h$ se acerca a $0$, y vale $12$ m/s.",
         "tags": [
@@ -2754,10 +2754,10 @@
         "topic": "La derivada",
         "subtopic": "tasa media e instantánea",
         "options": [
-            "Unas $4970$ bacterias por hora",
-            "$4500$ bacterias por hora",
             "$9000$ bacterias por hora",
-            "Unas $50$ bacterias por hora"
+            "Unas $4970$ bacterias por hora",
+            "Unas $50$ bacterias por hora",
+            "$4500$ bacterias por hora"
         ],
         "correct_option": "Unas $4970$ bacterias por hora",
         "tags": [
@@ -2771,10 +2771,10 @@
         "topic": "La derivada",
         "subtopic": "tasa media e instantánea",
         "options": [
-            "La velocidad instantánea del ciclista en $t_1$",
-            "La velocidad media del ciclista entre $t_1$ y $t_2$",
+            "La posición del ciclista en el instante intermedio entre $t_1$ y $t_2$",
             "La distancia que recorrió el ciclista entre $t_1$ y $t_2$",
-            "La posición del ciclista en el instante intermedio entre $t_1$ y $t_2$"
+            "La velocidad media del ciclista entre $t_1$ y $t_2$",
+            "La velocidad instantánea del ciclista en $t_1$"
         ],
         "correct_option": "La velocidad media del ciclista entre $t_1$ y $t_2$",
         "tags": [
@@ -2805,10 +2805,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
+            "En $x=1$",
             "En $x=4$",
             "En $x=2{,}5$",
-            "En ninguno: $f'$ es una parábola que abre hacia arriba, así que $f$ solo tiene mínimo",
-            "En $x=1$"
+            "En ninguno: $f'$ es una parábola que abre hacia arriba, así que $f$ solo tiene mínimo"
         ],
         "correct_option": "En $x=1$",
         "tags": [
@@ -2822,10 +2822,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
+            "En $x=-2$ y en $x=3$",
             "En $x=3$",
             "En $x=-2$",
-            "En $x=0{,}5$",
-            "En $x=-2$ y en $x=3$"
+            "En $x=0{,}5$"
         ],
         "correct_option": "En $x=3$",
         "tags": [
@@ -2858,9 +2858,9 @@
         "subtopic": "gráfica a partir de la derivada",
         "options": [
             "Tiene razón: donde $f'$ es mínima, $f$ también lo es.",
+            "No: en $x=0$ hay un máximo de $f$, porque ahí $f'$ pasa de bajar a subir.",
             "No: el mínimo de $f$ está en $x=-2$, donde $f'$ se anula primero.",
-            "No: en $x=0$ la función $f$ está decreciendo ($f'(0)<0$) y cambia de concavidad; su mínimo local está en $x=2$.",
-            "No: en $x=0$ hay un máximo de $f$, porque ahí $f'$ pasa de bajar a subir."
+            "No: en $x=0$ la función $f$ está decreciendo ($f'(0)<0$) y cambia de concavidad; su mínimo local está en $x=2$."
         ],
         "correct_option": "No: en $x=0$ la función $f$ está decreciendo ($f'(0)<0$) y cambia de concavidad; su mínimo local está en $x=2$.",
         "tags": [
@@ -2874,10 +2874,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
-            "$f'$ es negativa en $(-\\infty,-1)$ y $(3,\\infty)$, positiva en $(-1,3)$, y tiene su punto más alto en $x=1$.",
-            "$f'$ tiene, como $f$, un máximo local en $x=-1$ y un mínimo local en $x=3$.",
             "$f'$ es negativa en $(-\\infty,1)$ y positiva en $(1,\\infty)$.",
-            "$f'$ es positiva en $(-\\infty,-1)$ y $(3,\\infty)$, negativa en $(-1,3)$, y tiene su punto más bajo en $x=1$."
+            "$f'$ tiene, como $f$, un máximo local en $x=-1$ y un mínimo local en $x=3$.",
+            "$f'$ es positiva en $(-\\infty,-1)$ y $(3,\\infty)$, negativa en $(-1,3)$, y tiene su punto más bajo en $x=1$.",
+            "$f'$ es negativa en $(-\\infty,-1)$ y $(3,\\infty)$, positiva en $(-1,3)$, y tiene su punto más alto en $x=1$."
         ],
         "correct_option": "$f'$ es positiva en $(-\\infty,-1)$ y $(3,\\infty)$, negativa en $(-1,3)$, y tiene su punto más bajo en $x=1$.",
         "tags": [
@@ -2891,10 +2891,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
-            "En $t=6$",
-            "En $t=3$",
+            "En $t=0$",
             "En $t=8$",
-            "En $t=0$"
+            "En $t=6$",
+            "En $t=3$"
         ],
         "correct_option": "En $t=6$",
         "tags": [
@@ -2908,10 +2908,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
-            "$f$ tiene un máximo local en $x=\\tfrac{\\pi}{2}$, donde $f'$ alcanza su valor máximo.",
-            "$f$ tiene un máximo local en $x=\\pi$ y es cóncava hacia abajo en $\\left(\\tfrac{\\pi}{2},\\tfrac{3\\pi}{2}\\right)$.",
+            "$f$ es negativa en $(\\pi,2\\pi)$, porque ahí $f'$ es negativa.",
             "$f$ tiene un mínimo local en $x=\\pi$, porque ahí $f'$ pasa de positiva a negativa.",
-            "$f$ es negativa en $(\\pi,2\\pi)$, porque ahí $f'$ es negativa."
+            "$f$ tiene un máximo local en $x=\\pi$ y es cóncava hacia abajo en $\\left(\\tfrac{\\pi}{2},\\tfrac{3\\pi}{2}\\right)$.",
+            "$f$ tiene un máximo local en $x=\\tfrac{\\pi}{2}$, donde $f'$ alcanza su valor máximo."
         ],
         "correct_option": "$f$ tiene un máximo local en $x=\\pi$ y es cóncava hacia abajo en $\\left(\\tfrac{\\pi}{2},\\tfrac{3\\pi}{2}\\right)$.",
         "tags": [
@@ -2925,10 +2925,10 @@
         "topic": "Entrada: álgebra",
         "subtopic": "factorización",
         "options": [
-            "$(x - 3)^2$",
             "$(x - 9)(x + 1)$",
-            "$(x - 3)(x + 3)$",
-            "$x(x - 9)$"
+            "$(x - 3)^2$",
+            "$x(x - 9)$",
+            "$(x - 3)(x + 3)$"
         ],
         "correct_option": "$(x - 3)(x + 3)$",
         "tags": [
@@ -2943,10 +2943,10 @@
         "topic": "Entrada: álgebra",
         "subtopic": "simplificar una fracción algebraica",
         "options": [
-            "$x + 2$",
-            "$x + 4$",
             "$x - 2$",
-            "$x^2 + 2$"
+            "$x^2 + 2$",
+            "$x + 4$",
+            "$x + 2$"
         ],
         "correct_option": "$x + 2$",
         "tags": [
@@ -2961,10 +2961,10 @@
         "topic": "Entrada: álgebra",
         "subtopic": "ecuación cuadrática",
         "options": [
-            "${x = 1}$ y ${x = 6}$",
-            "${x = -2}$ y ${x = -3}$",
             "${x = -1}$ y ${x = 6}$",
-            "${x = 2}$ y ${x = 3}$"
+            "${x = 2}$ y ${x = 3}$",
+            "${x = -2}$ y ${x = -3}$",
+            "${x = 1}$ y ${x = 6}$"
         ],
         "correct_option": "${x = 2}$ y ${x = 3}$",
         "tags": [
@@ -2979,10 +2979,10 @@
         "topic": "Entrada: potencias y raíces",
         "subtopic": "leyes de los exponentes",
         "options": [
-            "$x^9$",
             "$x$",
-            "$x^{-5}$",
-            "$x^5$"
+            "$x^9$",
+            "$x^5$",
+            "$x^{-5}$"
         ],
         "correct_option": "$x$",
         "tags": [
@@ -2997,9 +2997,9 @@
         "topic": "Entrada: potencias y raíces",
         "subtopic": "exponente negativo",
         "options": [
-            "$-6$",
-            "$\\frac{1}{8}$",
             "$-8$",
+            "$\\frac{1}{8}$",
+            "$-6$",
             "$\\frac{1}{6}$"
         ],
         "correct_option": "$\\frac{1}{8}$",
@@ -3015,10 +3015,10 @@
         "topic": "Entrada: potencias y raíces",
         "subtopic": "exponente fraccionario",
         "options": [
-            "$16$",
-            "$2$",
             "$\\frac{16}{3}$",
-            "$4$"
+            "$4$",
+            "$16$",
+            "$2$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -3033,9 +3033,9 @@
         "topic": "Entrada: funciones y rectas",
         "subtopic": "ecuación de la recta",
         "options": [
+            "${y = 2x + 5}$",
             "${y = 2x - 3}$",
             "${y = 5x + 2}$",
-            "${y = 2x + 5}$",
             "${y = 2x + 3}$"
         ],
         "correct_option": "${y = 2x + 3}$",
@@ -3051,10 +3051,10 @@
         "topic": "Entrada: funciones y rectas",
         "subtopic": "evaluar con una expresión",
         "options": [
-            "$a^2 + 2a + 2$",
-            "$a^2 + 2a + 1$",
             "$a^2 + 2$",
-            "$a^2 + a + 2$"
+            "$a^2 + a + 2$",
+            "$a^2 + 2a + 2$",
+            "$a^2 + 2a + 1$"
         ],
         "correct_option": "$a^2 + 2a + 2$",
         "tags": [
@@ -3069,10 +3069,10 @@
         "topic": "Entrada: funciones y rectas",
         "subtopic": "rectas perpendiculares",
         "options": [
-            "$-\\frac{1}{3}$",
             "$\\frac{1}{3}$",
             "$3$",
-            "$-3$"
+            "$-3$",
+            "$-\\frac{1}{3}$"
         ],
         "correct_option": "$-\\frac{1}{3}$",
         "tags": [
@@ -3087,10 +3087,10 @@
         "topic": "Entrada: trigonometría",
         "subtopic": "razones trigonométricas",
         "options": [
-            "$\\frac{3}{4}$",
             "$\\frac{5}{3}$",
-            "$\\frac{3}{5}$",
-            "$\\frac{4}{5}$"
+            "$\\frac{4}{5}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{3}{5}$"
         ],
         "correct_option": "$\\frac{3}{5}$",
         "tags": [
@@ -3105,10 +3105,10 @@
         "topic": "Entrada: trigonometría",
         "subtopic": "valores notables",
         "options": [
-            "$1$",
             "$\\frac{\\sqrt{3}}{2}$",
-            "$\\frac{\\sqrt{2}}{2}$",
-            "$\\frac{1}{2}$"
+            "$1$",
+            "$\\frac{1}{2}$",
+            "$\\frac{\\sqrt{2}}{2}$"
         ],
         "correct_option": "$\\frac{1}{2}$",
         "tags": [
@@ -3123,9 +3123,9 @@
         "topic": "Entrada: trigonometría",
         "subtopic": "grados y radianes",
         "options": [
+            "$\\frac{\\pi}{3}$",
             "$\\frac{2\\pi}{3}$",
             "$\\frac{3}{\\pi}$",
-            "$\\frac{\\pi}{3}$",
             "$\\frac{\\pi}{6}$"
         ],
         "correct_option": "$\\frac{\\pi}{3}$",
@@ -3141,10 +3141,10 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
-            "$x=-6$",
-            "$x=0$",
             "$x=-3$",
-            "$x=-\\tfrac{47}{16}$"
+            "$x=-6$",
+            "$x=-\\tfrac{47}{16}$",
+            "$x=0$"
         ],
         "correct_option": "$x=-6$",
         "tags": [
@@ -3158,10 +3158,10 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
-            "Cada año la población aumenta en $60$ personas.",
-            "Cada año la población crece un $105\\,\\%$.",
             "En 2020 el pueblo tenía $1260$ habitantes.",
-            "Cada año la población es un $5\\,\\%$ mayor que la del año anterior."
+            "Cada año la población aumenta en $60$ personas.",
+            "Cada año la población es un $5\\,\\%$ mayor que la del año anterior.",
+            "Cada año la población crece un $105\\,\\%$."
         ],
         "correct_option": "Cada año la población es un $5\\,\\%$ mayor que la del año anterior.",
         "tags": [
@@ -3192,9 +3192,9 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
-            "Ninguna: de $\\log_2\\big(x(x-2)\\big)=3$ sale $x(x-2)=6$.",
             "Solo $x=4$ es solución: con $x=-2$, $\\log_2(-2)$ no existe.",
             "Las dos son soluciones: ambas cumplen $x(x-2)=8$.",
+            "Ninguna: de $\\log_2\\big(x(x-2)\\big)=3$ sale $x(x-2)=6$.",
             "Ninguna: $\\log_2 x+\\log_2(x-2)=\\log_2(2x-2)$, así que $2x-2=8$ y $x=5$."
         ],
         "correct_option": "Solo $x=4$ es solución: con $x=-2$, $\\log_2(-2)$ no existe.",
@@ -3209,10 +3209,10 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
-            "$\\approx 35{,}4$ g",
-            "$\\approx 151{,}6$ g",
             "$50$ g",
-            "$\\approx 0{,}0002$ g"
+            "$\\approx 35{,}4$ g",
+            "$\\approx 0{,}0002$ g",
+            "$\\approx 151{,}6$ g"
         ],
         "correct_option": "$\\approx 35{,}4$ g",
         "tags": [
@@ -3226,9 +3226,9 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
+            "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
             "No: como $\\dfrac{\\log 2}{\\log 1{,}1}$ es $\\log\\dfrac{2}{1{,}1}$, $t\\approx 0{,}26$ años.",
             "Sí, y de sobra: en $7$ años se multiplica por $1{,}1\\cdot 7=7{,}7$.",
-            "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
             "No: $10\\,\\%$ durante $7$ años es $70\\,\\%$; para duplicarse hacen falta $10$ años."
         ],
         "correct_option": "Casi: en $7$ años se multiplica por $1{,}1^7\\approx 1{,}95$; se duplica cuando $t=\\dfrac{\\log 2}{\\log 1{,}1}\\approx 7{,}3$ años.",
@@ -3243,9 +3243,9 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
-            "La concentración de $\\text{H}^+$ de A es $2$ veces la de B.",
-            "La concentración de $\\text{H}^+$ de B es $\\tfrac53$ veces la de A.",
             "La concentración de $\\text{H}^+$ de A es $100$ veces la de B.",
+            "La concentración de $\\text{H}^+$ de B es $\\tfrac53$ veces la de A.",
+            "La concentración de $\\text{H}^+$ de A es $2$ veces la de B.",
             "La concentración de $\\text{H}^+$ de B es $100$ veces la de A."
         ],
         "correct_option": "La concentración de $\\text{H}^+$ de A es $100$ veces la de B.",
@@ -3260,10 +3260,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "$\\left(2\\sqrt3,\\ 2\\right)$",
-            "$\\left(2,\\ 2\\sqrt3\\right)$",
             "$\\left(\\tfrac12,\\ \\tfrac{\\sqrt3}{2}\\right)$",
-            "$\\left(2,\\ 4\\sqrt3\\right)$"
+            "$\\left(2,\\ 2\\sqrt3\\right)$",
+            "$\\left(2,\\ 4\\sqrt3\\right)$",
+            "$\\left(2\\sqrt3,\\ 2\\right)$"
         ],
         "correct_option": "$\\left(2,\\ 2\\sqrt3\\right)$",
         "tags": [
@@ -3278,10 +3278,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "$\\left(3\\sqrt2,\\ -\\tfrac{\\pi}{4}\\right)$",
-            "$\\left(6,\\ \\tfrac{3\\pi}{4}\\right)$",
+            "$\\left(18,\\ \\tfrac{3\\pi}{4}\\right)$",
             "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
-            "$\\left(18,\\ \\tfrac{3\\pi}{4}\\right)$"
+            "$\\left(6,\\ \\tfrac{3\\pi}{4}\\right)$",
+            "$\\left(3\\sqrt2,\\ -\\tfrac{\\pi}{4}\\right)$"
         ],
         "correct_option": "$\\left(3\\sqrt2,\\ \\tfrac{3\\pi}{4}\\right)$",
         "tags": [
@@ -3296,10 +3296,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "$\\left(2,\\ \\tfrac{13\\pi}{6}\\right)$",
             "$\\left(-2,\\ \\tfrac{7\\pi}{6}\\right)$",
+            "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$",
             "$\\left(2,\\ -\\tfrac{11\\pi}{6}\\right)$",
-            "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$"
+            "$\\left(2,\\ \\tfrac{13\\pi}{6}\\right)$"
         ],
         "correct_option": "$\\left(-2,\\ \\tfrac{\\pi}{6}\\right)$",
         "tags": [
@@ -3313,10 +3313,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "$\\left(-25\\sqrt3,\\ -25\\right)$",
+            "$\\left(-25\\sqrt3,\\ 25\\right)$",
             "$\\left(-25,\\ -25\\sqrt3\\right)$",
             "$\\left(25\\sqrt3,\\ 25\\right)$",
-            "$\\left(-25\\sqrt3,\\ 25\\right)$"
+            "$\\left(-25\\sqrt3,\\ -25\\right)$"
         ],
         "correct_option": "$\\left(-25\\sqrt3,\\ -25\\right)$",
         "tags": [
@@ -3331,10 +3331,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "Una circunferencia de centro el origen y radio $4$, porque $r$ vale como mucho $4$.",
-            "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
             "La recta $x=4$, porque $x=r\\cos\\theta$.",
-            "Una circunferencia de centro $(4,0)$ y radio $4$, porque $r$ es máximo en $\\theta=0$."
+            "Una circunferencia de centro $(4,0)$ y radio $4$, porque $r$ es máximo en $\\theta=0$.",
+            "Una circunferencia de centro el origen y radio $4$, porque $r$ vale como mucho $4$.",
+            "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$."
         ],
         "correct_option": "Una circunferencia de centro $(2,0)$ y radio $2$, porque multiplicando por $r$ queda $x^2+y^2=4x$.",
         "tags": [
@@ -3348,10 +3348,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "La recta $3x+2y=6$.",
-            "La elipse $2x^2+3y^2=6$.",
             "La recta $2x+3y=6$.",
-            "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas."
+            "Ninguna recta: en polares solo $\\theta=\\text{constante}$ da rectas.",
+            "La recta $3x+2y=6$.",
+            "La elipse $2x^2+3y^2=6$."
         ],
         "correct_option": "La recta $2x+3y=6$.",
         "tags": [
@@ -3367,8 +3367,8 @@
         "options": [
             "$3200$ km",
             "$6400$ km",
-            "$6400\\cdot\\tfrac{60}{90}\\approx4267$ km",
-            "$3200\\sqrt3\\approx5543$ km"
+            "$3200\\sqrt3\\approx5543$ km",
+            "$6400\\cdot\\tfrac{60}{90}\\approx4267$ km"
         ],
         "correct_option": "$3200\\sqrt3\\approx5543$ km",
         "tags": [
@@ -3383,10 +3383,10 @@
         "topic": "Funciones",
         "subtopic": "dominio y rango",
         "options": [
-            "$[-3,\\infty)$",
-            "$[-3,2)\\cup(2,\\infty)$",
             "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
-            "$(-3,-2)\\cup(-2,2)\\cup(2,\\infty)$"
+            "$(-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
+            "$[-3,\\infty)$",
+            "$[-3,2)\\cup(2,\\infty)$"
         ],
         "correct_option": "$[-3,-2)\\cup(-2,2)\\cup(2,\\infty)$",
         "tags": [
@@ -3401,9 +3401,9 @@
         "subtopic": "clasificación y propiedades",
         "options": [
             "Es impar y creciente en todo $\\mathbb{R}$.",
+            "No es par ni impar, porque tiene valor absoluto.",
             "Es par, porque $|x|$ es par.",
-            "Es impar, pero decrece para $x<0$, porque allí vale $-x^2$.",
-            "No es par ni impar, porque tiene valor absoluto."
+            "Es impar, pero decrece para $x<0$, porque allí vale $-x^2$."
         ],
         "correct_option": "Es impar y creciente en todo $\\mathbb{R}$.",
         "tags": [
@@ -3417,10 +3417,10 @@
         "topic": "Funciones",
         "subtopic": "transformaciones de gráficas",
         "options": [
-            "Pasa a $(-2,\\ -7)$ y se vuelve un mínimo.",
-            "Pasa a $(4,\\ -10)$ y se vuelve un mínimo.",
             "Pasa a $(4,\\ -7)$ y sigue siendo un máximo.",
-            "Pasa a $(4,\\ -7)$ y se vuelve un mínimo."
+            "Pasa a $(4,\\ -10)$ y se vuelve un mínimo.",
+            "Pasa a $(4,\\ -7)$ y se vuelve un mínimo.",
+            "Pasa a $(-2,\\ -7)$ y se vuelve un mínimo."
         ],
         "correct_option": "Pasa a $(4,\\ -7)$ y se vuelve un mínimo.",
         "tags": [
@@ -3434,10 +3434,10 @@
         "topic": "Funciones",
         "subtopic": "composición e inversa",
         "options": [
-            "$f^{-1}(x)=\\dfrac{x-3}{2x+1}$, para $x\\ne-\\tfrac12$",
-            "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
             "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne3$",
-            "$f^{-1}(x)=\\dfrac{3x-1}{x+2}$, para $x\\ne-2$"
+            "$f^{-1}(x)=\\dfrac{3x-1}{x+2}$, para $x\\ne-2$",
+            "$f^{-1}(x)=\\dfrac{x-3}{2x+1}$, para $x\\ne-\\tfrac12$",
+            "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$"
         ],
         "correct_option": "$f^{-1}(x)=\\dfrac{3x+1}{x-2}$, para $x\\ne2$",
         "tags": [
@@ -3451,10 +3451,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "sucesiones y aproximación",
         "options": [
-            "$a_n=3\\cdot 4^{\\,n-1}$",
             "$a_n=4n-1$",
+            "$a_n=n+4$",
             "$a_n=4n+3$",
-            "$a_n=n+4$"
+            "$a_n=3\\cdot 4^{\\,n-1}$"
         ],
         "correct_option": "$a_n=4n-1$",
         "tags": [
@@ -3485,10 +3485,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "sucesiones y aproximación",
         "options": [
-            "$\\approx 0{,}156$ m",
+            "$6$ m",
             "$\\approx 0{,}259$ m",
-            "$\\approx 0{,}020$ m",
-            "$6$ m"
+            "$\\approx 0{,}156$ m",
+            "$\\approx 0{,}020$ m"
         ],
         "correct_option": "$\\approx 0{,}156$ m",
         "tags": [
@@ -3503,8 +3503,8 @@
         "subtopic": "sucesiones y aproximación",
         "options": [
             "Son iguales, porque $0{,}999\\ldots$ se redondea a $1$.",
-            "Son iguales: $0{,}9;\\ 0{,}99;\\ 0{,}999;\\ \\dots$ tiende a $1$, y $0{,}999\\ldots$ es ese límite; su distancia a $1$ es menor que cualquier número positivo, así que es $0$.",
             "Tiene razón: la diferencia con $1$ es $0{,}000\\ldots 1$.",
+            "Son iguales: $0{,}9;\\ 0{,}99;\\ 0{,}999;\\ \\dots$ tiende a $1$, y $0{,}999\\ldots$ es ese límite; su distancia a $1$ es menor que cualquier número positivo, así que es $0$.",
             "Tiene razón: $0{,}999\\ldots$ es el número real más grande que es menor que $1$."
         ],
         "correct_option": "Son iguales: $0{,}9;\\ 0{,}99;\\ 0{,}999;\\ \\dots$ tiende a $1$, y $0{,}999\\ldots$ es ese límite; su distancia a $1$ es menor que cualquier número positivo, así que es $0$.",
@@ -3519,10 +3519,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "sucesiones y aproximación",
         "options": [
-            "Tiene razón: una sucesión que alterna de signo nunca tiene límite.",
+            "No tiene razón: tiende a $0$, porque aunque alterna de signo, su distancia a $0$, $\\tfrac1n$, se hace tan pequeña como se quiera.",
             "No tiene razón: tiende a $1$ y a $-1$ a la vez, uno por cada signo.",
             "No tiene razón: tiende a $0$, porque para $n$ muy grande sus términos valen $0$.",
-            "No tiene razón: tiende a $0$, porque aunque alterna de signo, su distancia a $0$, $\\tfrac1n$, se hace tan pequeña como se quiera."
+            "Tiene razón: una sucesión que alterna de signo nunca tiene límite."
         ],
         "correct_option": "No tiene razón: tiende a $0$, porque aunque alterna de signo, su distancia a $0$, $\\tfrac1n$, se hace tan pequeña como se quiera.",
         "tags": [
@@ -3536,10 +3536,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "sucesiones y aproximación",
         "options": [
+            "Desde ninguno: los términos nunca llegan a $3$.",
             "Desde $n=32$",
             "Desde $n=1000$",
-            "Desde $n=31$",
-            "Desde ninguno: los términos nunca llegan a $3$."
+            "Desde $n=31$"
         ],
         "correct_option": "Desde $n=32$",
         "tags": [
@@ -3554,8 +3554,8 @@
         "subtopic": "error y precisión",
         "options": [
             "$0{,}04$ m y $1{,}6\\,\\%$",
-            "$0{,}04$ m y $0{,}04\\,\\%$",
             "$0{,}04$ m y $0{,}016\\,\\%$",
+            "$0{,}04$ m y $0{,}04\\,\\%$",
             "$0{,}04$ m y $16\\,\\%$"
         ],
         "correct_option": "$0{,}04$ m y $1{,}6\\,\\%$",
@@ -3570,9 +3570,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "A es exacta, porque sus medidas casi no cambian.",
-            "B es más precisa, porque su promedio queda más cerca del valor real.",
             "Ninguna es exacta: para serlo, alguna medida tendría que dar $9{,}78$ justo.",
+            "B es más precisa, porque su promedio queda más cerca del valor real.",
+            "A es exacta, porque sus medidas casi no cambian.",
             "A es precisa pero no exacta; B se acerca más al valor real en promedio, pero es poco precisa."
         ],
         "correct_option": "A es precisa pero no exacta; B se acerca más al valor real en promedio, pero es poco precisa.",
@@ -3587,9 +3587,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "$12{,}3\\le\\ell\\le12{,}5$",
             "$12{,}35\\le\\ell<12{,}45$",
             "$12{,}4\\le\\ell<12{,}5$",
+            "$12{,}3\\le\\ell\\le12{,}5$",
             "$\\ell=12{,}4$ exactamente"
         ],
         "correct_option": "$12{,}35\\le\\ell<12{,}45$",
@@ -3604,8 +3604,8 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "$0{,}01$ cm²",
             "$0{,}2$ cm²",
+            "$0{,}01$ cm²",
             "$1{,}31$ cm²",
             "$1{,}29$ cm²"
         ],
@@ -3621,10 +3621,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "El contenido pesa $7\\pm0$ g: los errores iguales se cancelan.",
-            "El contenido pesa $7\\pm4$ g: en una resta las cotas se suman, y el error relativo pasa de menos del $2\\,\\%$ a más del $50\\,\\%$.",
+            "El contenido pesa $7\\pm4$ g, y su error relativo sigue por debajo del $2\\,\\%$.",
             "El contenido pesa $7\\pm2$ g: el resultado conserva el error de cada medida.",
-            "El contenido pesa $7\\pm4$ g, y su error relativo sigue por debajo del $2\\,\\%$."
+            "El contenido pesa $7\\pm4$ g: en una resta las cotas se suman, y el error relativo pasa de menos del $2\\,\\%$ a más del $50\\,\\%$.",
+            "El contenido pesa $7\\pm0$ g: los errores iguales se cancelan."
         ],
         "correct_option": "El contenido pesa $7\\pm4$ g: en una resta las cotas se suman, y el error relativo pasa de menos del $2\\,\\%$ a más del $50\\,\\%$.",
         "tags": [
@@ -3638,9 +3638,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "$7$",
             "$6$",
             "$100$",
+            "$7$",
             "$2$"
         ],
         "correct_option": "$7$",
@@ -3655,10 +3655,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "$31{,}4159265$ cm: la calculadora no se equivoca.",
-            "$31{,}42$ cm: $\\pi$ se conoce con muchas cifras.",
             "$31{,}4$ cm: la medida trae un error de hasta $0{,}05$ cm, que en el perímetro llega a unos $0{,}16$ cm.",
-            "$30$ cm: con una medida hecha a mano hay que redondear a las decenas."
+            "$30$ cm: con una medida hecha a mano hay que redondear a las decenas.",
+            "$31{,}42$ cm: $\\pi$ se conoce con muchas cifras.",
+            "$31{,}4159265$ cm: la calculadora no se equivoca."
         ],
         "correct_option": "$31{,}4$ cm: la medida trae un error de hasta $0{,}05$ cm, que en el perímetro llega a unos $0{,}16$ cm.",
         "tags": [
@@ -3673,9 +3673,9 @@
         "subtopic": "cálculo de límites",
         "options": [
             "No existe, porque da $\\tfrac00$.",
-            "$\\tfrac14$",
             "$0$",
-            "$\\tfrac12$"
+            "$\\tfrac12$",
+            "$\\tfrac14$"
         ],
         "correct_option": "$\\tfrac14$",
         "tags": [
@@ -3689,10 +3689,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "límites al infinito y asíntotas",
         "options": [
-            "Vertical $x=3$ y horizontal $y=1$.",
+            "Vertical $x=3$ y oblicua $y=x+3$.",
             "Verticales $x=3$ y $x=-3$, y horizontal $y=1$.",
-            "Vertical $x=3$ y horizontal $y=0$.",
-            "Vertical $x=3$ y oblicua $y=x+3$."
+            "Vertical $x=3$ y horizontal $y=1$.",
+            "Vertical $x=3$ y horizontal $y=0$."
         ],
         "correct_option": "Vertical $x=3$ y horizontal $y=1$.",
         "tags": [
@@ -3706,10 +3706,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "continuidad",
         "options": [
-            "$a=6$",
-            "Para ningún $a$: un trozo es una recta y el otro una parábola.",
             "Para cualquier $a$: cada trozo es continuo.",
-            "$a=2$"
+            "Para ningún $a$: un trozo es una recta y el otro una parábola.",
+            "$a=2$",
+            "$a=6$"
         ],
         "correct_option": "$a=2$",
         "tags": [
@@ -3723,10 +3723,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "sistemas numéricos",
         "options": [
-            "$\\sqrt{50}$",
             "$\\sqrt{49}$",
             "$0{,}\\overline{3}$",
-            "$-\\frac{7}{3}$"
+            "$-\\frac{7}{3}$",
+            "$\\sqrt{50}$"
         ],
         "correct_option": "$\\sqrt{50}$",
         "tags": [
@@ -3740,9 +3740,9 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "sistemas numéricos",
         "options": [
-            "Solo a $\\mathbb{Q}$, porque está escrito como fracción",
             "$\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
             "$\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
+            "Solo a $\\mathbb{Q}$, porque está escrito como fracción",
             "Solo a $\\mathbb{R}$"
         ],
         "correct_option": "$\\mathbb{Z}$, $\\mathbb{Q}$ y $\\mathbb{R}$",
@@ -3757,10 +3757,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "sistemas numéricos",
         "options": [
-            "$\\frac{9}{20}$",
-            "$\\frac{1}{2}$",
             "$\\frac{5}{11}$",
-            "$\\frac{41}{90}$"
+            "$\\frac{41}{90}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{9}{20}$"
         ],
         "correct_option": "$\\frac{5}{11}$",
         "tags": [
@@ -3774,10 +3774,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "sistemas numéricos",
         "options": [
+            "Es falso: $\\sqrt{2}+(-\\sqrt{2})=0$, que es racional",
             "Es verdadero: la suma conserva los decimales infinitos no periódicos",
-            "Es falso: $\\sqrt{2}+\\sqrt{3}$ es racional",
             "Es verdadero solo para raíces cuadradas",
-            "Es falso: $\\sqrt{2}+(-\\sqrt{2})=0$, que es racional"
+            "Es falso: $\\sqrt{2}+\\sqrt{3}$ es racional"
         ],
         "correct_option": "Es falso: $\\sqrt{2}+(-\\sqrt{2})=0$, que es racional",
         "tags": [
@@ -3791,10 +3791,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "intervalos",
         "options": [
-            "$[-3,2)$",
-            "$(-3,2]$",
             "$(-3,2)$",
-            "$[-3,2]$"
+            "$[-3,2)$",
+            "$[-3,2]$",
+            "$(-3,2]$"
         ],
         "correct_option": "$[-3,2)$",
         "tags": [
@@ -3810,8 +3810,8 @@
         "options": [
             "$(-1,3]$",
             "$(-\\infty,5)$",
-            "$(-\\infty,3]$",
-            "$(-\\infty,5]$"
+            "$(-\\infty,5]$",
+            "$(-\\infty,3]$"
         ],
         "correct_option": "$(-\\infty,5)$",
         "tags": [
@@ -3828,8 +3828,8 @@
         "options": [
             "$[3,7]$; no, porque no llega a $8$ °C",
             "$[2,8]$; sí, porque coincide",
-            "$[3,7]$; sí, porque está dentro de $[2,8]$",
-            "$(3,7)$; no, porque excluye los extremos"
+            "$(3,7)$; no, porque excluye los extremos",
+            "$[3,7]$; sí, porque está dentro de $[2,8]$"
         ],
         "correct_option": "$[3,7]$; sí, porque está dentro de $[2,8]$",
         "tags": [
@@ -3845,9 +3845,9 @@
         "subtopic": "intervalos",
         "options": [
             "Tiene razón: la intersección es vacía",
-            "La intersección es $[2,9]$",
+            "La intersección es $\\{5\\}$: los dos intervalos incluyen el $5$",
             "La intersección es $(5,5)$",
-            "La intersección es $\\{5\\}$: los dos intervalos incluyen el $5$"
+            "La intersección es $[2,9]$"
         ],
         "correct_option": "La intersección es $\\{5\\}$: los dos intervalos incluyen el $5$",
         "tags": [
@@ -3863,8 +3863,8 @@
         "options": [
             "$2$ unidades a la izquierda y $3$ hacia abajo",
             "$2$ unidades a la derecha y $3$ hacia abajo",
-            "$2$ unidades a la izquierda y $3$ hacia arriba",
-            "$3$ unidades a la izquierda y $2$ hacia abajo"
+            "$3$ unidades a la izquierda y $2$ hacia abajo",
+            "$2$ unidades a la izquierda y $3$ hacia arriba"
         ],
         "correct_option": "$2$ unidades a la izquierda y $3$ hacia abajo",
         "tags": [
@@ -3878,9 +3878,9 @@
         "topic": "Funciones",
         "subtopic": "transformaciones de gráficas",
         "options": [
-            "$(4,1)$",
-            "$(-4,1)$",
             "$(-4,-3)$",
+            "$(-4,1)$",
+            "$(4,1)$",
             "$(-4,-1)$"
         ],
         "correct_option": "$(-4,1)$",
@@ -3895,9 +3895,9 @@
         "topic": "Funciones",
         "subtopic": "transformaciones de gráficas",
         "options": [
-            "$2h(x+3)$",
-            "$h(2x-3)$",
             "$2h(x-3)$",
+            "$h(2x-3)$",
+            "$2h(x+3)$",
             "$2h(x)-3$"
         ],
         "correct_option": "$2h(x-3)$",
@@ -3914,9 +3914,9 @@
         "subtopic": "transformaciones de gráficas",
         "options": [
             "Tiene razón: el punto $(a,b)$ pasa a $(2a,b)$",
-            "La estira verticalmente al doble",
+            "La comprime a la mitad: el punto $(a,b)$ de $f$ pasa a $\\left(\\frac{a}{2},b\\right)$",
             "La desplaza $2$ unidades a la izquierda",
-            "La comprime a la mitad: el punto $(a,b)$ de $f$ pasa a $\\left(\\frac{a}{2},b\\right)$"
+            "La estira verticalmente al doble"
         ],
         "correct_option": "La comprime a la mitad: el punto $(a,b)$ de $f$ pasa a $\\left(\\frac{a}{2},b\\right)$",
         "tags": [
@@ -3931,9 +3931,9 @@
         "subtopic": "exponencial y logarítmica",
         "options": [
             "$x=10$",
-            "$x=7$",
+            "$x=3$",
             "$x=9$",
-            "$x=3$"
+            "$x=7$"
         ],
         "correct_option": "$x=10$",
         "tags": [
@@ -3964,10 +3964,10 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
-            "$4\\,000$",
+            "$6\\,000$",
             "$2\\,000$",
-            "$8\\,000$",
-            "$6\\,000$"
+            "$4\\,000$",
+            "$8\\,000$"
         ],
         "correct_option": "$8\\,000$",
         "tags": [
@@ -3981,9 +3981,9 @@
         "topic": "Funciones",
         "subtopic": "exponencial y logarítmica",
         "options": [
+            "Ninguno: es una propiedad de los logaritmos",
             "$a=b=0$: los dos lados valen $0$",
             "$a=b=10$: los dos lados valen $2$",
-            "Ninguno: es una propiedad de los logaritmos",
             "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$"
         ],
         "correct_option": "$a=b=1$: $\\log2\\neq\\log1+\\log1=0$",
@@ -3998,10 +3998,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
+            "$\\left(3,3\\sqrt{3}\\right)$",
             "$(0,6)$",
             "$(6,0)$",
-            "$(0,-6)$",
-            "$\\left(3,3\\sqrt{3}\\right)$"
+            "$(0,-6)$"
         ],
         "correct_option": "$(0,6)$",
         "tags": [
@@ -4015,10 +4015,10 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "$\\left(2,-\\frac{\\pi}{3}\\right)$",
-            "$\\left(2,\\frac{5\\pi}{3}\\right)$",
+            "$\\left(4,\\frac{5\\pi}{3}\\right)$",
             "$\\left(2,\\frac{2\\pi}{3}\\right)$",
-            "$\\left(4,\\frac{5\\pi}{3}\\right)$"
+            "$\\left(2,-\\frac{\\pi}{3}\\right)$",
+            "$\\left(2,\\frac{5\\pi}{3}\\right)$"
         ],
         "correct_option": "$\\left(2,\\frac{5\\pi}{3}\\right)$",
         "tags": [
@@ -4032,9 +4032,9 @@
         "topic": "Funciones",
         "subtopic": "coordenadas polares",
         "options": [
-            "La recta $x=5$",
             "La recta que pasa por el origen con ángulo de $5$ rad",
             "La circunferencia de centro en el origen y radio $5$",
+            "La recta $x=5$",
             "Una espiral"
         ],
         "correct_option": "La circunferencia de centro en el origen y radio $5$",
@@ -4066,10 +4066,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "sucesiones y aproximación",
         "options": [
+            "$\\frac{36}{7}$",
             "$\\frac{25}{6}$",
             "$\\frac{16}{5}$",
-            "$5$",
-            "$\\frac{36}{7}$"
+            "$5$"
         ],
         "correct_option": "$\\frac{25}{6}$",
         "tags": [
@@ -4083,10 +4083,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "sucesiones y aproximación",
         "options": [
-            "$2$",
+            "Crece sin límite",
             "$5$",
-            "$7$",
-            "Crece sin límite"
+            "$2$",
+            "$7$"
         ],
         "correct_option": "$5$",
         "tags": [
@@ -4100,10 +4100,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "sucesiones y aproximación",
         "options": [
+            "$a_n=200\\,000\\cdot1{,}25^n$",
             "$a_n=50\\,000+200\\,000n$",
             "$a_n=250\\,000n$",
-            "$a_n=200\\,000+50\\,000n$",
-            "$a_n=200\\,000\\cdot1{,}25^n$"
+            "$a_n=200\\,000+50\\,000n$"
         ],
         "correct_option": "$a_n=200\\,000+50\\,000n$",
         "tags": [
@@ -4117,10 +4117,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "sucesiones y aproximación",
         "options": [
-            "Tiene razón: tiende a $0$",
-            "Tiende a $1$, porque los términos pares valen $1$",
             "Tiende a $-1$, porque empieza en $-1$",
-            "No tiende a ningún número: alterna entre $-1$ y $1$ sin acercarse a un valor"
+            "No tiende a ningún número: alterna entre $-1$ y $1$ sin acercarse a un valor",
+            "Tiene razón: tiende a $0$",
+            "Tiende a $1$, porque los términos pares valen $1$"
         ],
         "correct_option": "No tiende a ningún número: alterna entre $-1$ y $1$ sin acercarse a un valor",
         "tags": [
@@ -4134,10 +4134,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "$1\\,\\%$",
             "$0{,}5\\,\\%$",
-            "$0{,}01\\,\\%$",
-            "$99\\,\\%$"
+            "$1\\,\\%$",
+            "$99\\,\\%$",
+            "$0{,}01\\,\\%$"
         ],
         "correct_option": "$1\\,\\%$",
         "tags": [
@@ -4151,10 +4151,10 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "$\\pm0{,}1$ cm",
+            "$\\pm1$ cm",
             "$\\pm0{,}05$ cm",
-            "$\\pm0{,}5$ cm",
-            "$\\pm1$ cm"
+            "$\\pm0{,}1$ cm",
+            "$\\pm0{,}5$ cm"
         ],
         "correct_option": "$\\pm0{,}05$ cm",
         "tags": [
@@ -4168,8 +4168,8 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "$\\approx0{,}0016$ cm",
             "$\\approx0{,}22$ cm",
+            "$\\approx0{,}0016$ cm",
             "$\\approx0{,}11$ cm",
             "$\\approx0{,}06$ cm"
         ],
@@ -4185,9 +4185,9 @@
         "topic": "Límites y continuidad",
         "subtopic": "error y precisión",
         "options": [
-            "Tiene razón: el error absoluto es el mismo",
             "$B$ es más precisa, porque su valor es más pequeño",
             "No se pueden comparar, porque miden cosas distintas",
+            "Tiene razón: el error absoluto es el mismo",
             "$A$ es más precisa: su error relativo es $1\\,\\%$ y el de $B$, $20\\,\\%$"
         ],
         "correct_option": "$A$ es más precisa: su error relativo es $1\\,\\%$ y el de $B$, $20\\,\\%$",
@@ -4203,8 +4203,8 @@
         "subtopic": "gráfica a partir de la derivada",
         "options": [
             "$(-\\infty,3)$",
-            "$(3,\\infty)$",
             "$(-\\infty,-3)$",
+            "$(3,\\infty)$",
             "$(-\\infty,6)$"
         ],
         "correct_option": "$(-\\infty,3)$",
@@ -4219,10 +4219,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
-            "Un máximo local",
+            "Nada especial, porque $f'(2)\\neq0$",
             "Un mínimo local",
             "Un punto de inflexión sin extremo",
-            "Nada especial, porque $f'(2)\\neq0$"
+            "Un máximo local"
         ],
         "correct_option": "Un mínimo local",
         "tags": [
@@ -4236,10 +4236,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
-            "En $x=12$",
-            "En $x=-2$",
             "En $x=2$",
-            "En $x=6$"
+            "En $x=12$",
+            "En $x=6$",
+            "En $x=-2$"
         ],
         "correct_option": "En $x=2$",
         "tags": [
@@ -4253,10 +4253,10 @@
         "topic": "Aplicaciones de la derivada",
         "subtopic": "gráfica a partir de la derivada",
         "options": [
-            "Tiene razón: $f'(0)=0$ indica inflexión",
             "Hay un máximo local: $f'$ pasa de positiva a negativa",
-            "No hay extremo: $f'$ no cambia de signo en $x=0$",
-            "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva"
+            "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva",
+            "Tiene razón: $f'(0)=0$ indica inflexión",
+            "No hay extremo: $f'$ no cambia de signo en $x=0$"
         ],
         "correct_option": "En $x=0$ hay un mínimo local: $f'$ pasa de negativa a positiva",
         "tags": [
@@ -4270,10 +4270,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "sistemas numéricos",
         "options": [
-            "Racional; racional; irracional.",
+            "Racional; racional; racional.",
             "Irracional; racional; irracional.",
-            "Racional; irracional; irracional.",
-            "Racional; racional; racional."
+            "Racional; racional; irracional.",
+            "Racional; irracional; irracional."
         ],
         "correct_option": "Racional; racional; irracional.",
         "tags": [
@@ -4287,9 +4287,9 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "sistemas numéricos",
         "options": [
+            "$\\sqrt{121}$ es racional.",
             "$\\pi$ es irracional aunque pueda aproximarse por $3{,}14$.",
             "Todo número real es racional.",
-            "$\\sqrt{121}$ es racional.",
             "$0{,}\\overline{3}$ es racional."
         ],
         "correct_option": "Todo número real es racional.",
@@ -4305,9 +4305,9 @@
         "subtopic": "sistemas numéricos",
         "options": [
             "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{I}$.",
-            "$\\mathbb{N};\\ \\mathbb{N};\\ \\mathbb{N}$.",
             "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{Q}$.",
-            "$\\mathbb{I};\\ \\mathbb{Q};\\ \\mathbb{Q}$."
+            "$\\mathbb{I};\\ \\mathbb{Q};\\ \\mathbb{Q}$.",
+            "$\\mathbb{N};\\ \\mathbb{N};\\ \\mathbb{N}$."
         ],
         "correct_option": "$\\mathbb{N};\\ \\mathbb{Q};\\ \\mathbb{Q}$.",
         "tags": [
@@ -4321,10 +4321,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "sistemas numéricos",
         "options": [
-            "$\\sqrt{144}$ queda fuera de $\\mathbb{Q}$ porque está escrito con una raíz.",
+            "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$.",
             "$0{,}\\overline{81}$ queda fuera de $\\mathbb{Q}$ porque tiene infinitas cifras.",
-            "$\\pi$ está en $\\mathbb{Q}$ porque se aproxima por $3{,}14$.",
-            "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$."
+            "$\\sqrt{144}$ queda fuera de $\\mathbb{Q}$ porque está escrito con una raíz.",
+            "$\\pi$ está en $\\mathbb{Q}$ porque se aproxima por $3{,}14$."
         ],
         "correct_option": "Si un número está en $\\mathbb{Q}$, también está en $\\mathbb{R}$.",
         "tags": [
@@ -4339,9 +4339,9 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "sistemas numéricos",
         "options": [
-            "Ambos son racionales, aunque el decimal periódico no es entero.",
-            "Solo el decimal es racional; $\\sqrt{225}$ es irracional.",
             "Solo la raíz es racional; el decimal periódico es irracional.",
+            "Solo el decimal es racional; $\\sqrt{225}$ es irracional.",
+            "Ambos son racionales, aunque el decimal periódico no es entero.",
             "Ambos son naturales, porque todo racional pertenece a $\\mathbb{N}$."
         ],
         "correct_option": "Ambos son racionales, aunque el decimal periódico no es entero.",
@@ -4356,10 +4356,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "sistemas numéricos",
         "options": [
-            "El error es que $\\dfrac{22}{7}$ es irracional, pues su decimal infinito es periódico.",
+            "La conclusión es válida porque todo real pertenece a $\\mathbb{Q}$.",
             "$\\dfrac{22}{7}$ es racional y aproxima a $\\pi$, pero no es exactamente $\\pi$; este sigue siendo irracional.",
             "El argumento es válido: ser aproximadamente $\\dfrac{22}{7}$ hace racional a $\\pi$.",
-            "La conclusión es válida porque todo real pertenece a $\\mathbb{Q}$."
+            "El error es que $\\dfrac{22}{7}$ es irracional, pues su decimal infinito es periódico."
         ],
         "correct_option": "$\\dfrac{22}{7}$ es racional y aproxima a $\\pi$, pero no es exactamente $\\pi$; este sigue siendo irracional.",
         "tags": [
@@ -4373,10 +4373,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "intervalos",
         "options": [
-            "$(6,-4]$",
-            "$(0,10]$",
+            "$[-4,6)$",
             "$(-4,6]$",
-            "$[-4,6)$"
+            "$(6,-4]$",
+            "$(0,10]$"
         ],
         "correct_option": "$(-4,6]$",
         "tags": [
@@ -4391,9 +4391,9 @@
         "subtopic": "intervalos",
         "options": [
             "$(-2,5]$",
-            "$[5,-2)$",
+            "$[-2,5)$",
             "$[-200,500)$",
-            "$[-2,5)$"
+            "$[5,-2)$"
         ],
         "correct_option": "$[-2,5)$",
         "tags": [
@@ -4408,9 +4408,9 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "intervalos",
         "options": [
+            "$(-\\infty,\\infty)$",
             "$[-3,8)$",
             "$(-3,8]$",
-            "$(-\\infty,\\infty)$",
             "$[8,-3)$"
         ],
         "correct_option": "$[-3,8)$",
@@ -4425,10 +4425,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "intervalos",
         "options": [
-            "$[7,1)$",
-            "$[1,7)$",
             "$(1,7]$",
-            "$(-\\infty,\\infty)$"
+            "$[7,1)$",
+            "$(-\\infty,\\infty)$",
+            "$[1,7)$"
         ],
         "correct_option": "$[1,7)$",
         "tags": [
@@ -4443,10 +4443,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "intervalos",
         "options": [
-            "$[-\\infty,-5]\\cup(2,\\infty]$",
-            "$\\varnothing$",
             "$(-\\infty,-5]\\cup(2,\\infty)$",
-            "$(-\\infty,-5)\\cup[2,\\infty)$"
+            "$\\varnothing$",
+            "$(-\\infty,-5)\\cup[2,\\infty)$",
+            "$[-\\infty,-5]\\cup(2,\\infty]$"
         ],
         "correct_option": "$(-\\infty,-5]\\cup(2,\\infty)$",
         "tags": [
@@ -4461,10 +4461,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "intervalos",
         "options": [
-            "$(-6,10)$",
             "$(0,4)$",
+            "$[0,4]$",
             "$[4,0]$",
-            "$[0,4]$"
+            "$(-6,10)$"
         ],
         "correct_option": "$[0,4]$",
         "tags": [
@@ -4478,10 +4478,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "intervalos",
         "options": [
-            "$(3,\\infty)$",
-            "$[3,\\infty)$",
+            "$[-2,\\infty)$",
             "$(3,\\infty]$",
-            "$[-2,\\infty)$"
+            "$(3,\\infty)$",
+            "$[3,\\infty)$"
         ],
         "correct_option": "$(3,\\infty)$",
         "tags": [
@@ -4495,8 +4495,8 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "valor absoluto",
         "options": [
-            "$\\{-4,4\\}$",
             "$\\{-1,7\\}$",
+            "$\\{-4,4\\}$",
             "$\\{7\\}$",
             "$\\{1\\}$"
         ],
@@ -4513,9 +4513,9 @@
         "subtopic": "valor absoluto",
         "options": [
             "$\\{2\\}$",
-            "$\\{-6,6\\}$",
+            "$\\{10\\}$",
             "$\\{-2,10\\}$",
-            "$\\{10\\}$"
+            "$\\{-6,6\\}$"
         ],
         "correct_option": "$\\{-2,10\\}$",
         "tags": [
@@ -4530,8 +4530,8 @@
         "subtopic": "valor absoluto",
         "options": [
             "$A=\\{4\\}$; $B=\\varnothing$.",
-            "$A=\\{-2,4\\}$; $B=\\{-6,2\\}$.",
             "$A=\\{2\\}$; $B=\\varnothing$.",
+            "$A=\\{-2,4\\}$; $B=\\{-6,2\\}$.",
             "$A=\\{-2,4\\}$; $B=\\varnothing$."
         ],
         "correct_option": "$A=\\{-2,4\\}$; $B=\\varnothing$.",
@@ -4548,9 +4548,9 @@
         "subtopic": "valor absoluto",
         "options": [
             "$[14,22]$",
-            "$(-\\infty,14]\\cup[22,\\infty)$",
+            "$[-4,4]$",
             "$(-\\infty,-14]$",
-            "$[-4,4]$"
+            "$(-\\infty,14]\\cup[22,\\infty)$"
         ],
         "correct_option": "$[14,22]$",
         "tags": [
@@ -4565,10 +4565,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "valor absoluto",
         "options": [
-            "$[197;\\ 203]$",
             "$[19{,}7;\\ 20{,}3]$",
+            "$(-\\infty;\\ -19{,}7]$",
             "$(-\\infty;\\ 19{,}7]\\cup[20{,}3;\\ \\infty)$",
-            "$(-\\infty;\\ -19{,}7]$"
+            "$[197;\\ 203]$"
         ],
         "correct_option": "$[19{,}7;\\ 20{,}3]$",
         "tags": [
@@ -4582,10 +4582,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "valor absoluto",
         "options": [
-            "$(-1,5)$; $(-3,7)$.",
-            "$(-\\infty,1)$; $(3,\\infty)$.",
+            "$(-\\infty,-1)\\cup(5,\\infty)$; $(-\\infty,-3)\\cup(7,\\infty)$.",
             "$(-1,5)$; $(-\\infty,-3)\\cup(7,\\infty)$.",
-            "$(-\\infty,-1)\\cup(5,\\infty)$; $(-\\infty,-3)\\cup(7,\\infty)$."
+            "$(-\\infty,1)$; $(3,\\infty)$.",
+            "$(-1,5)$; $(-3,7)$."
         ],
         "correct_option": "$(-1,5)$; $(-\\infty,-3)\\cup(7,\\infty)$.",
         "tags": [
@@ -4599,9 +4599,9 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "valor absoluto",
         "options": [
-            "$\\{7\\}$",
             "$\\{-1\\}$",
             "$\\{-3,3\\}$",
+            "$\\{7\\}$",
             "$\\{1,7\\}$"
         ],
         "correct_option": "$\\{1,7\\}$",
@@ -4616,10 +4616,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "valor absoluto",
         "options": [
-            "$\\{4,8\\}$; $\\varnothing$.",
             "$\\{8\\}$; $\\varnothing$.",
-            "$\\{4,8\\}$; $\\{-4,2\\}$.",
-            "$\\{-4\\}$; $\\varnothing$."
+            "$\\{-4\\}$; $\\varnothing$.",
+            "$\\{4,8\\}$; $\\varnothing$.",
+            "$\\{4,8\\}$; $\\{-4,2\\}$."
         ],
         "correct_option": "$\\{4,8\\}$; $\\varnothing$.",
         "tags": [
@@ -4633,10 +4633,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "inecuaciones",
         "options": [
-            "$(-3,\\infty)$",
+            "$(-3,7)$",
             "$(7,\\infty)$",
             "$\\varnothing$",
-            "$(-3,7)$"
+            "$(-3,\\infty)$"
         ],
         "correct_option": "$(7,\\infty)$",
         "tags": [
@@ -4650,10 +4650,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "inecuaciones",
         "options": [
+            "$(-\\infty,5)$",
             "$[11,\\infty)$",
             "$(-\\infty,11]$",
-            "$(5,11]$",
-            "$(-\\infty,5)$"
+            "$(5,11]$"
         ],
         "correct_option": "$(5,11]$",
         "tags": [
@@ -4668,9 +4668,9 @@
         "subtopic": "inecuaciones",
         "options": [
             "$[12,\\infty)$",
+            "$(4,12]$",
             "$[0,4)$",
-            "$[0,12]$",
-            "$(4,12]$"
+            "$[0,12]$"
         ],
         "correct_option": "$(4,12]$",
         "tags": [
@@ -4686,8 +4686,8 @@
         "options": [
             "$(-5,4)$",
             "$(-\\infty,4)$",
-            "$(4,5)$",
-            "$(-5,5)$"
+            "$(-5,5)$",
+            "$(4,5)$"
         ],
         "correct_option": "$(-5,4)$",
         "tags": [
@@ -4701,10 +4701,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "inecuaciones",
         "options": [
-            "$(-\\infty,7]$",
-            "$(-\\infty,-4]\\cup[4,7]$",
+            "$[7,\\infty)$",
             "$[4,7]$",
-            "$[7,\\infty)$"
+            "$(-\\infty,-4]\\cup[4,7]$",
+            "$(-\\infty,7]$"
         ],
         "correct_option": "$(-\\infty,-4]\\cup[4,7]$",
         "tags": [
@@ -4718,10 +4718,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "inecuaciones",
         "options": [
+            "$(-\\infty,-3)\\cup(3,\\infty)$",
             "$(-\\infty,3)$",
             "$\\{-3,3\\}$",
-            "$(-3,3)$",
-            "$(-\\infty,-3)\\cup(3,\\infty)$"
+            "$(-3,3)$"
         ],
         "correct_option": "$(-3,3)$",
         "tags": [
@@ -4735,10 +4735,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "inecuaciones",
         "options": [
-            "$[-1,3)\\cup(3,\\infty)$",
+            "$(-\\infty,-1]\\cup(3,\\infty)$",
             "$(-\\infty,-1]\\cup[3,\\infty)$",
             "$\\{-1,3\\}$",
-            "$(-\\infty,-1]\\cup(3,\\infty)$"
+            "$[-1,3)\\cup(3,\\infty)$"
         ],
         "correct_option": "$(-\\infty,-1]\\cup(3,\\infty)$",
         "tags": [
@@ -4753,10 +4753,10 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "inecuaciones",
         "options": [
-            "$(-4,2)$",
-            "$(-\\infty,-4)\\cup(-4,2)$",
             "$[-4,2)$",
-            "$\\{-4,2\\}$"
+            "$(-\\infty,-4)\\cup(-4,2)$",
+            "$\\{-4,2\\}$",
+            "$(-4,2)$"
         ],
         "correct_option": "$(-4,2)$",
         "tags": [
@@ -4770,9 +4770,9 @@
         "topic": "Números reales y desigualdades",
         "subtopic": "inecuaciones",
         "options": [
-            "$\\{3,5\\}$",
             "$[3,5)$",
             "$(-\\infty,3]$",
+            "$\\{3,5\\}$",
             "$[3,5]$"
         ],
         "correct_option": "$[3,5)$",
@@ -4787,9 +4787,9 @@
         "topic": "Funciones",
         "subtopic": "transformaciones de gráficas",
         "options": [
+            "$\\left(4,-10\\right)$",
             "$\\left(4,-7\\right)$",
             "$\\left(-2,-7\\right)$",
-            "$\\left(4,-10\\right)$",
             "$\\left(2,9\\right)$"
         ],
         "correct_option": "$\\left(4,-7\\right)$",
@@ -4807,8 +4807,8 @@
         "options": [
             "$\\left(15,2\\right)$",
             "$\\left(6,2\\right)$",
-            "$\\left(9,2\\right)$",
-            "$\\left(0,2\\right)$"
+            "$\\left(0,2\\right)$",
+            "$\\left(9,2\\right)$"
         ],
         "correct_option": "$\\left(6,2\\right)$",
         "tags": [
@@ -4823,9 +4823,9 @@
         "subtopic": "transformaciones de gráficas",
         "options": [
             "$g(x)=3f(2x)+2$",
-            "$g(x)=3(f(x/2)+2)$",
+            "$g(x)=3f(x/2)$",
             "$g(x)=3f(x/2)+2$",
-            "$g(x)=3f(x/2)$"
+            "$g(x)=3(f(x/2)+2)$"
         ],
         "correct_option": "$g(x)=3f(x/2)+2$",
         "tags": [
@@ -4839,9 +4839,9 @@
         "topic": "Funciones",
         "subtopic": "transformaciones de gráficas",
         "options": [
-            "Es un máximo local en $(5,-7)$: una transformación conserva siempre el tipo de extremo.",
-            "Es un mínimo local en $(-1,-7)$: x−3 desplaza hacia la izquierda.",
             "Es un mínimo local en $(5,-10)$: primero se suma 1 y después se multiplica por −2.",
+            "Es un mínimo local en $(-1,-7)$: x−3 desplaza hacia la izquierda.",
+            "Es un máximo local en $(5,-7)$: una transformación conserva siempre el tipo de extremo.",
             "Es un mínimo local en $(5,-7)$: el factor negativo invierte el tipo de extremo."
         ],
         "correct_option": "Es un mínimo local en $(5,-7)$: el factor negativo invierte el tipo de extremo.",
@@ -4857,10 +4857,10 @@
         "topic": "Funciones",
         "subtopic": "transformaciones de gráficas",
         "options": [
-            "$\\left(\\frac{3}{2},3\\right)$",
             "$\\left(0,3\\right)$",
             "$\\left(- \\frac{9}{2},3\\right)$",
-            "$\\left(\\frac{5}{2},-5\\right)$"
+            "$\\left(\\frac{5}{2},-5\\right)$",
+            "$\\left(\\frac{3}{2},3\\right)$"
         ],
         "correct_option": "$\\left(\\frac{3}{2},3\\right)$",
         "tags": [

@@ -20,6 +20,7 @@ import re
 import unicodedata
 
 from src.domain.bank.olympiad import copy_id
+from src.domain.bank.option_order import shown_order
 from src.domain.bank.rules import difficulty_problem
 
 # The grades encargo 04 writes for.
@@ -165,13 +166,15 @@ def project(grade: str, raw: dict) -> dict:
     """A valid practice question in the bank's format."""
     topic, content = raw["topic"].strip(), raw["content"].strip()
     options = [o.strip() for o in raw["options"]]
+    item_id = practice_id(grade, topic, content, options)
     item = {
-        "id": practice_id(grade, topic, content, options),
+        "id": item_id,
         "content": content,
         "difficulty": raw["difficulty"],
         "topic": topic,
         "subtopic": raw["subtopic"].strip(),
-        "options": options,
+        # The source often writes the answer first; the id keeps the source order (option_order).
+        "options": shown_order(item_id, options),
         "correct_option": raw["correct_option"].strip(),
     }
     if raw.get("image"):
