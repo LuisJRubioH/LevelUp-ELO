@@ -7565,7 +7565,7 @@ class PostgresRepository:
         try:
             cursor = conn.cursor(cursor_factory=RealDictCursor)
             cursor.execute(
-                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, course_id "
+                "SELECT id, topic, content, options, correct_option, difficulty, rating_deviation, image_url, tags, course_id, reserved_at "
                 "FROM items WHERE id = %s",
                 (item_id,),
             )
@@ -7591,6 +7591,7 @@ class PostgresRepository:
                     else (json.loads(r["tags"]) if r["tags"] else [])
                 ),
                 "course_id": r.get("course_id"),
+                "reserved_at": r.get("reserved_at"),
             }
         finally:
             self.put_connection(conn)

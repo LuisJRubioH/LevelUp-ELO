@@ -95,6 +95,9 @@ class AnswerResponse(BaseModel):
     delta_elo: float
     elo_valid: bool  # whether this attempt moved any rating (FR-008, FR-008a, FR-009)
     cog_data: dict
+    # Spec 001 FR-014 (delivery UZ): the item's correct option, sent only once the student has
+    # answered it, so practice can show it before the next question; None for a reserved item.
+    correct_option: str | None = None
 
 
 # ── Stats y ELO ──────────────────────────────────────────────────────────────

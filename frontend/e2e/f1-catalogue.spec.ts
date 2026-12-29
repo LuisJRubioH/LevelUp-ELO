@@ -41,7 +41,7 @@ test.describe("Catálogo por nivel y grado (F-1)", () => {
     await expect(page.getByText(NOTICE)).toBeVisible();
     await expect(page.locator("article")).toHaveCount(0);
 
-    await page.getByRole("button", { name: /Mis matrículas/ }).click();
+    await page.getByRole("button", { name: /Mis materias/ }).click();
     await expect(page.getByText(NOTICE)).toBeVisible();
     await expect(card(page, "Álgebra 6°").getByRole("button", { name: /Practicar/ })).toBeVisible();
   });
@@ -80,7 +80,7 @@ test.describe("Catálogo por nivel y grado (F-1)", () => {
     await expect(card(page, "Álgebra Básica")).toBeVisible();
     await expect(card(page, "Cálculo Diferencial")).toHaveCount(0);
 
-    await page.getByRole("button", { name: /Mis matrículas/ }).click();
+    await page.getByRole("button", { name: /Mis materias/ }).click();
     const invited = card(page, "Cálculo Diferencial");
     await expect(invited).toBeVisible();
     await expect(invited.getByText("Acceso por invitación")).toBeVisible();

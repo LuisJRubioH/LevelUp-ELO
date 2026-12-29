@@ -165,6 +165,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **PD** | The teacher sees the 10.° and 11.° route (owner, 2026-12-23: «Sí, prepáralo», after the first-day guides found the teacher's console shows no step of the route for Trigonometría or Precálculo y cálculo): the student's panel lists their steps by unit with each one's state and right answers, and how many are done; a group's panel shows where the group is — how many students are on each step and did it — and each student's steps done and current step, those behind first; the sheet of a step states both ways it is completed (FR-128, FR-094) | closed |
 | **CX** | Extras of Precálculo y cálculo that other schools' 11.° teach and the map left thin (owner, 2026-12-23: «Escríbelas» to the coverage review that found the map covers the school's four periods and the MEN DBA of 11.°, then «Todo aprobado» after reviewing them): 26 new questions written by the planner — 10 on one-sided and trigonometric limits, 5 on implicit differentiation, 5 on higher-order derivatives, 6 on spherical coordinates — on the map's closed lists, every key checked by computation; and four cards (C11.L3, D3, D4, F6) that explain them; no new subtopic and no change to a generator | closed |
 | **DE** | The entry diagnostic of 10.° and 11.° (owner, 2026-12-24: «Las 3», then «Apruebo todas» after reviewing the 24 questions in a sheet, with «cuidado con cortar los =» and «alinear … con respecto al =»): what a student brings from the grade before, 12 questions per course in four «Entrada» areas, three each, every key checked by computation; they are items reserved for a teacher's template (FR-035), so the teacher gives them through «Exámenes» as a practice test, one copy per group, and reads each group's results by question, area and student; the course's map, route, practice and ratings do not change | closed |
+| **VA** | The practice and courses screens as in the sketch (the team's teacher, 2026-12-28: after a design critique of entrada, Mis cursos, ruta and práctica she chose «mostremos la respuesta correcta antes de pasar a la siguiente», asked to see the fixes before any code — «solo con descripcion verbal no es suficiente» — and, after approving the sketch, said «Pasarlo al código»; the correct option itself is spec 001 UZ): the route step bar is one compact row, a route course in «Materias» has one main button, the question card holds only its statement, and a missed answer's card names the correct option in a calm tone, with «Siguiente pregunta» first and «¿Por qué? Pregúntale a KatIA» below; the topic's rating stays as it was | closed |
 
 ## Clarifications
 
@@ -1104,6 +1105,24 @@ map, answer items of one step, open a unit's banner.
 
 ### Functional Requirements
 
+Delivery VA — the practice and courses screens as in the sketch:
+
+- **FR-159** [CHANGE]: The route step bar of FR-135 shall be one compact row: a «Volver a la ruta»
+  button (an arrow, named for screen readers), the step's title, and five dots with the student's
+  last five answers of this practice (right, wrong or not yet) and how many of them are right
+  («1 de 4 aciertos»); a completed step shows its completed line in place of the dots. The step's
+  unit, its answers and right answers, and how it is completed stay in the bar for screen readers.
+- **FR-160** [CHANGE]: In «Materias», a course with a route (FR-094) shall have one main button,
+  «Continuar mi ruta» («Empezar mi ruta» before its diagnostic), which enters the course as FR-138
+  does, and, once the diagnostic is done, «Practicar libre» as a link beside it, which starts the
+  course's free practice. When the student has a route course, the screen's intro says «Toca
+  «Continuar mi ruta» para seguir donde ibas.». The tabs are «Mis materias», «Explorar» and «Código».
+- **FR-161** [CHANGE]: The practice question card shall hold only the statement and its figure: no
+  timer, difficulty stars, topic chip or tags. After a wrong answer whose correct option is known
+  (spec 001 FR-014), the answer card shall say «Era la …» and «Tu respuesta fue la …» in the
+  card's neutral tone, with the topic's rating line as before; below it «Siguiente pregunta» is the
+  main button and «¿Por qué? Pregúntale a KatIA» comes after it.
+
 Delivery UX — the student app with the design rules:
 
 - **FR-150** [CHANGE]: The student app (its shell, courses, entry, league, card and stats screens)
@@ -1154,7 +1173,8 @@ Delivery UC — the screens before class:
 - **FR-135** [CHANGE]: While a practice session is on a subtopic step of the route (FR-094,
   FR-095), the practice screen shall name the step and its unit, show the step's answers and right
   answers as its sheet does, with how it is completed, and offer «Volver a la ruta», which opens
-  the route without closing the session; «Cambiar materia» is not offered there. When the step
+  the route without closing the session (FR-159 sets the bar's layout); «Cambiar materia» is not
+  offered there. When the step
   becomes completed during that practice, the screen shall say «¡Paso completado!» and offer the
   next step of the route that is neither completed nor blocked (a lesson opens its screen, a
   subtopic starts its practice) and to keep practising the step. The state is the server's
@@ -1893,6 +1913,9 @@ closes their delivery.
 | FR-152 | UX | `frontend/e2e/student-app-design.spec.ts › la navegación lleva íconos de línea, no emojis (FR-152)` |
 | FR-153 | UX | `frontend/e2e/student-app-design.spec.ts › los botones del menú y de las tarjetas miden al menos 44 px (FR-153)` |
 | FR-154 | UX | `frontend/e2e/student-app-design.spec.ts › el texto de botones y enlaces no lleva flechas ni etiquetas en mayúsculas (FR-154)` |
+| FR-159 | VA | `frontend/e2e/practice-correct-answer.spec.ts › la barra del paso es una fila: volver, el paso y cinco puntos con «N de 4 aciertos» (FR-159)`<br>`frontend/e2e/class-screens.spec.ts › la práctica de un paso dice qué paso es y vuelve a la ruta sin salir de la materia (FR-135)` |
+| FR-160 | VA | `frontend/e2e/practice-correct-answer.spec.ts › en Materias, una materia con ruta tiene «Continuar mi ruta» y «Practicar libre» (FR-160)`<br>`frontend/e2e/class-screens.spec.ts › con el diagnóstico hecho, entrar a una materia con ruta abre la ruta (FR-138)` |
+| FR-161 | VA | `frontend/e2e/practice-correct-answer.spec.ts › la pregunta lleva solo el enunciado y, tras fallar, «Siguiente pregunta» va antes de «¿Por qué? Pregúntale a KatIA» (FR-161)` |
 | FR-145 | UR | `frontend/e2e/route-map-design.spec.ts › el tramo recorrido va en violeta sólido y lo que falta, punteado (FR-145)` |
 | FR-146 | UR | `frontend/e2e/route-map-design.spec.ts › «Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)`<br>`frontend/e2e/route-map-design.spec.ts › sin paso actual no aparece «Continuar mi ruta» (FR-146)` |
 | FR-147 | UR | `frontend/e2e/route-map-design.spec.ts › el índice de unidades marca la del paso actual y lleva a cada cartel (FR-147)` |

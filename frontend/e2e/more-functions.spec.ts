@@ -18,7 +18,7 @@ test.describe("Materias (spec 001 FR-053)", () => {
     );
     await injectAuth(page);
     await page.goto("/student/courses");
-    await page.getByRole("button", { name: "Código de acceso" }).click();
+    await page.getByRole("button", { name: "Código", exact: true }).click();
     await page.getByPlaceholder("Ej: K7M2P-QX9RT").fill("K7M2P-QX9RT");
     await page.getByRole("button", { name: "Acceder" }).click();
     await expect(page.getByText("Acceso especial activado para Cálculo Diferencial")).toBeVisible();

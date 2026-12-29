@@ -84,6 +84,9 @@ export interface AnswerResponse {
   /** false: la respuesta llegó fuera de 3–600 s y no movió ningún rating (spec 001 FR-009). */
   elo_valid: boolean;
   cog_data: Record<string, unknown>;
+  /** Spec 001 FR-014 (entrega UZ): la opción correcta, solo después de responder; null si el
+   *  ítem está reservado para una plantilla del docente. */
+  correct_option?: string | null;
 }
 
 export interface TopicELO {

@@ -65,7 +65,7 @@ test.describe("Sala de Práctica", () => {
     });
     await page.reload();
 
-    await page.getByRole("button", { name: "Mis matrículas" }).click();
+    await page.getByRole("button", { name: "Mis materias" }).click();
     await expect(page.getByText("No estás matriculado en ninguna materia aún.")).toBeVisible();
   });
 

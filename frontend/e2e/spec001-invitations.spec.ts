@@ -141,7 +141,7 @@ test.describe("Invitaciones de un solo uso (spec 001 INV)", () => {
     });
     await injectAuth(page);
     await page.goto("/student/courses");
-    await page.getByRole("button", { name: "Código de acceso" }).click();
+    await page.getByRole("button", { name: "Código", exact: true }).click();
 
     const input = page.getByPlaceholder("Ej: K7M2P-QX9RT");
     await input.fill("k7m2pqx9rt");

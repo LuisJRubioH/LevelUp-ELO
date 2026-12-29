@@ -12,7 +12,7 @@ export type IconName =
   | "sun" | "moon" | "globe" | "check" | "x" | "alert" | "search" | "flame" | "bolt"
   | "send" | "camera" | "image" | "refresh" | "sparkle" | "key" | "pen" | "compass"
   | "help" | "pause" | "handshake" | "medal" | "crown" | "student" | "file" | "chart"
-  | "book" | "link" | "steps" | "trophy";
+  | "book" | "link" | "steps" | "trophy" | "back";
 
 const P: Record<IconName, string[]> = {
   practice: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z", "M12 12h.01"],
@@ -23,6 +23,7 @@ const P: Record<IconName, string[]> = {
   exams: ["M9 4h6v3H9Z", "M7 5.5H6A1.5 1.5 0 0 0 4.5 7v12A1.5 1.5 0 0 0 6 20.5h12a1.5 1.5 0 0 0 1.5-1.5V7A1.5 1.5 0 0 0 18 5.5h-1", "M8.5 12.5l2 2 4-4"],
   katia: ["M5 6.5A2.5 2.5 0 0 1 7.5 4h9A2.5 2.5 0 0 1 19 6.5v7a2.5 2.5 0 0 1-2.5 2.5H11l-4 4v-4h0A2 2 0 0 1 5 14Z"],
   map: ["M9 4 4 6v14l5-2 6 2 5-2V4l-5 2Z", "M9 4v14", "M15 6v14"],
+  back: ["M15 6l-6 6 6 6"],
   dashboard: ["M4 4h7v7H4Z", "M13 4h7v4h-7Z", "M13 10h7v10h-7Z", "M4 13h7v7H4Z"],
   groups: ["M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z", "M3 20a6 6 0 0 1 12 0", "M16 4.5a3.5 3.5 0 0 1 0 6.5", "M18 14a6 6 0 0 1 3 6"],
   procedures: ["M14 4H7a1.5 1.5 0 0 0-1.5 1.5v13A1.5 1.5 0 0 0 7 20h10a1.5 1.5 0 0 0 1.5-1.5V8.5Z", "M14 4v4.5h4.5", "M9 13h6", "M9 16.5h4"],
