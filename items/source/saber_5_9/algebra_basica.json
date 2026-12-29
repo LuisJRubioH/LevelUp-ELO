@@ -210,7 +210,7 @@
         },
         {
             "grade": "9",
-            "content": "¿Cuál es la medida del lado del cuadrado 5? xA. 16 xB. 12 xC. 11 xD.",
+            "content": "La figura muestra una secuencia de cuadrados; las medidas de los lados se indican en cada uno. ¿Cuál es la medida del lado del cuadrado 5?",
             "options": [
                 "$\\frac{x}{16}$",
                 "$\\frac{x}{12}$",
@@ -229,10 +229,10 @@
             "options": [
                 "$\\frac{4x}{8}$",
                 "$\\frac{2x}{64}$",
-                "2 $\\frac{x}{64}$",
-                "2 $\\frac{x}{8}$"
+                "$\\frac{x^{2}}{64}$",
+                "$\\frac{x^{2}}{8}$"
             ],
-            "correct_option": "2 $\\frac{x}{64}$",
+            "correct_option": "$\\frac{x^{2}}{64}$",
             "difficulty": 800,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario A, pregunta 40 (BAS-9-004-40)",
@@ -372,7 +372,7 @@
         },
         {
             "grade": "9",
-            "content": "A continuación se presentan dos gráficas. La gráfica 1 representa la relación entre el costo C, de recubrir un piso utilizando baldosín y el área x del piso. La gráfica 2 representa la relación entre el costo C, de recubrir un piso utilizando mármol y el área x del piso. Costo utilizando baldosín Costo utilizando mármol 70.000 70.000 60.000 60.000 50.000 50.000 40.000 40.000 30.000 30.000 20.000 20.000 10.000 10.000 10 20 30 40 50 10 20 30 40 50 (Metros cuadrados) (Metros cuadrados) Gráfica 1 Gráfica 2 En las dos gráficas se presenta un valor inicial que corresponde al alquiler de algunas máquinas que se utilizan para realizar el trabajo. ¿Cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? I. Para cualquier área es más costoso recubrir en mármol que en baldosín. II. El costo por cada metro cuadrado es mayor cuando se utiliza mármol. III. Recubrir una habitación de 20 metros tiene el mismo costo utilizando mármol o baldosín.",
+            "content": "A continuación se presentan dos gráficas. La gráfica 1 representa la relación entre el costo C, de recubrir un piso utilizando baldosín y el área x del piso. La gráfica 2 representa la relación entre el costo C, de recubrir un piso utilizando mármol y el área x del piso. En las dos gráficas se presenta un valor inicial que corresponde al alquiler de algunas máquinas que se utilizan para realizar el trabajo. ¿Cuál o cuáles de las siguientes afirmaciones es o son verdadera(s)? I. Para cualquier área es más costoso recubrir en mármol que en baldosín. II. El costo por cada metro cuadrado es mayor cuando se utiliza mármol. III. Recubrir una habitación de 20 metros tiene el mismo costo utilizando mármol o baldosín.",
             "options": [
                 "I solamente.",
                 "II solamente.",
@@ -546,7 +546,8 @@
             "correct_option": "la hora 3,5 y la hora 4,5",
             "difficulty": 800,
             "demanda": "modelacion",
-            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 4 (BAS-9-006-04)"
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 4 (BAS-9-006-04)",
+            "image": "BAS-9-006-contexto-04.webp"
         },
         {
             "grade": "9",
@@ -560,7 +561,8 @@
             "correct_option": "v = $\\frac{t}{2}$",
             "difficulty": 800,
             "demanda": "interpretacion",
-            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 5 (BAS-9-006-05)"
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 5 (BAS-9-006-05)",
+            "image": "BAS-9-006-contexto-04.webp"
         },
         {
             "grade": "9",
@@ -574,7 +576,8 @@
             "correct_option": "0,5 horas.",
             "difficulty": 800,
             "demanda": "modelacion",
-            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 6 (BAS-9-006-06)"
+            "fuente": "Icfes, Saber 9.º Matemáticas 2012, pregunta 6 (BAS-9-006-06)",
+            "image": "BAS-9-006-contexto-04.webp"
         },
         {
             "grade": "9",
@@ -1219,7 +1222,7 @@
             "demanda": "interpretacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 20 (SABER9-2003-20)",
             "clave": "por resolución",
-            "image": "SABER9-2003-20.webp"
+            "image": "SABER9-2003-contexto-20.webp"
         },
         {
             "grade": "9",
@@ -1235,7 +1238,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 21 (SABER9-2003-21)",
             "clave": "por resolución",
-            "image": "SABER9-2003-21.webp"
+            "image": "SABER9-2003-contexto-20.webp"
         },
         {
             "grade": "9",
@@ -1251,7 +1254,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 22 (SABER9-2003-22)",
             "clave": "por resolución",
-            "image": "SABER9-2003-22.webp"
+            "image": "SABER9-2003-contexto-20.webp"
         },
         {
             "grade": "9",
@@ -1267,7 +1270,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 24 (SABER9-2003-24)",
             "clave": "por resolución",
-            "image": "SABER9-2003-24.webp"
+            "image": "SABER9-2003-contexto-24.webp"
         },
         {
             "grade": "9",
@@ -1283,7 +1286,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 25 (SABER9-2003-25)",
             "clave": "por resolución",
-            "image": "SABER9-2003-25.webp"
+            "image": "SABER9-2003-contexto-24.webp"
         },
         {
             "grade": "9",
@@ -1299,7 +1302,7 @@
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º · abril de 2003, pregunta 26 (SABER9-2003-26)",
             "clave": "por resolución",
-            "image": "SABER9-2003-26.webp"
+            "image": "SABER9-2003-contexto-24.webp"
         },
         {
             "grade": "5",

@@ -4802,17 +4802,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-006-36.webp"
     },
     {
-        "id": "OLI6-S59-6ed1cb77a2",
-        "content": "Un escalador quiere subir un muro. En el primer intento subió 6,5 metros y resbaló 2. En el segundo intento alcanzó la parte más alta del muro subiendo 7,3 metros desde el punto donde quedó en el primer intento. ¿Cuál o cuáles de los siguientes procedimientos permiten determinar correctamente la altura h del muro? l. h = ( $6,5 + 7,3$ ) + (- 2) ll. h = ( 6,5 - 2 ) + 7,3",
+        "id": "OLI6-S59-aace9f820c",
+        "content": "Un escalador quiere subir un muro. En el primer intento subió 6,5 metros y resbaló 2. En el segundo intento alcanzó la parte más alta del muro subiendo 7,3 metros desde el punto donde quedó en el primer intento. ¿Cuál o cuáles de los siguientes procedimientos permiten determinar correctamente la altura h del muro?\n\nI. $h = (6{,}5 + 7{,}3) + (-2)$\n\nII. $h = (6{,}5 - 2) + 7{,}3$\n\nIII. $h = 6{,}5 - (2 + 7{,}3)$",
         "difficulty": 900,
         "topic": "Aritmética Básica",
         "options": [
-            "l solamente.",
-            "lll solamente.",
-            "l y ll solamente.",
-            "ll y lll solamente."
+            "I solamente.",
+            "III solamente.",
+            "I y II solamente.",
+            "II y III solamente."
         ],
-        "correct_option": "l y ll solamente.",
+        "correct_option": "I y II solamente.",
         "tags": [
             "Argumentación",
             "Saber 9.º"
@@ -5297,6 +5297,25 @@
             "Modelación",
             "Saber 5.º"
         ]
+    },
+    {
+        "id": "OLI6-S59-6ed1cb77a2",
+        "content": "Un escalador quiere subir un muro. En el primer intento subió 6,5 metros y resbaló 2. En el segundo intento alcanzó la parte más alta del muro subiendo 7,3 metros desde el punto donde quedó en el primer intento. ¿Cuál o cuáles de los siguientes procedimientos permiten determinar correctamente la altura h del muro? l. h = ( $6,5 + 7,3$ ) + (- 2) ll. h = ( 6,5 - 2 ) + 7,3",
+        "difficulty": 900,
+        "topic": "Aritmética Básica",
+        "options": [
+            "l solamente.",
+            "lll solamente.",
+            "l y ll solamente.",
+            "ll y lll solamente."
+        ],
+        "correct_option": "l y ll solamente.",
+        "tags": [
+            "Argumentación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-007-01.webp",
+        "retired": true
     },
     {
         "id": "OLI6-S59-7297a31412",
