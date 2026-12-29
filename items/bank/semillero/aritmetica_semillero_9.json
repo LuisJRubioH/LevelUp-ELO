@@ -127,5 +127,90 @@
             "[Enfoque: Hacer]",
             "[Específica: Conteo y Combinatoria]"
         ]
+    },
+    {
+        "id": "Noveno_Aritmetica_2016_N2_Q1",
+        "content": "Los alumnos de un colegio se van de paseo en dos buses. Cuando los buses llegaron, 57 alumnos subieron al primero y 31 al segundo. Si debe haber el mismo número de alumnos en cada bus, ¿cuántos alumnos deben pasar del primer bus al segundo?",
+        "difficulty": 650,
+        "topic": "Aritmética aplicada",
+        "options": [
+            "8",
+            "13",
+            "16",
+            "26"
+        ],
+        "correct_option": "13",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Aritmetica_2016_N2_Q3",
+        "content": "Tengo una caja roja. Dentro de ella hay 9 cajas verdes, y dentro de cada caja verde hay 3 cajas azules. ¿Cuántas cajas tengo en total?",
+        "difficulty": 650,
+        "topic": "Aritmética aplicada",
+        "options": [
+            "12",
+            "36",
+            "37",
+            "27"
+        ],
+        "correct_option": "37",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Aritmetica_2016_N2_Q8",
+        "content": "Guillermo puso en un recipiente 3 litros de agua y 1 litro de jugo compuesto por 20 % de pulpa de fruta y 80 % de agua. Después de mezclar todo, ¿qué porcentaje del volumen final es pulpa de fruta?",
+        "difficulty": 750,
+        "topic": "Porcentajes",
+        "options": [
+            "5 %",
+            "7 %",
+            "8 %",
+            "20 %"
+        ],
+        "correct_option": "5 %",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Aritmetica_2016_N2_Q15",
+        "content": "En una comunidad de 300 personas, 110 son mayores de 20 años, 120 son mujeres y 50 mujeres son mayores de 20 años. ¿Cuántos hombres de esta comunidad son menores de 20 años?",
+        "difficulty": 800,
+        "topic": "Aritmética aplicada",
+        "options": [
+            "60",
+            "120",
+            "70",
+            "100"
+        ],
+        "correct_option": "120",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Aritmetica_2016_N2_Q18",
+        "content": "¿Cuántos enteros positivos $n$ cumplen que $4n$ es un número de tres dígitos?",
+        "difficulty": 800,
+        "topic": "Aritmética",
+        "options": [
+            "100",
+            "250",
+            "225",
+            "200"
+        ],
+        "correct_option": "225",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
     }
 ]
