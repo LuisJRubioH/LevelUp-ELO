@@ -256,5 +256,56 @@
             "[Enfoque: Hacer]",
             "[Fuente: Olimpiadas UdeA]"
         ]
+    },
+    {
+        "id": "Noveno_Logica_2016_N2_Q2",
+        "content": "Esteban y sus amigos organizaron una carrera con sus carritos. El carrito blanco (B) llegó antes que el rojo (R) y que el café (C). El carrito azul (A) llegó después del café y antes del rojo. ¿Cuál fue el orden de llegada de los carritos?",
+        "difficulty": 650,
+        "topic": "Lógica",
+        "options": [
+            "B, A, R, C",
+            "B, C, A, R",
+            "B, C, R, A",
+            "B, A, C, R"
+        ],
+        "correct_option": "B, C, A, R",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_2016_N2_Q5",
+        "content": "Eugenia administra un colegio y debe organizar deportes en enero, marzo y mayo; exposiciones en febrero, agosto y junio; encuentros en enero, mayo y junio; seminarios en agosto y abril, y visitas en febrero y marzo. Si cada mes recibe dinero para dos actividades, ¿en qué mes le sobra dinero?",
+        "difficulty": 700,
+        "topic": "Lógica",
+        "options": [
+            "Enero",
+            "Febrero",
+            "Abril",
+            "Agosto"
+        ],
+        "correct_option": "Abril",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_2016_N2_Q12",
+        "content": "Tres amigos deportistas entrenan en la Universidad de Antioquia: uno es futbolista, otro beisbolista y el otro ciclista. Sus apellidos son Tabárez, Acevedo y Holguín. El futbolista no tiene hermanas ni hermanos y es el más joven de los tres. Tabárez es mayor que el ciclista y está casado con la hermana de Acevedo. ¿Qué se puede afirmar con estos datos?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "Tabárez es futbolista.",
+            "Acevedo es beisbolista.",
+            "Tabárez es ciclista.",
+            "Acevedo es ciclista."
+        ],
+        "correct_option": "Acevedo es ciclista.",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
     }
 ]

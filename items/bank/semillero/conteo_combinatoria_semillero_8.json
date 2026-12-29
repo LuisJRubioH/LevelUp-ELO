@@ -201,5 +201,40 @@
             "[Enfoque: Hacer]",
             "[Específica: Conteo y Combinatoria]"
         ]
+    },
+    {
+        "id": "Octavo_Conteo_2016_N2_Q4",
+        "content": "En la figura, cada flecha indica un paso hacia la derecha o hacia abajo. ¿De cuántas formas se puede leer el número 2015 siguiendo las flechas, empezando en el 2?",
+        "difficulty": 800,
+        "topic": "Conteo y combinatoria",
+        "options": [
+            "12",
+            "10",
+            "8",
+            "6"
+        ],
+        "correct_option": "8",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q4.png"
+    },
+    {
+        "id": "Octavo_Conteo_2016_N2_Q20",
+        "content": "Para enteros positivos $a$ y $b$ se define $a \\triangle b = a + b + ab$. Sea $A = \\{1, 2, 3, \\dots, 100\\}$. ¿Cuántas parejas ordenadas $(a, b)$ de elementos de $A$ cumplen que $a \\triangle b$ es par?",
+        "difficulty": 1050,
+        "topic": "Conteo y combinatoria",
+        "options": [
+            "$100^2$",
+            "$\\binom{100}{2}$",
+            "$50^2$",
+            "$100$"
+        ],
+        "correct_option": "$50^2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
     }
 ]

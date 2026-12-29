@@ -430,6 +430,75 @@
         "image_url": ""
     },
     {
+        "id": "OLI9-Noveno_Algebra_2016_N2_Q6",
+        "content": "Si $x$ es un número mayor que 1, ¿cuál es el orden de mayor a menor de las expresiones $x$, $\\frac{1}{x}$, $\\sqrt{x}$, $x^2$ y $\\frac{1}{\\sqrt{x}}$?",
+        "difficulty": 800,
+        "topic": "Desigualdades",
+        "options": [
+            "$x^2,\\ \\sqrt{x},\\ x,\\ \\frac{1}{x},\\ \\frac{1}{\\sqrt{x}}$",
+            "$x,\\ x^2,\\ \\sqrt{x},\\ \\frac{1}{\\sqrt{x}},\\ \\frac{1}{x}$",
+            "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{x},\\ \\frac{1}{\\sqrt{x}}$",
+            "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{\\sqrt{x}},\\ \\frac{1}{x}$"
+        ],
+        "correct_option": "$x^2,\\ x,\\ \\sqrt{x},\\ \\frac{1}{\\sqrt{x}},\\ \\frac{1}{x}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2016_N2_Q7",
+        "content": "Ángela arma con cuadraditos iguales la sucesión de figuras que se muestra. Si continúa de la misma forma, ¿cuántos cuadraditos blancos tiene la figura 15?",
+        "difficulty": 950,
+        "topic": "Sucesiones",
+        "options": [
+            "60",
+            "14",
+            "40",
+            "56"
+        ],
+        "correct_option": "56",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q7.png"
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2016_N2_Q17",
+        "content": "Si $a$, $b$, $c$ y $d$ son enteros positivos distintos tales que $a \\times b = 60$, $c \\times d = 60$ y $a - b = c + d$, ¿cuál es el valor de $a$?",
+        "difficulty": 900,
+        "topic": "Álgebra",
+        "options": [
+            "20",
+            "5",
+            "12",
+            "30"
+        ],
+        "correct_option": "20",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_2016_N2_Q19",
+        "content": "Los enteros positivos $a$, $b$ y $c$ cumplen $a \\times b = 14$, $b \\times c = 10$ y $c \\times a = 35$. ¿Cuál es el valor de $a + b + c$?",
+        "difficulty": 850,
+        "topic": "Sistemas de ecuaciones",
+        "options": [
+            "10",
+            "12",
+            "14",
+            "16"
+        ],
+        "correct_option": "14",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
         "id": "OLI9-Noveno_Aritmetica_2012_F1_Q2",
         "content": "De las siguientes secuencias la única que está ordenada de menor a mayor es:",
         "difficulty": 750,
@@ -557,6 +626,91 @@
             "[Específica: Conteo y Combinatoria]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2016_N2_Q1",
+        "content": "Los alumnos de un colegio se van de paseo en dos buses. Cuando los buses llegaron, 57 alumnos subieron al primero y 31 al segundo. Si debe haber el mismo número de alumnos en cada bus, ¿cuántos alumnos deben pasar del primer bus al segundo?",
+        "difficulty": 650,
+        "topic": "Aritmética aplicada",
+        "options": [
+            "8",
+            "13",
+            "16",
+            "26"
+        ],
+        "correct_option": "13",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2016_N2_Q3",
+        "content": "Tengo una caja roja. Dentro de ella hay 9 cajas verdes, y dentro de cada caja verde hay 3 cajas azules. ¿Cuántas cajas tengo en total?",
+        "difficulty": 650,
+        "topic": "Aritmética aplicada",
+        "options": [
+            "12",
+            "36",
+            "37",
+            "27"
+        ],
+        "correct_option": "37",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2016_N2_Q8",
+        "content": "Guillermo puso en un recipiente 3 litros de agua y 1 litro de jugo compuesto por 20 % de pulpa de fruta y 80 % de agua. Después de mezclar todo, ¿qué porcentaje del volumen final es pulpa de fruta?",
+        "difficulty": 750,
+        "topic": "Porcentajes",
+        "options": [
+            "5 %",
+            "7 %",
+            "8 %",
+            "20 %"
+        ],
+        "correct_option": "5 %",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2016_N2_Q15",
+        "content": "En una comunidad de 300 personas, 110 son mayores de 20 años, 120 son mujeres y 50 mujeres son mayores de 20 años. ¿Cuántos hombres de esta comunidad son menores de 20 años?",
+        "difficulty": 800,
+        "topic": "Aritmética aplicada",
+        "options": [
+            "60",
+            "120",
+            "70",
+            "100"
+        ],
+        "correct_option": "120",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_2016_N2_Q18",
+        "content": "¿Cuántos enteros positivos $n$ cumplen que $4n$ es un número de tres dígitos?",
+        "difficulty": 800,
+        "topic": "Aritmética",
+        "options": [
+            "100",
+            "250",
+            "225",
+            "200"
+        ],
+        "correct_option": "225",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
     },
     {
         "id": "OLI9-ccs_9_01",
@@ -688,6 +842,41 @@
             "[Específica: Teoría de Números]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_2016_N2_Q4",
+        "content": "En la figura, cada flecha indica un paso hacia la derecha o hacia abajo. ¿De cuántas formas se puede leer el número 2015 siguiendo las flechas, empezando en el 2?",
+        "difficulty": 800,
+        "topic": "Conteo y combinatoria",
+        "options": [
+            "12",
+            "10",
+            "8",
+            "6"
+        ],
+        "correct_option": "8",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q4.png"
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_2016_N2_Q20",
+        "content": "Para enteros positivos $a$ y $b$ se define $a \\triangle b = a + b + ab$. Sea $A = \\{1, 2, 3, \\dots, 100\\}$. ¿Cuántas parejas ordenadas $(a, b)$ de elementos de $A$ cumplen que $a \\triangle b$ es par?",
+        "difficulty": 1050,
+        "topic": "Conteo y combinatoria",
+        "options": [
+            "$100^2$",
+            "$\\binom{100}{2}$",
+            "$50^2$",
+            "$100$"
+        ],
+        "correct_option": "$50^2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
     },
     {
         "id": "OLI9-gs_9_01",
@@ -888,6 +1077,96 @@
             "[Específica: Perímetros y Áreas]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2016_N2_Q9",
+        "content": "El diámetro $AB$ del círculo de la figura mide 15 cm y todos los rectángulos pequeños son iguales. ¿Cuál es el perímetro, en centímetros, de la figura sombreada?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "options": [
+            "16",
+            "20",
+            "25",
+            "30"
+        ],
+        "correct_option": "30",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q9.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2016_N2_Q10",
+        "content": "Un carpintero une varitas de madera para formar piezas iguales, que junta en un panel como el de la figura. Cada pieza tiene las medidas indicadas, en centímetros. Si el carpintero hace un panel con 20 metros de varita, ¿en cuál de los diseños termina el panel?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "correct_option": "B",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q10.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2016_N2_Q11",
+        "content": "En la figura, los valores corresponden a medidas de ángulos en grados. ¿Cuánto mide el ángulo $x$?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "options": [
+            "$50°$",
+            "$45°$",
+            "$60°$",
+            "$55°$"
+        ],
+        "correct_option": "$60°$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q11.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2016_N2_Q13",
+        "content": "Un cubo de 3 cm de lado está formado por 27 cubitos de 1 cm de lado. Se hacen túneles así: primero se quitan los seis cubitos del centro de cada cara y luego el cubito del centro del cubo, como en la figura. ¿Cuál es el área de la superficie de la figura que queda, en centímetros cuadrados?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "72",
+            "64",
+            "48",
+            "60"
+        ],
+        "correct_option": "72",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q13.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_2016_N2_Q16",
+        "content": "En el triángulo equilátero $ABC$ de la figura, el segmento $\\overline{DA}$ mide el doble que $\\overline{DB}$, y el segmento $\\overline{EC}$ mide el doble que $\\overline{EA}$. Si el área del triángulo $ABC$ es $162\\ \\text{cm}^2$, ¿cuál es el área, en $\\text{cm}^2$, del cuadrilátero sombreado?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "126",
+            "135",
+            "140",
+            "144"
+        ],
+        "correct_option": "126",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q16.png"
     },
     {
         "id": "OLI9-ls_9_01",
@@ -1148,6 +1427,57 @@
         ]
     },
     {
+        "id": "OLI9-Noveno_Logica_2016_N2_Q2",
+        "content": "Esteban y sus amigos organizaron una carrera con sus carritos. El carrito blanco (B) llegó antes que el rojo (R) y que el café (C). El carrito azul (A) llegó después del café y antes del rojo. ¿Cuál fue el orden de llegada de los carritos?",
+        "difficulty": 650,
+        "topic": "Lógica",
+        "options": [
+            "B, A, R, C",
+            "B, C, A, R",
+            "B, C, R, A",
+            "B, A, C, R"
+        ],
+        "correct_option": "B, C, A, R",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_2016_N2_Q5",
+        "content": "Eugenia administra un colegio y debe organizar deportes en enero, marzo y mayo; exposiciones en febrero, agosto y junio; encuentros en enero, mayo y junio; seminarios en agosto y abril, y visitas en febrero y marzo. Si cada mes recibe dinero para dos actividades, ¿en qué mes le sobra dinero?",
+        "difficulty": 700,
+        "topic": "Lógica",
+        "options": [
+            "Enero",
+            "Febrero",
+            "Abril",
+            "Agosto"
+        ],
+        "correct_option": "Abril",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_2016_N2_Q12",
+        "content": "Tres amigos deportistas entrenan en la Universidad de Antioquia: uno es futbolista, otro beisbolista y el otro ciclista. Sus apellidos son Tabárez, Acevedo y Holguín. El futbolista no tiene hermanas ni hermanos y es el más joven de los tres. Tabárez es mayor que el ciclista y está casado con la hermana de Acevedo. ¿Qué se puede afirmar con estos datos?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "Tabárez es futbolista.",
+            "Acevedo es beisbolista.",
+            "Tabárez es ciclista.",
+            "Acevedo es ciclista."
+        ],
+        "correct_option": "Acevedo es ciclista.",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
         "id": "OLI9-ps_9_01",
         "content": "El departamento de matemáticas consta de 9 hombres y 11 mujeres, incluido el Sr. y la Sra. Zapata. Se elige al azar un comité de 3 hombres y 3 mujeres. ¿Cuál es la probabilidad de que la pareja Zapata forme parte del comité?",
         "difficulty": 1250,
@@ -1220,6 +1550,24 @@
             "[Específica: Medidas de Tendencia y Dispersión]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI9-Noveno_Estadistica_2016_N2_Q14",
+        "content": "El diagrama de barras muestra las notas que obtuvo un grupo en la primera ronda de las Olimpiadas. La nota mínima para pasar a la segunda fase es 6. ¿Cuál de las siguientes afirmaciones es falsa?",
+        "difficulty": 750,
+        "topic": "Estadística",
+        "options": [
+            "Más de la mitad del grupo pasó a la otra ronda.",
+            "La nota más alta en la evaluación fue 6.",
+            "En el gráfico aparecen 40 alumnos.",
+            "La nota que más se repitió fue 6."
+        ],
+        "correct_option": "La nota más alta en la evaluación fue 6.",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_2016_N2_Q14.png"
     },
     {
         "id": "OLI9-alb1",
