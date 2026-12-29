@@ -182,12 +182,16 @@ test.describe("Examen guardado (spec 006 FR-141)", () => {
     await page.goto("/student/exam");
 
     const discard = page.getByRole("button", { name: "Descartar" });
-    page.once("dialog", (d) => d.dismiss());
-    await discard.click();
+    // Un solo manejador con la lista de respuestas: con dos `page.once` el
+    // segundo podía registrarse antes de que llegara el primer diálogo, y los
+    // dos intentaban responderlo («dialog already handled»).
+    const answers: Array<"dismiss" | "accept"> = ["dismiss", "accept"];
+    page.on("dialog", (d) => (answers.shift() === "accept" ? d.accept() : d.dismiss()));
+
+    await Promise.all([page.waitForEvent("dialog"), discard.click()]);
     await expect(discard).toBeVisible();
 
-    page.once("dialog", (d) => d.accept());
-    await discard.click();
+    await Promise.all([page.waitForEvent("dialog"), discard.click()]);
     await expect(discard).toHaveCount(0);
   });
 });
