@@ -389,12 +389,12 @@
             "grade": "9",
             "content": "Cuenta una leyenda que un rey pagó al inventor del ajedrez, un grano de maíz por el cuadrado número 1, el doble por el segundo, el doble del segundo por el tercer cuadrado y así sucesivamente. La siguiente ilustración muestra un tablero de ajedrez en el cual se han numerado algunos de sus cuadrados. 1 2 3 4 5 6 7 8 ... 15 64 De acuerdo a la leyenda, ¿cuántos granos de maíz tuvo que pagar el rey, por el cuadrado número 15?",
             "options": [
-                "214",
-                "216",
-                "152",
-                "2 x 15"
+                "$2^{14}$",
+                "$2^{16}$",
+                "$15^{2}$",
+                "$2\\times15$"
             ],
-            "correct_option": "214",
+            "correct_option": "$2^{14}$",
             "difficulty": 1000,
             "demanda": "modelacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2009 calendario B, pregunta 25 (BAS-9-005-25)",
@@ -593,7 +593,7 @@
         },
         {
             "grade": "9",
-            "content": "Una población de seres vivos se duplica cada cierto tiempo. La expresión algebraica que describe este cambio para una población inicial de 100 individuos es: ( $\\frac{t}{4}$ ) $p = 100$ 2 donde t representa el tiempo transcurrido en años y p el número de individuos de la población. De acuerdo con la situación, ¿cuáles son los valores de t para los cuales la población duplica?",
+            "content": "Una población de seres vivos se duplica cada cierto tiempo. La expresión algebraica que describe este cambio para una población inicial de 100 individuos es $p = 100\\cdot2^{\\frac{t}{4}}$, donde t representa el tiempo transcurrido en años y p el número de individuos de la población. De acuerdo con la situación, ¿cuáles son los valores de t para los cuales la población duplica?",
             "options": [
                 "{1, 2, 3, 4, …}",
                 "{1, 2, 4, 8, …}",
@@ -696,7 +696,7 @@
         },
         {
             "grade": "9",
-            "content": "2 46. Si $x = 2$ y $y = 3$, ( $x + y$ ) es igual a",
+            "content": "Si $x = 2$ y $y = 3$, $(x + y)^{2}$ es igual a",
             "options": [
                 "9",
                 "10",
@@ -949,7 +949,7 @@
         },
         {
             "grade": "9",
-            "content": "Cuando se toma una cantidad m de un medicamento, el organismo tarda un determinado tiempo en eliminarlo progresivamente. t La expresión y = m0,8 permite calcular la cantidad de medicamento y, en miligramos, que queda en el organismo, transcurrido un periodo de tiempo t, en horas, desde que una persona toma el medicamento. t De acuerdo con la información anterior, la expresión $\\frac{1}{2}$ $m = m$ 0,8 permite calcular",
+            "content": "Cuando se toma una cantidad m de un medicamento, el organismo tarda un determinado tiempo en eliminarlo progresivamente. La expresión $y = m\\cdot0{,}8^{t}$ permite calcular la cantidad de medicamento y, en miligramos, que queda en el organismo, transcurrido un periodo de tiempo t, en horas, desde que una persona toma el medicamento. De acuerdo con la información anterior, la expresión $\\frac{1}{2} = \\frac{m\\cdot0{,}8^{t}}{m}$ permite calcular",
             "options": [
                 "la cantidad de medicamento y = 0,8 que queda en el organismo, cuando ha transcurrido un tiempo t.",
                 "el tiempo t transcurrido, cuando se ha eliminado la mitad del medicamento m en el organismo.",
@@ -1040,12 +1040,12 @@
             "grade": "9",
             "content": "La gráfica muestra la relación entre algunas representaciones de la duración del sonido, según la notación musical del pentagrama. Número de figuras (duración) Posición (n) 0 1 2 3 4 Gráfica ¿Con cuál de las siguientes expresiones se puede calcular el número de figuras musicales en cada posición?",
             "options": [
-                "2n n",
+                "$2n$",
                 "$\\frac{n}{2}$",
-                "n2",
-                "2n"
+                "$n^{2}$",
+                "$2^{n}$"
             ],
-            "correct_option": "2n",
+            "correct_option": "$2^{n}$",
             "difficulty": 900,
             "demanda": "interpretacion",
             "fuente": "Icfes, Saber 9.º Matemáticas 2014, pregunta 33 (BAS-9-008-33)",

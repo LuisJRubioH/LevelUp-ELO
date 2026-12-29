@@ -10022,17 +10022,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-005-22.webp"
     },
     {
-        "id": "OLI11-S59-ba02a9a918",
+        "id": "OLI11-S59-58b933bbb1",
         "content": "Cuenta una leyenda que un rey pagó al inventor del ajedrez, un grano de maíz por el cuadrado número 1, el doble por el segundo, el doble del segundo por el tercer cuadrado y así sucesivamente. La siguiente ilustración muestra un tablero de ajedrez en el cual se han numerado algunos de sus cuadrados. 1 2 3 4 5 6 7 8 ... 15 64 De acuerdo a la leyenda, ¿cuántos granos de maíz tuvo que pagar el rey, por el cuadrado número 15?",
         "difficulty": 1000,
         "topic": "Álgebra Básica",
         "options": [
-            "214",
-            "216",
-            "152",
-            "2 x 15"
+            "$2^{14}$",
+            "$2^{16}$",
+            "$15^{2}$",
+            "$2\\times15$"
         ],
-        "correct_option": "214",
+        "correct_option": "$2^{14}$",
         "tags": [
             "Modelación",
             "Saber 9.º"
@@ -10270,8 +10270,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-006-08.webp"
     },
     {
-        "id": "OLI11-S59-e89d9aacb9",
-        "content": "Una población de seres vivos se duplica cada cierto tiempo. La expresión algebraica que describe este cambio para una población inicial de 100 individuos es: ( $\\frac{t}{4}$ ) $p = 100$ 2 donde t representa el tiempo transcurrido en años y p el número de individuos de la población. De acuerdo con la situación, ¿cuáles son los valores de t para los cuales la población duplica?",
+        "id": "OLI11-S59-9e40467eb0",
+        "content": "Una población de seres vivos se duplica cada cierto tiempo. La expresión algebraica que describe este cambio para una población inicial de 100 individuos es $p = 100\\cdot2^{\\frac{t}{4}}$, donde t representa el tiempo transcurrido en años y p el número de individuos de la población. De acuerdo con la situación, ¿cuáles son los valores de t para los cuales la población duplica?",
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
@@ -10394,8 +10394,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-006-43.webp"
     },
     {
-        "id": "OLI11-S59-e66fdf9d23",
-        "content": "2 46. Si $x = 2$ y $y = 3$, ( $x + y$ ) es igual a",
+        "id": "OLI11-S59-1b449716cd",
+        "content": "Si $x = 2$ y $y = 3$, $(x + y)^{2}$ es igual a",
         "difficulty": 700,
         "topic": "Álgebra Básica",
         "options": [
@@ -10698,8 +10698,8 @@
         "image_url": "items/assets/saber_5_9/BAS-9-008-13.webp"
     },
     {
-        "id": "OLI11-S59-256de0fa28",
-        "content": "Cuando se toma una cantidad m de un medicamento, el organismo tarda un determinado tiempo en eliminarlo progresivamente. t La expresión y = m0,8 permite calcular la cantidad de medicamento y, en miligramos, que queda en el organismo, transcurrido un periodo de tiempo t, en horas, desde que una persona toma el medicamento. t De acuerdo con la información anterior, la expresión $\\frac{1}{2}$ $m = m$ 0,8 permite calcular",
+        "id": "OLI11-S59-27acb891ec",
+        "content": "Cuando se toma una cantidad m de un medicamento, el organismo tarda un determinado tiempo en eliminarlo progresivamente. La expresión $y = m\\cdot0{,}8^{t}$ permite calcular la cantidad de medicamento y, en miligramos, que queda en el organismo, transcurrido un periodo de tiempo t, en horas, desde que una persona toma el medicamento. De acuerdo con la información anterior, la expresión $\\frac{1}{2} = \\frac{m\\cdot0{,}8^{t}}{m}$ permite calcular",
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
@@ -10805,17 +10805,17 @@
         "image_url": "items/assets/saber_5_9/BAS-9-008-32.webp"
     },
     {
-        "id": "OLI11-S59-e1d8d81f1a",
+        "id": "OLI11-S59-c15c5c90f6",
         "content": "La gráfica muestra la relación entre algunas representaciones de la duración del sonido, según la notación musical del pentagrama. Número de figuras (duración) Posición (n) 0 1 2 3 4 Gráfica ¿Con cuál de las siguientes expresiones se puede calcular el número de figuras musicales en cada posición?",
         "difficulty": 900,
         "topic": "Álgebra Básica",
         "options": [
-            "2n n",
+            "$2n$",
             "$\\frac{n}{2}$",
-            "n2",
-            "2n"
+            "$n^{2}$",
+            "$2^{n}$"
         ],
-        "correct_option": "2n",
+        "correct_option": "$2^{n}$",
         "tags": [
             "Interpretación",
             "Saber 9.º"
@@ -11127,6 +11127,99 @@
             "Saber 5.º"
         ],
         "image_url": "items/assets/saber_5_9/SABER5-2003-14.webp"
+    },
+    {
+        "id": "OLI11-S59-256de0fa28",
+        "content": "Cuando se toma una cantidad m de un medicamento, el organismo tarda un determinado tiempo en eliminarlo progresivamente. t La expresión y = m0,8 permite calcular la cantidad de medicamento y, en miligramos, que queda en el organismo, transcurrido un periodo de tiempo t, en horas, desde que una persona toma el medicamento. t De acuerdo con la información anterior, la expresión $\\frac{1}{2}$ $m = m$ 0,8 permite calcular",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "la cantidad de medicamento y = 0,8 que queda en el organismo, cuando ha transcurrido un tiempo t.",
+            "el tiempo t transcurrido, cuando se ha eliminado la mitad del medicamento m en el organismo.",
+            "la cantidad de medicamento (m – y) eliminada del organismo, cuando ha transcurrido un tiempo t.",
+            "el tiempo t transcurrido, cuando quedan 0,8 miligramos de medicamento en el organismo."
+        ],
+        "correct_option": "el tiempo t transcurrido, cuando se ha eliminado la mitad del medicamento m en el organismo.",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "retired": true
+    },
+    {
+        "id": "OLI11-S59-ba02a9a918",
+        "content": "Cuenta una leyenda que un rey pagó al inventor del ajedrez, un grano de maíz por el cuadrado número 1, el doble por el segundo, el doble del segundo por el tercer cuadrado y así sucesivamente. La siguiente ilustración muestra un tablero de ajedrez en el cual se han numerado algunos de sus cuadrados. 1 2 3 4 5 6 7 8 ... 15 64 De acuerdo a la leyenda, ¿cuántos granos de maíz tuvo que pagar el rey, por el cuadrado número 15?",
+        "difficulty": 1000,
+        "topic": "Álgebra Básica",
+        "options": [
+            "214",
+            "216",
+            "152",
+            "2 x 15"
+        ],
+        "correct_option": "214",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-005-25.webp",
+        "retired": true
+    },
+    {
+        "id": "OLI11-S59-e1d8d81f1a",
+        "content": "La gráfica muestra la relación entre algunas representaciones de la duración del sonido, según la notación musical del pentagrama. Número de figuras (duración) Posición (n) 0 1 2 3 4 Gráfica ¿Con cuál de las siguientes expresiones se puede calcular el número de figuras musicales en cada posición?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "2n n",
+            "$\\frac{n}{2}$",
+            "n2",
+            "2n"
+        ],
+        "correct_option": "2n",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-008-33.webp",
+        "retired": true
+    },
+    {
+        "id": "OLI11-S59-e66fdf9d23",
+        "content": "2 46. Si $x = 2$ y $y = 3$, ( $x + y$ ) es igual a",
+        "difficulty": 700,
+        "topic": "Álgebra Básica",
+        "options": [
+            "9",
+            "10",
+            "13",
+            "25"
+        ],
+        "correct_option": "25",
+        "tags": [
+            "Modelación",
+            "Saber 9.º"
+        ],
+        "image_url": "items/assets/saber_5_9/BAS-9-006-46.webp",
+        "retired": true
+    },
+    {
+        "id": "OLI11-S59-e89d9aacb9",
+        "content": "Una población de seres vivos se duplica cada cierto tiempo. La expresión algebraica que describe este cambio para una población inicial de 100 individuos es: ( $\\frac{t}{4}$ ) $p = 100$ 2 donde t representa el tiempo transcurrido en años y p el número de individuos de la población. De acuerdo con la situación, ¿cuáles son los valores de t para los cuales la población duplica?",
+        "difficulty": 900,
+        "topic": "Álgebra Básica",
+        "options": [
+            "{1, 2, 3, 4, …}",
+            "{1, 2, 4, 8, …}",
+            "{4, 8, 12, 16, …}",
+            "{100, 200, 300, 400,…}"
+        ],
+        "correct_option": "{4, 8, 12, 16, …}",
+        "tags": [
+            "Interpretación",
+            "Saber 9.º"
+        ],
+        "retired": true
     },
     {
         "id": "OLI11-PC11-cd_q41",

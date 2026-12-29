@@ -834,9 +834,9 @@
             "content": "Fernando tiene hoy 25.000 pesos. Ayer tenía 13.000 pesos menos de lo que tiene hoy. ¿Cuánto dinero tenía Fernando ayer?",
             "options": [
                 "12.000",
-                "13.000 01",
-                "26.000 ill",
-                "38.000 d C"
+                "13.000",
+                "26.000",
+                "38.000"
             ],
             "correct_option": "12.000",
             "difficulty": 800,
