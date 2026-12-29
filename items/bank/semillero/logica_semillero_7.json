@@ -381,5 +381,23 @@
             "[General: Pensamiento Lateral]",
             "[Específica: Sucesiones y Series]"
         ]
+    },
+    {
+        "id": "Septimo_Logica_2012_F1_Q10",
+        "content": "Se tiene la siguiente secuencia de figuras: en cada una, un cuadrado de casillas grises queda rodeado por un borde de casillas blancas. ¿Cuántas casillas blancas tiene la décima figura?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "44",
+            "40",
+            "48",
+            "100"
+        ],
+        "correct_option": "44",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/Septimo_Logica_2012_F1_Q10.png"
     }
 ]

@@ -36,6 +36,114 @@
         "image_url": ""
     },
     {
+        "id": "UdeA10_2012_F1_Q4",
+        "content": "Un número narcisista es aquel que es igual a la suma de cada uno de sus dígitos elevados a la $n$-ésima potencia, donde $n$ es el número de cifras del número. Por ejemplo, $153$ es narcisista porque $1^3+5^3+3^3=153$. De los siguientes números, el único que NO es narcisista es:",
+        "difficulty": 1050,
+        "topic": "Residuos y cifras",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$407$",
+            "$371$",
+            "$1405$",
+            "$1634$"
+        ],
+        "correct_option": "$1405$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA11_2012_F1_Q3",
+        "content": "En la sucesión $7, 7^2, 7^3, \\ldots, 7^{2012}$, la cantidad de números que tienen al $3$ como último dígito es:",
+        "difficulty": 1150,
+        "topic": "Residuos y cifras",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$503$",
+            "$670$",
+            "$251$",
+            "$483$"
+        ],
+        "correct_option": "$503$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA11_2012_F1_Q7",
+        "content": "Sea $f$ una función que a cada número entero positivo le asigna su último dígito; por ejemplo, $f(321)=1$. Sean $a=2^{11}$ y $b=8^{11}$. De las siguientes afirmaciones, la única falsa es:",
+        "difficulty": 1300,
+        "topic": "Residuos y cifras",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$f(a)=f\\big((f(b))^3\\big)$",
+            "$f(a)=f\\big((f(b))^5\\big)$",
+            "$f(b)=f\\big((f(a))^3\\big)$",
+            "$f(a)=f\\big((f(a))^5\\big)$"
+        ],
+        "correct_option": "$f(a)=f\\big((f(b))^5\\big)$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q7",
+        "content": "Si $a\\in(-1,0)$, el menor y el mayor entre $\\frac{1}{a}$, $-\\frac{1}{a}$, $a^3$, $-a^3$, $a^4$, $-a^4$ son, respectivamente:",
+        "difficulty": 1150,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "potencias y radicales",
+        "options": [
+            "$-a^3$ y $a^3$",
+            "$-a^4$ y $a^3$",
+            "$\\frac{1}{a}$ y $-\\frac{1}{a}$",
+            "$-\\frac{1}{a}$ y $a^4$"
+        ],
+        "correct_option": "$\\frac{1}{a}$ y $-\\frac{1}{a}$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q8",
+        "content": "Sea $N$ un número de cuatro dígitos tal que la suma de ellos es $30$. La suma de los dígitos de $10000-N$ es:",
+        "difficulty": 1300,
+        "topic": "Residuos y cifras",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$7$",
+            "$11$",
+            "$6$",
+            "$5$"
+        ],
+        "correct_option": "$7$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F2_Q6",
+        "content": "El mayor valor de $n$ tal que $n^{200}<3^{500}$ es:",
+        "difficulty": 1250,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "potencias y radicales",
+        "options": [
+            "$12$",
+            "$13$",
+            "$14$",
+            "$15$"
+        ],
+        "correct_option": "$15$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "SEM11-5f7f860240",
         "content": "¿Cuál es el residuo de dividir 2027 entre 9?",
         "difficulty": 700,

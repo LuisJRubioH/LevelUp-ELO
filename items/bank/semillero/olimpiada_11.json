@@ -55,6 +55,154 @@
         "retired": true
     },
     {
+        "id": "OLI11-UdeA11_2012_F1_Q1",
+        "content": "El valor de la suma $2\\times2^2+3\\times2^3+4\\times2^4+\\cdots+10\\times2^{10}$ es:",
+        "difficulty": 1350,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "$9\\times2^{11}$",
+            "$10\\times2^{11}$",
+            "$11\\times2^{10}$",
+            "$11\\times2^{11}$"
+        ],
+        "correct_option": "$9\\times2^{11}$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_2013_F1_Q3",
+        "content": "Si $a=\\frac{3}{5}+\\frac{3}{7}+\\frac{3}{9}+\\cdots+\\frac{3}{2013}$ y $b=\\frac{2}{5}+\\frac{4}{7}+\\frac{6}{9}+\\cdots+\\frac{2010}{2013}$, el valor de $a+b$ es:",
+        "difficulty": 1200,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "$1005$",
+            "$2010$",
+            "$2013$",
+            "$1020$"
+        ],
+        "correct_option": "$1005$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_2013_F1_Q6",
+        "content": "Si $f(x)=8^x$, de las siguientes expresiones la única que NO representa $f(f(x))$ es:",
+        "difficulty": 1250,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$8^{2^{3x}}$",
+            "$2^{3\\cdot 8^x}$",
+            "$2^{8\\cdot 3^x}$",
+            "$2^{3(8^x)}$"
+        ],
+        "correct_option": "$2^{8\\cdot 3^x}$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_2013_F2_Q3",
+        "content": "Una función $f$ sobre los naturales se define por $f(n)=2n$ si $n$ es impar, y $f(n)=2n+1$ si $n$ es par. Si $k$ es un entero y $f(f(f(k)))=106$, el valor de $k$ es:",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$13$",
+            "$15$",
+            "$26$",
+            "$30$"
+        ],
+        "correct_option": "$13$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_2013_F2_Q8",
+        "content": "Los enteros positivos se organizan en orden creciente en un triángulo, como muestra la figura. Si cada fila contiene un número más que la fila anterior, la suma de los números de la fila que contiene al número $100$ es:",
+        "difficulty": 1250,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "$1379$",
+            "$1729$",
+            "$864$",
+            "$1024$"
+        ],
+        "correct_option": "$1379$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F2_Q8.png"
+    },
+    {
+        "id": "OLI11-UdeA1011_Taller2014_B1_Q3",
+        "content": "Considere la función $f$ definida sobre los números reales por $f(x)=\\frac{cx}{2x+3}$, para cada $x\\neq-\\frac{3}{2}$. ¿Para cuántos valores de $c$ se cumple que $f(f(x))=x$ para todo $x$ tal que $f(f(x))$ esté bien definida?",
+        "difficulty": 1400,
+        "topic": "Funciones",
+        "subtopic": "composición e inversa",
+        "options": [
+            "$0$",
+            "$1$",
+            "$4$",
+            "$2$",
+            "Infinitos"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_Taller2014_B4_Q1",
+        "content": "Sea $f:\\mathbb{Z}\\to\\mathbb{Z}$ una función tal que $f(0)=0$, $f(1)=1$, $f(2)=2$ y $f(x+12)=f(x)$ y $f(x+21)=f(x)$ para cada $x\\in\\mathbb{Z}$. Entonces $f(2014)$ es igual a:",
+        "difficulty": 1350,
+        "topic": "Funciones",
+        "subtopic": "ecuaciones funcionales",
+        "options": [
+            "$0$",
+            "$1$",
+            "$2$",
+            "$3$",
+            "$2014$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_Taller2014_B4_Q2",
+        "content": "Para cada entero positivo $n$, $S_n$ representa la suma de los $10$ primeros múltiplos positivos de $n$. Por ejemplo, $S_2=2+4+6+8+10+12+14+16+18+20$. ¿Cuánto es $S_1+S_2+S_3+\\cdots+S_{10}$?",
+        "difficulty": 1200,
+        "topic": "Exponentes, logaritmos y sucesiones",
+        "subtopic": "sucesiones y series",
+        "options": [
+            "$2925$",
+            "$3025$",
+            "$3125$",
+            "$3225$",
+            "$3325$"
+        ],
+        "correct_option": "$3025$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "OLI11-SEM11-e45da68907",
         "content": "Si $f(x)=2x+3$ y $g(x)=x^2$, ¿cuánto vale $(g\\circ f)(1)$?",
         "difficulty": 700,
@@ -293,6 +441,114 @@
             "[Específica: Teoría de Números]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI11-UdeA10_2012_F1_Q4",
+        "content": "Un número narcisista es aquel que es igual a la suma de cada uno de sus dígitos elevados a la $n$-ésima potencia, donde $n$ es el número de cifras del número. Por ejemplo, $153$ es narcisista porque $1^3+5^3+3^3=153$. De los siguientes números, el único que NO es narcisista es:",
+        "difficulty": 1050,
+        "topic": "Residuos y cifras",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$407$",
+            "$371$",
+            "$1405$",
+            "$1634$"
+        ],
+        "correct_option": "$1405$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA11_2012_F1_Q3",
+        "content": "En la sucesión $7, 7^2, 7^3, \\ldots, 7^{2012}$, la cantidad de números que tienen al $3$ como último dígito es:",
+        "difficulty": 1150,
+        "topic": "Residuos y cifras",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$503$",
+            "$670$",
+            "$251$",
+            "$483$"
+        ],
+        "correct_option": "$503$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA11_2012_F1_Q7",
+        "content": "Sea $f$ una función que a cada número entero positivo le asigna su último dígito; por ejemplo, $f(321)=1$. Sean $a=2^{11}$ y $b=8^{11}$. De las siguientes afirmaciones, la única falsa es:",
+        "difficulty": 1300,
+        "topic": "Residuos y cifras",
+        "subtopic": "residuos y congruencias",
+        "options": [
+            "$f(a)=f\\big((f(b))^3\\big)$",
+            "$f(a)=f\\big((f(b))^5\\big)$",
+            "$f(b)=f\\big((f(a))^3\\big)$",
+            "$f(a)=f\\big((f(a))^5\\big)$"
+        ],
+        "correct_option": "$f(a)=f\\big((f(b))^5\\big)$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_2013_F1_Q7",
+        "content": "Si $a\\in(-1,0)$, el menor y el mayor entre $\\frac{1}{a}$, $-\\frac{1}{a}$, $a^3$, $-a^3$, $a^4$, $-a^4$ son, respectivamente:",
+        "difficulty": 1150,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "potencias y radicales",
+        "options": [
+            "$-a^3$ y $a^3$",
+            "$-a^4$ y $a^3$",
+            "$\\frac{1}{a}$ y $-\\frac{1}{a}$",
+            "$-\\frac{1}{a}$ y $a^4$"
+        ],
+        "correct_option": "$\\frac{1}{a}$ y $-\\frac{1}{a}$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_2013_F1_Q8",
+        "content": "Sea $N$ un número de cuatro dígitos tal que la suma de ellos es $30$. La suma de los dígitos de $10000-N$ es:",
+        "difficulty": 1300,
+        "topic": "Residuos y cifras",
+        "subtopic": "cifras y sistemas de numeración",
+        "options": [
+            "$7$",
+            "$11$",
+            "$6$",
+            "$5$"
+        ],
+        "correct_option": "$7$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_2013_F2_Q6",
+        "content": "El mayor valor de $n$ tal que $n^{200}<3^{500}$ es:",
+        "difficulty": 1250,
+        "topic": "Potencias, raíces y números reales",
+        "subtopic": "potencias y radicales",
+        "options": [
+            "$12$",
+            "$13$",
+            "$14$",
+            "$15$"
+        ],
+        "correct_option": "$15$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
     },
     {
         "id": "OLI11-SEM11-5f7f860240",
@@ -552,6 +808,24 @@
             "[Específica: Conteo y Combinatoria]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI11-UdeA1011_2013_F1_Q19",
+        "content": "Un examen está formado por $10$ preguntas que deben responderse con falso o verdadero. La clave del examen (la lista de respuestas correctas) está diseñada de tal manera que si un estudiante responde al azar $5$ verdaderas y $5$ falsas, seguro obtiene al menos $4$ respuestas correctas. El número de posibles claves distintas que puede tener el examen es:",
+        "difficulty": 1450,
+        "topic": "Complemento y conteo por casos",
+        "subtopic": "complemento y casos",
+        "options": [
+            "$10$",
+            "$22$",
+            "$60$",
+            "$124$"
+        ],
+        "correct_option": "$22$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
     },
     {
         "id": "OLI11-SEM11-c86dc61977",
@@ -1068,6 +1342,43 @@
             "[General: Inferencia y Deducción Lógica]"
         ],
         "image_url": ""
+    },
+    {
+        "id": "OLI11-UdeA1011_2013_F1_Q15",
+        "content": "Hay cinco lámparas en línea, numeradas de $1$ a $5$, controladas por cinco teclas: $A$, $B$, $C$, $D$ y $E$ (en ese orden). Cada lámpara puede estar apagada, con luz suave o con luz fuerte, y cada tecla cambia el estado de la lámpara que está arriba suyo, la de la izquierda y la de la derecha. Al accionar la tecla, cada una de las lámparas afectadas cambia: de apagada a luz suave, de luz suave a luz fuerte y de luz fuerte a apagada. Si al principio las cinco lámparas están apagadas, la menor cantidad de veces que se deben apretar las teclas para obtener luz fuerte, luz suave, luz fuerte, luz suave, luz fuerte, en ese orden, es:",
+        "difficulty": 1450,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "invariantes y paridad",
+        "options": [
+            "$5$",
+            "$6$",
+            "$7$",
+            "$8$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "OLI11-UdeA1011_Taller2014_B3_Q2",
+        "content": "Un subconjunto de $\\{1, 2, \\ldots, 19, 20\\}$ se llama superpar si al tomar cualquier par de sus elementos, su producto es par. La mayor cantidad de elementos de un subconjunto superpar es:",
+        "difficulty": 1150,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "invariantes y paridad",
+        "options": [
+            "$3$",
+            "$4$",
+            "$6$",
+            "$7$",
+            "$11$"
+        ],
+        "correct_option": "$11$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
     },
     {
         "id": "OLI11-SEM11-a8e54864c5",

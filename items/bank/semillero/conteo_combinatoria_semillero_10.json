@@ -57,6 +57,97 @@
         "image_url": ""
     },
     {
+        "id": "UdeA10_2012_F1_Q1",
+        "content": "La máxima cantidad de puntos donde se pueden intersectar $5$ líneas rectas es:",
+        "difficulty": 950,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "combinaciones",
+        "options": [
+            "$10$",
+            "$8$",
+            "$12$",
+            "$9$"
+        ],
+        "correct_option": "$10$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q2",
+        "content": "Se escriben todos los números de tres cifras que se pueden formar con dígitos no nulos en orden creciente y cuya suma es $12$. La suma de todos los números escritos es:",
+        "difficulty": 1150,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de suma y casos",
+        "options": [
+            "$1090$",
+            "$1398$",
+            "$1895$",
+            "$2013$"
+        ],
+        "correct_option": "$1398$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q16",
+        "content": "En una cuadrícula de $4\\times4$ se quiere pintar de rojo $4$ cuadrados de modo que en cada fila y cada columna haya un solo cuadrado rojo. El número de formas distintas en que se puede hacer es:",
+        "difficulty": 1050,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "$12$",
+            "$16$",
+            "$24$",
+            "$256$"
+        ],
+        "correct_option": "$24$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F1_Q20",
+        "content": "Se tienen $31$ cajas, cada una con una o más monedas. Entre ellas hay $25$ que tienen dos o más monedas, $17$ que tienen tres o más, $15$ que tienen cuatro o más, $9$ que tienen cinco o más y $6$ que tienen seis monedas. Se sabe que ninguna caja tiene más de $6$ monedas. La cantidad de monedas que hay en total es:",
+        "difficulty": 1300,
+        "topic": "Principios de conteo",
+        "subtopic": "principio de suma y casos",
+        "options": [
+            "$72$",
+            "$97$",
+            "$103$",
+            "$167$"
+        ],
+        "correct_option": "$103$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B3_Q3",
+        "content": "Aurora tiene $5$ libros de egiptología en un estante. Al final de semana limpió el estante y, al reubicar los libros, puso dos de ellos en el lugar donde estaban y los demás en lugares diferentes de donde estaban. ¿De cuántas maneras pudo hacer esto?",
+        "difficulty": 1300,
+        "topic": "Permutaciones y combinaciones",
+        "subtopic": "permutaciones",
+        "options": [
+            "$20$",
+            "$25$",
+            "$30$",
+            "$34$",
+            "$45$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "Interpretación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "SEM10-a6706b86d5",
         "content": "Un menú tiene 3 entradas, 4 platos fuertes y 2 postres. Un almuerzo lleva uno de cada clase. ¿Cuántos almuerzos distintos hay?",
         "difficulty": 650,

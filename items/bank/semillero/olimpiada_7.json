@@ -1222,6 +1222,24 @@
         "image_url": ""
     },
     {
+        "id": "OLI7-Taller2014_Nivel1_Aritmetica_Q2",
+        "content": "Una barra de chocolate se divide entre Pedro, Juan y María. Si María recibe $\\frac{2}{5}$ de la barra, Pedro recibe $\\frac{1}{4}$ de la barra y Juan $70$ gramos, ¿cuál es el peso de la barra, en gramos?",
+        "difficulty": 750,
+        "topic": "Aritmética",
+        "options": [
+            "160",
+            "200",
+            "240",
+            "280",
+            "400"
+        ],
+        "correct_option": "200",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "OLI7-ccs_7_01",
         "content": "Los números 9, $b$, $c$, $d$, 9 son los primeros cinco términos de una secuencia. A partir de $c$, cada término es la suma de los dos anteriores. Encuentre el valor de $d$.",
         "difficulty": 1000,
@@ -2021,6 +2039,24 @@
             "[Específica: Sucesiones y Series]"
         ],
         "image_url": "items/images/Nivel1_Logica_2014_Q4.png"
+    },
+    {
+        "id": "OLI7-Septimo_Logica_2012_F1_Q10",
+        "content": "Se tiene la siguiente secuencia de figuras: en cada una, un cuadrado de casillas grises queda rodeado por un borde de casillas blancas. ¿Cuántas casillas blancas tiene la décima figura?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "44",
+            "40",
+            "48",
+            "100"
+        ],
+        "correct_option": "44",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/Septimo_Logica_2012_F1_Q10.png"
     },
     {
         "id": "OLI7-ps_gen_01",

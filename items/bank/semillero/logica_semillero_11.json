@@ -36,6 +36,43 @@
         "image_url": ""
     },
     {
+        "id": "UdeA1011_2013_F1_Q15",
+        "content": "Hay cinco lámparas en línea, numeradas de $1$ a $5$, controladas por cinco teclas: $A$, $B$, $C$, $D$ y $E$ (en ese orden). Cada lámpara puede estar apagada, con luz suave o con luz fuerte, y cada tecla cambia el estado de la lámpara que está arriba suyo, la de la izquierda y la de la derecha. Al accionar la tecla, cada una de las lámparas afectadas cambia: de apagada a luz suave, de luz suave a luz fuerte y de luz fuerte a apagada. Si al principio las cinco lámparas están apagadas, la menor cantidad de veces que se deben apretar las teclas para obtener luz fuerte, luz suave, luz fuerte, luz suave, luz fuerte, en ese orden, es:",
+        "difficulty": 1450,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "invariantes y paridad",
+        "options": [
+            "$5$",
+            "$6$",
+            "$7$",
+            "$8$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B3_Q2",
+        "content": "Un subconjunto de $\\{1, 2, \\ldots, 19, 20\\}$ se llama superpar si al tomar cualquier par de sus elementos, su producto es par. La mayor cantidad de elementos de un subconjunto superpar es:",
+        "difficulty": 1150,
+        "topic": "Estrategia e invariantes",
+        "subtopic": "invariantes y paridad",
+        "options": [
+            "$3$",
+            "$4$",
+            "$6$",
+            "$7$",
+            "$11$"
+        ],
+        "correct_option": "$11$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "SEM11-a8e54864c5",
         "content": "Si $A=\\{1,2,3,4\\}$ y $B=\\{3,4,5\\}$, ¿cuál es $A\\setminus B$?",
         "difficulty": 650,

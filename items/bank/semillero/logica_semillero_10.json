@@ -73,6 +73,99 @@
         "image_url": ""
     },
     {
+        "id": "UdeA10_2012_F1_Q8",
+        "content": "En una librería hay $50$ libros de Matemáticas y Física en un estante. No hay dos libros de Física juntos, pero cada libro de Matemáticas tiene otro de Matemáticas junto a él. De las siguientes afirmaciones, la única falsa es:",
+        "difficulty": 1350,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "Hay por lo menos $33$ libros de Matemáticas",
+            "Hay máximo $17$ libros de Física",
+            "Entre $9$ libros consecutivos cualesquiera, al menos $6$ son de Matemáticas",
+            "Hay al menos tres libros de Matemáticas consecutivos"
+        ],
+        "correct_option": "Hay al menos tres libros de Matemáticas consecutivos",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA11_2012_F1_Q5",
+        "content": "Los niños Cami, Dani, Fer y Juli hacen las siguientes afirmaciones. Cami dice: «Dani, Fer y Juli son chicas». Dani dice: «Cami, Fer y Juli son chicos». Fer dice: «Cami y Dani están mintiendo». Juli dice: «Cami, Dani y Fer dicen la verdad». ¿Cuántos de los niños dicen la verdad?",
+        "difficulty": 1300,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "veraces y mentirosos",
+        "options": [
+            "$0$",
+            "$1$",
+            "$2$",
+            "$3$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_2013_F2_Q5",
+        "content": "Se escriben los números del $1$ al $11$ en los cuadrados de la figura, sin repetición, de tal manera que la suma de los cuadrados verticales es $43$ y la de los cuadrados horizontales es $28$. El número que va en la casilla marcada con $x$ es:",
+        "difficulty": 1100,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "$7$",
+            "$5$",
+            "$11$",
+            "$9$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/UdeA1011_2013_F2_Q5.png"
+    },
+    {
+        "id": "UdeA1011_Taller2014_B3_Q1",
+        "content": "En una clase de $36$ alumnos, todos tienen alturas diferentes. El más bajito de los niños es más alto que cinco niñas, el segundo niño más bajo es más alto que $6$ niñas, el tercer niño más bajo es más alto que $7$ niñas, y así sucesivamente, teniendo en cuenta que el niño más alto es también más alto que todas las niñas. ¿Cuántas niñas hay en esa clase?",
+        "difficulty": 1150,
+        "topic": "Patrones y razonamiento",
+        "subtopic": "razonamiento con condiciones",
+        "options": [
+            "$12$",
+            "$14$",
+            "$16$",
+            "$18$",
+            "$20$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
+        "id": "UdeA1011_Taller2014_B4_Q4",
+        "content": "Cuatro amigos, Ariel, Beriel, Ceriel y Deriel, juegan cartas. Son $20$ cartas diferentes: cada carta tiene uno de cuatro colores (azul, amarillo, verde y rojo) y un número del $1$ al $5$. Cada amigo recibe $5$ cartas, de tal manera que todas las cartas se reparten. Ariel dice: «Tengo $4$ cartas con el mismo número». Beriel dice: «Tengo las $5$ rojas». Ceriel dice: «Mis cinco cartas tienen los colores verde y rojo». Deriel dice: «Tengo $3$ cartas de un número y dos cartas de otro número». Sabemos que solo una de las afirmaciones es falsa. ¿Quién hizo esa afirmación?",
+        "difficulty": 1400,
+        "topic": "Proposiciones y deducción",
+        "subtopic": "veraces y mentirosos",
+        "options": [
+            "Ariel",
+            "Beriel",
+            "Ceriel",
+            "Deriel",
+            "No es posible definirlo"
+        ],
+        "correct_option": "Beriel",
+        "tags": [
+            "Argumentación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "SEM10-e619f5183a",
         "content": "Si $p$ es verdadera y $q$ es falsa, ¿cuál proposición es verdadera?",
         "difficulty": 650,

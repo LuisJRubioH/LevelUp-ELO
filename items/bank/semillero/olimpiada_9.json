@@ -1112,6 +1112,41 @@
         "image_url": "items/images/Taller2014_Nivel2_Logica_Q4.png"
     },
     {
+        "id": "OLI9-Noveno_Logica_2012_F1_Q12",
+        "content": "En el tablero hay $5$ minas ocultas y cada mina ocupa una casilla. Los números indican la cantidad de minas que hay en las casillas vecinas, en horizontal, vertical o diagonal; las casillas con número no tienen mina. ¿En cuáles esquinas del tablero hay minas?",
+        "difficulty": 1050,
+        "topic": "Lógica",
+        "options": [
+            "Arriba a la izquierda y abajo a la derecha",
+            "Arriba a la derecha y abajo a la izquierda",
+            "Solo arriba a la izquierda",
+            "En las cuatro esquinas"
+        ],
+        "correct_option": "Arriba a la izquierda y abajo a la derecha",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA]"
+        ],
+        "image_url": "items/images/Noveno_Logica_2012_F1_Q12.png"
+    },
+    {
+        "id": "OLI9-Noveno_Logica_2013_F2_Q9",
+        "content": "En el universo $U=\\{1,2,\\ldots,12\\}$, $A^c$ representa el complemento de $A$. Se sabe que $(A\\cup B\\cup C)^c=\\{1,8,12\\}$, $B\\cap C=\\varnothing$, $A\\cap C=\\{5\\}$, $A\\cup B=\\{2,3,4,5,6,7,9\\}$, $A\\cup C=\\{2,3,4,5,6,10,11\\}$ y $B^c=\\{1,2,5,6,8,10,11,12\\}$. ¿Cuál es el conjunto $C$?",
+        "difficulty": 1100,
+        "topic": "Lógica",
+        "options": [
+            "$\\{5,10,11\\}$",
+            "$\\{10,11\\}$",
+            "$\\{5,6,10,11\\}$",
+            "$\\{2,5,10,11\\}$"
+        ],
+        "correct_option": "$\\{5,10,11\\}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "OLI9-ps_9_01",
         "content": "El departamento de matemáticas consta de 9 hombres y 11 mujeres, incluido el Sr. y la Sra. Zapata. Se elige al azar un comité de 3 hombres y 3 mujeres. ¿Cuál es la probabilidad de que la pareja Zapata forme parte del comité?",
         "difficulty": 1250,

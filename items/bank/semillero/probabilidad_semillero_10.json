@@ -38,6 +38,24 @@
         "image_url": ""
     },
     {
+        "id": "UdeA1011_2013_F1_Q10",
+        "content": "En un cajón hay medias negras y blancas. Si se sacan al azar dos medias, la probabilidad de que ambas sean blancas es $\\frac{1}{2}$. La cantidad total de medias y la cantidad de medias blancas que hay en el cajón son, respectivamente:",
+        "difficulty": 1150,
+        "topic": "Probabilidad clásica",
+        "subtopic": "espacio muestral y eventos",
+        "options": [
+            "$3$ y $1$",
+            "$4$ y $2$",
+            "$3$ y $2$",
+            "$4$ y $3$"
+        ],
+        "correct_option": "$4$ y $3$",
+        "tags": [
+            "Modelación",
+            "[Fuente: Olimpiadas UdeA]"
+        ]
+    },
+    {
         "id": "SEM10-3ddaa0e44a",
         "content": "Se lanza un dado de seis caras. ¿Cuál es la probabilidad de obtener un número mayor que 4?",
         "difficulty": 650,
