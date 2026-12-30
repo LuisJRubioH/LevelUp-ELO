@@ -33,6 +33,8 @@ if sys.platform == "win32":
 
 SQLITE_PATH = Path("src/infrastructure/persistence/sqlite_repository.py")
 POSTGRES_PATH = Path("src/infrastructure/persistence/postgres_repository.py")
+# Spec 010: DDL the repositories inherit from a mixin, read together with their own.
+UNIV_SCHEMA_PATH = ROOT / "src/infrastructure/persistence/univ_schema.py"
 
 RED = "\033[91m"
 GREEN = "\033[92m"
@@ -121,7 +123,15 @@ def static_catalogue(source: str, class_name: str):
     (cls,) = [n for n in tree.body if isinstance(n, ast.ClassDef) and n.name == class_name]
     catalogue = Catalogue()
     index_names = set()
-    for method in cls.body:
+    mixins = ast.parse(UNIV_SCHEMA_PATH.read_text(encoding="utf-8"))
+    bases = {base.id for base in cls.bases if isinstance(base, ast.Name)}
+    inherited = [
+        method
+        for node in mixins.body
+        if isinstance(node, ast.ClassDef) and node.name in bases
+        for method in node.body
+    ]
+    for method in cls.body + inherited:
         if not isinstance(method, ast.FunctionDef) or method.name not in _MIGRATION_METHODS:
             continue
         loops = _loop_values(method)

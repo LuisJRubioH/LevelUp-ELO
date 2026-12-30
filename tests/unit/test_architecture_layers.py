@@ -147,3 +147,75 @@ def test_spec008_l_only_serving_reads_filter_retired_items():
         "sqlite_repository.py": _SERVING_READS | _OWN_BANK,
         "postgres_repository.py": _SERVING_READS | _OWN_BANK,
     }
+
+
+# ── Spec 010: the University level touches only its own tables (FR-008, FR-058) ──────────────
+
+_ROOT = _SRC.parent
+_UNIV_SQL = re.compile(r"\b(SELECT|INSERT|UPDATE|DELETE|CREATE|ALTER|REVOKE|DROP)\b")
+_TABLE_NAME = re.compile(
+    r"\b(?:FROM|JOIN|INTO|UPDATE|REFERENCES|TABLE(?:\s+IF\s+(?:NOT\s+)?EXISTS)?"
+    r"|INDEX\s+IF\s+NOT\s+EXISTS\s+\w+\s+ON)\s+(\w+)"
+)
+# What the owner's list names (spec 010, plan § Architecture guard): none may appear.
+_COLEGIO_TABLES = re.compile(
+    r"^(sessions|courses|groups|group_invitations|enrollments|items|attempts|diagnostics"
+    r"|student_topic_elo|student_course_topic_elo|student_imports|student_import_rows"
+    r"|student_identifications|weekly_rankings|achievements|(lesson|exam|pvp|procedure)_\w+)$"
+)
+
+
+def _university_modules() -> list[pathlib.Path]:
+    patterns = (
+        "src/domain/universidad/*.py",
+        "src/application/services/univ_*.py",
+        "src/infrastructure/persistence/univ_*.py",
+        "api/routers/universidad.py",
+    )
+    return [path for pattern in patterns for path in sorted(_ROOT.glob(pattern))]
+
+
+def _sql_strings(path: pathlib.Path) -> list[str]:
+    tree = ast.parse(path.read_text(encoding="utf-8"))
+    docstrings = {
+        ast.get_docstring(node, clean=False)
+        for node in ast.walk(tree)
+        if isinstance(node, (ast.Module, ast.ClassDef, ast.FunctionDef))
+    }
+    return [
+        node.value
+        for node in ast.walk(tree)
+        if isinstance(node, ast.Constant)
+        and isinstance(node.value, str)
+        and node.value not in docstrings
+        and _UNIV_SQL.search(node.value)
+    ]
+
+
+def _tables_named(path: pathlib.Path) -> set[str]:
+    return {name for sql in _sql_strings(path) for name in _TABLE_NAME.findall(sql)}
+
+
+def test_spec010_university_modules_name_only_their_own_tables():
+    """FR-008: an allowlist — `univ_*`; `users` only for the row of the signed-in user, which
+    U1b adds to the repository mixins and to this test; `pg_roles` for the REVOKE's check."""
+    modules = _university_modules()
+    assert modules, "the guard found no University module"
+    for path in modules:
+        names = _tables_named(path)
+        assert not {n for n in names if _COLEGIO_TABLES.match(n) or n == "users"}, path.name
+        assert not {n for n in names if not n.startswith("univ_") and n != "pg_roles"}, path.name
+    assert any(_tables_named(path) for path in modules), "the guard read no table name"
+
+
+def test_spec010_only_the_key_modules_name_the_key_table():
+    """FR-058: the schema, and from U2/U3 the import writer and the grading read."""
+    allowed = {"univ_schema.py", "univ_sqlite.py", "univ_postgres.py"}
+    naming = {
+        path.name
+        for folder in (_SRC, _ROOT / "api")
+        for path in folder.rglob("*.py")
+        if any("univ_item_keys" in sql for sql in _sql_strings(path))
+    }
+    assert "univ_schema.py" in naming
+    assert naming <= allowed, naming
