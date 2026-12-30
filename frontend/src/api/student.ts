@@ -47,6 +47,16 @@ export interface Leccion {
   prerequisites: string;
   intro: FichaBlock[];
   sections: { title: string; blocks: FichaBlock[] }[];
+  /** Spec 008 FR-178: three opening questions (not rated: the screen checks them), or none. */
+  warmup?: WarmupQuestion[];
+}
+
+/** Spec 008 FR-178: an opening question of an entry lesson; `answer` is the right option's index. */
+export interface WarmupQuestion {
+  stem: string;
+  options: string[];
+  answer: number;
+  why: string;
 }
 
 /** Spec 008 FR-087: a content card — explanation, worked example, typical mistake. */

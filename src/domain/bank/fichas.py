@@ -249,6 +249,8 @@ class Lesson:
     prerequisites: str
     intro: list[dict]
     sections: list[dict]
+    # Spec 008 FR-178: the three opening questions, when the lesson has them (load_warmups).
+    warmup: list[dict] = field(default_factory=list)
 
     def public(self) -> dict:
         """What the student's screen receives: no catalogue tag, no map id (FR-092)."""
@@ -260,6 +262,7 @@ class Lesson:
             "prerequisites": self.prerequisites,
             "intro": self.intro,
             "sections": self.sections,
+            "warmup": self.warmup,
         }
 
     def ref(self) -> dict:
@@ -344,6 +347,40 @@ def load_lessons(files: dict[str, str]) -> dict[str, Lesson]:
             raise FichaError(f"{name}: el id {lesson.id} ya es de otra lección")
         lessons[lesson.id] = lesson
     return lessons
+
+
+WARMUP_SIZE = 3
+
+
+def load_warmups(data: dict, lessons: dict[str, Lesson]) -> dict[str, list[dict]]:
+    """Spec 008 FR-178: the opening questions of `preguntas_iniciales.json` (`{"lecciones": {id:
+    [question, …]}}`), checked. A question is `{"stem", "options", "answer", "why"}`: two to four
+    different options, `answer` the index of the right one. Each listed lesson exists and has
+    exactly three. FichaError on anything else, so a bad file stops the API and fails CI."""
+    out: dict[str, list[dict]] = {}
+    for lesson_id, questions in (data.get("lecciones") or {}).items():
+        where = f"preguntas iniciales de {lesson_id}"
+        if lesson_id not in lessons:
+            raise FichaError(f"{where}: no hay una lección con ese id")
+        if not isinstance(questions, list) or len(questions) != WARMUP_SIZE:
+            raise FichaError(f"{where}: deben ser {WARMUP_SIZE} preguntas")
+        clean = []
+        for n, q in enumerate(questions, 1):
+            stem, options = str(q.get("stem", "")).strip(), q.get("options")
+            answer, why = q.get("answer"), str(q.get("why", "")).strip()
+            if not stem or not why:
+                raise FichaError(f"{where}, pregunta {n}: le falta el enunciado o el porqué")
+            if not isinstance(options, list) or not 2 <= len(options) <= 4:
+                raise FichaError(f"{where}, pregunta {n}: lleva de 2 a 4 opciones")
+            options = [str(o).strip() for o in options]
+            if any(not o for o in options) or len(set(options)) != len(options):
+                raise FichaError(f"{where}, pregunta {n}: hay una opción vacía o repetida")
+            is_index = isinstance(answer, int) and not isinstance(answer, bool)
+            if not is_index or not 0 <= answer < len(options):
+                raise FichaError(f"{where}, pregunta {n}: la respuesta no es una de sus opciones")
+            clean.append({"stem": stem, "options": options, "answer": answer, "why": why})
+        out[lesson_id] = clean
+    return out
 
 
 def load_fichas(files: dict[str, str]) -> dict[str, Ficha]:
