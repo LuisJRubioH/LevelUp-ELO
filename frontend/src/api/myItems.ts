@@ -1,5 +1,5 @@
 /**
- * api/myItems.ts — El banco propio del docente (spec 008, entregas MB y MC; FR-170 … FR-176).
+ * api/myItems.ts — El banco propio del docente (spec 008, entregas MB y MC; FR-170 … FR-177).
  */
 import { api } from "./client";
 import type { ImageSize } from "../components/Question/QuestionImage";
@@ -20,6 +20,8 @@ export interface MyItem {
   missing: string[];
   /** Los exámenes sin archivar que la llevan. */
   exams: string[];
+  /** De esos, los que nadie ha empezado: hay que quitarla de ahí para borrarla. */
+  held_by: string[];
   /** Un estudiante ya la vio en un examen: no cambia, se copia. */
   used: boolean;
 }

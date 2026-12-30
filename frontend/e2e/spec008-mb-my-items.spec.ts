@@ -3,7 +3,7 @@ import type { Page } from "@playwright/test";
 import { injectAuth, MOCK_TEACHER } from "./helpers/auth";
 
 /**
- * Spec 008 deliveries MB and MC (US33; FR-170 … FR-176): the teacher writes their own questions one by one
+ * Spec 008 deliveries MB, MC and MD (US33; FR-170 … FR-177): the teacher writes their own questions one by one
  * — LaTeX with buttons, an image cut in the browser, the correct option marked — sees each as the
  * student will, and draws an exam from them.
  */
@@ -25,6 +25,7 @@ const ITEM = {
   draft: false,
   missing: [],
   exams: [],
+  held_by: [],
   used: false,
 };
 const DRAFT = { ...ITEM, id: "DOC-2", content: "Halla el límite.", correct_index: null, draft: true, missing: ["falta marcar la respuesta correcta"] };
@@ -295,6 +296,36 @@ test("descartar cambios se confirma, y borrar una pregunta la saca de la lista (
   page.once("dialog", (dialog) => dialog.accept());
   await page.getByRole("button", { name: "Borrar pregunta" }).click();
   await expect(page.locator(".mi-row")).toHaveCount(0);
+});
+
+test("una pregunta ya presentada se borra desde la lista (spec 008 FR-177)", async ({ page }) => {
+  await open(page);
+  await page.getByRole("button", { name: "Trigonometría · 3" }).click();
+  const used = page.locator(".mi-row").filter({ hasText: "Ya presentada" });
+  // Las demás se borran al abrirlas.
+  await expect(page.getByRole("button", { name: /^Borrar la pregunta/ })).toHaveCount(1);
+  const messages: string[] = [];
+  const answers = [false, true, true];
+  page.on("dialog", (dialog) => {
+    messages.push(dialog.message());
+    return answers.shift() ? dialog.accept() : dialog.dismiss();
+  });
+  const remove = used.getByRole("button", { name: /^Borrar/ });
+  await remove.click();
+  await expect(used).toHaveCount(1);
+  expect(messages[0]).toContain("Los resultados de los exámenes no cambian");
+
+  // Si un examen sin empezar la lleva, el servidor dice cuál y la pregunta se queda.
+  const refused = "Está en el examen «Quiz 2»: quítala de ahí o archiva el examen.";
+  await page.route("**/api/teacher/my-items/DOC-3", (route) =>
+    route.fulfill({ status: 409, json: { detail: refused } }),
+  );
+  await remove.click();
+  await expect(page.getByRole("alert")).toHaveText(refused);
+  await page.unroute("**/api/teacher/my-items/DOC-3");
+  await remove.click();
+  await expect(used).toHaveCount(0);
+  await expect(page.getByRole("alert")).toHaveCount(0);
 });
 
 test("el examen toma preguntas de Oulad y propias (spec 008 FR-172)", async ({ page }) => {

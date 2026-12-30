@@ -14,7 +14,7 @@ export type IconName =
   | "help" | "pause" | "handshake" | "medal" | "crown" | "student" | "file" | "chart"
   | "book" | "link" | "steps" | "trophy"
   | "lock" | "user" | "mail" | "badge" | "shield" | "target" | "sprout" | "back"
-  | "bank" | "plus" | "crop";
+  | "bank" | "plus" | "crop" | "trash";
 
 const P: Record<IconName, string[]> = {
   practice: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z", "M12 12h.01"],
@@ -46,6 +46,7 @@ const P: Record<IconName, string[]> = {
   refresh: ["M19.5 12a7.5 7.5 0 1 1-2.2-5.3", "M19.5 4v4.5H15"],
   sparkle: ["M12 3.5l1.8 5.2 5.2 1.8-5.2 1.8L12 17.5l-1.8-5.2L5 10.5l5.2-1.8Z", "M18.5 16v4", "M16.5 18h4"],
   key: ["M8.5 15.5a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z", "M12 11.5h8", "M17 11.5v3", "M20 11.5v2"],
+  trash: ["M5 7h14", "M9.5 7V4.5h5V7", "M7 7l.8 12.5h8.4L17 7", "M10.5 11v5", "M13.5 11v5"],
   pen: ["M15.5 5.5l3 3L8 19H5v-3Z", "M13.5 7.5l3 3"],
   compass: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "M15.5 8.5l-2 5-5 2 2-5Z"],
   help: ["M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z", "M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6", "M12 17h.01"],

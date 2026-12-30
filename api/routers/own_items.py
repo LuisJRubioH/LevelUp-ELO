@@ -1,14 +1,14 @@
 """
 api/routers/own_items.py
 ========================
-Spec 008 deliveries MB and MC (FR-170 … FR-176): a teacher's own question bank.
+Spec 008 deliveries MB and MC (FR-170 … FR-177): a teacher's own question bank.
 
   GET    /teacher/my-items        → the teacher's questions, and the courses of their groups with
                                     each course's topics
   POST   /teacher/my-items        → a new question (multipart: `question` as JSON, `image`,
                                     and `option_images` for the options that are a new image)
   PUT    /teacher/my-items/{id}   → changes one no student has met yet
-  DELETE /teacher/my-items/{id}   → takes one out of the bank
+  DELETE /teacher/my-items/{id}   → takes one out of the bank; the exams already started keep it
 
 A question belongs to who wrote it: no other teacher reads it, no practice, diagnostic or League
 serves it (it is reserved, FR-035), and only its author's exams carry it.
@@ -89,8 +89,9 @@ def _courses(repo, user: dict, own: list[dict]) -> list[dict]:
 
 
 def _entry(question: dict, uses: list[dict]) -> dict:
-    """A question as its teacher reads it: what it lacks, the exams that carry it, and whether a
-    student has already met it."""
+    """A question as its teacher reads it: what it lacks, the exams that carry it, those nobody
+    has started — they keep it from being deleted (FR-177) — and whether a student has already
+    met it."""
     carrying = [t for t in uses if question["id"] in t["item_ids"]]
     lacks = missing(question)
     if question["draft"] and not lacks:
@@ -99,6 +100,7 @@ def _entry(question: dict, uses: list[dict]) -> dict:
         **question,
         "missing": lacks,
         "exams": [t["title"] for t in carrying if not t["archived"]],
+        "held_by": [t["title"] for t in carrying if not t["archived"] and not t["started"]],
         "used": any(t["started"] for t in carrying),
     }
 
@@ -242,13 +244,14 @@ def update_my_item(
 
 @router.delete("/{item_id}", status_code=status.HTTP_204_NO_CONTENT)
 def delete_my_item(item_id: str, user: CurrentUser, repo: RepoDep):
-    """FR-174: takes a question out of the bank. One an exam still carries stays: the exam could
-    not start without it."""
+    """FR-174, FR-177: takes a question out of the bank. One in an exam nobody has started stays:
+    the teacher takes it out of that exam first. An exam already started keeps it, and its
+    results."""
     current, _ = _find(repo, user, item_id)
-    if current["exams"]:
+    if current["held_by"]:
         raise HTTPException(
             status.HTTP_409_CONFLICT,
-            f"Está en el examen «{current['exams'][0]}»: quítala de ahí o archiva el examen.",
+            f"Está en el examen «{current['held_by'][0]}»: quítala de ahí o archiva el examen.",
         )
     if not repo.retire_own_item(user["user_id"], item_id):
         raise HTTPException(status.HTTP_404_NOT_FOUND, _NOT_YOURS)
