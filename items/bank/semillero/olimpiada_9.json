@@ -504,10 +504,10 @@
         "difficulty": 900,
         "topic": "Polinomios",
         "options": [
-            "$-102$",
-            "$-100$",
             "$102$",
-            "$0$"
+            "$0$",
+            "$-102$",
+            "$-100$"
         ],
         "correct_option": "$-102$",
         "tags": [
@@ -541,9 +541,9 @@
         "topic": "Polinomios",
         "options": [
             "$-\\frac{1}{2}$",
-            "$\\frac{1}{2}$",
             "$-1$",
-            "$0$"
+            "$0$",
+            "$\\frac{1}{2}$"
         ],
         "correct_option": "$-\\frac{1}{2}$",
         "tags": [
@@ -558,9 +558,9 @@
         "difficulty": 650,
         "topic": "Polinomios",
         "options": [
+            "$6$",
             "$3$",
             "$5$",
-            "$6$",
             "$8$"
         ],
         "correct_option": "$5$",
@@ -576,10 +576,10 @@
         "difficulty": 950,
         "topic": "Polinomios",
         "options": [
-            "$1$",
-            "$3$",
+            "$7$",
             "$4$",
-            "$7$"
+            "$1$",
+            "$3$"
         ],
         "correct_option": "$3$",
         "tags": [
@@ -594,10 +594,10 @@
         "difficulty": 1050,
         "topic": "Polinomios",
         "options": [
-            "$-1$",
-            "$1$",
             "$2$",
-            "$-2$"
+            "$1$",
+            "$-2$",
+            "$-1$"
         ],
         "correct_option": "$2$",
         "tags": [
@@ -613,9 +613,9 @@
         "topic": "Polinomios",
         "options": [
             "$24$",
+            "$18$",
             "$30$",
-            "$36$",
-            "$18$"
+            "$36$"
         ],
         "correct_option": "$30$",
         "tags": [
@@ -630,10 +630,10 @@
         "difficulty": 1050,
         "topic": "Polinomios",
         "options": [
-            "$-x + 118$",
-            "$x + 80$",
             "$-x + 80$",
-            "$x + 118$"
+            "$-x + 118$",
+            "$x + 118$",
+            "$x + 80$"
         ],
         "correct_option": "$-x + 118$",
         "tags": [
@@ -648,10 +648,10 @@
         "difficulty": 1100,
         "topic": "Polinomios",
         "options": [
-            "$-1990$",
             "$2040$",
-            "$1990$",
-            "$-2015$"
+            "$-2015$",
+            "$-1990$",
+            "$1990$"
         ],
         "correct_option": "$-1990$",
         "tags": [
@@ -666,10 +666,10 @@
         "difficulty": 850,
         "topic": "Polinomios",
         "options": [
-            "$-5$",
-            "$5$",
+            "$-4$",
             "$4$",
-            "$-4$"
+            "$5$",
+            "$-5$"
         ],
         "correct_option": "$-5$",
         "tags": [
@@ -684,9 +684,9 @@
         "difficulty": 800,
         "topic": "Polinomios",
         "options": [
+            "$-2$",
             "$-6$",
             "$6$",
-            "$-2$",
             "$24$"
         ],
         "correct_option": "$6$",
@@ -703,9 +703,9 @@
         "topic": "Polinomios",
         "options": [
             "$62$",
-            "$60$",
             "$64$",
-            "$31$"
+            "$31$",
+            "$60$"
         ],
         "correct_option": "$62$",
         "tags": [
@@ -721,8 +721,8 @@
         "topic": "Polinomios",
         "options": [
             "$166$",
-            "$164$",
             "$170$",
+            "$164$",
             "$83$"
         ],
         "correct_option": "$166$",
@@ -738,9 +738,9 @@
         "difficulty": 1000,
         "topic": "Polinomios",
         "options": [
-            "$-\\frac{1}{9}$",
-            "$\\frac{1}{9}$",
             "$-\\frac{1}{3}$",
+            "$\\frac{1}{9}$",
+            "$-\\frac{1}{9}$",
             "$-1$"
         ],
         "correct_option": "$-\\frac{1}{9}$",
@@ -774,10 +774,10 @@
         "difficulty": 1000,
         "topic": "Polinomios",
         "options": [
-            "$1$",
             "$2011$",
+            "$\\frac{1}{2011}$",
             "$-2011$",
-            "$\\frac{1}{2011}$"
+            "$1$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -792,10 +792,10 @@
         "difficulty": 1000,
         "topic": "Polinomios",
         "options": [
-            "$-10$",
-            "$10$",
             "$-9$",
-            "$-8$"
+            "$-8$",
+            "$-10$",
+            "$10$"
         ],
         "correct_option": "$-10$",
         "tags": [
@@ -810,10 +810,10 @@
         "difficulty": 650,
         "topic": "Polinomios",
         "options": [
-            "$3$",
-            "$6$",
             "$\\frac{1}{3}$",
-            "$2$"
+            "$6$",
+            "$2$",
+            "$3$"
         ],
         "correct_option": "$3$",
         "tags": [
@@ -828,10 +828,10 @@
         "difficulty": 1300,
         "topic": "Polinomios",
         "options": [
-            "$19840$",
-            "$19800$",
             "$20000$",
-            "$9920$"
+            "$19840$",
+            "$9920$",
+            "$19800$"
         ],
         "correct_option": "$19840$",
         "tags": [
@@ -846,10 +846,10 @@
         "difficulty": 950,
         "topic": "Polinomios",
         "options": [
-            "$1$",
             "$2$",
             "$0$",
-            "$-1$"
+            "$-1$",
+            "$1$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -864,9 +864,9 @@
         "difficulty": 600,
         "topic": "Funciones",
         "options": [
-            "$0$",
             "$1$",
             "$-1$",
+            "$0$",
             "$3$"
         ],
         "correct_option": "$0$",
@@ -882,9 +882,9 @@
         "difficulty": 1000,
         "topic": "Funciones",
         "options": [
+            "$\\frac{1}{2}$",
             "$\\frac{\\sqrt{2}}{2}$",
             "$\\sqrt{2}$",
-            "$\\frac{1}{2}$",
             "$2$"
         ],
         "correct_option": "$\\frac{\\sqrt{2}}{2}$",
@@ -900,10 +900,10 @@
         "difficulty": 1050,
         "topic": "Funciones",
         "options": [
-            "$x^4 + x^2 - 3$",
             "$x^4 + 5x^2 - 3$",
+            "$x^4 + 3x^2 - 1$",
             "$x^4 - x^2 + 3$",
-            "$x^4 + 3x^2 - 1$"
+            "$x^4 + x^2 - 3$"
         ],
         "correct_option": "$x^4 + x^2 - 3$",
         "tags": [
@@ -920,8 +920,8 @@
         "options": [
             "$\\frac{8}{4 + x}$",
             "$\\frac{4}{2 + x}$",
-            "$\\frac{2}{1 + x}$",
-            "$\\frac{4}{4 + x}$"
+            "$\\frac{4}{4 + x}$",
+            "$\\frac{2}{1 + x}$"
         ],
         "correct_option": "$\\frac{8}{4 + x}$",
         "tags": [
@@ -936,10 +936,10 @@
         "difficulty": 1100,
         "topic": "Funciones",
         "options": [
+            "$172$",
             "$173$",
             "$163$",
-            "$153$",
-            "$172$"
+            "$153$"
         ],
         "correct_option": "$173$",
         "tags": [
@@ -954,10 +954,10 @@
         "difficulty": 850,
         "topic": "Funciones",
         "options": [
-            "$8$",
-            "$2$",
             "$-2$",
-            "$5$"
+            "$2$",
+            "$5$",
+            "$8$"
         ],
         "correct_option": "$8$",
         "tags": [
@@ -972,9 +972,9 @@
         "difficulty": 750,
         "topic": "Funciones",
         "options": [
+            "$15$",
             "$23$",
             "$11$",
-            "$15$",
             "$21$"
         ],
         "correct_option": "$23$",
@@ -990,9 +990,9 @@
         "difficulty": 850,
         "topic": "Funciones",
         "options": [
+            "$xy^2$",
             "$x + 2y$",
             "$2x + y$",
-            "$xy^2$",
             "$x + y$"
         ],
         "correct_option": "$x + 2y$",
@@ -1008,10 +1008,10 @@
         "difficulty": 1150,
         "topic": "Funciones",
         "options": [
-            "$843$",
-            "$322$",
             "$2187$",
-            "$729$"
+            "$729$",
+            "$843$",
+            "$322$"
         ],
         "correct_option": "$843$",
         "tags": [
@@ -1026,10 +1026,10 @@
         "difficulty": 1250,
         "topic": "Funciones",
         "options": [
-            "$3f(x)$",
             "$f(x)^3$",
-            "$-f(x)$",
-            "$\\frac{f(x)}{3}$"
+            "$\\frac{f(x)}{3}$",
+            "$3f(x)$",
+            "$-f(x)$"
         ],
         "correct_option": "$3f(x)$",
         "tags": [
@@ -1044,10 +1044,10 @@
         "difficulty": 1250,
         "topic": "Funciones",
         "options": [
-            "$-\\frac{5}{3}$",
             "$-5$",
-            "$\\frac{5}{3}$",
-            "$-\\frac{5}{2}$"
+            "$-\\frac{5}{2}$",
+            "$-\\frac{5}{3}$",
+            "$\\frac{5}{3}$"
         ],
         "correct_option": "$-\\frac{5}{3}$",
         "tags": [
@@ -1063,8 +1063,8 @@
         "topic": "Funciones",
         "options": [
             "$3$",
-            "$4$",
             "$8$",
+            "$4$",
             "$16$"
         ],
         "correct_option": "$3$",
@@ -1081,8 +1081,8 @@
         "topic": "Funciones",
         "options": [
             "$2$",
-            "$4$",
             "$5$",
+            "$4$",
             "$3$"
         ],
         "correct_option": "$2$",
@@ -1098,10 +1098,10 @@
         "difficulty": 1150,
         "topic": "Funciones",
         "options": [
-            "$201$",
-            "$2010$",
             "$200$",
-            "$\\frac{2010}{11}$"
+            "$2010$",
+            "$\\frac{2010}{11}$",
+            "$201$"
         ],
         "correct_option": "$201$",
         "tags": [
@@ -1116,10 +1116,10 @@
         "difficulty": 950,
         "topic": "Funciones",
         "options": [
-            "$5$",
             "$3$",
+            "$7$",
             "$\\frac{13}{3}$",
-            "$7$"
+            "$5$"
         ],
         "correct_option": "$5$",
         "tags": [
@@ -1134,9 +1134,9 @@
         "difficulty": 1050,
         "topic": "Funciones",
         "options": [
+            "$29$",
             "$87$",
             "$58$",
-            "$29$",
             "$0$"
         ],
         "correct_option": "$87$",
@@ -1152,10 +1152,10 @@
         "difficulty": 1000,
         "topic": "Funciones",
         "options": [
-            "$4$",
-            "$2$",
             "$0$",
-            "$1$"
+            "$1$",
+            "$4$",
+            "$2$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -1170,9 +1170,9 @@
         "difficulty": 1150,
         "topic": "Funciones",
         "options": [
-            "$\\frac{2014}{2015}$",
-            "$-\\frac{1}{2014}$",
             "$2015$",
+            "$-\\frac{1}{2014}$",
+            "$\\frac{2014}{2015}$",
             "$\\frac{2015}{2014}$"
         ],
         "correct_option": "$\\frac{2014}{2015}$",
@@ -1188,10 +1188,10 @@
         "difficulty": 1150,
         "topic": "Funciones",
         "options": [
-            "$16k^{4/19}$",
             "$16k$",
-            "$4k^{4/19}$",
-            "$16k^{19/4}$"
+            "$16k^{4/19}$",
+            "$16k^{19/4}$",
+            "$4k^{4/19}$"
         ],
         "correct_option": "$16k^{4/19}$",
         "tags": [
@@ -1206,10 +1206,10 @@
         "difficulty": 1350,
         "topic": "Funciones",
         "options": [
-            "$47$",
-            "$2$",
             "$0$",
-            "$18$"
+            "$47$",
+            "$18$",
+            "$2$"
         ],
         "correct_option": "$47$",
         "tags": [
@@ -1224,10 +1224,10 @@
         "difficulty": 1200,
         "topic": "Funciones",
         "options": [
-            "$74$",
-            "$76$",
             "$98$",
-            "$0$"
+            "$74$",
+            "$0$",
+            "$76$"
         ],
         "correct_option": "$74$",
         "tags": [
@@ -1242,10 +1242,10 @@
         "difficulty": 850,
         "topic": "Álgebra aplicada",
         "options": [
+            "\\$240",
             "\\$192",
             "\\$345,60",
-            "\\$153,60",
-            "\\$240"
+            "\\$153,60"
         ],
         "correct_option": "\\$192",
         "tags": [
@@ -1262,8 +1262,8 @@
         "options": [
             "$12$",
             "$6$",
-            "$22$",
-            "$11$"
+            "$11$",
+            "$22$"
         ],
         "correct_option": "$12$",
         "tags": [
@@ -1278,10 +1278,10 @@
         "difficulty": 550,
         "topic": "Álgebra aplicada",
         "options": [
-            "200 g",
-            "150 g",
             "350 g",
-            "250 g"
+            "200 g",
+            "250 g",
+            "150 g"
         ],
         "correct_option": "200 g",
         "tags": [
@@ -1296,10 +1296,10 @@
         "difficulty": 600,
         "topic": "Álgebra aplicada",
         "options": [
-            "$6$",
+            "$7$",
             "$11$",
             "$5$",
-            "$7$"
+            "$6$"
         ],
         "correct_option": "$6$",
         "tags": [
@@ -1314,10 +1314,10 @@
         "difficulty": 700,
         "topic": "Álgebra aplicada",
         "options": [
+            "$12$",
             "$6$",
-            "$13$",
             "$2$",
-            "$12$"
+            "$13$"
         ],
         "correct_option": "$6$",
         "tags": [
@@ -1332,9 +1332,9 @@
         "difficulty": 650,
         "topic": "Álgebra aplicada",
         "options": [
-            "14 %",
             "15 %",
             "30 %",
+            "14 %",
             "12 %"
         ],
         "correct_option": "14 %",
@@ -1350,9 +1350,9 @@
         "difficulty": 950,
         "topic": "Álgebra aplicada",
         "options": [
-            "$\\frac{9}{8}$",
             "$\\frac{8}{9}$",
             "$\\frac{4}{3}$",
+            "$\\frac{9}{8}$",
             "$1$"
         ],
         "correct_option": "$\\frac{9}{8}$",
@@ -1369,9 +1369,9 @@
         "topic": "Álgebra aplicada",
         "options": [
             "$33$",
+            "$18$",
             "$24$",
-            "$27$",
-            "$18$"
+            "$27$"
         ],
         "correct_option": "$33$",
         "tags": [
@@ -1388,8 +1388,8 @@
         "options": [
             "$410$",
             "$350$",
-            "$470$",
-            "$298$"
+            "$298$",
+            "$470$"
         ],
         "correct_option": "$410$",
         "tags": [
@@ -1404,10 +1404,10 @@
         "difficulty": 950,
         "topic": "Álgebra aplicada",
         "options": [
+            "\\$6 000 000",
             "\\$9 500 000",
-            "\\$2 500 000",
             "\\$7 000 000",
-            "\\$6 000 000"
+            "\\$2 500 000"
         ],
         "correct_option": "\\$9 500 000",
         "tags": [
@@ -1636,9 +1636,9 @@
         "difficulty": 850,
         "topic": "Números primos",
         "options": [
-            "$8$",
             "$7$",
             "$6$",
+            "$8$",
             "$10$"
         ],
         "correct_option": "$8$",
@@ -1654,10 +1654,10 @@
         "difficulty": 650,
         "topic": "Números primos",
         "options": [
-            "$4$",
+            "$6$",
             "$3$",
-            "$5$",
-            "$6$"
+            "$4$",
+            "$5$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -1672,10 +1672,10 @@
         "difficulty": 1050,
         "topic": "Números primos",
         "options": [
-            "$3$",
-            "$1$",
             "$5$",
-            "$6$"
+            "$6$",
+            "$1$",
+            "$3$"
         ],
         "correct_option": "$3$",
         "tags": [
@@ -1708,10 +1708,10 @@
         "difficulty": 800,
         "topic": "Divisores",
         "options": [
-            "$12$",
-            "$11$",
             "$13$",
-            "$15$"
+            "$12$",
+            "$15$",
+            "$11$"
         ],
         "correct_option": "$12$",
         "tags": [
@@ -1726,10 +1726,10 @@
         "difficulty": 850,
         "topic": "Divisores",
         "options": [
-            "$39$",
             "$40$",
-            "$41$",
-            "$392$"
+            "$39$",
+            "$392$",
+            "$41$"
         ],
         "correct_option": "$39$",
         "tags": [
@@ -1744,8 +1744,8 @@
         "difficulty": 1000,
         "topic": "Ecuaciones con enteros",
         "options": [
-            "$20$",
             "$10$",
+            "$20$",
             "$0$",
             "$9$"
         ],
@@ -1762,10 +1762,10 @@
         "difficulty": 800,
         "topic": "MCD y MCM",
         "options": [
-            "$75$",
-            "$25$",
             "$105$",
-            "$225$"
+            "$225$",
+            "$25$",
+            "$75$"
         ],
         "correct_option": "$75$",
         "tags": [
@@ -1946,10 +1946,10 @@
         "difficulty": 500,
         "topic": "Permutaciones",
         "options": [
+            "$4$",
             "$24$",
-            "$12$",
             "$16$",
-            "$4$"
+            "$12$"
         ],
         "correct_option": "$24$",
         "tags": [
@@ -1964,10 +1964,10 @@
         "difficulty": 600,
         "topic": "Permutaciones",
         "options": [
-            "$40\\,320$",
-            "$5040$",
             "$20\\,160$",
-            "$64$"
+            "$5040$",
+            "$64$",
+            "$40\\,320$"
         ],
         "correct_option": "$40\\,320$",
         "tags": [
@@ -1982,10 +1982,10 @@
         "difficulty": 600,
         "topic": "Permutaciones",
         "options": [
-            "$20!$",
             "$5! \\cdot 7! \\cdot 8!$",
-            "$3! \\cdot 5! \\cdot 7! \\cdot 8!$",
-            "$\\frac{20!}{5! \\cdot 7! \\cdot 8!}$"
+            "$\\frac{20!}{5! \\cdot 7! \\cdot 8!}$",
+            "$20!$",
+            "$3! \\cdot 5! \\cdot 7! \\cdot 8!$"
         ],
         "correct_option": "$20!$",
         "tags": [
@@ -2000,10 +2000,10 @@
         "difficulty": 850,
         "topic": "Permutaciones",
         "options": [
-            "$3! \\cdot 5! \\cdot 7! \\cdot 8!$",
-            "$5! \\cdot 7! \\cdot 8!$",
             "$20!$",
-            "$3 \\cdot 5! \\cdot 7! \\cdot 8!$"
+            "$3 \\cdot 5! \\cdot 7! \\cdot 8!$",
+            "$5! \\cdot 7! \\cdot 8!$",
+            "$3! \\cdot 5! \\cdot 7! \\cdot 8!$"
         ],
         "correct_option": "$3! \\cdot 5! \\cdot 7! \\cdot 8!$",
         "tags": [
@@ -2018,9 +2018,9 @@
         "difficulty": 850,
         "topic": "Permutaciones",
         "options": [
-            "$16! \\cdot 5!$",
-            "$15! \\cdot 5!$",
             "$16!$",
+            "$15! \\cdot 5!$",
+            "$16! \\cdot 5!$",
             "$20! - 5!$"
         ],
         "correct_option": "$16! \\cdot 5!$",
@@ -2036,10 +2036,10 @@
         "difficulty": 600,
         "topic": "Principio multiplicativo",
         "options": [
-            "$32$",
             "$10$",
-            "$25$",
-            "$64$"
+            "$32$",
+            "$64$",
+            "$25$"
         ],
         "correct_option": "$32$",
         "tags": [
@@ -2054,10 +2054,10 @@
         "difficulty": 650,
         "topic": "Principio multiplicativo",
         "options": [
-            "$216$",
+            "$729$",
             "$120$",
             "$18$",
-            "$729$"
+            "$216$"
         ],
         "correct_option": "$216$",
         "tags": [
@@ -2072,10 +2072,10 @@
         "difficulty": 1250,
         "topic": "Conteo con restricciones",
         "options": [
-            "$2500$",
             "$1260$",
-            "$5040$",
-            "$3000$"
+            "$2500$",
+            "$3000$",
+            "$5040$"
         ],
         "correct_option": "$2500$",
         "tags": [
@@ -2090,10 +2090,10 @@
         "difficulty": 550,
         "topic": "Permutaciones",
         "options": [
-            "$120$",
+            "$25$",
             "$12$",
-            "$60$",
-            "$25$"
+            "$120$",
+            "$60$"
         ],
         "correct_option": "$120$",
         "tags": [
@@ -2109,9 +2109,9 @@
         "topic": "Combinaciones",
         "options": [
             "$6$",
-            "$3$",
             "$12$",
-            "$24$"
+            "$24$",
+            "$3$"
         ],
         "correct_option": "$6$",
         "tags": [
@@ -2126,10 +2126,10 @@
         "difficulty": 600,
         "topic": "Principio multiplicativo",
         "options": [
+            "$10^{9}$",
             "$10^{10}$",
             "$9 \\cdot 10^9$",
-            "$10!$",
-            "$10^{9}$"
+            "$10!$"
         ],
         "correct_option": "$10^{10}$",
         "tags": [
@@ -2144,9 +2144,9 @@
         "difficulty": 600,
         "topic": "Principio multiplicativo",
         "options": [
-            "$17\\,576\\,000$",
-            "$11\\,232\\,000$",
             "$15\\,600\\,000$",
+            "$11\\,232\\,000$",
+            "$17\\,576\\,000$",
             "$1\\,757\\,600$"
         ],
         "correct_option": "$17\\,576\\,000$",
@@ -2163,9 +2163,9 @@
         "topic": "Permutaciones con restricción",
         "options": [
             "$144$",
-            "$72$",
             "$36$",
-            "$720$"
+            "$720$",
+            "$72$"
         ],
         "correct_option": "$144$",
         "tags": [
@@ -2180,10 +2180,10 @@
         "difficulty": 800,
         "topic": "Principio multiplicativo",
         "options": [
-            "$21$",
-            "$20$",
             "$18$",
-            "$41$"
+            "$41$",
+            "$21$",
+            "$20$"
         ],
         "correct_option": "$21$",
         "tags": [
@@ -2200,8 +2200,8 @@
         "options": [
             "$\\frac{16!}{2^8}$",
             "$16!$",
-            "$8! \\cdot 8!$",
-            "$2^8 \\cdot 8!$"
+            "$2^8 \\cdot 8!$",
+            "$8! \\cdot 8!$"
         ],
         "correct_option": "$\\frac{16!}{2^8}$",
         "tags": [
@@ -2216,10 +2216,10 @@
         "difficulty": 800,
         "topic": "Permutaciones con repetición",
         "options": [
-            "$10\\,080$",
             "$40\\,320$",
-            "$20\\,160$",
-            "$5040$"
+            "$5040$",
+            "$10\\,080$",
+            "$20\\,160$"
         ],
         "correct_option": "$10\\,080$",
         "tags": [
@@ -2234,10 +2234,10 @@
         "difficulty": 950,
         "topic": "Permutaciones con repetición",
         "options": [
+            "$831\\,600$",
             "$1\\,663\\,200$",
-            "$39\\,916\\,800$",
             "$3\\,326\\,400$",
-            "$831\\,600$"
+            "$39\\,916\\,800$"
         ],
         "correct_option": "$1\\,663\\,200$",
         "tags": [
@@ -2270,10 +2270,10 @@
         "difficulty": 700,
         "topic": "Conteo posicional",
         "options": [
-            "$100$",
             "$111$",
+            "$90$",
             "$99$",
-            "$90$"
+            "$100$"
         ],
         "correct_option": "$100$",
         "tags": [
@@ -2288,10 +2288,10 @@
         "difficulty": 750,
         "topic": "Conteo doble",
         "options": [
-            "$18$",
-            "$8$",
             "$24$",
-            "$36$"
+            "$8$",
+            "$36$",
+            "$18$"
         ],
         "correct_option": "$18$",
         "tags": [
@@ -2306,10 +2306,10 @@
         "difficulty": 750,
         "topic": "Combinaciones",
         "options": [
-            "$2925$",
             "$17\\,550$",
-            "$2700$",
-            "$81$"
+            "$2925$",
+            "$81$",
+            "$2700$"
         ],
         "correct_option": "$2925$",
         "tags": [
@@ -2326,8 +2326,8 @@
         "options": [
             "$15$",
             "$81$",
-            "$12$",
-            "$64$"
+            "$64$",
+            "$12$"
         ],
         "correct_option": "$15$",
         "tags": [
@@ -2342,8 +2342,8 @@
         "difficulty": 1050,
         "topic": "Combinaciones con repetición",
         "options": [
-            "$3003$",
             "$84$",
+            "$3003$",
             "$531\\,441$",
             "$5005$"
         ],
@@ -2361,9 +2361,9 @@
         "topic": "Principio multiplicativo",
         "options": [
             "$70$",
-            "$17$",
             "$140$",
-            "$136$"
+            "$136$",
+            "$17$"
         ],
         "correct_option": "$70$",
         "tags": [
@@ -2378,10 +2378,10 @@
         "difficulty": 500,
         "topic": "Principio multiplicativo",
         "options": [
-            "$36$",
-            "$12$",
             "$21$",
-            "$6$"
+            "$36$",
+            "$6$",
+            "$12$"
         ],
         "correct_option": "$36$",
         "tags": [
@@ -2396,10 +2396,10 @@
         "difficulty": 550,
         "topic": "Principio multiplicativo",
         "options": [
-            "$1024$",
             "$20$",
-            "$100$",
-            "$512$"
+            "$1024$",
+            "$512$",
+            "$100$"
         ],
         "correct_option": "$1024$",
         "tags": [
@@ -2416,8 +2416,8 @@
         "options": [
             "$4^{25}$",
             "$25^4$",
-            "$100$",
-            "$25 \\cdot 4!$"
+            "$25 \\cdot 4!$",
+            "$100$"
         ],
         "correct_option": "$4^{25}$",
         "tags": [
@@ -2432,10 +2432,10 @@
         "difficulty": 750,
         "topic": "Principio multiplicativo",
         "options": [
-            "$7776$",
-            "$46\\,656$",
             "$120$",
-            "$1296$"
+            "$7776$",
+            "$1296$",
+            "$46\\,656$"
         ],
         "correct_option": "$7776$",
         "tags": [
@@ -2450,10 +2450,10 @@
         "difficulty": 550,
         "topic": "Conteo posicional",
         "options": [
-            "$90\\,000$",
+            "$89\\,999$",
             "$99\\,999$",
             "$100\\,000$",
-            "$89\\,999$"
+            "$90\\,000$"
         ],
         "correct_option": "$90\\,000$",
         "tags": [
@@ -2468,9 +2468,9 @@
         "difficulty": 700,
         "topic": "Conteo posicional",
         "options": [
-            "$900$",
-            "$1000$",
             "$9000$",
+            "$1000$",
+            "$900$",
             "$810$"
         ],
         "correct_option": "$900$",
@@ -2486,10 +2486,10 @@
         "difficulty": 800,
         "topic": "Conteo posicional",
         "options": [
-            "$400$",
-            "$450$",
             "$500$",
-            "$360$"
+            "$360$",
+            "$400$",
+            "$450$"
         ],
         "correct_option": "$400$",
         "tags": [
@@ -2504,10 +2504,10 @@
         "difficulty": 850,
         "topic": "Conteo posicional",
         "options": [
-            "$45 \\cdot 10^{n-2}$",
-            "$5 \\cdot 10^{n-1}$",
             "$9 \\cdot 10^{n-1}$",
-            "$4 \\cdot 10^{n-1}$"
+            "$4 \\cdot 10^{n-1}$",
+            "$45 \\cdot 10^{n-2}$",
+            "$5 \\cdot 10^{n-1}$"
         ],
         "correct_option": "$45 \\cdot 10^{n-2}$",
         "tags": [
@@ -2522,10 +2522,10 @@
         "difficulty": 500,
         "topic": "Principio aditivo de conteo",
         "options": [
-            "$63$",
-            "$5$",
+            "$53$",
             "$986$",
-            "$53$"
+            "$5$",
+            "$63$"
         ],
         "correct_option": "$63$",
         "tags": [
@@ -2540,9 +2540,9 @@
         "difficulty": 500,
         "topic": "Principio aditivo de conteo",
         "options": [
-            "$17$",
-            "$70$",
             "$10$",
+            "$70$",
+            "$17$",
             "$3$"
         ],
         "correct_option": "$17$",
@@ -2560,8 +2560,8 @@
         "options": [
             "$118$",
             "$240$",
-            "$171$",
-            "$19$"
+            "$19$",
+            "$171$"
         ],
         "correct_option": "$118$",
         "tags": [
@@ -2595,9 +2595,9 @@
         "topic": "Conteo con restricciones",
         "options": [
             "$96$",
-            "$120$",
             "$72$",
-            "$300$"
+            "$300$",
+            "$120$"
         ],
         "correct_option": "$96$",
         "tags": [
@@ -2612,10 +2612,10 @@
         "difficulty": 650,
         "topic": "Inclusión-exclusión",
         "options": [
-            "$6$",
-            "$4$",
             "$16$",
-            "$34$"
+            "$4$",
+            "$34$",
+            "$6$"
         ],
         "correct_option": "$6$",
         "tags": [
@@ -2630,10 +2630,10 @@
         "difficulty": 650,
         "topic": "Inclusión-exclusión",
         "options": [
-            "$22$",
-            "$17$",
             "$12$",
-            "$25$"
+            "$25$",
+            "$22$",
+            "$17$"
         ],
         "correct_option": "$22$",
         "tags": [
@@ -2649,9 +2649,9 @@
         "topic": "Inclusión-exclusión",
         "options": [
             "$400$",
+            "$300$",
             "$500$",
-            "$600$",
-            "$300$"
+            "$600$"
         ],
         "correct_option": "$400$",
         "tags": [
@@ -2667,9 +2667,9 @@
         "topic": "Inclusión-exclusión",
         "options": [
             "$229$",
+            "$233$",
             "$271$",
-            "$228$",
-            "$233$"
+            "$228$"
         ],
         "correct_option": "$229$",
         "tags": [
@@ -2685,9 +2685,9 @@
         "topic": "Inclusión-exclusión",
         "options": [
             "$14$",
-            "$13$",
+            "$11$",
             "$16$",
-            "$11$"
+            "$13$"
         ],
         "correct_option": "$14$",
         "tags": [
@@ -2702,10 +2702,10 @@
         "difficulty": 1250,
         "topic": "Conteo con restricciones",
         "options": [
-            "$40$",
+            "$55$",
             "$35$",
-            "$31$",
-            "$55$"
+            "$40$",
+            "$31$"
         ],
         "correct_option": "$40$",
         "tags": [
@@ -3012,8 +3012,8 @@
         "options": [
             "$2 : 1$",
             "$1 : 2$",
-            "$5 : 4$",
-            "$3 : 1$"
+            "$3 : 1$",
+            "$5 : 4$"
         ],
         "correct_option": "$2 : 1$",
         "tags": [
@@ -3029,10 +3029,10 @@
         "difficulty": 600,
         "topic": "Geometría",
         "options": [
-            "$112{,}5$",
-            "$225$",
             "$150$",
-            "$75$"
+            "$225$",
+            "$75$",
+            "$112{,}5$"
         ],
         "correct_option": "$112{,}5$",
         "tags": [
@@ -3048,10 +3048,10 @@
         "difficulty": 650,
         "topic": "Geometría",
         "options": [
-            "$15$",
             "$20$",
             "$12$",
-            "$10$"
+            "$10$",
+            "$15$"
         ],
         "correct_option": "$15$",
         "tags": [
@@ -3067,10 +3067,10 @@
         "difficulty": 700,
         "topic": "Geometría",
         "options": [
-            "87,5 %",
             "75 %",
-            "90 %",
-            "80 %"
+            "87,5 %",
+            "80 %",
+            "90 %"
         ],
         "correct_option": "87,5 %",
         "tags": [
@@ -3086,9 +3086,9 @@
         "difficulty": 750,
         "topic": "Geometría",
         "options": [
-            "$\\frac{1}{8}$",
-            "$\\frac{1}{4}$",
             "$\\frac{1}{6}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{8}$",
             "$\\frac{1}{16}$"
         ],
         "correct_option": "$\\frac{1}{8}$",
@@ -3105,9 +3105,9 @@
         "difficulty": 700,
         "topic": "Geometría",
         "options": [
+            "$2$",
             "$\\frac{3}{2}$",
             "$1$",
-            "$2$",
             "$\\frac{1}{2}$"
         ],
         "correct_option": "$\\frac{3}{2}$",
@@ -3125,9 +3125,9 @@
         "topic": "Geometría",
         "options": [
             "$5 : 1$",
+            "$6 : 1$",
             "$4 : 1$",
-            "$3 : 1$",
-            "$6 : 1$"
+            "$3 : 1$"
         ],
         "correct_option": "$5 : 1$",
         "tags": [
@@ -3144,8 +3144,8 @@
         "topic": "Geometría",
         "options": [
             "40 %",
-            "36 %",
             "44 %",
+            "36 %",
             "50 %"
         ],
         "correct_option": "40 %",
@@ -3162,9 +3162,9 @@
         "difficulty": 800,
         "topic": "Geometría",
         "options": [
+            "$10$",
             "$8$",
             "$6$",
-            "$10$",
             "$7$"
         ],
         "correct_option": "$8$",
@@ -3182,9 +3182,9 @@
         "topic": "Geometría",
         "options": [
             "$\\frac{1}{5}$",
+            "$\\frac{2}{9}$",
             "$\\frac{1}{4}$",
-            "$\\frac{1}{6}$",
-            "$\\frac{2}{9}$"
+            "$\\frac{1}{6}$"
         ],
         "correct_option": "$\\frac{1}{5}$",
         "tags": [
@@ -3200,10 +3200,10 @@
         "difficulty": 1000,
         "topic": "Geometría",
         "options": [
-            "$\\frac{5}{32}$",
             "$\\frac{1}{8}$",
-            "$\\frac{3}{16}$",
-            "$\\frac{5}{64}$"
+            "$\\frac{5}{64}$",
+            "$\\frac{5}{32}$",
+            "$\\frac{3}{16}$"
         ],
         "correct_option": "$\\frac{5}{32}$",
         "tags": [
@@ -3219,10 +3219,10 @@
         "difficulty": 800,
         "topic": "Geometría",
         "options": [
-            "$15$",
-            "$20$",
             "$10$",
-            "$30$"
+            "$30$",
+            "$15$",
+            "$20$"
         ],
         "correct_option": "$15$",
         "tags": [
@@ -3240,8 +3240,8 @@
         "options": [
             "$\\frac{1}{2}$",
             "$\\frac{1}{4}$",
-            "$\\frac{1}{3}$",
-            "$1$"
+            "$1$",
+            "$\\frac{1}{3}$"
         ],
         "correct_option": "$\\frac{1}{2}$",
         "tags": [
@@ -3257,10 +3257,10 @@
         "difficulty": 800,
         "topic": "Geometría",
         "options": [
-            "$27$",
-            "$24$",
+            "$30$",
             "$18$",
-            "$30$"
+            "$27$",
+            "$24$"
         ],
         "correct_option": "$27$",
         "tags": [
@@ -3276,10 +3276,10 @@
         "difficulty": 850,
         "topic": "Geometría",
         "options": [
-            "$\\frac{3}{16}$",
+            "$\\frac{3}{8}$",
             "$\\frac{1}{4}$",
             "$\\frac{1}{8}$",
-            "$\\frac{3}{8}$"
+            "$\\frac{3}{16}$"
         ],
         "correct_option": "$\\frac{3}{16}$",
         "tags": [
@@ -3314,10 +3314,10 @@
         "difficulty": 750,
         "topic": "Geometría",
         "options": [
-            "$18$",
             "$16$",
-            "$24$",
-            "$36$"
+            "$18$",
+            "$36$",
+            "$24$"
         ],
         "correct_option": "$18$",
         "tags": [
@@ -3334,9 +3334,9 @@
         "topic": "Geometría",
         "options": [
             "$\\frac{1}{32}$",
-            "$\\frac{1}{16}$",
             "$\\frac{1}{64}$",
-            "$\\frac{1}{6}$"
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{16}$"
         ],
         "correct_option": "$\\frac{1}{32}$",
         "tags": [
@@ -3352,10 +3352,10 @@
         "difficulty": 1050,
         "topic": "Geometría",
         "options": [
-            "$384$",
             "$192$",
             "$96$",
-            "$768$"
+            "$768$",
+            "$384$"
         ],
         "correct_option": "$384$",
         "tags": [
@@ -3371,9 +3371,9 @@
         "difficulty": 1000,
         "topic": "Geometría",
         "options": [
-            "$\\frac{7}{16}$",
-            "$\\frac{5}{16}$",
             "$\\frac{1}{3}$",
+            "$\\frac{5}{16}$",
+            "$\\frac{7}{16}$",
             "$\\frac{1}{2}$"
         ],
         "correct_option": "$\\frac{7}{16}$",
@@ -3390,8 +3390,8 @@
         "difficulty": 900,
         "topic": "Geometría",
         "options": [
-            "$20$",
             "$16$",
+            "$20$",
             "$18$",
             "$22$"
         ],
@@ -3428,10 +3428,10 @@
         "difficulty": 750,
         "topic": "Geometría",
         "options": [
-            "$38$",
-            "$26$",
+            "$52$",
             "$45$",
-            "$52$"
+            "$26$",
+            "$38$"
         ],
         "correct_option": "$38$",
         "tags": [
@@ -3447,10 +3447,10 @@
         "difficulty": 850,
         "topic": "Geometría",
         "options": [
-            "$11$",
-            "$22$",
             "$28$",
-            "$17$"
+            "$17$",
+            "$11$",
+            "$22$"
         ],
         "correct_option": "$11$",
         "tags": [
@@ -3486,9 +3486,9 @@
         "topic": "Geometría",
         "options": [
             "$72$",
-            "$44$",
             "$64$",
-            "$80$"
+            "$80$",
+            "$44$"
         ],
         "correct_option": "$72$",
         "tags": [
@@ -3504,10 +3504,10 @@
         "difficulty": 750,
         "topic": "Geometría",
         "options": [
+            "$42^\\circ$",
             "$66^\\circ$",
             "$48^\\circ$",
-            "$84^\\circ$",
-            "$42^\\circ$"
+            "$84^\\circ$"
         ],
         "correct_option": "$66^\\circ$",
         "tags": [
@@ -3524,9 +3524,9 @@
         "topic": "Geometría",
         "options": [
             "$75^\\circ$",
-            "$70^\\circ$",
+            "$60^\\circ$",
             "$80^\\circ$",
-            "$60^\\circ$"
+            "$70^\\circ$"
         ],
         "correct_option": "$75^\\circ$",
         "tags": [
@@ -3542,10 +3542,10 @@
         "difficulty": 800,
         "topic": "Geometría",
         "options": [
+            "$80$",
             "$90$",
-            "$76$",
             "$104$",
-            "$80$"
+            "$76$"
         ],
         "correct_option": "$90$",
         "tags": [
@@ -3561,10 +3561,10 @@
         "difficulty": 650,
         "topic": "Geometría",
         "options": [
-            "$80$",
             "$60$",
+            "$70$",
             "$100$",
-            "$70$"
+            "$80$"
         ],
         "correct_option": "$80$",
         "tags": [
@@ -3580,10 +3580,10 @@
         "difficulty": 900,
         "topic": "Geometría",
         "options": [
-            "$67$",
-            "$59$",
             "$81$",
-            "$54$"
+            "$67$",
+            "$54$",
+            "$59$"
         ],
         "correct_option": "$67$",
         "tags": [
@@ -3599,9 +3599,9 @@
         "difficulty": 700,
         "topic": "Geometría",
         "options": [
+            "$70$",
             "$60$",
             "$50$",
-            "$70$",
             "$80$"
         ],
         "correct_option": "$60$",
@@ -3620,8 +3620,8 @@
         "options": [
             "$70$",
             "$50$",
-            "$80$",
-            "$30$"
+            "$30$",
+            "$80$"
         ],
         "correct_option": "$70$",
         "tags": [
@@ -3637,8 +3637,8 @@
         "difficulty": 900,
         "topic": "Geometría",
         "options": [
-            "$20$",
             "$30$",
+            "$20$",
             "$40$",
             "$10$"
         ],
@@ -3656,9 +3656,9 @@
         "difficulty": 1100,
         "topic": "Geometría",
         "options": [
-            "$135^\\circ$",
             "$120^\\circ$",
             "$150^\\circ$",
+            "$135^\\circ$",
             "$90^\\circ$"
         ],
         "correct_option": "$135^\\circ$",
@@ -3675,10 +3675,10 @@
         "difficulty": 1050,
         "topic": "Geometría",
         "options": [
+            "$40^\\circ$",
             "$30^\\circ$",
-            "$50^\\circ$",
             "$60^\\circ$",
-            "$40^\\circ$"
+            "$50^\\circ$"
         ],
         "correct_option": "$30^\\circ$",
         "tags": [
@@ -3694,9 +3694,9 @@
         "difficulty": 1000,
         "topic": "Geometría",
         "options": [
-            "$40^\\circ$",
-            "$35^\\circ$",
             "$45^\\circ$",
+            "$35^\\circ$",
+            "$40^\\circ$",
             "$50^\\circ$"
         ],
         "correct_option": "$40^\\circ$",
@@ -3752,9 +3752,9 @@
         "topic": "Geometría",
         "options": [
             "$45^\\circ$",
+            "$50^\\circ$",
             "$30^\\circ$",
-            "$60^\\circ$",
-            "$50^\\circ$"
+            "$60^\\circ$"
         ],
         "correct_option": "$45^\\circ$",
         "tags": [
@@ -4079,10 +4079,10 @@
         "difficulty": 700,
         "topic": "Lógica",
         "options": [
-            "$2003$",
-            "$2005$",
+            "$2022$",
             "$2010$",
-            "$2022$"
+            "$2003$",
+            "$2005$"
         ],
         "correct_option": "$2003$",
         "tags": [
@@ -4097,10 +4097,10 @@
         "difficulty": 850,
         "topic": "Lógica",
         "options": [
-            "$14$",
             "$12$",
-            "$13$",
-            "$15$"
+            "$15$",
+            "$14$",
+            "$13$"
         ],
         "correct_option": "$14$",
         "tags": [
@@ -4116,9 +4116,9 @@
         "topic": "Lógica",
         "options": [
             "$8$",
-            "$9$",
             "$7$",
-            "$12$"
+            "$12$",
+            "$9$"
         ],
         "correct_option": "$8$",
         "tags": [
@@ -4134,8 +4134,8 @@
         "topic": "Lógica",
         "options": [
             "$5$",
-            "$1$",
             "$3$",
+            "$1$",
             "$4$"
         ],
         "correct_option": "$5$",
@@ -4152,9 +4152,9 @@
         "topic": "Lógica",
         "options": [
             "$2$",
-            "$1$",
+            "$4$",
             "$3$",
-            "$4$"
+            "$1$"
         ],
         "correct_option": "$2$",
         "tags": [
@@ -4170,9 +4170,9 @@
         "topic": "Lógica",
         "options": [
             "$6$",
+            "$2$",
             "$5$",
-            "$4$",
-            "$2$"
+            "$4$"
         ],
         "correct_option": "$6$",
         "tags": [
@@ -4187,10 +4187,10 @@
         "difficulty": 750,
         "topic": "Lógica",
         "options": [
-            "3 a 0",
-            "2 a 0",
             "3 a 1",
-            "2 a 1"
+            "2 a 1",
+            "3 a 0",
+            "2 a 0"
         ],
         "correct_option": "3 a 0",
         "tags": [
@@ -4205,10 +4205,10 @@
         "difficulty": 800,
         "topic": "Lógica",
         "options": [
-            "$7$",
             "$2$",
-            "$5$",
-            "$12$"
+            "$12$",
+            "$7$",
+            "$5$"
         ],
         "correct_option": "$7$",
         "tags": [
@@ -4224,8 +4224,8 @@
         "topic": "Lógica",
         "options": [
             "Humberto, Gabriel, César",
-            "César, Humberto, Gabriel",
             "Gabriel, Humberto, César",
+            "César, Humberto, Gabriel",
             "Humberto, César, Gabriel"
         ],
         "correct_option": "Humberto, Gabriel, César",
@@ -4259,10 +4259,10 @@
         "difficulty": 950,
         "topic": "Lógica",
         "options": [
-            "$9$",
+            "$49$",
             "$10$",
             "$19$",
-            "$49$"
+            "$9$"
         ],
         "correct_option": "$9$",
         "tags": [
@@ -4277,10 +4277,10 @@
         "difficulty": 550,
         "topic": "Lógica",
         "options": [
-            "Beatriz",
-            "Daniel",
             "Erika",
-            "Carla"
+            "Carla",
+            "Daniel",
+            "Beatriz"
         ],
         "correct_option": "Beatriz",
         "tags": [
@@ -4295,10 +4295,10 @@
         "difficulty": 1000,
         "topic": "Lógica",
         "options": [
-            "$9$",
-            "$6$",
             "$12$",
-            "$16$"
+            "$9$",
+            "$16$",
+            "$6$"
         ],
         "correct_option": "$9$",
         "tags": [
@@ -4313,10 +4313,10 @@
         "difficulty": 700,
         "topic": "Lógica",
         "options": [
-            "$9$",
-            "$5$",
+            "$36$",
             "$10$",
-            "$36$"
+            "$5$",
+            "$9$"
         ],
         "correct_option": "$9$",
         "tags": [
@@ -4332,8 +4332,8 @@
         "topic": "Lógica",
         "options": [
             "$8$",
-            "$7$",
             "$6$",
+            "$7$",
             "$9$"
         ],
         "correct_option": "$8$",
@@ -4349,10 +4349,10 @@
         "difficulty": 850,
         "topic": "Lógica",
         "options": [
-            "$8$",
             "$6$",
+            "$5$",
             "$3$",
-            "$5$"
+            "$8$"
         ],
         "correct_option": "$8$",
         "tags": [
@@ -4367,10 +4367,10 @@
         "difficulty": 1050,
         "topic": "Lógica",
         "options": [
-            "Juan",
+            "No se puede saber",
             "Roberto",
             "Pedro",
-            "No se puede saber"
+            "Juan"
         ],
         "correct_option": "Juan",
         "tags": [
@@ -4385,10 +4385,10 @@
         "difficulty": 850,
         "topic": "Lógica",
         "options": [
-            "Acevedo, Rodríguez, Mendoza",
-            "Rodríguez, Acevedo, Mendoza",
+            "Mendoza, Rodríguez, Acevedo",
             "Acevedo, Mendoza, Rodríguez",
-            "Mendoza, Rodríguez, Acevedo"
+            "Acevedo, Rodríguez, Mendoza",
+            "Rodríguez, Acevedo, Mendoza"
         ],
         "correct_option": "Acevedo, Rodríguez, Mendoza",
         "tags": [
@@ -4403,10 +4403,10 @@
         "difficulty": 950,
         "topic": "Lógica",
         "options": [
-            "$12$",
             "$9$",
+            "$16$",
             "$15$",
-            "$16$"
+            "$12$"
         ],
         "correct_option": "$12$",
         "tags": [
@@ -4421,10 +4421,10 @@
         "difficulty": 900,
         "topic": "Lógica",
         "options": [
-            "2:00 p. m.",
-            "2:30 p. m.",
+            "1:45 p. m.",
             "2:15 p. m.",
-            "1:45 p. m."
+            "2:30 p. m.",
+            "2:00 p. m."
         ],
         "correct_option": "2:00 p. m.",
         "tags": [
@@ -4439,10 +4439,10 @@
         "difficulty": 950,
         "topic": "Lógica",
         "options": [
-            "Verde",
             "Azul",
-            "Amarillo",
-            "Rojo"
+            "Verde",
+            "Rojo",
+            "Amarillo"
         ],
         "correct_option": "Verde",
         "tags": [
@@ -4457,10 +4457,10 @@
         "difficulty": 900,
         "topic": "Lógica",
         "options": [
-            "Guarne",
+            "Girardota",
             "Barbosa",
-            "Caldas",
-            "Girardota"
+            "Guarne",
+            "Caldas"
         ],
         "correct_option": "Guarne",
         "tags": [

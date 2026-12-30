@@ -219,9 +219,9 @@
         "difficulty": 850,
         "topic": "Números primos",
         "options": [
-            "$8$",
             "$7$",
             "$6$",
+            "$8$",
             "$10$"
         ],
         "correct_option": "$8$",
@@ -237,10 +237,10 @@
         "difficulty": 650,
         "topic": "Números primos",
         "options": [
-            "$4$",
+            "$6$",
             "$3$",
-            "$5$",
-            "$6$"
+            "$4$",
+            "$5$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -255,10 +255,10 @@
         "difficulty": 1050,
         "topic": "Números primos",
         "options": [
-            "$3$",
-            "$1$",
             "$5$",
-            "$6$"
+            "$6$",
+            "$1$",
+            "$3$"
         ],
         "correct_option": "$3$",
         "tags": [
@@ -291,10 +291,10 @@
         "difficulty": 800,
         "topic": "Divisores",
         "options": [
-            "$12$",
-            "$11$",
             "$13$",
-            "$15$"
+            "$12$",
+            "$15$",
+            "$11$"
         ],
         "correct_option": "$12$",
         "tags": [
@@ -309,10 +309,10 @@
         "difficulty": 850,
         "topic": "Divisores",
         "options": [
-            "$39$",
             "$40$",
-            "$41$",
-            "$392$"
+            "$39$",
+            "$392$",
+            "$41$"
         ],
         "correct_option": "$39$",
         "tags": [
@@ -327,8 +327,8 @@
         "difficulty": 1000,
         "topic": "Ecuaciones con enteros",
         "options": [
-            "$20$",
             "$10$",
+            "$20$",
             "$0$",
             "$9$"
         ],
@@ -345,10 +345,10 @@
         "difficulty": 800,
         "topic": "MCD y MCM",
         "options": [
-            "$75$",
-            "$25$",
             "$105$",
-            "$225$"
+            "$225$",
+            "$25$",
+            "$75$"
         ],
         "correct_option": "$75$",
         "tags": [

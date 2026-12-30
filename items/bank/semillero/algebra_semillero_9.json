@@ -504,10 +504,10 @@
         "difficulty": 900,
         "topic": "Polinomios",
         "options": [
-            "$-102$",
-            "$-100$",
             "$102$",
-            "$0$"
+            "$0$",
+            "$-102$",
+            "$-100$"
         ],
         "correct_option": "$-102$",
         "tags": [
@@ -541,9 +541,9 @@
         "topic": "Polinomios",
         "options": [
             "$-\\frac{1}{2}$",
-            "$\\frac{1}{2}$",
             "$-1$",
-            "$0$"
+            "$0$",
+            "$\\frac{1}{2}$"
         ],
         "correct_option": "$-\\frac{1}{2}$",
         "tags": [
@@ -558,9 +558,9 @@
         "difficulty": 650,
         "topic": "Polinomios",
         "options": [
+            "$6$",
             "$3$",
             "$5$",
-            "$6$",
             "$8$"
         ],
         "correct_option": "$5$",
@@ -576,10 +576,10 @@
         "difficulty": 950,
         "topic": "Polinomios",
         "options": [
-            "$1$",
-            "$3$",
+            "$7$",
             "$4$",
-            "$7$"
+            "$1$",
+            "$3$"
         ],
         "correct_option": "$3$",
         "tags": [
@@ -594,10 +594,10 @@
         "difficulty": 1050,
         "topic": "Polinomios",
         "options": [
-            "$-1$",
-            "$1$",
             "$2$",
-            "$-2$"
+            "$1$",
+            "$-2$",
+            "$-1$"
         ],
         "correct_option": "$2$",
         "tags": [
@@ -613,9 +613,9 @@
         "topic": "Polinomios",
         "options": [
             "$24$",
+            "$18$",
             "$30$",
-            "$36$",
-            "$18$"
+            "$36$"
         ],
         "correct_option": "$30$",
         "tags": [
@@ -630,10 +630,10 @@
         "difficulty": 1050,
         "topic": "Polinomios",
         "options": [
-            "$-x + 118$",
-            "$x + 80$",
             "$-x + 80$",
-            "$x + 118$"
+            "$-x + 118$",
+            "$x + 118$",
+            "$x + 80$"
         ],
         "correct_option": "$-x + 118$",
         "tags": [
@@ -648,10 +648,10 @@
         "difficulty": 1100,
         "topic": "Polinomios",
         "options": [
-            "$-1990$",
             "$2040$",
-            "$1990$",
-            "$-2015$"
+            "$-2015$",
+            "$-1990$",
+            "$1990$"
         ],
         "correct_option": "$-1990$",
         "tags": [
@@ -666,10 +666,10 @@
         "difficulty": 850,
         "topic": "Polinomios",
         "options": [
-            "$-5$",
-            "$5$",
+            "$-4$",
             "$4$",
-            "$-4$"
+            "$5$",
+            "$-5$"
         ],
         "correct_option": "$-5$",
         "tags": [
@@ -684,9 +684,9 @@
         "difficulty": 800,
         "topic": "Polinomios",
         "options": [
+            "$-2$",
             "$-6$",
             "$6$",
-            "$-2$",
             "$24$"
         ],
         "correct_option": "$6$",
@@ -703,9 +703,9 @@
         "topic": "Polinomios",
         "options": [
             "$62$",
-            "$60$",
             "$64$",
-            "$31$"
+            "$31$",
+            "$60$"
         ],
         "correct_option": "$62$",
         "tags": [
@@ -721,8 +721,8 @@
         "topic": "Polinomios",
         "options": [
             "$166$",
-            "$164$",
             "$170$",
+            "$164$",
             "$83$"
         ],
         "correct_option": "$166$",
@@ -738,9 +738,9 @@
         "difficulty": 1000,
         "topic": "Polinomios",
         "options": [
-            "$-\\frac{1}{9}$",
-            "$\\frac{1}{9}$",
             "$-\\frac{1}{3}$",
+            "$\\frac{1}{9}$",
+            "$-\\frac{1}{9}$",
             "$-1$"
         ],
         "correct_option": "$-\\frac{1}{9}$",
@@ -774,10 +774,10 @@
         "difficulty": 1000,
         "topic": "Polinomios",
         "options": [
-            "$1$",
             "$2011$",
+            "$\\frac{1}{2011}$",
             "$-2011$",
-            "$\\frac{1}{2011}$"
+            "$1$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -792,10 +792,10 @@
         "difficulty": 1000,
         "topic": "Polinomios",
         "options": [
-            "$-10$",
-            "$10$",
             "$-9$",
-            "$-8$"
+            "$-8$",
+            "$-10$",
+            "$10$"
         ],
         "correct_option": "$-10$",
         "tags": [
@@ -810,10 +810,10 @@
         "difficulty": 650,
         "topic": "Polinomios",
         "options": [
-            "$3$",
-            "$6$",
             "$\\frac{1}{3}$",
-            "$2$"
+            "$6$",
+            "$2$",
+            "$3$"
         ],
         "correct_option": "$3$",
         "tags": [
@@ -828,10 +828,10 @@
         "difficulty": 1300,
         "topic": "Polinomios",
         "options": [
-            "$19840$",
-            "$19800$",
             "$20000$",
-            "$9920$"
+            "$19840$",
+            "$9920$",
+            "$19800$"
         ],
         "correct_option": "$19840$",
         "tags": [
@@ -846,10 +846,10 @@
         "difficulty": 950,
         "topic": "Polinomios",
         "options": [
-            "$1$",
             "$2$",
             "$0$",
-            "$-1$"
+            "$-1$",
+            "$1$"
         ],
         "correct_option": "$1$",
         "tags": [
@@ -864,9 +864,9 @@
         "difficulty": 600,
         "topic": "Funciones",
         "options": [
-            "$0$",
             "$1$",
             "$-1$",
+            "$0$",
             "$3$"
         ],
         "correct_option": "$0$",
@@ -882,9 +882,9 @@
         "difficulty": 1000,
         "topic": "Funciones",
         "options": [
+            "$\\frac{1}{2}$",
             "$\\frac{\\sqrt{2}}{2}$",
             "$\\sqrt{2}$",
-            "$\\frac{1}{2}$",
             "$2$"
         ],
         "correct_option": "$\\frac{\\sqrt{2}}{2}$",
@@ -900,10 +900,10 @@
         "difficulty": 1050,
         "topic": "Funciones",
         "options": [
-            "$x^4 + x^2 - 3$",
             "$x^4 + 5x^2 - 3$",
+            "$x^4 + 3x^2 - 1$",
             "$x^4 - x^2 + 3$",
-            "$x^4 + 3x^2 - 1$"
+            "$x^4 + x^2 - 3$"
         ],
         "correct_option": "$x^4 + x^2 - 3$",
         "tags": [
@@ -920,8 +920,8 @@
         "options": [
             "$\\frac{8}{4 + x}$",
             "$\\frac{4}{2 + x}$",
-            "$\\frac{2}{1 + x}$",
-            "$\\frac{4}{4 + x}$"
+            "$\\frac{4}{4 + x}$",
+            "$\\frac{2}{1 + x}$"
         ],
         "correct_option": "$\\frac{8}{4 + x}$",
         "tags": [
@@ -936,10 +936,10 @@
         "difficulty": 1100,
         "topic": "Funciones",
         "options": [
+            "$172$",
             "$173$",
             "$163$",
-            "$153$",
-            "$172$"
+            "$153$"
         ],
         "correct_option": "$173$",
         "tags": [
@@ -954,10 +954,10 @@
         "difficulty": 850,
         "topic": "Funciones",
         "options": [
-            "$8$",
-            "$2$",
             "$-2$",
-            "$5$"
+            "$2$",
+            "$5$",
+            "$8$"
         ],
         "correct_option": "$8$",
         "tags": [
@@ -972,9 +972,9 @@
         "difficulty": 750,
         "topic": "Funciones",
         "options": [
+            "$15$",
             "$23$",
             "$11$",
-            "$15$",
             "$21$"
         ],
         "correct_option": "$23$",
@@ -990,9 +990,9 @@
         "difficulty": 850,
         "topic": "Funciones",
         "options": [
+            "$xy^2$",
             "$x + 2y$",
             "$2x + y$",
-            "$xy^2$",
             "$x + y$"
         ],
         "correct_option": "$x + 2y$",
@@ -1008,10 +1008,10 @@
         "difficulty": 1150,
         "topic": "Funciones",
         "options": [
-            "$843$",
-            "$322$",
             "$2187$",
-            "$729$"
+            "$729$",
+            "$843$",
+            "$322$"
         ],
         "correct_option": "$843$",
         "tags": [
@@ -1026,10 +1026,10 @@
         "difficulty": 1250,
         "topic": "Funciones",
         "options": [
-            "$3f(x)$",
             "$f(x)^3$",
-            "$-f(x)$",
-            "$\\frac{f(x)}{3}$"
+            "$\\frac{f(x)}{3}$",
+            "$3f(x)$",
+            "$-f(x)$"
         ],
         "correct_option": "$3f(x)$",
         "tags": [
@@ -1044,10 +1044,10 @@
         "difficulty": 1250,
         "topic": "Funciones",
         "options": [
-            "$-\\frac{5}{3}$",
             "$-5$",
-            "$\\frac{5}{3}$",
-            "$-\\frac{5}{2}$"
+            "$-\\frac{5}{2}$",
+            "$-\\frac{5}{3}$",
+            "$\\frac{5}{3}$"
         ],
         "correct_option": "$-\\frac{5}{3}$",
         "tags": [
@@ -1063,8 +1063,8 @@
         "topic": "Funciones",
         "options": [
             "$3$",
-            "$4$",
             "$8$",
+            "$4$",
             "$16$"
         ],
         "correct_option": "$3$",
@@ -1081,8 +1081,8 @@
         "topic": "Funciones",
         "options": [
             "$2$",
-            "$4$",
             "$5$",
+            "$4$",
             "$3$"
         ],
         "correct_option": "$2$",
@@ -1098,10 +1098,10 @@
         "difficulty": 1150,
         "topic": "Funciones",
         "options": [
-            "$201$",
-            "$2010$",
             "$200$",
-            "$\\frac{2010}{11}$"
+            "$2010$",
+            "$\\frac{2010}{11}$",
+            "$201$"
         ],
         "correct_option": "$201$",
         "tags": [
@@ -1116,10 +1116,10 @@
         "difficulty": 950,
         "topic": "Funciones",
         "options": [
-            "$5$",
             "$3$",
+            "$7$",
             "$\\frac{13}{3}$",
-            "$7$"
+            "$5$"
         ],
         "correct_option": "$5$",
         "tags": [
@@ -1134,9 +1134,9 @@
         "difficulty": 1050,
         "topic": "Funciones",
         "options": [
+            "$29$",
             "$87$",
             "$58$",
-            "$29$",
             "$0$"
         ],
         "correct_option": "$87$",
@@ -1152,10 +1152,10 @@
         "difficulty": 1000,
         "topic": "Funciones",
         "options": [
-            "$4$",
-            "$2$",
             "$0$",
-            "$1$"
+            "$1$",
+            "$4$",
+            "$2$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -1170,9 +1170,9 @@
         "difficulty": 1150,
         "topic": "Funciones",
         "options": [
-            "$\\frac{2014}{2015}$",
-            "$-\\frac{1}{2014}$",
             "$2015$",
+            "$-\\frac{1}{2014}$",
+            "$\\frac{2014}{2015}$",
             "$\\frac{2015}{2014}$"
         ],
         "correct_option": "$\\frac{2014}{2015}$",
@@ -1188,10 +1188,10 @@
         "difficulty": 1150,
         "topic": "Funciones",
         "options": [
-            "$16k^{4/19}$",
             "$16k$",
-            "$4k^{4/19}$",
-            "$16k^{19/4}$"
+            "$16k^{4/19}$",
+            "$16k^{19/4}$",
+            "$4k^{4/19}$"
         ],
         "correct_option": "$16k^{4/19}$",
         "tags": [
@@ -1206,10 +1206,10 @@
         "difficulty": 1350,
         "topic": "Funciones",
         "options": [
-            "$47$",
-            "$2$",
             "$0$",
-            "$18$"
+            "$47$",
+            "$18$",
+            "$2$"
         ],
         "correct_option": "$47$",
         "tags": [
@@ -1224,10 +1224,10 @@
         "difficulty": 1200,
         "topic": "Funciones",
         "options": [
-            "$74$",
-            "$76$",
             "$98$",
-            "$0$"
+            "$74$",
+            "$0$",
+            "$76$"
         ],
         "correct_option": "$74$",
         "tags": [
@@ -1242,10 +1242,10 @@
         "difficulty": 850,
         "topic": "Álgebra aplicada",
         "options": [
+            "\\$240",
             "\\$192",
             "\\$345,60",
-            "\\$153,60",
-            "\\$240"
+            "\\$153,60"
         ],
         "correct_option": "\\$192",
         "tags": [
@@ -1262,8 +1262,8 @@
         "options": [
             "$12$",
             "$6$",
-            "$22$",
-            "$11$"
+            "$11$",
+            "$22$"
         ],
         "correct_option": "$12$",
         "tags": [
@@ -1278,10 +1278,10 @@
         "difficulty": 550,
         "topic": "Álgebra aplicada",
         "options": [
-            "200 g",
-            "150 g",
             "350 g",
-            "250 g"
+            "200 g",
+            "250 g",
+            "150 g"
         ],
         "correct_option": "200 g",
         "tags": [
@@ -1296,10 +1296,10 @@
         "difficulty": 600,
         "topic": "Álgebra aplicada",
         "options": [
-            "$6$",
+            "$7$",
             "$11$",
             "$5$",
-            "$7$"
+            "$6$"
         ],
         "correct_option": "$6$",
         "tags": [
@@ -1314,10 +1314,10 @@
         "difficulty": 700,
         "topic": "Álgebra aplicada",
         "options": [
+            "$12$",
             "$6$",
-            "$13$",
             "$2$",
-            "$12$"
+            "$13$"
         ],
         "correct_option": "$6$",
         "tags": [
@@ -1332,9 +1332,9 @@
         "difficulty": 650,
         "topic": "Álgebra aplicada",
         "options": [
-            "14 %",
             "15 %",
             "30 %",
+            "14 %",
             "12 %"
         ],
         "correct_option": "14 %",
@@ -1350,9 +1350,9 @@
         "difficulty": 950,
         "topic": "Álgebra aplicada",
         "options": [
-            "$\\frac{9}{8}$",
             "$\\frac{8}{9}$",
             "$\\frac{4}{3}$",
+            "$\\frac{9}{8}$",
             "$1$"
         ],
         "correct_option": "$\\frac{9}{8}$",
@@ -1369,9 +1369,9 @@
         "topic": "Álgebra aplicada",
         "options": [
             "$33$",
+            "$18$",
             "$24$",
-            "$27$",
-            "$18$"
+            "$27$"
         ],
         "correct_option": "$33$",
         "tags": [
@@ -1388,8 +1388,8 @@
         "options": [
             "$410$",
             "$350$",
-            "$470$",
-            "$298$"
+            "$298$",
+            "$470$"
         ],
         "correct_option": "$410$",
         "tags": [
@@ -1404,10 +1404,10 @@
         "difficulty": 950,
         "topic": "Álgebra aplicada",
         "options": [
+            "\\$6 000 000",
             "\\$9 500 000",
-            "\\$2 500 000",
             "\\$7 000 000",
-            "\\$6 000 000"
+            "\\$2 500 000"
         ],
         "correct_option": "\\$9 500 000",
         "tags": [

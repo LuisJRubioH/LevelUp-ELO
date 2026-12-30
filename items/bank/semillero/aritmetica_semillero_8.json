@@ -2090,9 +2090,9 @@
         "difficulty": 850,
         "topic": "Números primos",
         "options": [
+            "$6$",
             "$8$",
             "$7$",
-            "$6$",
             "$10$"
         ],
         "correct_option": "$8$",
@@ -2108,10 +2108,10 @@
         "difficulty": 650,
         "topic": "Números primos",
         "options": [
-            "$4$",
             "$3$",
-            "$5$",
-            "$6$"
+            "$4$",
+            "$6$",
+            "$5$"
         ],
         "correct_option": "$4$",
         "tags": [
@@ -2126,10 +2126,10 @@
         "difficulty": 1050,
         "topic": "Números primos",
         "options": [
-            "$3$",
             "$1$",
             "$5$",
-            "$6$"
+            "$6$",
+            "$3$"
         ],
         "correct_option": "$3$",
         "tags": [
@@ -2144,10 +2144,10 @@
         "difficulty": 750,
         "topic": "Divisores",
         "options": [
-            "$75$",
-            "$25$",
             "$15$",
-            "$1200$"
+            "$75$",
+            "$1200$",
+            "$25$"
         ],
         "correct_option": "$75$",
         "tags": [
@@ -2162,10 +2162,10 @@
         "difficulty": 800,
         "topic": "Divisores",
         "options": [
+            "$15$",
             "$12$",
             "$11$",
-            "$13$",
-            "$15$"
+            "$13$"
         ],
         "correct_option": "$12$",
         "tags": [
@@ -2180,8 +2180,8 @@
         "difficulty": 850,
         "topic": "Divisores",
         "options": [
-            "$39$",
             "$40$",
+            "$39$",
             "$41$",
             "$392$"
         ],
@@ -2198,10 +2198,10 @@
         "difficulty": 1000,
         "topic": "Ecuaciones con enteros",
         "options": [
-            "$20$",
             "$10$",
+            "$9$",
             "$0$",
-            "$9$"
+            "$20$"
         ],
         "correct_option": "$20$",
         "tags": [
@@ -2216,10 +2216,10 @@
         "difficulty": 800,
         "topic": "MCD y MCM",
         "options": [
-            "$75$",
             "$25$",
+            "$225$",
             "$105$",
-            "$225$"
+            "$75$"
         ],
         "correct_option": "$75$",
         "tags": [
