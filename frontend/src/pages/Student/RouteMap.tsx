@@ -247,10 +247,14 @@ export function RouteMap({
   // El paso en que va el estudiante y su unidad (FR-146, FR-147).
   const current = steps.find((s) => s.state === "current") ?? null;
 
+  // Spec 008 FR-164 (entrega VC): «Continuar mi ruta» abre el paso actual, como tocar su nodo.
+  // La ruta ya abre en ese paso (FR-143), así que solo desplazarse hasta él no hacía nada visible.
   const goToCurrent = () => {
     const here = document.querySelector<HTMLElement>('.node-anchor[data-current="true"]');
     goTo(here);
-    here?.querySelector<HTMLButtonElement>("button.node")?.focus({ preventScroll: true });
+    const node = here?.querySelector<HTMLButtonElement>("button.node");
+    node?.focus({ preventScroll: true });
+    if (current) openStep(current, node ?? undefined);
   };
 
   const goToUnit = (unit: string) =>
