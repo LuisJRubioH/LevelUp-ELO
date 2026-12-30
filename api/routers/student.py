@@ -1076,6 +1076,12 @@ def _items_from_template(repo, template: dict) -> list[dict]:
         course_id=template["course_id"], include_reserved=True, owner_id=template["teacher_id"]
     )
     by_id = {it["id"]: it for it in pool}
+    # Spec 008 FR-177: one its author has deleted since the exam started stays in that exam.
+    for item_id in template["item_ids"]:
+        if item_id not in by_id:
+            item = repo.get_item_by_id(item_id)
+            if item and item["owner_id"] == template["teacher_id"]:
+                by_id[item_id] = item
     return [by_id[i] for i in template["item_ids"] if i in by_id]
 
 

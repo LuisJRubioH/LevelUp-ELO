@@ -906,6 +906,7 @@ def _store_rules(repo, template_id: int, rules: dict) -> None:
     )
 
 
+_ALL_DELETED = "Borraste de tu banco todas las preguntas de este examen: no hay qué duplicar."
 _BAD_PREVIOUS = "La fase anterior debe ser otra plantilla tuya, sin formar un ciclo."
 
 
@@ -1025,6 +1026,12 @@ def create_exam_template(body: ExamTemplateCreateRequest, user: CurrentUser, rep
     return _template_to_response(created, repo)
 
 
+def _own_deleted(repo, template: dict, in_bank: set[str]) -> set[str]:
+    """Spec 008 FR-177: the template's questions that its author deleted from their bank."""
+    missing = (repo.get_item_by_id(i) for i in template["item_ids"] if i not in in_bank)
+    return {it["id"] for it in missing if it and it["owner_id"] == template["teacher_id"]}
+
+
 @router.patch("/exam-templates/{template_id}", response_model=ExamTemplateResponse)
 def update_exam_template(
     template_id: int,
@@ -1047,6 +1054,8 @@ def update_exam_template(
             course_id=template["course_id"], include_reserved=True, owner_id=user["user_id"]
         )
         valid_ids = {it["id"] for it in bank_items}
+        # Spec 008 FR-177: a question of theirs deleted since stays in the exam that carries it.
+        valid_ids |= _own_deleted(repo, template, valid_ids)
         invalid = [i for i in body.item_ids if i not in valid_ids]
         if invalid:
             raise HTTPException(
@@ -1111,19 +1120,30 @@ def update_exam_template(
 def duplicate_exam_template(template_id: int, user: CurrentUser, repo: RepoDep):
     """Spec 006 FR-031: a copy, unassigned and unlocked, to change a template already taken."""
     template = _ensure_owns_template(repo, template_id, user)
+    # Spec 008 FR-177: a question its author deleted goes in no new exam.
+    in_bank = repo.get_items_from_db(
+        course_id=template["course_id"], include_reserved=True, owner_id=user["user_id"]
+    )
+    deleted = _own_deleted(repo, template, {it["id"] for it in in_bank})
+    item_ids = [i for i in template["item_ids"] if i not in deleted]
+    if deleted and not item_ids:
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail=_ALL_DELETED)
     copy_id = repo.create_exam_template(
         teacher_id=user["user_id"],
         course_id=template["course_id"],
         title=f"{template['title']} (copia)",
         time_limit_min=template["time_limit_min"],
-        item_ids=template["item_ids"],
+        item_ids=item_ids,
     )
     # Spec 006 FR-060: a duplicate carries the open questions.
     questions = repo.get_template_open_questions(template_id)
     if questions:
         repo.set_template_open_questions(copy_id, questions)
     # Spec 006 IN: and its rules.
-    _store_rules(repo, copy_id, rules_or_default(repo.get_template_rules(template_id)))
+    rules = rules_or_default(repo.get_template_rules(template_id))
+    if deleted:
+        rules = {**rules, "draw_count": min(rules["draw_count"], len(item_ids))}
+    _store_rules(repo, copy_id, rules)
     # Spec 006 OR (FR-112): and its co-organisers.
     organisers = [o["teacher_id"] for o in repo.list_template_organizers(template_id)]
     if organisers:

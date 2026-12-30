@@ -1,5 +1,5 @@
 """
-Spec 008 deliveries MB and MC (US33; FR-170 … FR-176): a teacher writes their own questions, one by one,
+Spec 008 deliveries MB, MC and MD (US33; FR-170 … FR-177): a teacher writes their own questions, one by one,
 and draws their exams from them. Both engines; the shared PostgreSQL database keeps its rows
 between tests, so every test makes its own teachers and courses.
 """
@@ -360,3 +360,71 @@ def test_spec008_mc_an_exam_with_images_in_the_options(repo, client):
     )
     assert result.status_code == 200, result.text
     assert result.json()["correct_count"] == 1
+
+
+def test_spec008_md_a_met_question_is_deleted(repo, client):
+    """US33-AS6, FR-177: a question students have met leaves the bank while its exam goes on: the
+    exam still serves it and keeps its results, no other exam takes it, and a copy goes without
+    it."""
+    course, bank = make_course(repo, ["Razones"])
+    teacher = _teacher(repo, course)
+    own = _send(client, teacher, _question(course)).json()
+    mixed = [bank["Razones"][0], own["id"]]
+    template_id = _template(client, teacher, course, mixed).json()["id"]
+    alone_id = _template(client, teacher, course, [own["id"]]).json()["id"]
+    _assign(client, teacher, template_id)
+    _assign(client, teacher, alone_id)
+
+    def start(student, template):
+        return client.post(
+            "/api/student/exam/start",
+            headers=student,
+            json={"course_id": course, "template_id": template},
+        )
+
+    first = _student_of(repo, teacher, course)
+    exam = start(first, template_id).json()
+
+    # An exam nobody has started still holds it, and the bank says which.
+    listed = client.get(URL, headers=teacher["headers"]).json()["items"][0]
+    assert (listed["used"], listed["held_by"]) == (True, ["Quiz 1"])
+    item_url = f"{URL}/{own['id']}"
+    assert client.delete(item_url, headers=teacher["headers"]).status_code == 409
+    assert start(_student_of(repo, teacher, course), alone_id).status_code == 200
+    assert client.delete(item_url, headers=teacher["headers"]).status_code == 204
+
+    assert client.get(URL, headers=teacher["headers"]).json()["items"] == []
+    assert _template(client, teacher, course, [own["id"]]).status_code == 400
+    catalogue = client.get(
+        "/api/teacher/items", params={"course_id": course}, headers=teacher["headers"]
+    )
+    assert own["id"] not in {i["id"] for i in catalogue.json()}
+
+    # Who was answering finishes, and who had not started still gets it.
+    chosen = {own["id"]: own["options"][0], mixed[0]: "B"}
+    answers = [{"item_id": i["id"], "selected_option": chosen[i["id"]]} for i in exam["items"]]
+    result = client.post(
+        "/api/student/exam/submit",
+        headers=first,
+        json={"session_id": exam["session_id"], "course_id": course, "answers": answers},
+    )
+    assert (result.json()["correct_count"], result.json()["total_questions"]) == (1, 2)
+    later = start(_student_of(repo, teacher, course), template_id)
+    assert later.status_code == 200, later.text
+    assert {i["id"] for i in later.json()["items"]} == set(mixed)
+
+    template_url = f"/api/teacher/exam-templates/{template_id}"
+    results = client.get(f"{template_url}/results", headers=teacher["headers"])
+    assert results.status_code == 200, results.text
+    assert own["content"] in {q["content"] for q in results.json()["questions"]}
+    renamed = client.patch(
+        template_url, headers=teacher["headers"], json={"title": "Quiz", "item_ids": mixed}
+    )
+    assert renamed.status_code == 200, renamed.text
+
+    copy = client.post(f"{template_url}/duplicate", headers=teacher["headers"])
+    assert copy.status_code == 201 and copy.json()["item_ids"] == [mixed[0]]
+    empty = client.post(
+        f"/api/teacher/exam-templates/{alone_id}/duplicate", headers=teacher["headers"]
+    )
+    assert empty.status_code == 409

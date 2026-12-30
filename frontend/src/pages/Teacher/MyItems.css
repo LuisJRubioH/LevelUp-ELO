@@ -46,6 +46,8 @@ html.light .lue-tc .mi-chip.warn { color: #7a5200; }
   font-family: var(--font-body); font-weight: 600; font-size: 14px; color: var(--accent-2-soft); background: none; border: none; border-radius: 10px;
 }
 .lue-tc .mi-edit:hover { background: var(--surface-3); color: var(--text); }
+.lue-tc .mi-edit.danger { color: var(--color-wrong); }
+.lue-tc .mi-acts { flex: none; display: flex; }
 
 /* ── El editor ── */
 .lue-tc .mie-back { margin: -12px 0 4px -4px; }
@@ -162,7 +164,7 @@ html.light .lue-tc .mie-msg.warn svg, html.light .lue-tc .ia-note svg, html.ligh
 @media (max-width: 640px) {
   .lue-tc .mi-row { flex-wrap: wrap; gap: 12px; padding: 16px; }
   .lue-tc .mi-body { flex-basis: 100%; }
-  .lue-tc .mi-edit { margin-left: -12px; }
+  .lue-tc .mi-acts { margin-left: -12px; }
   /* Como en el boceto: en el celular se guarda al terminar, abajo. */
   .lue-tc .mie { display: flex; flex-direction: column; }
   .lue-tc .mie-back { align-self: flex-start; }

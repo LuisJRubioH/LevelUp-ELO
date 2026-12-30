@@ -1,5 +1,5 @@
 /**
- * pages/Teacher/MyItems.tsx — Mis preguntas (spec 008, entrega MB; FR-170 … FR-175)
+ * pages/Teacher/MyItems.tsx — Mis preguntas (spec 008, entrega MB; FR-170 … FR-177)
  * ================================================================================
  * El banco propio del docente, por materia: solo él lo ve y solo sus exámenes lo usan. La lista
  * vive aquí; escribir una pregunta, en MyItemEditor. La pregunta abierta va en la dirección
@@ -7,7 +7,7 @@
  */
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { resolveImageUrl } from "../../api/client";
+import { ApiError, resolveImageUrl } from "../../api/client";
 import { myItemsApi, type MyItem, type MyItemCourse } from "../../api/myItems";
 import { MathText } from "../../components/Math/MathContent";
 import { Icon } from "../../components/ui/Icon";
@@ -29,6 +29,7 @@ export function TeacherMyItems() {
   const [attempt, setAttempt] = useState(0);
   const [courseId, setCourseId] = useState("");
   const [search, setSearch] = useState("");
+  const [error, setError] = useState("");
 
   useEffect(() => {
     let alive = true;
@@ -75,6 +76,18 @@ export function TeacherMyItems() {
         : [saved, ...all],
     );
     setCourseId(saved.course_id);
+  };
+
+  // Una ya presentada no se edita, así que se borra desde aquí (FR-177).
+  const remove = async (item: MyItem) => {
+    if (!confirm("¿Borrar esta pregunta de tu banco? Los resultados de los exámenes no cambian.")) return;
+    setError("");
+    try {
+      await myItemsApi.remove(item.id);
+      setItems((all) => all.filter((it) => it.id !== item.id));
+    } catch (e) {
+      setError(e instanceof ApiError ? e.detail : "No se pudo borrar la pregunta.");
+    }
   };
 
   if (state === "ready" && course && (open === "nueva" || editing)) {
@@ -177,6 +190,7 @@ export function TeacherMyItems() {
             </div>
           </div>
 
+          {error && <p className="mie-msg error" role="alert">{error}</p>}
           {shown.length === 0 ? (
             <div className="panel">
               <div className="empty">
@@ -208,13 +222,24 @@ export function TeacherMyItems() {
                       {it.used && <span className="mi-chip">Ya presentada</span>}
                     </div>
                   </div>
-                  <button
-                    className="mi-edit"
-                    onClick={() => show(it.id, it.used)}
-                    aria-label={`${it.used ? "Copiar" : "Editar"} la pregunta: ${it.content.slice(0, 60)}`}
-                  >
-                    <Icon name={it.used ? "plus" : "pen"} size={18} /> {it.used ? "Copiar" : "Editar"}
-                  </button>
+                  <div className="mi-acts">
+                    <button
+                      className="mi-edit"
+                      onClick={() => show(it.id, it.used)}
+                      aria-label={`${it.used ? "Copiar" : "Editar"} la pregunta: ${it.content.slice(0, 60)}`}
+                    >
+                      <Icon name={it.used ? "plus" : "pen"} size={18} /> {it.used ? "Copiar" : "Editar"}
+                    </button>
+                    {it.used && (
+                      <button
+                        className="mi-edit danger"
+                        onClick={() => remove(it)}
+                        aria-label={`Borrar la pregunta: ${it.content.slice(0, 60)}`}
+                      >
+                        <Icon name="trash" size={18} /> Borrar
+                      </button>
+                    )}
+                  </div>
                 </li>
               ))}
             </ul>
