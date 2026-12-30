@@ -32,6 +32,12 @@ new paths to this list in the pull request that creates them: `src/domain/univer
 `src/application/services/univ_*`, `src/infrastructure/persistence/univ_*`,
 `api/routers/universidad.py`, `frontend/src/pages/Universidad/`, `frontend/src/api/universidad.ts`.
 
+- `src/domain/universidad/invitation.py` — invitation code and typed fields (U1b)
+- `src/application/services/univ_service.py` — courses, enrolment, roster (U1b)
+- `src/infrastructure/persistence/univ_sqlite.py` — their data access (U1b)
+- `src/infrastructure/persistence/univ_postgres.py` — the same, mirrored (U1b)
+- `api/routers/universidad.py` — the University routes (U1b)
+- `api/schemas/universidad.py` — their bodies and answers (U1b)
 - `src/infrastructure/persistence/univ_schema.py` — the twelve `univ_` tables on both engines (U1a)
 - `scripts/db_sync_check.py` — also reads that file (U1a)
 - `api/main.py` — registers the University router
@@ -50,7 +56,7 @@ the plan's targets (plan.md § Timeline); the owner merges.
 | Delivery | Content | State |
 |---|---|---|
 | U1a | Migration 22: the twelve `univ_` tables, complete (every column and index), on both engines, with row-level security and the `REVOKE` for `anon` and `authenticated`; nothing else. Pull request ready 3 Jan; on `main` before 6 Jan | in progress |
-| U1b | Courses, invitation code, enrolment with student code, and roster (no migration; 6 – 10 Jan) | planned |
+| U1b | Courses, invitation code, enrolment with student code, and roster (no migration; 6 – 10 Jan) | in progress |
 | U2 | Content: units, topics, resources (YouTube videos, PDF and page links), item import, with the teacher's screens for the course, its code, the units, the videos and the import | planned |
 | U3 | Answering: grading, practice, quizzes, autosave, submission, release of grades, with the teacher's quiz, results and release screens | planned |
 | U4 | Screens: the student's course → unit → video → practice → quiz → grade path (the student's screens only) | planned |
@@ -359,18 +365,18 @@ delivery fills its rows. Planned test files: [tasks.md](tasks.md).
 |---|---|---|
 | FR-001 | U1a | `tests/integration/test_spec010_u1_schema.py::test_spec010_a_start_at_version_21_creates_the_univ_tables_and_nothing_else`<br>`tests/integration/test_spec010_pin_schema.py::test_spec010_the_university_step_changes_no_existing_table` |
 | FR-002 | U1a | `tests/integration/test_spec010_u1_rls.py::test_spec010_rls_is_on_and_there_is_no_policy`<br>`tests/integration/test_spec010_u1_rls.py::test_spec010_the_data_api_roles_hold_nothing` |
-| FR-003 | U1b | `PENDING` |
-| FR-004 | U1b | `PENDING` |
+| FR-003 | U1b | `tests/api/test_spec010_u1_courses.py::test_each_route_asks_for_its_role`<br>`tests/api/test_spec010_u1_courses.py::test_other_levels_are_refused_before_the_code_is_looked_up` |
+| FR-004 | U1b | `tests/api/test_spec010_u1_courses.py::test_another_teachers_course_does_not_exist` |
 | FR-005 | U1b | `PENDING` |
-| FR-006 | U1b | `PENDING` |
-| FR-007 | U1b | `PENDING` |
+| FR-006 | U1b | `tests/api/test_spec010_u1_courses.py::test_names_come_from_the_enrolment_copy`<br>`tests/api/test_spec010_u1_courses.py::test_one_code_enrols_many_students_once_each` |
+| FR-007 | U1b | `tests/integration/test_spec010_pin_catalogue.py::test_spec010_a_colegio_student_is_offered_no_university_course` |
 | FR-008 | U1a | `tests/unit/test_architecture_layers.py::test_spec010_university_modules_name_only_their_own_tables` |
-| FR-009 | U1b | `PENDING` |
-| FR-010 | U1b | `PENDING` |
-| FR-011 | U1b | `PENDING` |
-| FR-012 | U1b | `PENDING` |
-| FR-013 | U1b | `PENDING` |
-| FR-014 | U1b | `PENDING` |
+| FR-009 | U1b | `tests/api/test_spec010_u1_courses.py::test_a_teacher_creates_a_course_with_an_invitation_code`<br>`tests/unit/domain/universidad/test_invitation.py::test_course_fields_refused` |
+| FR-010 | U1b | `tests/api/test_spec010_u1_courses.py::test_one_code_enrols_many_students_once_each`<br>`tests/unit/domain/universidad/test_invitation.py::test_code_has_eight_characters_of_the_alphabet`<br>`tests/unit/domain/universidad/test_invitation.py::test_the_generator_is_cryptographic` |
+| FR-011 | U1b | `tests/api/test_spec010_u1_courses.py::test_unknown_deactivated_and_replaced_codes_are_one_refusal` |
+| FR-012 | U1b | `tests/api/test_spec010_u1_courses.py::test_other_levels_are_refused_before_the_code_is_looked_up`<br>`tests/api/test_spec010_u1_courses.py::test_a_missing_level_counts_as_university`<br>`tests/api/test_spec010_u1_courses.py::test_one_code_enrols_many_students_once_each` |
+| FR-013 | U1b | `tests/api/test_spec010_u1_courses.py::test_unknown_deactivated_and_replaced_codes_are_one_refusal`<br>`tests/api/test_spec010_u1_courses.py::test_a_malformed_code_is_the_same_refusal` |
+| FR-014 | U1b | `tests/api/test_spec010_u1_courses.py::test_roster_correction_removal_and_return` |
 | FR-015 | U2 | `PENDING` |
 | FR-016 | U2 | `PENDING` |
 | FR-017 | U2 | `PENDING` |
@@ -412,15 +418,15 @@ delivery fills its rows. Planned test files: [tasks.md](tasks.md).
 | FR-053 | U5 | `PENDING` |
 | FR-054 | U2 | `PENDING` |
 | FR-055 | U3 | `PENDING` |
-| FR-056 | U1b | `PENDING` |
+| FR-056 | U1b | `tests/api/test_spec010_u1_courses.py::test_the_student_code_is_required`<br>`tests/api/test_spec010_u1_courses.py::test_roster_correction_removal_and_return` |
 | FR-057 | U4 | `PENDING` |
 | FR-058 | U3 | `PENDING` |
 | FR-059 | U2 | `PENDING` |
-| US1-AS1 | U1b | `PENDING` |
-| US1-AS2 | U1b | `PENDING` |
-| US1-AS3 | U1b | `PENDING` |
-| US1-AS4 | U1b | `PENDING` |
-| US1-AS5 | U1b | `PENDING` |
+| US1-AS1 | U1b | `tests/api/test_spec010_u1_courses.py::test_a_teacher_creates_a_course_with_an_invitation_code` |
+| US1-AS2 | U1b | `tests/api/test_spec010_u1_courses.py::test_one_code_enrols_many_students_once_each` |
+| US1-AS3 | U1b | `tests/api/test_spec010_u1_courses.py::test_unknown_deactivated_and_replaced_codes_are_one_refusal` |
+| US1-AS4 | U1b | `tests/api/test_spec010_u1_courses.py::test_another_teachers_course_does_not_exist` |
+| US1-AS5 | U1b | `tests/api/test_spec010_u1_courses.py::test_roster_correction_removal_and_return` |
 | US2-AS1 | U2 | `PENDING` |
 | US2-AS2 | U2 | `PENDING` |
 | US2-AS3 | U2 | `PENDING` |

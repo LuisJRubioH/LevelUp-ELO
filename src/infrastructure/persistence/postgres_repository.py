@@ -29,6 +29,7 @@ from src.domain.bank.recalibration import sync_difficulty
 from src.infrastructure.persistence.course_blocks import CourseBlockConstraintError
 from src.infrastructure.persistence.times import _utc_text
 from src.infrastructure.persistence.univ_schema import UnivSchemaPostgres
+from src.infrastructure.persistence.univ_postgres import UnivPostgres
 from src.infrastructure.persistence.schema_version import (
     REPAIR_GROUPS,
     SCHEMA_VERSION,
@@ -165,7 +166,7 @@ def _iso_day(value) -> str | None:
     return value.isoformat() if value is not None else None
 
 
-class PostgresRepository(UnivSchemaPostgres):
+class PostgresRepository(UnivSchemaPostgres, UnivPostgres):
     # The item bank the start syncs (spec 002 FR-016); a test points it at a copy.
     BANK_DIR = os.path.join("items", "bank")
 

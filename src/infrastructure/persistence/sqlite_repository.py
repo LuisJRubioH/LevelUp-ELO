@@ -19,6 +19,7 @@ from src.domain.bank.recalibration import sync_difficulty
 from src.infrastructure.persistence.course_blocks import CourseBlockConstraintError
 from src.infrastructure.persistence.times import _utc_text
 from src.infrastructure.persistence.univ_schema import UnivSchemaSQLite
+from src.infrastructure.persistence.univ_sqlite import UnivSQLite
 from src.infrastructure.persistence.schema_version import (
     REPAIR_GROUPS,
     SCHEMA_VERSION,
@@ -74,7 +75,7 @@ def _migrations_enabled() -> bool:
     )
 
 
-class SQLiteRepository(UnivSchemaSQLite):
+class SQLiteRepository(UnivSchemaSQLite, UnivSQLite):
     # The item bank the start syncs (spec 002 FR-016); a test points it at a copy.
     BANK_DIR = os.path.join("items", "bank")
     # Ruta fija — garantiza que todos los datos persistan entre ejecuciones.
