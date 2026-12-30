@@ -2083,5 +2083,149 @@
             "[Enfoque: Hacer]",
             "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
         ]
+    },
+    {
+        "id": "Octavo_Aritmetica_T2015Ari_Q5",
+        "content": "Un número primo $p$ se llama superprimo si $2p - 1$ también es primo. ¿Cuántos superprimos hay entre 1 y 100?",
+        "difficulty": 850,
+        "topic": "Números primos",
+        "options": [
+            "$8$",
+            "$7$",
+            "$6$",
+            "$10$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Octavo_Aritmetica_T2015Ari_Q6",
+        "content": "¿Cuántos números primos de dos dígitos tienen sus dos dígitos primos?",
+        "difficulty": 650,
+        "topic": "Números primos",
+        "options": [
+            "$4$",
+            "$3$",
+            "$5$",
+            "$6$"
+        ],
+        "correct_option": "$4$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Octavo_Aritmetica_T2015Ari_Q7",
+        "content": "Si $m$ y $n$ son enteros positivos, ¿cuántos pares ordenados $(m, n)$ con $m \\leq n$ cumplen que $(m + n)^2 + 2(m + n) - 35$ es un número primo?",
+        "difficulty": 1050,
+        "topic": "Números primos",
+        "options": [
+            "$3$",
+            "$1$",
+            "$5$",
+            "$6$"
+        ],
+        "correct_option": "$3$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Octavo_Aritmetica_T2015Ari_Q30",
+        "content": "Si $ab = 1200$, donde $a$ es un entero y $b$ es un entero impar, ¿cuál es el mayor valor posible de $b$?",
+        "difficulty": 750,
+        "topic": "Divisores",
+        "options": [
+            "$75$",
+            "$25$",
+            "$15$",
+            "$1200$"
+        ],
+        "correct_option": "$75$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Octavo_Aritmetica_T2015Ari_Q31",
+        "content": "Si $r$, $s$ y $t$ son tres enteros positivos distintos tales que $rst = 48$, ¿cuál es el menor valor posible de $r + s + t$?",
+        "difficulty": 800,
+        "topic": "Divisores",
+        "options": [
+            "$12$",
+            "$11$",
+            "$13$",
+            "$15$"
+        ],
+        "correct_option": "$12$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Octavo_Aritmetica_T2015Ari_Q32",
+        "content": "Si $x$ y $y$ son enteros positivos con $x > y$ y $x + xy = 391$, ¿cuál es el valor de $x + y$?",
+        "difficulty": 850,
+        "topic": "Divisores",
+        "options": [
+            "$39$",
+            "$40$",
+            "$41$",
+            "$392$"
+        ],
+        "correct_option": "$39$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Octavo_Aritmetica_T2015Ari_Q33",
+        "content": "El número $n$ es tal que la ecuación $2a + 3b = 4n$ tiene 20 soluciones con $a$ y $b$ enteros positivos. ¿En cuántas de esas soluciones $b$ es un número par?",
+        "difficulty": 1000,
+        "topic": "Ecuaciones con enteros",
+        "options": [
+            "$20$",
+            "$10$",
+            "$0$",
+            "$9$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Octavo_Aritmetica_T2015Ari_Q34",
+        "content": "El mínimo común múltiplo de $A$ y $B$ es $1575$, y la razón $\\frac{A}{B}$ es $3 : 7$. ¿Cuál es su máximo común divisor?",
+        "difficulty": 800,
+        "topic": "MCD y MCM",
+        "options": [
+            "$75$",
+            "$25$",
+            "$105$",
+            "$225$"
+        ],
+        "correct_option": "$75$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
     }
 ]
