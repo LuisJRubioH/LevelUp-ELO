@@ -495,3 +495,74 @@ html.light .lue-map .node-label .nl-idx { text-shadow: 0 0 3px #fff, 0 0 6px #ff
   position: fixed; max-height: calc(100vh - 88px); border-radius: 22px; border-bottom: 1px solid var(--border-strong);
   box-shadow: 0 22px 48px -18px rgba(0,0,0,.65);
 }
+
+/* ============================================================ TU SIGUIENTE PASO
+   Spec 008 delivery VD (boceto de la ruta de 11.°, 2026-12-29). FR-165: arriba, el paso actual con
+   un solo botón; FR-166: lo que sigue en la unidad; FR-168: las fichas de la unidad en una hoja.
+   Celular: encima del índice de unidades. Pantalla ancha (≥1280): columna a la derecha del mapa. */
+.lue-map .lm-next { position: relative; z-index: 5; padding: 4px 16px 16px; display: flex; flex-direction: column; gap: 12px; }
+.lue-map .lm-next-card {
+  border-radius: 20px; padding: 16px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 22%, var(--surface)), var(--surface) 70%);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+.lue-map .lm-next-k { margin: 0; font-size: 12px; font-weight: 600; color: var(--accent-2); }
+.lue-map .lm-next-title { margin: 6px 0 0; font-family: var(--font-display); font-weight: 600; font-size: 20px; line-height: 1.25; }
+.lue-map .lm-next-what {
+  margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: var(--dim);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.lue-map .lm-next-go {
+  margin-top: 14px; width: 100%; min-height: 48px; border-radius: 999px; border: 0; cursor: pointer;
+  background: var(--accent-strong); color: #fff; font-family: var(--font-display); font-weight: 600; font-size: 16px;
+}
+.lue-map .lm-next-go:hover { background: #4f46e5; }
+.lue-map .lm-next-go:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; }
+.lue-map .lm-next-list h3 { margin: 0 0 4px; font-size: 14px; font-weight: 600; color: var(--dim); }
+.lue-map .lm-next-list ul, .lue-map .lm-cards-list { list-style: none; margin: 0; padding: 0; }
+.lue-map .lm-next-row, .lue-map .lm-cards-row {
+  width: 100%; display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; min-height: 48px;
+  background: none; border: 0; border-top: 1px solid var(--border); color: var(--text); font: inherit; text-align: left; cursor: pointer;
+}
+.lue-map .lm-next-row:focus-visible, .lue-map .lm-cards-row:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.lue-map .lm-cards-row.locked { cursor: default; }
+.lue-map .lm-next-ic {
+  flex: none; width: 36px; height: 36px; border-radius: 18px; display: grid; place-items: center;
+  background: var(--surface-3); border: 1px solid var(--border-strong); color: var(--accent-2);
+}
+.lue-map .lm-next-row.blocked .lm-next-ic, .lue-map .lm-cards-row.locked .lm-next-ic { color: var(--mute); }
+.lue-map .lm-next-ic svg { width: 16px; height: 16px; }
+.lue-map .lm-next-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.lue-map .lm-next-name { font-size: 16px; font-weight: 600; }
+.lue-map .lm-cards-row.locked .lm-next-name { color: var(--dim); }
+.lue-map .lm-next-obj {
+  font-size: 14px; line-height: 1.4; color: var(--dim);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.lue-map .lm-next-opens { font-size: 12px; color: var(--mute); }
+.lue-map .lm-next-more { display: flex; gap: 8px; }
+.lue-map .lm-next-chip {
+  flex: 1; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  border-radius: 12px; border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text);
+  font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.lue-map .lm-next-chip svg { width: 16px; height: 16px; color: var(--accent-2); }
+.lue-map .lm-next-chip:hover { border-color: var(--accent-2); }
+.lue-map .lm-next-chip:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.lue-map .lm-sheet.lm-cards h2 { margin-bottom: 4px; }
+.lue-map .lm-sheet.lm-cards .lm-cards-list { margin-top: 12px; }
+@media (min-width: 1100px) {
+  .lue-map .lm-route-body .lm-next { grid-column: 2; padding: 0 24px 16px; max-width: 450px; }
+  .lue-map .lm-route-body .lm-units { grid-column: 1; grid-row: 1 / span 2; }
+}
+@media (min-width: 1280px) {
+  .lue-map .lm-route-body { grid-template-columns: 260px 450px minmax(300px, 380px); }
+  .lue-map .lm-route-body .lm-units { grid-row: 1; }
+  .lue-map .lm-route-body .lm-next { grid-column: 3; grid-row: 1; position: sticky; top: 96px; padding: 0 16px 0 0; max-width: none; }
+  .lue-map .lm-route-body .lm-canvas { grid-row: 1; }
+}
+/* FR-168: una lección con candado en «Fichas de repaso» se lee entera y dice cuándo se abre. */
+.lue-map .lm-practice-card.locked:disabled { opacity: 1; cursor: default; }
+.lue-map .lm-practice-card.locked .lm-ficha-ic { color: var(--mute); background: var(--surface-3); }
+.lue-map .lm-practice-card.locked .lm-practice-label { color: var(--dim); }
+.lue-map .lm-leccion-lock { display: block; margin-top: 2px; font-size: 12px; font-weight: 500; color: var(--mute); }

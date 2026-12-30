@@ -43,6 +43,8 @@ test.describe("«Continuar mi ruta» abre el paso actual (spec 008 VC)", () => {
 
   test("en el primer paso, tocarlo abre el paso para practicar (FR-164)", async ({ page }) => {
     await openRoute(page, [step(0, "current"), ...[1, 2, 3, 4].map((i) => step(i, "blocked"))]);
+    // FR-167: the button shows once «Empezar» at the top is out of view.
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
     await page.getByRole("button", { name: "Continuar mi ruta" }).tap();
     const sheet = page.getByRole("dialog");
     await expect(sheet).toContainText("Paso 1");
@@ -51,6 +53,8 @@ test.describe("«Continuar mi ruta» abre el paso actual (spec 008 VC)", () => {
 
   test("si el paso actual es una lección, la abre (FR-164)", async ({ page }) => {
     await openRoute(page, [step(0, "current", true), ...[1, 2].map((i) => step(i, "blocked"))]);
+    // FR-167: the button shows once «Empezar» at the top is out of view.
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
     await page.getByRole("button", { name: "Continuar mi ruta" }).tap();
     await expect(page).toHaveURL("/student/course/trigonometria/leccion/T10.L1");
   });

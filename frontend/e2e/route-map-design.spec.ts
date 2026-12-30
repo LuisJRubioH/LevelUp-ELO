@@ -81,7 +81,9 @@ test.describe("Ruta del mapa — el boceto aprobado (spec 008 UR)", () => {
   test("«Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)", async ({ page }) => {
     await openMap(page, 390, 844);
     const go = page.getByRole("button", { name: "Continuar mi ruta" });
-    await expect(go).toBeInViewport();
+    // FR-167: at the top «Empezar» is the one main button; «Continuar mi ruta» shows once it is gone.
+    await expect(page.getByRole("button", { name: "Empezar" })).toBeInViewport();
+    await expect(go).toHaveCount(0);
     await page.locator('button.lm-unit[data-unit="N4"]').scrollIntoViewIfNeeded();
     await expect(page.locator('.node-anchor[data-current="true"]')).not.toBeInViewport();
     await expect(go).toBeInViewport();

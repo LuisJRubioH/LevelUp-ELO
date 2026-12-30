@@ -17,6 +17,12 @@
  * Delivery VB (boceto de entrada y ruta, «Pasarlo al código», 2026-12-28): un paso con candado ya
  * no repite bajo su nombre que se abre al completar el anterior; al tocarlo, una hoja dice qué paso
  * lo abre y lleva al paso en que va el estudiante (FR-163).
+ *
+ * Delivery VD (boceto de la ruta de 11.°, «Pasarlo al código», 2026-12-29, tras la prueba de un
+ * adulto que solo vio candados): arriba va «Tu siguiente paso» con un solo botón, «Empezar»
+ * (FR-165); debajo, lo que sigue en la unidad con lo que trae cada paso y qué lo abre (FR-166);
+ * «Continuar mi ruta» aparece solo cuando ese botón ya no se ve (FR-167); las fichas de la unidad
+ * se abren en una hoja y una lección con candado lo dice (FR-168).
  */
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -164,26 +170,27 @@ export function RouteMap({
     null,
   );
 
-  // Spec 008 FR-143: on opening, the route scrolls to the step the student is on.
-  const scrolled = useRef(false);
-  useEffect(() => {
-    if (scrolled.current || steps.length === 0) return;
-    scrolled.current = true;
-    const here = document.querySelector('.node-anchor[data-current="true"]');
-    here?.scrollIntoView?.({ block: "center" });
-  }, [steps.length]);
+  // Spec 008 FR-165 (cambia FR-143): la ruta abre arriba, donde «Tu siguiente paso» nombra el
+  // paso actual; ya no se desplaza sola hasta el nodo. «Ver el mapa» lleva a él.
+  // FR-168: la hoja con las fichas de la unidad del paso actual.
+  const [cards, setCards] = useState(false);
+  // FR-167: «Continuar mi ruta» solo aparece cuando el botón «Empezar» ya no se ve.
+  const startRef = useRef<HTMLButtonElement | null>(null);
+  const [startSeen, setStartSeen] = useState(true);
 
   // Escape cierra la hoja o la escena.
   useEffect(() => {
-    if (!open && !scene) return;
+    if (!open && !scene && !cards && !locked) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape") return;
       setOpen(null);
       setScene(null);
+      setCards(false);
+      setLocked(null);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [open, scene]);
+  }, [open, scene, cards, locked]);
 
   const { slots, units, height, bands, segments } = useMemo(() => {
     const out: Slot[] = [];
@@ -246,11 +253,44 @@ export function RouteMap({
 
   // El paso en que va el estudiante y su unidad (FR-146, FR-147).
   const current = steps.find((s) => s.state === "current") ?? null;
+  const currentIndex = current ? steps.indexOf(current) : -1;
+  const currentUnitN = current ? units.findIndex((u) => u.unit === current.unit) + 1 : 0;
+  // FR-166: los dos pasos que siguen al actual en su unidad.
+  const upcoming = current
+    ? steps.slice(currentIndex + 1).filter((s) => s.unit === current.unit).slice(0, 2)
+    : [];
+  // FR-168: las lecciones y fichas de la unidad del paso actual, en el orden de la ruta.
+  const unitCards = current
+    ? steps.filter((s) => s.unit === current.unit && (s.lesson || s.ficha))
+    : [];
+  // El paso anterior de su unidad: el que abre un paso con candado (FR-117, FR-163).
+  const opener = (step: RouteStep) => {
+    const i = steps.indexOf(step);
+    return i > 0 && steps[i - 1].unit === step.unit ? steps[i - 1] : null;
+  };
+  const showPanel = !!current && !preview;
+
+  useEffect(() => {
+    const el = startRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(([entry]) => setStartSeen(entry.isIntersecting));
+    io.observe(el);
+    return () => io.disconnect();
+  }, [showPanel]);
+
+  const currentNode = () =>
+    document.querySelector<HTMLElement>('.node-anchor[data-current="true"]');
+  // FR-166: «Ver el mapa» lleva al paso actual en el mapa, sin abrirlo.
+  const showOnMap = () => {
+    const here = currentNode();
+    goTo(here);
+    here?.querySelector<HTMLButtonElement>("button.node")?.focus({ preventScroll: true });
+  };
 
   // Spec 008 FR-164 (entrega VC): «Continuar mi ruta» abre el paso actual, como tocar su nodo.
   // La ruta ya abre en ese paso (FR-143), así que solo desplazarse hasta él no hacía nada visible.
   const goToCurrent = () => {
-    const here = document.querySelector<HTMLElement>('.node-anchor[data-current="true"]');
+    const here = currentNode();
     goTo(here);
     const node = here?.querySelector<HTMLButtonElement>("button.node");
     node?.focus({ preventScroll: true });
@@ -291,8 +331,76 @@ export function RouteMap({
             <img src={COURSE_COVERS[courseId]} alt="" aria-hidden="true" />
           </figure>
         )}
-        <p className="lm-route-note">{t("courseMap.route.free")}</p>
         <div className="lm-route-body">
+        {/* FR-165: lo primero que se ve es el paso que sigue, con un solo botón. */}
+        {showPanel && current && (
+          <section className="lm-next" aria-label={t("courseMap.route.nextAria")}>
+            <div className="lm-next-card">
+              <p className="lm-next-k">{t("courseMap.route.nextK", { unit: current.unit_title })}</p>
+              <h2 className="lm-next-title">{current.title}</h2>
+              {current.objective && <p className="lm-next-what">{current.objective}</p>}
+              <button
+                ref={startRef}
+                type="button"
+                className="lm-next-go"
+                onClick={() =>
+                  openStep(
+                    current,
+                    currentNode()?.querySelector<HTMLButtonElement>("button.node") ?? undefined,
+                  )
+                }
+              >
+                {t("courseMap.route.start")}
+              </button>
+            </div>
+            {/* FR-166: lo que sigue, con lo que trae cada paso y qué lo abre. */}
+            {upcoming.length > 0 && (
+              <div className="lm-next-list">
+                <h3>{t("courseMap.route.upNext", { n: currentUnitN })}</h3>
+                <ul>
+                  {upcoming.map((s) => {
+                    const n = steps.indexOf(s) + 1;
+                    return (
+                      <li key={s.step_id}>
+                        <button type="button" className={`lm-next-row ${s.state}`} onClick={() => openStep(s)}>
+                          <span className="lm-next-ic" aria-hidden="true">
+                            {s.state === "blocked" ? <Lock /> : <Book />}
+                          </span>
+                          <span className="lm-next-txt">
+                            <span className="lm-next-name">
+                              {n}. {s.title}
+                            </span>
+                            <span className="lm-next-obj">
+                              {s.objective}
+                              {s.kind === "subtopic" && s.item_count > 0 &&
+                                ` · ${t("courseMap.route.questions", { count: s.item_count })}`}
+                            </span>
+                            {s.state === "blocked" && (
+                              <span className="lm-next-opens">
+                                {t("courseMap.route.opensAfterStep", { n: n - 1 })}
+                              </span>
+                            )}
+                          </span>
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            )}
+            <div className="lm-next-more">
+              {unitCards.length > 0 && (
+                <button type="button" className="lm-next-chip" onClick={() => setCards(true)}>
+                  <Book />
+                  {t("courseMap.route.unitCards", { count: unitCards.length })}
+                </button>
+              )}
+              <button type="button" className="lm-next-chip" onClick={showOnMap}>
+                {t("courseMap.route.seeMap")}
+              </button>
+            </div>
+          </section>
+        )}
         {/* FR-147: las unidades del curso, siempre a la vista; la del paso actual dice su nombre. */}
         <nav className="lm-units" aria-label={t("courseMap.route.unitsAria")}>
           <span className="lm-units-k">{t("courseMap.route.units")}</span>
@@ -373,7 +481,16 @@ export function RouteMap({
                     className={`node ${slot.step.state}${slot.step.kind === "lesson" ? " lesson" : ""}`}
                     onClick={(e) => openStep(slot.step, e.currentTarget)}
                     aria-disabled={slot.step.state === "blocked" ? true : undefined}
-                    aria-label={`${slot.step.title}: ${t(`courseMap.state.${slot.step.state}`)}`}
+                    aria-label={
+                      slot.step.state === "blocked"
+                        ? t("courseMap.route.blockedAria", {
+                            step: slot.step.title,
+                            opens: opener(slot.step)
+                              ? t("courseMap.route.opensWhen", { step: opener(slot.step)!.title })
+                              : t("courseMap.route.blockedHint"),
+                          })
+                        : `${slot.step.title}: ${t(`courseMap.state.${slot.step.state}`)}`
+                    }
                     title={slot.step.title}
                   >
                     <span className="disc">
@@ -415,7 +532,7 @@ export function RouteMap({
         </div>
         </div>
         {/* FR-146: «Continuar mi ruta» queda abajo mientras haya un paso actual. */}
-        {current && (
+        {current && (!showPanel || !startSeen) && (
           <div className="lm-continue">
             <button type="button" className="lm-continue-btn" onClick={goToCurrent}>
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -462,10 +579,73 @@ export function RouteMap({
                 </motion.section>
               </motion.div>
             )}
+            {cards && current && (
+              <motion.div
+                className="lm-sheet-scrim"
+                onClick={() => setCards(false)}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+              >
+                <motion.section
+                  className="lm-sheet lm-cards"
+                  role="dialog"
+                  aria-modal="true"
+                  aria-label={t("courseMap.route.unitCardsTitle", { n: currentUnitN })}
+                  onClick={(e) => e.stopPropagation()}
+                  initial={{ y: 40, opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  exit={{ y: 40, opacity: 0 }}
+                  transition={{ type: "spring", stiffness: 420, damping: 34 }}
+                >
+                  <h2>{t("courseMap.route.unitCardsTitle", { n: currentUnitN })}</h2>
+                  <p>{t("courseMap.route.unitCardsLead")}</p>
+                  <ul className="lm-cards-list">
+                    {unitCards.map((s) => {
+                      const n = steps.indexOf(s) + 1;
+                      // FR-168: una lección con candado no se abre: dice cuándo se abre.
+                      const lockedLesson = s.kind === "lesson" && s.state === "blocked";
+                      const ref = (s.lesson ?? s.ficha)!;
+                      return (
+                        <li key={s.step_id}>
+                          <button
+                            type="button"
+                            className={"lm-cards-row" + (lockedLesson ? " locked" : "")}
+                            aria-disabled={lockedLesson ? true : undefined}
+                            onClick={() => {
+                              if (lockedLesson) return;
+                              navigate(
+                                `/student/course/${courseId}/${s.lesson ? "leccion" : "ficha"}/${encodeURIComponent(ref.id)}`,
+                              );
+                            }}
+                          >
+                            <span className="lm-next-ic" aria-hidden="true">
+                              {lockedLesson ? <Lock /> : <Book />}
+                            </span>
+                            <span className="lm-next-txt">
+                              <span className="lm-next-name">{ref.title}</span>
+                              {lockedLesson && (
+                                <span className="lm-next-opens">
+                                  {t("courseMap.route.lessonLocked", { n })}
+                                </span>
+                              )}
+                            </span>
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  <div className="lm-sheet-actions">
+                    <button className="lm-sheet-btn ghost" onClick={() => setCards(false)}>
+                      {t("courseMap.route.close")}
+                    </button>
+                  </div>
+                </motion.section>
+              </motion.div>
+            )}
             {locked && (() => {
               // FR-163: lo abre el paso anterior de su unidad; el botón lleva al paso actual.
-              const i = steps.findIndex((s) => s.step_id === locked.step_id);
-              const before = i > 0 && steps[i - 1].unit === locked.unit ? steps[i - 1] : null;
+              const before = opener(locked);
               return (
                 <motion.div
                   className="lm-sheet-scrim"

@@ -72,6 +72,12 @@ const Book = () => (
     <path d="M20 5a2 2 0 0 0-2-2h-6v16h6a2 2 0 0 1 2 2V5z" />
   </svg>
 );
+const Lock = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round">
+    <rect x="5" y="11" width="14" height="10" rx="2" />
+    <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+  </svg>
+);
 const Chevron = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round">
     <path d="M15 5l-7 7 7 7" />
@@ -328,25 +334,33 @@ export function CourseMap() {
             <div key={n.topic} className="lm-fichas-topic">
               <h3>{n.topic}</h3>
               <div className="lm-practice-grid">
-                {(n.fichas ?? []).map((f) => (
-                  <button
-                    key={f.id}
-                    className={`lm-practice-card lm-ficha-card${f.kind === "lesson" ? " lm-leccion-card" : ""}`}
-                    onClick={() =>
-                      navigate(
-                        `/student/course/${courseId}/${f.kind === "lesson" ? "leccion" : "ficha"}/${encodeURIComponent(f.id)}`,
-                      )
-                    }
-                  >
-                    <span className="lm-ficha-ic" aria-hidden="true">
-                      <Book />
-                    </span>
-                    <span className="lm-practice-label">
-                      {f.kind === "lesson" && <small className="lm-leccion-tag">{t("leccion.mapTag")}</small>}
-                      {f.title}
-                    </span>
-                  </button>
-                ))}
+                {(n.fichas ?? []).map((f) => {
+                  // Spec 008 FR-168: una lección cuyo paso de la ruta tiene candado no se abre (el
+                  // servidor la niega, FR-118): dice que se abre al llegar a su paso.
+                  const locked =
+                    f.kind === "lesson" && route.some((s) => s.step_id === f.id && s.state === "blocked");
+                  return (
+                    <button
+                      key={f.id}
+                      className={`lm-practice-card lm-ficha-card${f.kind === "lesson" ? " lm-leccion-card" : ""}${locked ? " locked" : ""}`}
+                      disabled={locked}
+                      onClick={() =>
+                        navigate(
+                          `/student/course/${courseId}/${f.kind === "lesson" ? "leccion" : "ficha"}/${encodeURIComponent(f.id)}`,
+                        )
+                      }
+                    >
+                      <span className="lm-ficha-ic" aria-hidden="true">
+                        {locked ? <Lock /> : <Book />}
+                      </span>
+                      <span className="lm-practice-label">
+                        {f.kind === "lesson" && <small className="lm-leccion-tag">{t("leccion.mapTag")}</small>}
+                        {f.title}
+                        {locked && <small className="lm-leccion-lock">{t("ficha.lessonLockedTag")}</small>}
+                      </span>
+                    </button>
+                  );
+                })}
               </div>
             </div>
           ))}

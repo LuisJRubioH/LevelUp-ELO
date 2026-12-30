@@ -306,7 +306,6 @@ const en: TranslationKeys = {
       practice: "Practise",
       readCard: "Read the card",
       close: "Close",
-      free: "In each unit, a step opens when you finish the one before it. Tap a unit's banner to see its scene.",
       seeScene: "See the scene",
       // Spec 008 UR (FR-146, FR-147): the button to the current step and the units index.
       continue: "Continue my route",
@@ -316,6 +315,20 @@ const en: TranslationKeys = {
       opensWhen: "It opens when you finish «{{step}}».",
       goToStep: "Go to {{step}}",
       lockedAria: "Locked step",
+      // Spec 008 VD (FR-165–FR-168): the next step on top, what comes next and the unit's cards.
+      nextK: "Your next step · {{unit}}",
+      nextAria: "Your next step",
+      start: "Start",
+      upNext: "Next in unit {{n}}",
+      questions_one: "{{count}} question",
+      questions_other: "{{count}} questions",
+      opensAfterStep: "Opens when you finish step {{n}}",
+      blockedAria: "{{step}}: locked. {{opens}}",
+      unitCards: "Cards ({{count}})",
+      seeMap: "See the map",
+      unitCardsTitle: "Cards of unit {{n}}",
+      unitCardsLead: "Read them whenever you like. They don't change your ELO.",
+      lessonLocked: "Lesson of step {{n}} · opens when you reach that step",
       opensAfter: "Opens when you finish «{{step}}».",
       portalBefore: "Before you go in",
       portalBeforeIntro: "Three warm-up questions. They are not graded and lock nothing: I only want to see where we start.",
@@ -1458,6 +1471,7 @@ const en: TranslationKeys = {
     mapSubtitle: "A short explanation, a worked example and the most common mistake of each subtopic. Read them whenever you like: they do not change your rating.",
     review: "Review the card: {{title}}",
     hide: "Hide the card",
+    lessonLockedTag: "Opens when you reach its step",
   },
 
   // ── General errors ────────────────────────────────────────────────────────────
@@ -1469,6 +1483,9 @@ const en: TranslationKeys = {
     errorTitle: "The lesson could not be loaded",
     mapTag: "Warm-up lesson",
     finished: "I finished the lesson",
+    // Spec 008 FR-169: a locked lesson says so; it doesn't blame the connection.
+    lockedTitle: "This lesson is still locked",
+    lockedBody: "It opens when you reach its step on the route.",
   },
 
   error: {

@@ -124,7 +124,8 @@ test.describe("Asignar exámenes (spec 006 FR-138)", () => {
     await page.goto("/teacher/exams");
 
     await expect(page.getByRole("combobox").first()).toHaveValue("trigonometria");
-    expect(listed[0]).toBe("trigonometria");
+    // The list is fetched after the course is chosen: wait for that request, not just the select.
+    await expect.poll(() => listed[0]).toBe("trigonometria");
 
     await page.locator(".ex-card").filter({ hasText: "Diagnóstico 10-1" }).getByRole("button", { name: "Asignar" }).click();
     const dialog = page.getByRole("dialog", { name: "Asignar examen" });
