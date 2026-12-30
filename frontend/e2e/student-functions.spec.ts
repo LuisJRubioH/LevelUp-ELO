@@ -101,9 +101,11 @@ async function routeMap(page: Page) {
 }
 
 test.describe("Ruta (spec 008 FR-143)", () => {
-  test("abre en el paso actual y un paso bloqueado dice qué lo abre (FR-143)", async ({ page }) => {
+  test("abre con el paso actual arriba y un paso bloqueado dice qué lo abre (FR-165)", async ({ page }) => {
     await routeMap(page);
-    await expect(page.locator('.node-anchor[data-current="true"]')).toBeInViewport();
+    // Spec 008 FR-165 (changes FR-143): the route opens at its top, which names the current step.
+    const next = page.getByRole("region", { name: "Tu siguiente paso" });
+    await expect(next.getByRole("heading", { name: "Paso 26" })).toBeInViewport();
     // Spec 008 FR-163: the lock says it under the label no more; a tap says which step opens it.
     const locked = page.locator(".node-anchor", { has: page.locator("button.node.blocked") }).first();
     await expect(locked).not.toContainText("Se abre al completar");

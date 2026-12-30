@@ -304,7 +304,6 @@ const es = {
       practice: "Practicar",
       readCard: "Leer la ficha",
       close: "Cerrar",
-      free: "En cada unidad, un paso se abre cuando completas el anterior. Toca el cartel de una unidad para ver su escena.",
       seeScene: "Ver la escena",
       // Spec 008 UR (FR-146, FR-147): el botón al paso actual y el índice de unidades.
       continue: "Continuar mi ruta",
@@ -314,6 +313,20 @@ const es = {
       opensWhen: "Se abre cuando completes «{{step}}».",
       goToStep: "Ir a {{step}}",
       lockedAria: "Paso con candado",
+      // Spec 008 VD (FR-165–FR-168): el siguiente paso arriba, lo que sigue y las fichas de la unidad.
+      nextK: "Tu siguiente paso · {{unit}}",
+      nextAria: "Tu siguiente paso",
+      start: "Empezar",
+      upNext: "Lo que sigue en la unidad {{n}}",
+      questions_one: "{{count}} pregunta",
+      questions_other: "{{count}} preguntas",
+      opensAfterStep: "Se abre al terminar el paso {{n}}",
+      blockedAria: "{{step}}: con candado. {{opens}}",
+      unitCards: "Fichas ({{count}})",
+      seeMap: "Ver el mapa",
+      unitCardsTitle: "Fichas de la unidad {{n}}",
+      unitCardsLead: "Léelas cuando quieras. No cambian tu ELO.",
+      lessonLocked: "Lección del paso {{n}} · se abre al llegar a ese paso",
       opensAfter: "Se abre al completar «{{step}}».",
       portalBefore: "Antes de entrar",
       portalBeforeIntro: "Tres preguntas para calentar. No se califican y no bloquean nada: solo quiero ver desde dónde partimos.",
@@ -1461,6 +1474,7 @@ const es = {
     mapSubtitle: "Una explicación corta, un ejemplo resuelto y el error más común de cada subtema. Léelas cuando quieras: no cambian tu ELO.",
     review: "Repasa la ficha: {{title}}",
     hide: "Ocultar la ficha",
+    lessonLockedTag: "Se abre al llegar a su paso",
   },
 
   leccion: {
@@ -1471,6 +1485,9 @@ const es = {
     errorTitle: "No se pudo cargar la lección",
     mapTag: "Lección de entrada",
     finished: "Terminé la lección",
+    // Spec 008 FR-169: una lección con candado lo dice, no culpa a la conexión.
+    lockedTitle: "Esta lección todavía tiene candado",
+    lockedBody: "Se abre cuando llegues a su paso en la ruta.",
   },
 
   // ── Errores generales ─────────────────────────────────────────────────────────

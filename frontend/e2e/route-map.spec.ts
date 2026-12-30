@@ -146,7 +146,8 @@ test.describe("Mapa de 10.° y 11.° — la ruta del mapa de contenido", () => {
     const locked = trail.locator('button.node[title="Valor absoluto"]');
     await expect(locked).toHaveClass(/blocked/);
     await expect(locked).toBeDisabled();
-    await expect(page.locator(".lm-route-note")).toContainText("se abre cuando completas el anterior");
+    // FR-166: no route note; the locked node says which step opens it.
+    await expect(locked).toHaveAttribute("aria-label", /Se abre cuando completes «Intervalos»\./);
 
     // the banner opens the unit's scene: one card per step, in order, the lesson with its picture
     await page.locator("button.lm-unit").first().click();
