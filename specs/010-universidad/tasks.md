@@ -44,7 +44,7 @@ each course's workshops and notes (D10); every merge and deploy.
 - [x] T009 [P] [U1a] `tests/integration/test_spec010_u1_rls.py` — FR-002, SC-006: on PostgreSQL every `univ_%` table has `relrowsecurity`, no policy, no grant to `anon`/`authenticated`, and the same for each of their sequences (skips without `POSTGRES_TEST_DATABASE_URL`, as the suite does). It asserts nothing about tables of other levels (D11).
 - [x] T011 [P] [U1a] `tests/unit/test_architecture_layers.py` (extend) — FR-008, **FR-058 (no student route reads `univ_item_keys`: only the grading read method and the import writer may name it)**, the guard of plan § Architecture guard: an allowlist of table names (`univ_*`, and `users` only in the one method that reads the authenticated user's own row by id); the owner's list asserted name by name; no `JOIN users`; no foreign key from a `univ_` table to a non-`univ_` table.
 
-- [x] T068 [P] [U1a] `tests/integration/test_spec010_u1_schema.py` (part of T008) — D16: on both engines `numeric_text` accepts 200 characters and refuses 201, `unit_text` 41; `univ_responses` refuses a quiz row without submission, a practice row with one, and a row with neither choice nor text; two practice rows with a NULL submission or request id do not collide; `univ_item_keys` refuses a row with both or neither of `correct_index` and `expected_value`; `univ_resources.title` accepts NULL.
+- [x] T068 [P] [U1a] `tests/integration/test_spec010_u1_schema.py` (part of T008) — D16: on both engines `numeric_text` accepts 200 characters and refuses 201, `unit_text` 41; `univ_responses` refuses a quiz row without submission, a practice row with one, and a row with neither choice nor text; two practice rows with a NULL submission or request id do not collide; `univ_item_keys` refuses a row with both or neither of `correct_index` and `expected_value`; `univ_resources.title` accepts NULL; a video holds `youtube_id` only and a `pdf` or `link` an `https://` `url` only (D17).
 
 ### Implementation
 
@@ -85,14 +85,15 @@ each course's workshops and notes (D10); every merge and deploy.
 ### Tests
 
 - [ ] T018 [P] [U2] `tests/unit/domain/universidad/test_youtube.py` — FR-017: each accepted form, and every refusal (playlist only, 10 or 12 characters, other hosts, `javascript:`).
+- [ ] T076 [P] [U2] `tests/unit/domain/universidad/test_links.py` — FR-059: accepted `https` addresses; refused `http`, `javascript:`, `data:`, no host, user name or password, over 2000 characters, missing title.
 - [ ] T019 [P] [U2] `tests/unit/domain/universidad/test_items_import.py` — FR-022, FR-024, FR-025: every field rule, each error with position and reason, all-or-nothing, relative tolerance on zero refused, duplicate options refused, `correct_option` not among options refused, `source` over 120 characters refused, more than 10 `unit_aliases` refused.
-- [ ] T020 [P] [U2] `tests/integration/test_spec010_u2_content.py` — FR-015, FR-016, FR-018, FR-024 … FR-026, US2-AS1 … US2-AS3, US3-AS1 … US3-AS3: units/topics/resources in order, unpublished hidden from students, preview stores nothing, confirm is one transaction, re-import skips identical and refuses changed, retire keeps old quizzes.
+- [ ] T020 [P] [U2] `tests/integration/test_spec010_u2_content.py` — FR-015, FR-016, FR-018, FR-024 … FR-026, US2-AS1 … US2-AS3, US3-AS1 … US3-AS3, FR-059: units/topics/resources (video, PDF, link) in order, unpublished hidden from students, preview stores nothing, confirm is one transaction, re-import skips identical and refuses changed, retire keeps old quizzes.
 
 ### Implementation
 
-- [ ] T021 [P] [U2] `domain/universidad/youtube.py`, `items_import.py`.
+- [ ] T021 [P] [U2] `domain/universidad/youtube.py`, `links.py`, `items_import.py`.
 - [ ] T022 [U2] Repository methods (both engines) and service for units, topics, resources, item import and retire; endpoints in the router.
-- [ ] T023 [U2] Teacher screens: courses, invitation code (create, deactivate, new code) and roster; units and topics, video by pasted link, import (upload → preview with rendered LaTeX → confirm), item list and retire — `frontend/src/pages/Universidad/teacher/`.
+- [ ] T023 [U2] Teacher screens: courses, invitation code (create, deactivate, new code) and roster; units and topics, video, PDF or page by pasted link, import (upload → preview with rendered LaTeX → confirm), item list and retire — `frontend/src/pages/Universidad/teacher/`.
 - [ ] T061 [P] [U2] `tests/api/test_spec010_u2_figure.py` — FR-054, FR-022: the import accepts only a `figure` of the form `univ_<course>/<name>.webp` and refuses any other path (a URL, `..`, another extension); an item's figure is shown with its statement and does not reveal the key.
 - [ ] T024 [P] [U2] `frontend/e2e/spec010-teacher-content.spec.ts` — FR-050, US2-AS1, US3-AS1.
 

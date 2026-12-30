@@ -40,7 +40,7 @@ COLUMNS = {
     "univ_enrollments": "course_id user_id display_name student_code enrolled_at removed_at",
     "univ_units": "id course_id position title published created_at",
     "univ_topics": "id unit_id position title published created_at",
-    "univ_resources": "id unit_id topic_id position kind title youtube_id created_at",
+    "univ_resources": "id unit_id topic_id position kind title youtube_id url created_at",
     "univ_resource_views": "resource_id user_id seen_at",
     "univ_items": (
         "id course_id unit_id topic_id item_key position kind answer_type statement options"
@@ -345,3 +345,37 @@ def test_spec010_a_resource_needs_no_title_and_an_item_key_is_unique_in_its_cour
             answer_type="choice",
             statement="s",
         )
+
+
+@pytest.mark.parametrize("kind", ["pdf", "link"])
+def test_spec010_a_pdf_or_a_page_link_holds_its_https_address(filled, kind):
+    url = "https://example.org/" + "a" * (2000 - len("https://example.org/"))
+    _insert(filled, "univ_resources", unit_id=1, position=1, kind=kind, title="Notas", url=url)
+
+
+@pytest.mark.parametrize(
+    "columns",
+    [
+        {"kind": "youtube"},
+        {"kind": "youtube", "youtube_id": "dQw4w9WgXcQ", "url": "https://example.org/a"},
+        {"kind": "pdf"},
+        {"kind": "link", "url": "https://example.org/a", "youtube_id": "dQw4w9WgXcQ"},
+        {"kind": "link", "url": "http://example.org/a"},
+        {"kind": "link", "url": "javascript:alert(1)"},
+        {"kind": "pdf", "url": "https://example.org/" + "a" * 2000},
+        {"kind": "file", "url": "https://example.org/a"},
+    ],
+    ids=[
+        "video-without-id",
+        "video-with-url",
+        "pdf-without-url",
+        "link-with-video-id",
+        "not-https",
+        "script-address",
+        "too-long",
+        "unknown-kind",
+    ],
+)
+def test_spec010_a_resource_that_makes_no_sense_is_refused(filled, columns):
+    with pytest.raises(_REFUSED):
+        _insert(filled, "univ_resources", unit_id=1, position=1, **columns)

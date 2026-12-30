@@ -72,10 +72,13 @@ class UnivSchemaSQLite:
                 unit_id INTEGER NOT NULL REFERENCES univ_units(id),
                 topic_id INTEGER REFERENCES univ_topics(id),
                 position INTEGER NOT NULL,
-                kind TEXT NOT NULL CHECK (kind IN ('youtube')),
+                kind TEXT NOT NULL CHECK (kind IN ('youtube', 'pdf', 'link')),
                 title TEXT,
-                youtube_id TEXT NOT NULL CHECK (length(youtube_id) = 11),
-                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+                youtube_id TEXT CHECK (length(youtube_id) = 11),
+                url TEXT CHECK (length(url) <= 2000 AND substr(url, 1, 8) = 'https://'),
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                CHECK ((kind = 'youtube' AND youtube_id IS NOT NULL AND url IS NULL)
+                    OR (kind <> 'youtube' AND url IS NOT NULL AND youtube_id IS NULL))
             )
             """
         )
@@ -321,10 +324,13 @@ class UnivSchemaPostgres:
                 unit_id INTEGER NOT NULL REFERENCES univ_units(id),
                 topic_id INTEGER REFERENCES univ_topics(id),
                 position INTEGER NOT NULL,
-                kind TEXT NOT NULL CHECK (kind IN ('youtube')),
+                kind TEXT NOT NULL CHECK (kind IN ('youtube', 'pdf', 'link')),
                 title TEXT,
-                youtube_id TEXT NOT NULL CHECK (length(youtube_id) = 11),
-                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+                youtube_id TEXT CHECK (length(youtube_id) = 11),
+                url TEXT CHECK (length(url) <= 2000 AND substr(url, 1, 8) = 'https://'),
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                CHECK ((kind = 'youtube' AND youtube_id IS NOT NULL AND url IS NULL)
+                    OR (kind <> 'youtube' AND url IS NOT NULL AND youtube_id IS NULL))
             )
             """
         )

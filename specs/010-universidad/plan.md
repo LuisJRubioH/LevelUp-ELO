@@ -50,7 +50,7 @@ thousands of responses per term
 | III. Layers | Domain (no I/O) → `application/services/univ_*` → persistence in `univ_*` modules; wired only in `api/`. Covered by `test_architecture_layers.py`. |
 | IV. Dual-database parity | Same tables on both engines, no PostgreSQL-only schema (D1). The RLS statements are PostgreSQL-only by nature; the parity check is read first (research item R-2) and any needed entry in `engine_differences.py` carries its reason. |
 | V. Integrity of measurement | No University path reads or writes a rating table (FR-008); a guard test fails if one does. |
-| VI. Security | Key never leaves the server (FR-028, SC-003); RLS and no grants (FR-002); ownership and enrolment as 404 (FR-004, FR-005); no keys, answers or names in logs (FR-053); YouTube only as an id (FR-017). |
+| VI. Security | Key never leaves the server (FR-028, SC-003); RLS and no grants (FR-002); ownership and enrolment as 404 (FR-004, FR-005); no keys, answers or names in logs (FR-053); YouTube only as an id (FR-017); other links only `https`, never embedded or fetched (FR-021, FR-059). |
 | VII. Simplicity | One table for both kinds of response; grade in tenths of whole points; no new dependency; no background worker (lazy closing and release at read). |
 | VIII. Pedagogy | Video before exercises; immediate feedback in practice; the grade appears only when the teacher decides. |
 
@@ -73,6 +73,7 @@ specs/010-universidad/
 src/domain/universidad/
 ├── grading.py          # choice, numeric parse + tolerance + unit, grade in tenths (no I/O)
 ├── youtube.py          # link → 11-character id
+├── links.py            # address of a PDF or page resource (FR-059)
 ├── items_import.py     # univ-items-v1 validation → items or a list of errors
 └── invitation.py       # code alphabet and generation rules
 src/application/services/univ_service.py          # use cases (courses, content, practice, quizzes)
@@ -124,7 +125,7 @@ Twelve tables. Ids are `SERIAL` / `INTEGER PRIMARY KEY AUTOINCREMENT` as `exam_t
 | `univ_enrollments` | `course_id`, `user_id`, `display_name` null (copy of the student's own, D12; no length CHECK — the code trims it to 120), `student_code` NOT NULL (CHECK length 1–40, typed by the student, correctable by the teacher, FR-056), `enrolled_at`, `removed_at` | PK (`course_id`, `user_id`); index (`user_id`); index (`course_id`, `student_code`) — not unique, so a duplicate is flagged to the teacher and never blocks a student (a unique key could not be loosened without a migration) |
 | `univ_units` | `course_id`, `position`, `title`, `published`, `created_at` | index (`course_id`, `position`). **Never deleted**: unpublished instead (FR-015) |
 | `univ_topics` | `unit_id`, `position`, `title`, `published` (default 1), `created_at` | index (`unit_id`, `position`). **Never deleted**: unpublished instead |
-| `univ_resources` | `unit_id`, `topic_id` null, `position`, `kind` (`youtube`), `title` **null** (FR-017 asks for none), `youtube_id` (11), `created_at` | index (`unit_id`, `topic_id`, `position`) |
+| `univ_resources` | `unit_id`, `topic_id` null, `position`, `kind` (`youtube`/`pdf`/`link`), `title` null (a video needs none; FR-059 asks for one in the service), `youtube_id` (11) null, `url` null (≤ 2000, `https://`), `created_at`; CHECK a video has `youtube_id` and no `url`, the other kinds the reverse | index (`unit_id`, `topic_id`, `position`) |
 | `univ_resource_views` | `resource_id` (**ON DELETE CASCADE**), `user_id`, `seen_at` | PK (`resource_id`, `user_id`) |
 | `univ_items` | `course_id`, `unit_id` (RESTRICT), `topic_id` null (RESTRICT), `item_key` (≤ 64; the JSON field is still `key`, FR-022), `position` (order in the file, FR-034), `kind`, `answer_type`, `statement`, `options` JSON null, `fixed_order`, `explanation`, `source` null (≤ 120), `figure` null (relative path of a WebP, ≤ 200, FR-054), `points`, `retired_at`, `created_at` | UNIQUE (`course_id`, `item_key`); index (`unit_id`, `topic_id`, `kind`, `position`); CHECK `kind`, `answer_type`, `points` 1–10. **No key material**: the answer lives in `univ_item_keys` |
 | `univ_item_keys` | `item_id` (ref `univ_items`, RESTRICT), `correct_index` null, `expected_value` null, `tolerance_kind` null, `tolerance` null, `expected_unit` null, `unit_aliases` JSON null (≤ 10 spellings) | PK (`item_id`) — one row per item, 1:1; CHECK exactly one of `correct_index`, `expected_value` is not null. **Read only by the grading code** (FR-058); no UPDATE path |
@@ -184,7 +185,7 @@ Teacher (`require_role("teacher")` + not observer + ownership in the service):
 |---|---|---|
 | `POST/GET /api/universidad/teacher/courses`, `POST …/{id}/invite/regenerate` (new code), `DELETE …/{id}/invite` (deactivate) | courses and code | 009–011 |
 | `GET …/courses/{id}/roster`, `DELETE …/roster/{user}` | roster | 014 |
-| `…/units`, `…/topics` (create, patch, reorder, publish/unpublish — **no delete**), `…/resources` (create, patch, reorder, delete) | structure and videos | 015–018 |
+| `…/units`, `…/topics` (create, patch, reorder, publish/unpublish — **no delete**), `…/resources` (create, patch, reorder, delete) | structure and resources | 015–018, 059 |
 | `POST …/courses/{id}/items/preview` and `/items/import` | two-step import | 022–025 |
 | `POST …/items/{id}/retire` | retire | 026 |
 | `…/quizzes` (create, patch while draft), `POST …/{id}/publish`, `POST …/{id}/close` | quizzes | 038, 039 |

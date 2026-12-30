@@ -40,7 +40,7 @@ SCHEMA_VERSION = 22  # 1: spec 002 D1; 2: SQLite idx_attempts_user_id (D3, N1); 
 #     exam_paper_captures);
 # 21: spec 008 MB (items.owner_id, own_draft, own_correct_index, image_alt, image_size);
 # 22: spec 010 U1a (the twelve univ_ tables, univ_schema.py)
-MIGRATION_SOURCES_DIGEST = "dbd3ec8a483b0fbe473818835b0f2e449ea5ddde27ab3f119346310d782f23c7"
+MIGRATION_SOURCES_DIGEST = "0e3a15c350cb10b500480927771f19226024f3c4410fc065a04b225838e417a9"
 
 # Every method that issues DDL, or decides whether the migration may run, on both repositories.
 _MIGRATION_METHODS = (

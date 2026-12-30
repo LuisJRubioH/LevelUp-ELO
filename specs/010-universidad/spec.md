@@ -51,7 +51,7 @@ the plan's targets (plan.md § Timeline); the owner merges.
 |---|---|---|
 | U1a | Migration 22: the twelve `univ_` tables, complete (every column and index), on both engines, with row-level security and the `REVOKE` for `anon` and `authenticated`; nothing else. Pull request ready 3 Jan; on `main` before 6 Jan | in progress |
 | U1b | Courses, invitation code, enrolment with student code, and roster (no migration; 6 – 10 Jan) | planned |
-| U2 | Content: units, topics, YouTube resources, item import, with the teacher's screens for the course, its code, the units, the videos and the import | planned |
+| U2 | Content: units, topics, resources (YouTube videos, PDF and page links), item import, with the teacher's screens for the course, its code, the units, the videos and the import | planned |
 | U3 | Answering: grading, practice, quizzes, autosave, submission, release of grades, with the teacher's quiz, results and release screens | planned |
 | U4 | Screens: the student's course → unit → video → practice → quiz → grade path (the student's screens only) | planned |
 | U5 | Hardening: rate limits, log hygiene, security review, load and migration rehearsal | planned |
@@ -83,7 +83,7 @@ student account, list the roster.
 ### User Story 2 - A teacher organises a course in units with videos (Priority: P1)
 
 The teacher adds units and, inside them, optional topics; to a unit or topic they attach YouTube
-videos by pasting a link, and orders them.
+videos, PDF documents and pages by pasting a link, and orders them.
 
 **Why this priority**: the video before the exercises is the pedagogical core of the level.
 
@@ -220,7 +220,7 @@ quiz closes if the teacher chose that.
 - **FR-018** [CHANGE]: The system shall keep each unit's or topic's resources in an explicit position order that the teacher can change.
 - **FR-019** [CHANGE]: The system shall present each unit's and each topic's resources before its practice items.
 - **FR-020** [CHANGE]: When a student marks a resource as seen, the system shall store it once per student and resource; it shall not require it to open the exercises. When the teacher deletes a resource, its «seen» marks go with it.
-- **FR-021** [CHANGE]: The system shall embed a resource only from `https://www.youtube-nocookie.com/embed/<id>` and from no other origin.
+- **FR-021** [CHANGE]: The system shall embed a video only from `https://www.youtube-nocookie.com/embed/<id>` and from no other origin. A PDF or page link is never embedded: it opens in a new tab with `rel="noopener noreferrer"`.
 - **FR-022** [CHANGE]: The system shall accept items as one JSON document `{"format": "univ-items-v1", "items": [ … ]}`, shall refuse a document of another format and any field it does not know (so a draft's `duda` or a stray note never reaches the database), and shall read each item with: `key` (unique in the course, up to 64 characters), `kind` (`practice` or `exam`), `unit` and optional `topic` (matched to existing ones), `answer_type` (`choice` or `numeric`), `statement`, optional `explanation`, optional `source` (up to 120 characters: the workshop or note the item comes from), optional `figure` (the relative path of a WebP file, of the form `univ_<course>/<name>.webp`; any other path, a URL or `..` is refused), `points` (integer 1–10, default 1); a choice item also `options` (2–8 distinct, non-empty), `correct_option` (exactly one of them) and optional `fixed_order`; a numeric item also `expected_value` (finite), `tolerance_kind` (`abs` or `rel`), `tolerance` (0 or more), optional `expected_unit` and `unit_aliases` (the list of other spellings of the unit that the author accepts, for example `V/m` beside `N/C`, or `N/kg` beside `m/s²`; at most 10, each up to 20 characters). The system holds one format for items, `univ-items-v1`, and no other path leads an item into the University level.
 - **FR-023** [CHANGE]: The system shall render LaTeX written between `$…$` in statements, options and explanations through the project's KaTeX component, with backslashes escaped in the JSON.
 - **FR-024** [CHANGE]: The system shall import in two steps — a preview that lists every error with the item's position and reason and stores nothing, then a confirmation that stores all items in one transaction or none — and shall refuse a file over 1 MB or over 500 items.
@@ -282,13 +282,14 @@ quiz closes if the teacher chose that.
 - **FR-056** [CHANGE]: When a student redeems a code, the system shall require the student code (UdeA) they type — trimmed text of 1–40 characters without control characters — and store it on the enrolment together with the display name copied from their own row; it shall refuse a redemption without it; the teacher of the course shall be able to correct it; and it shall flag to the teacher two enrolments of the same course with the same student code, without refusing either. The format is not narrower than that; tightening it later is a code change, not a migration.
 - **FR-057** [CHANGE]: The system shall show no link to `/universidad` on any screen that exists before this feature, except the one entry the owner chooses (T037), shown only to a student of the University level; and every University route shall require the University level (a student) or an approved teacher who is not an observer.
 - **FR-058** [CHANGE]: The system shall keep each item's key — correct option, expected value, tolerance, expected unit and accepted unit spellings — in a table of its own that only the grading code reads, so that no student-facing query can return it; an architecture test fails if any other module names that table (T011).
+- **FR-059** [CHANGE]: When the teacher attaches a PDF or a page link to a unit or a topic, the system shall require a title of 1–120 characters and an `https://` address of at most 2000 characters with a host and without user name or password, store the address with the scheme in lower case, and refuse anything else with a reason (422). The server never downloads or checks the page behind the address.
 
 ### Key Entities
 
 - **Course** (`univ_courses`): owned by one teacher; code, name, term, invitation code.
 - **Enrolment** (`univ_enrollments`): a student in a course, with the student's display name and student code, set when they enrol.
 - **Unit / Topic** (`univ_units`, `univ_topics`): ordered parts of a course; each is published or not, and neither is ever deleted.
-- **Resource** (`univ_resources`, `univ_resource_views`): a YouTube video id on a unit or a topic, with position; the student's «seen».
+- **Resource** (`univ_resources`, `univ_resource_views`): a YouTube video id, or the address of a PDF or a page, on a unit or a topic, with position; the student's «seen».
 - **Item** (`univ_items`): practice or exam; choice or numeric; immutable once stored; retired, never deleted; carries its `source` (workshop or note) when the owner gave one.
 - **Item key** (`univ_item_keys`): the correct option or expected value, tolerance, expected unit and accepted spellings of one item; read only by grading (FR-058).
 - **Quiz** (`univ_quizzes`, `univ_quiz_items`): the teacher's assignment of exam items with points and a window.
@@ -327,6 +328,7 @@ quiz closes if the teacher chose that.
 - **D14** (owner, 2026-12-24): the owner merges University work when it is ready and the Colegio maintainer rebases on top; before either side touches a shared file, the other is told.
 - **D15** (owner, 2026-12-24): migration 22 also carries `univ_enrollments.student_code` (required, typed by the student, correctable by the teacher) and `univ_items.figure` (optional). A removed student may redeem the code again. A University migration after 25 Jan is the next free one (23). No environment-variable switch: the owner accepts that University code is live once merged, on the condition of FR-057. Before the merge of 22 the owner requires R-1b answered, the rehearsal of 22 on a copy of production, and a written rollback (T066).
 - **D16** (owner, 2026-12-24, after the schema review T062): migration 22 has **twelve** tables: the keys move to `univ_item_keys` (FR-058, with a test that no student route reads it); `univ_items.item_key` and `position` (FR-034); `univ_responses.numeric_text` ≤ 200 (cut by the API) and `unit_text` ≤ 40, plain UNIQUE keys with CHECKs instead of partial indexes; `univ_resources.title` nullable; no `univ_quizzes.teacher_id`; `created_at` on units, topics, resources and quizzes; `univ_topics.published`; no delete of units and topics, `univ_resource_views` ON DELETE CASCADE and the service enforces on both engines what RESTRICT does; `REVOKE` table by table and sequence by sequence, including `service_role`. FR-048 follows option (a): per-item results and explanations only when the quiz is closed or the student has no attempts left. The corrections that need no column (grace in the lazy close, option permutation in `item_order`, finalize before release, `…-v2` keys, re-enrolment keeps `enrolled_at`, no publish with a retired item) go to U3.
+- **D17** (owner, 2026-12-30): a resource is a YouTube video, a PDF or a link to another page (`univ_resources.kind` is `youtube`, `pdf` or `link`; `url` holds the address of the last two), so that adding them needs no later migration. A PDF is linked, never uploaded (FR-059).
 - The first courses are Electromagnetismo (2092610), Ecuaciones diferenciales (2092620) and Física de ondas (2090304), created by the teacher through the course screen, term 2027-1; the system seeds none.
 - One teacher per course; co-teachers, an admin view and observers are not part of this spec.
 - Points are whole numbers, so the grade has no floating-point step.
@@ -344,6 +346,7 @@ quiz closes if the teacher chose that.
 - Co-teachers, an admin or observer view, groups, institution reports and notifications.
 - Anything of Colegio, Semillero or Concursos: their courses, banks, maps, KatIA, League and exams are neither read nor changed.
 - Hard-blocking exercises until a video has been watched (a video cannot prove it was watched).
+- Uploading or storing files: a PDF resource is a link to a file hosted elsewhere (FR-059).
 - Deploying, running a migration against production, or merging: only the owner does them.
 
 ## Traceability *(mandatory)*
@@ -412,6 +415,7 @@ delivery fills its rows. Planned test files: [tasks.md](tasks.md).
 | FR-056 | U1b | `PENDING` |
 | FR-057 | U4 | `PENDING` |
 | FR-058 | U3 | `PENDING` |
+| FR-059 | U2 | `PENDING` |
 | US1-AS1 | U1b | `PENDING` |
 | US1-AS2 | U1b | `PENDING` |
 | US1-AS3 | U1b | `PENDING` |
