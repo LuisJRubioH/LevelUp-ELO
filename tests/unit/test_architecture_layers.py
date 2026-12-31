@@ -192,6 +192,19 @@ def _sql_strings(path: pathlib.Path) -> list[str]:
     ]
 
 
+def _sql_of_method(path: pathlib.Path, method: str) -> list[str]:
+    tree = ast.parse(path.read_text(encoding="utf-8"))
+    return [
+        node.value
+        for function in ast.walk(tree)
+        if isinstance(function, ast.FunctionDef) and function.name == method
+        for node in ast.walk(function)
+        if isinstance(node, ast.Constant)
+        and isinstance(node.value, str)
+        and _UNIV_SQL.search(node.value)
+    ]
+
+
 def _tables_named(path: pathlib.Path) -> set[str]:
     return {name for sql in _sql_strings(path) for name in _TABLE_NAME.findall(sql)}
 
@@ -203,6 +216,12 @@ def test_spec010_university_modules_name_only_their_own_tables():
     assert modules, "the guard found no University module"
     for path in modules:
         names = _tables_named(path)
+        # The one method that reads the signed-in user's own row by id.
+        own = _sql_of_method(path, "univ_get_own_user")
+        if own:
+            assert all(re.search(r"FROM users WHERE id = (\?|%s)$", s) for s in own), path.name
+            assert sum("users" in s for s in _sql_strings(path)) == len(own), path.name
+            names -= {"users"}
         assert not {n for n in names if _COLEGIO_TABLES.match(n) or n == "users"}, path.name
         assert not {n for n in names if not n.startswith("univ_") and n != "pg_roles"}, path.name
     assert any(_tables_named(path) for path in modules), "the guard read no table name"

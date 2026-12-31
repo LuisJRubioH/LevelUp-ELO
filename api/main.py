@@ -48,6 +48,7 @@ from api.routers import (
     paper_sheets,
     student,
     teacher,
+    universidad,
 )
 from api.websocket.notifications import ws_router
 from api.websocket.pvp import pvp_router
@@ -211,6 +212,7 @@ app.include_router(item_import.public_router, prefix="/api")
 app.include_router(observer.router, prefix="/api")
 app.include_router(ai.router, prefix="/api")
 app.include_router(meta.router, prefix="/api")
+app.include_router(universidad.router, prefix="/api")  # spec 010
 app.include_router(ws_router, prefix="/api")
 app.include_router(pvp_router, prefix="/api")
 

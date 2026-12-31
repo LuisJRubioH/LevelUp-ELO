@@ -30,6 +30,7 @@ from src.application.interfaces.repositories import (
     IRatingReadRepository,
     IStudentRepository,
     ITeacherRepository,
+    IUnivRepository,
 )
 from src.infrastructure.persistence.postgres_repository import PostgresRepository
 from src.infrastructure.persistence.sqlite_repository import SQLiteRepository
@@ -41,6 +42,7 @@ PROTOCOLS = [
     IRatingReadRepository,
     IAdminRepository,
     IAccountRepository,
+    IUnivRepository,
 ]
 
 _SRC = pathlib.Path(__file__).resolve().parents[3] / "src"
