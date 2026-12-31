@@ -7,14 +7,24 @@ first use) and fails CI first (`tests/unit/domain/test_spec008_fc_fichas.py`).
 
 from __future__ import annotations
 
+import json
 from functools import lru_cache
 from pathlib import Path
 
-from src.domain.bank.fichas import Ficha, Lesson, by_subtopic, load_fichas, load_lessons
+from src.domain.bank.fichas import (
+    Ficha,
+    Lesson,
+    by_subtopic,
+    load_fichas,
+    load_lessons,
+    load_warmups,
+)
 
 FICHAS_DIR = Path(__file__).resolve().parents[1] / "Implementacion" / "fichas_10_11"
 # The frontend's served art (`/leccion/...`), in the same checkout as the API.
 PUBLIC_DIR = Path(__file__).resolve().parents[1] / "frontend" / "public"
+# Spec 008 FR-178: the three opening questions of the entry lessons that have them.
+WARMUP_FILE = FICHAS_DIR / "preguntas_iniciales.json"
 
 
 def read_folder(folder: Path = FICHAS_DIR) -> dict[str, str]:
@@ -33,6 +43,10 @@ def lessons() -> dict[str, Lesson]:
     found = load_lessons(read_folder())
     for lesson in found.values():
         drop_missing_pictures(lesson)
+    if WARMUP_FILE.is_file():
+        warmups = load_warmups(json.loads(WARMUP_FILE.read_text(encoding="utf-8")), found)
+        for lesson_id, questions in warmups.items():
+            found[lesson_id].warmup = questions
     return found
 
 

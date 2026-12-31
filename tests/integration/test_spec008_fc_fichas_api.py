@@ -159,3 +159,20 @@ def test_spec008_le_a_lesson_opens_for_who_may_open_the_map(repo, client):
         ).status_code
         == 404
     )
+
+
+def test_spec008_vf_a_lesson_carries_its_three_opening_questions(repo, client):
+    """FR-178: the lesson comes with its three opening questions, each with its options, the
+    position of the right one and the reason; they are not rated, so the screen checks them."""
+    course_id, _items = make_course(repo, [_LESSON_TOPIC], items_per_topic=2)
+    student = make_student(repo)
+    enroll(repo, student, course_id)
+    res = client.get(
+        f"/api/student/lecciones/{course_id}/C11.L0", headers=headers_for(repo, student)
+    )
+    assert res.status_code == 200, res.text
+    warmup = res.json()["warmup"]
+    assert len(warmup) == 3
+    for q in warmup:
+        assert set(q) == {"stem", "options", "answer", "why"}
+        assert 0 <= q["answer"] < len(q["options"])

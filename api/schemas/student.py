@@ -470,6 +470,16 @@ class LessonSection(BaseModel):
     blocks: list[FichaBlock]
 
 
+class WarmupQuestion(BaseModel):
+    """Spec 008 FR-178: an opening question of an entry lesson. It is not rated, so the screen
+    gets the answer and its reason and checks the choice itself."""
+
+    stem: str
+    options: list[str]
+    answer: int
+    why: str
+
+
 class LessonResponse(BaseModel):
     """Spec 008 FR-092: an entry lesson without a rating — never a catalogue tag."""
 
@@ -481,6 +491,7 @@ class LessonResponse(BaseModel):
     prerequisites: str
     intro: list[FichaBlock]
     sections: list[LessonSection]
+    warmup: list[WarmupQuestion] = []
 
 
 class RouteStep(BaseModel):

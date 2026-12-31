@@ -1,0 +1,378 @@
+{
+  "_nota": "Spec 008 VF (FR-178): tres preguntas iniciales por lección de entrada, aprobadas por la docente del equipo el 2026-12-29 («Quedan así»). answer es la posición de la opción correcta, desde 0; la pantalla baraja las opciones en cada intento.",
+  "lecciones": {
+    "C11.R0": [
+      {
+        "stem": "¿Cuál expresión es igual a $(x+5)^2$?",
+        "options": [
+          "$x^2+25$",
+          "$x^2+10x+25$",
+          "$x^2+5x+25$",
+          "$2x+10$"
+        ],
+        "answer": 1,
+        "why": "El cuadrado de una suma tiene un término del medio, $2\\cdot x\\cdot 5$, que da $10x$."
+      },
+      {
+        "stem": "Simplifica $7-(3x-2)$.",
+        "options": [
+          "$5-3x$",
+          "$9-3x$",
+          "$9+3x$",
+          "$5+3x$"
+        ],
+        "answer": 1,
+        "why": "El menos cambia el signo de todo lo que hay dentro del paréntesis, así que $-2$ pasa a $+2$."
+      },
+      {
+        "stem": "Factoriza $x^2+2x-15$.",
+        "options": [
+          "$(x+5)(x-3)$",
+          "$(x-5)(x+3)$",
+          "$(x+15)(x-1)$",
+          "$(x+1)(x-15)$"
+        ],
+        "answer": 0,
+        "why": "$5$ y $-3$ multiplicados dan $-15$ y sumados dan $2$."
+      }
+    ],
+    "C11.F0": [
+      {
+        "stem": "¿Cuál de estas relaciones es una función?",
+        "options": [
+          "A cada estudiante, su estatura",
+          "A cada estatura, el estudiante que la tiene",
+          "A cada número positivo, sus raíces cuadradas"
+        ],
+        "answer": 0,
+        "why": "Cada estudiante tiene una sola estatura; en las otras dos, una entrada puede tener dos salidas."
+      },
+      {
+        "stem": "¿Cuál es el dominio de $k(x)=\\dfrac{1}{x^2-9}$?",
+        "options": [
+          "Todos los reales",
+          "Todos los reales menos $3$",
+          "Todos los reales menos $3$ y $-3$",
+          "$x\\ge 3$"
+        ],
+        "answer": 2,
+        "why": "No se divide por cero, y el denominador vale cero en $x=3$ y en $x=-3$."
+      },
+      {
+        "stem": "¿Dónde queda el vértice de la parábola $y=(x+2)^2-5$?",
+        "options": [
+          "$(2,\\ -5)$",
+          "$(-2,\\ -5)$",
+          "$(-2,\\ 5)$",
+          "$(2,\\ 5)$"
+        ],
+        "answer": 1,
+        "why": "El vértice está donde lo de adentro del paréntesis vale cero, en $x=-2$."
+      }
+    ],
+    "C11.L0": [
+      {
+        "stem": "Te comes la mitad de un chocolate, luego la mitad de lo que queda, y así sin parar. ¿Qué parte queda después de 3 pasos?",
+        "options": [
+          "$\\tfrac13$",
+          "$\\tfrac16$",
+          "$\\tfrac18$",
+          "$0$"
+        ],
+        "answer": 2,
+        "why": "Después de $n$ pasos queda $\\tfrac{1}{2^n}$; con 3 pasos, $\\tfrac18$."
+      },
+      {
+        "stem": "¿Qué es cierto sobre $0{,}999\\ldots$, con nueves sin fin?",
+        "options": [
+          "Es menor que $1$ por $0{,}000\\ldots1$",
+          "Es igual a $1$",
+          "Es mayor que $1$"
+        ],
+        "answer": 1,
+        "why": "Con nueves sin fin no queda ninguna distancia positiva hasta $1$. También: $\\tfrac13$ es $0{,}333\\ldots$, y por $3$ da $0{,}999\\ldots$"
+      },
+      {
+        "stem": "Sobre $y=x^2$, la pendiente entre $(1,\\ 1)$ y un punto a una distancia horizontal $h$ es $2+h$, si $h\\neq0$. ¿A qué número se acerca cuando $h$ se hace muy pequeño?",
+        "options": [
+          "$0$",
+          "$1$",
+          "$2$",
+          "A ninguno, porque con $h=0$ queda $\\tfrac00$"
+        ],
+        "answer": 2,
+        "why": "Mientras $h\\neq0$ la cuenta da $2+h$, y eso se acerca a $2$."
+      }
+    ],
+    "C11.D0": [
+      {
+        "stem": "Una piedra cae $d(t)=5t^2$ metros. Entre $t=2$ y $t=2+h$ su velocidad media es $20+5h$. ¿Qué velocidad lleva en el instante $t=2$?",
+        "options": [
+          "$25$ m/s",
+          "$20$ m/s",
+          "$0$ m/s",
+          "$10$ m/s"
+        ],
+        "answer": 1,
+        "why": "$20+5h$ se acerca a $20$ cuando $h$ se achica. $25$ m/s es la media del segundo que sigue."
+      },
+      {
+        "stem": "La velocidad de esa piedra en el instante $a$ es $10a$ m/s. ¿En qué instante va a $30$ m/s?",
+        "options": [
+          "$t=3$ s",
+          "$t=300$ s",
+          "$t=1{,}5$ s",
+          "$t=30$ s"
+        ],
+        "answer": 0,
+        "why": "$10a=30$ se cumple con $a=3$."
+      },
+      {
+        "stem": "¿Cuál es la derivada de $x^3$?",
+        "options": [
+          "$x^2$",
+          "$3x^2$",
+          "$3x^3$",
+          "$\\tfrac{x^4}{4}$"
+        ],
+        "answer": 1,
+        "why": "El exponente baja a multiplicar y queda uno menos."
+      }
+    ],
+    "C11.P0": [
+      {
+        "stem": "Si $f'(x)>0$ en un tramo, ¿qué hace $f$ en ese tramo?",
+        "options": [
+          "Sube",
+          "Baja",
+          "Se curva como un vaso"
+        ],
+        "answer": 0,
+        "why": "El signo de $f'$ dice si la función sube o baja; cómo se curva lo dice $f''$."
+      },
+      {
+        "stem": "La función $g(x)=x^3$ tiene $g'(0)=0$. ¿Qué pasa en $x=0$?",
+        "options": [
+          "Hay un máximo",
+          "Hay un mínimo",
+          "No hay máximo ni mínimo"
+        ],
+        "answer": 2,
+        "why": "$g'(x)=3x^2$ es positiva a los dos lados de $0$, así que la función sube antes y después."
+      },
+      {
+        "stem": "Una caja tiene volumen $V(x)=x\\,(18-2x)^2$, y su volumen más grande se da con $x=3$ cm. ¿Cuál es ese volumen?",
+        "options": [
+          "$3$ cm³",
+          "$12$ cm³",
+          "$432$ cm³",
+          "$324$ cm³"
+        ],
+        "answer": 2,
+        "why": "$3$ es la medida del corte, no el volumen. El volumen es $V(3)$, o sea $3\\cdot 12^2$, que da $432$ cm³."
+      }
+    ],
+    "T10.A0": [
+      {
+        "stem": "¿Cuántos grados son $\\tfrac{\\pi}{2}$ radianes?",
+        "options": [
+          "$180^\\circ$",
+          "$90^\\circ$",
+          "$45^\\circ$",
+          "$360^\\circ$"
+        ],
+        "answer": 1,
+        "why": "$\\pi$ radianes es media vuelta, $180^\\circ$; $\\tfrac{\\pi}{2}$ es la mitad de eso."
+      },
+      {
+        "stem": "Una rueda de radio $2$ m gira $3$ radianes. ¿Cuánto mide el arco que recorre un punto del borde?",
+        "options": [
+          "$6$ m",
+          "$1{,}5$ m",
+          "$5$ m",
+          "$6\\pi$ m"
+        ],
+        "answer": 0,
+        "why": "Con el ángulo en radianes, el arco es $s=r\\theta$: $2\\cdot 3$ da $6$ m."
+      },
+      {
+        "stem": "¿Qué ángulo entre $0^\\circ$ y $360^\\circ$ termina en el mismo lugar que $750^\\circ$?",
+        "options": [
+          "$390^\\circ$",
+          "$30^\\circ$",
+          "$-30^\\circ$",
+          "$210^\\circ$"
+        ],
+        "answer": 1,
+        "why": "A $750^\\circ$ se le quitan dos vueltas completas, $720^\\circ$, y quedan $30^\\circ$."
+      }
+    ],
+    "T10.R0": [
+      {
+        "stem": "¿Cuáles medidas forman un triángulo rectángulo?",
+        "options": [
+          "$6$, $8$ y $10$",
+          "$5$, $6$ y $8$",
+          "$4$, $5$ y $7$"
+        ],
+        "answer": 0,
+        "why": "$6^2+8^2$ da $100$, que es $10^2$. La hipotenusa es siempre el lado mayor."
+      },
+      {
+        "stem": "En un triángulo rectángulo, ¿qué es el seno de un ángulo agudo?",
+        "options": [
+          "Cateto opuesto sobre hipotenusa",
+          "Cateto adyacente sobre hipotenusa",
+          "Cateto opuesto sobre cateto adyacente"
+        ],
+        "answer": 0,
+        "why": "El seno compara el lado que no toca el ángulo con la hipotenusa; las otras dos son el coseno y la tangente."
+      },
+      {
+        "stem": "Un palo de $1$ m hace una sombra de $1{,}5$ m. A la misma hora, un árbol hace una sombra de $9$ m. ¿Cuánto mide el árbol?",
+        "options": [
+          "$6$ m",
+          "$13{,}5$ m",
+          "$10{,}5$ m",
+          "$9$ m"
+        ],
+        "answer": 0,
+        "why": "A la misma hora la altura y la sombra guardan la misma proporción: $9$ entre $1{,}5$ da $6$."
+      }
+    ],
+    "T10.O0": [
+      {
+        "stem": "En un triángulo que no es rectángulo conoces dos lados y el ángulo entre ellos. ¿Con qué hallas el tercer lado?",
+        "options": [
+          "La ley del coseno",
+          "La ley del seno",
+          "El teorema de Pitágoras"
+        ],
+        "answer": 0,
+        "why": "$c^2=a^2+b^2-2ab\\cos C$ usa justo dos lados y el ángulo entre ellos. Pitágoras solo vale con un ángulo de $90^\\circ$."
+      },
+      {
+        "stem": "En la ley del seno, $\\dfrac{a}{\\operatorname{sen}A}=\\dfrac{b}{\\operatorname{sen}B}$, ¿con qué ángulo va cada lado?",
+        "options": [
+          "Con el ángulo opuesto a ese lado",
+          "Con un ángulo que toca ese lado",
+          "Con el ángulo más grande"
+        ],
+        "answer": 0,
+        "why": "Cada lado se empareja con el ángulo que tiene en frente."
+      },
+      {
+        "stem": "Un triángulo tiene lados $5$ y $8$ y un ángulo de $30^\\circ$ entre ellos. ¿Cuál es su área? ($\\operatorname{sen}30^\\circ=\\tfrac12$)",
+        "options": [
+          "$10$",
+          "$20$",
+          "$40$",
+          "$6{,}5$"
+        ],
+        "answer": 0,
+        "why": "El área es la mitad de $a\\cdot b\\cdot\\operatorname{sen}C$: la mitad de $5\\cdot 8\\cdot\\tfrac12$, que da $10$."
+      }
+    ],
+    "T10.F0": [
+      {
+        "stem": "En el círculo de radio $1$, el punto del ángulo $\\theta$ es $(\\cos\\theta,\\ \\operatorname{sen}\\theta)$. ¿Cuánto vale $\\cos 150^\\circ$?",
+        "options": [
+          "$\\tfrac{\\sqrt3}{2}$",
+          "$-\\tfrac{\\sqrt3}{2}$",
+          "$\\tfrac12$",
+          "$-\\tfrac12$"
+        ],
+        "answer": 1,
+        "why": "$150^\\circ$ queda a la izquierda del eje $y$, donde la coordenada $x$ es negativa; su medida es la de $30^\\circ$."
+      },
+      {
+        "stem": "La altura de una cabina de noria es $h=12+10\\operatorname{sen}\\theta$ metros. ¿Cuál es la amplitud de esa onda?",
+        "options": [
+          "$12$ m",
+          "$10$ m",
+          "$22$ m",
+          "$2$ m"
+        ],
+        "answer": 1,
+        "why": "La amplitud es cuánto se aleja la cabina de la línea media, $12$ m: $10$ m, el radio de la noria."
+      },
+      {
+        "stem": "¿Cuántas soluciones tiene $\\operatorname{sen}\\theta=\\tfrac12$ entre $0^\\circ$ y $360^\\circ$?",
+        "options": [
+          "Una, $30^\\circ$",
+          "Dos, $30^\\circ$ y $150^\\circ$",
+          "Ninguna"
+        ],
+        "answer": 1,
+        "why": "El seno es la altura del punto, y esa altura se alcanza a los dos lados del eje $y$."
+      }
+    ],
+    "T10.I0": [
+      {
+        "stem": "¿Cuál de estas igualdades vale para cualquier ángulo $x$?",
+        "options": [
+          "$\\operatorname{sen}^2x+\\cos^2x=1$",
+          "$\\operatorname{sen}x=\\tfrac12$",
+          "$\\operatorname{sen}2x=2\\operatorname{sen}x$"
+        ],
+        "answer": 0,
+        "why": "La primera es Pitágoras en el círculo de radio $1$. La segunda es una ecuación, y la tercera falla con $x=90^\\circ$."
+      },
+      {
+        "stem": "Si $\\operatorname{sen}x=\\tfrac35$ y $x$ está en el primer cuadrante, ¿cuánto vale $\\cos x$?",
+        "options": [
+          "$\\tfrac45$",
+          "$\\tfrac25$",
+          "$-\\tfrac45$",
+          "$\\tfrac53$"
+        ],
+        "answer": 0,
+        "why": "$\\cos^2x$ es $1-\\tfrac{9}{25}$, que da $\\tfrac{16}{25}$, y en el primer cuadrante el coseno es positivo."
+      },
+      {
+        "stem": "¿Es cierto que $\\operatorname{sen}(30^\\circ+60^\\circ)$ es igual a $\\operatorname{sen}30^\\circ+\\operatorname{sen}60^\\circ$?",
+        "options": [
+          "Sí",
+          "No"
+        ],
+        "answer": 1,
+        "why": "$\\operatorname{sen}90^\\circ$ es $1$, pero $\\tfrac12+\\tfrac{\\sqrt3}{2}$ pasa de $1$. El seno de una suma no se reparte."
+      }
+    ],
+    "T10.G0": [
+      {
+        "stem": "¿Cuál es la distancia entre los puntos $(1,\\ 2)$ y $(7,\\ 10)$?",
+        "options": [
+          "$14$",
+          "$10$",
+          "$100$",
+          "$48$"
+        ],
+        "answer": 1,
+        "why": "Las diferencias, $6$ y $8$, son los catetos: $\\sqrt{36+64}$ da $10$."
+      },
+      {
+        "stem": "¿Cuál es el centro de la circunferencia $(x-2)^2+(y+1)^2=9$?",
+        "options": [
+          "$(2,\\ -1)$",
+          "$(-2,\\ 1)$",
+          "$(2,\\ 1)$",
+          "$(3,\\ 3)$"
+        ],
+        "answer": 0,
+        "why": "El centro es el punto donde los dos paréntesis valen cero."
+      },
+      {
+        "stem": "Un jardinero ata los extremos de una cuerda a dos estacas y, con la cuerda tensa, va marcando el suelo. ¿Qué curva traza?",
+        "options": [
+          "Una parábola",
+          "Una elipse",
+          "Una hipérbola",
+          "Una circunferencia"
+        ],
+        "answer": 1,
+        "why": "La suma de las distancias a las dos estacas es siempre el largo de la cuerda, y eso define una elipse."
+      }
+    ]
+  }
+}

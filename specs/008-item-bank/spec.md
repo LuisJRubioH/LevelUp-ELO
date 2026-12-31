@@ -187,6 +187,7 @@ request that completes a delivery marks it closed and fills all its rows.
 | **VB** | The route on the phone as in the sketch (the team's teacher, 2026-12-28: after a design critique of entrada, Mis cursos, ruta and práctica she asked «con los cambios que teniamos pendientes, pódemos ir adelantando?», saw a sketch of the entry and route fixes drawn with her course's rule of avoiding redundant texts, and said «Pasarlo al código»): the course bar stays at the top with the course and its progress, «Continuar mi ruta» is the route's main button over a fading band and the map leaves room at its end, and a locked step no longer repeats under its label what opens it: a tap says which step opens it | closed |
 | **VC** | The route's main button opens the current step (the team's teacher, 2026-12-29, on her phone: «El botón de comenzar mi ruta no funciona»; the route already opens at the current step (FR-143), so a button that only scrolled there changed nothing on the screen, above all on a student's first step): «Continuar mi ruta» takes the student to the current step and opens it as a tap on it does | closed |
 | **VD** | The route opens on the next step (the team's teacher, 2026-12-29: a colleague tried «Precálculo y cálculo» on his phone and saw no content beyond the main nodes; 25 of its 29 steps start locked and nothing said what each held; her words, «si no es lo suficientemente intuitivo para un adulto, ahora imagina para un chico de 15 años»; she saw the sketch and chose «Pasarlo al código»): «Tu siguiente paso» with one button on top, what comes next in the unit and what opens it, the unit's cards in a sheet, and a locked lesson that says so | closed |
+| **VF** | Entry lessons open with three questions and read in parts (the team's teacher, 2026-12-29: the sketch of the 11.° route she chose to build, «Pasarlo al código», puts a short first question before the long reading; she approved the 33 questions for «Trigonometría y Geometría Analítica» and «Precálculo y cálculo» with «Quedan así»): three questions first, one at a time and with the options in another order on each attempt; all three right may skip the reading; the reading one stop at a time | closed |
 
 ## Clarifications
 
@@ -1252,6 +1253,24 @@ Delivery VD — the route opens on the next step:
   «Esta lección todavía tiene candado» with a button back to the route, not that the connection
   failed, and shall not retry.
 
+Delivery VF — entry lessons open with three questions and read in parts:
+
+- **FR-178** [NEW]: An entry lesson of «Trigonometría y Geometría Analítica» or «Precálculo y
+  cálculo» shall carry three opening questions, kept in
+  `Implementacion/fichas_10_11/preguntas_iniciales.json`: a statement, two to four different
+  options, the right one and the reason, checked when the API starts (a bad file stops it and fails
+  CI). They are not rated, so the lesson's response carries them whole. A student opening the
+  lesson shall answer them one at a time, with the options in another order on each attempt (so the
+  right letter cannot be learnt), see after each whether it was right, the right option and its
+  reason, and may go straight to the lesson instead. A lesson without them, and a teacher's view,
+  open on the reading as before.
+- **FR-179** [NEW]: A student who gets the three right shall be offered «Saltar la lectura», which
+  marks the lesson read (FR-097) and returns to the route, beside «Leer la lección de todos modos»;
+  with one wrong or more, «Leer la lección». The choice to skip can be switched off in one place.
+- **FR-180** [CHANGE]: An entry lesson with more than one section shall be read one section at a
+  time, with «Parte N de M» and a bar above, «Siguiente parte» and «Parte anterior»; its heading and
+  introduction go with the first part, and «Terminé la lección» (FR-097) shows on the last.
+
 Delivery UX — the student app with the design rules:
 
 - **FR-150** [CHANGE]: The student app (its shell, courses, entry, league, card and stats screens)
@@ -2092,6 +2111,9 @@ closes their delivery.
 | FR-161 | VA | `frontend/e2e/practice-correct-answer.spec.ts › la pregunta lleva solo el enunciado y, tras fallar, «Siguiente pregunta» va antes de «¿Por qué? Pregúntale a KatIA» (FR-161)` |
 | FR-162 | VB | `frontend/e2e/entry-route-sketch.spec.ts › la barra del curso queda arriba con su avance y «Continuar mi ruta» es el botón principal (FR-162)`<br>`frontend/e2e/route-map-design.spec.ts › «Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)` |
 | FR-163 | VB | `frontend/e2e/student-functions.spec.ts › abre con el paso actual arriba y un paso bloqueado dice qué lo abre (FR-165)`<br>`frontend/e2e/route-map.spec.ts › el cartel abre la escena de la unidad y un paso bloqueado no se abre (spec 008 FR-117, FR-119)` |
+| FR-178 | VF | `tests/unit/domain/test_spec008_vf_preguntas_iniciales.py::test_spec008_vf_every_trigonometry_and_calculus_lesson_has_three_opening_questions`<br>`tests/unit/domain/test_spec008_vf_preguntas_iniciales.py::test_spec008_vf_a_bad_opening_question_is_refused`<br>`tests/integration/test_spec008_fc_fichas_api.py::test_spec008_vf_a_lesson_carries_its_three_opening_questions`<br>`frontend/e2e/lesson-warmup.spec.ts › empieza con tres preguntas, una a la vez, con las opciones en otro orden (FR-178)`<br>`frontend/e2e/lesson-warmup.spec.ts › «Ir directo a la lección» salta las preguntas sin marcar el paso (FR-178)` |
+| FR-179 | VF | `frontend/e2e/lesson-warmup.spec.ts › con las tres bien puede saltarse la lectura y el paso queda hecho (FR-179)`<br>`frontend/e2e/lesson-warmup.spec.ts › si falla alguna, la lección sigue por partes hasta «Terminé la lección» (FR-179, FR-180)` |
+| FR-180 | VF | `frontend/e2e/lesson-warmup.spec.ts › si falla alguna, la lección sigue por partes hasta «Terminé la lección» (FR-179, FR-180)` |
 | FR-165 | VD | `frontend/e2e/route-next-step.spec.ts › abre con «Tu siguiente paso» y un solo botón, que abre el paso (FR-165, FR-167)`<br>`frontend/e2e/route-next-step.spec.ts › en pantalla ancha, «Tu siguiente paso» va a la derecha del mapa (FR-165)`<br>`frontend/e2e/student-functions.spec.ts › abre con el paso actual arriba y un paso bloqueado dice qué lo abre (FR-165)` |
 | FR-166 | VD | `frontend/e2e/route-next-step.spec.ts › dice qué trae cada paso que sigue y qué lo abre, sin tocarlo (FR-166)`<br>`frontend/e2e/route-map.spec.ts › el cartel abre la escena de la unidad y un paso bloqueado no se abre (spec 008 FR-117, FR-119)` |
 | FR-167 | VD | `frontend/e2e/route-next-step.spec.ts › abre con «Tu siguiente paso» y un solo botón, que abre el paso (FR-165, FR-167)`<br>`frontend/e2e/route-map-design.spec.ts › «Continuar mi ruta» queda abajo y lleva al paso actual (FR-146)` |

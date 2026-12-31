@@ -11,3 +11,31 @@
 /* A «Practicar <tema>» with a long topic («Identidades y ecuaciones trigonométricas») must wrap
    on a phone instead of running off the left edge (QA 12 dic 2026). */
 .ficha-page .fp-actions > button { white-space: normal; text-align: center; max-width: 100%; }
+
+/* Spec 008 VE (FR-170–FR-172): tres preguntas al empezar y la lección por partes. */
+.lue-ficha .lw { display: flex; flex-direction: column; gap: 12px; }
+.lue-ficha .lw-count, .lue-ficha .lp-count { margin: 0; font-size: 12px; font-weight: 600; color: var(--accent-2); }
+.lue-ficha .lw-bar { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; }
+.lue-ficha .lw-bar span { height: 6px; border-radius: 3px; background: var(--surface-3); }
+.lue-ficha .lw-bar span.on { background: #6c63ff; }
+.lue-ficha .lw-stem { margin: 4px 0 0; font-size: 16px; font-weight: 600; }
+.lue-ficha .lw-options { display: flex; flex-direction: column; gap: 8px; }
+.lue-ficha .lw-option {
+  min-height: 48px; padding: 10px 14px; border-radius: 12px; text-align: left; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font: inherit;
+}
+.lue-ficha .lw-option:hover:not(:disabled) { border-color: var(--accent-2); }
+.lue-ficha .lw-option:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+.lue-ficha .lw-option:disabled { cursor: default; }
+.lue-ficha .lw-option.right { border-color: #22c55e; background: color-mix(in srgb, #22c55e 14%, var(--surface-2)); }
+.lue-ficha .lw-option.wrong { border-color: #f87171; background: color-mix(in srgb, #f87171 12%, var(--surface-2)); }
+.lue-ficha .lw-why { margin: 0; font-size: 14px; color: var(--dim); }
+.lue-ficha .lw-why.right b { color: #4ade80; }
+.lue-ficha .lw-why.wrong b { color: #fca5a5; }
+html.light .lue-ficha .lw-why.right b { color: #15803d; }
+html.light .lue-ficha .lw-why.wrong b { color: #b91c1c; }
+.lue-ficha .lw-result { margin: 0; font-family: var(--font-display); font-size: 20px; font-weight: 600; }
+.lue-ficha .lw-actions { margin-top: 4px; }
+.lue-ficha .lp-progress { display: flex; flex-direction: column; gap: 6px; }
+.lue-ficha .lp-title { font-family: var(--font-display); font-weight: 600; font-size: 16px; color: var(--dim); margin: 0; }
+.ficha-page .lp-back { justify-content: flex-start; margin-top: 8px; }

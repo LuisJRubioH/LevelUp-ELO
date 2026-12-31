@@ -1488,6 +1488,24 @@ const es = {
     // Spec 008 FR-169: una lección con candado lo dice, no culpa a la conexión.
     lockedTitle: "Esta lección todavía tiene candado",
     lockedBody: "Se abre cuando llegues a su paso en la ruta.",
+    // Spec 008 VF (FR-178–FR-180): tres preguntas al empezar y la lección por partes.
+    warmupLead: "Antes de leer, 3 preguntas cortas. Si aciertas las 3, puedes saltarte la lectura.",
+    warmupLeadNoSkip: "Antes de leer, 3 preguntas cortas para ver desde dónde partes.",
+    warmupCount: "Pregunta {{n}} de {{total}}",
+    warmupAria: "Preguntas para empezar",
+    warmupRight: "¡Bien!",
+    warmupWrong: "La correcta es",
+    warmupNext: "Siguiente pregunta",
+    warmupSee: "Ver cómo te fue",
+    warmupAllRight: "¡{{total}} de {{total}}! Ya sabes lo que trae esta lección.",
+    warmupSome: "Acertaste {{n}} de {{total}}. La lección te explica lo que falta.",
+    warmupSkip: "Saltar la lectura",
+    warmupReadAnyway: "Leer la lección de todos modos",
+    warmupRead: "Leer la lección",
+    warmupJump: "Ir directo a la lección",
+    part: "Parte {{n}} de {{total}}",
+    partNext: "Siguiente parte",
+    partPrev: "Parte anterior",
   },
 
   // ── Errores generales ─────────────────────────────────────────────────────────

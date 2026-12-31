@@ -1486,6 +1486,24 @@ const en: TranslationKeys = {
     // Spec 008 FR-169: a locked lesson says so; it doesn't blame the connection.
     lockedTitle: "This lesson is still locked",
     lockedBody: "It opens when you reach its step on the route.",
+    // Spec 008 VF (FR-178–FR-180): three questions first and the lesson in parts.
+    warmupLead: "Before reading, 3 short questions. Get all 3 right and you can skip the reading.",
+    warmupLeadNoSkip: "Before reading, 3 short questions to see where you start.",
+    warmupCount: "Question {{n}} of {{total}}",
+    warmupAria: "Questions to start",
+    warmupRight: "Right!",
+    warmupWrong: "The right one is",
+    warmupNext: "Next question",
+    warmupSee: "See how you did",
+    warmupAllRight: "{{total}} of {{total}}! You already know what this lesson brings.",
+    warmupSome: "You got {{n}} of {{total}}. The lesson explains the rest.",
+    warmupSkip: "Skip the reading",
+    warmupReadAnyway: "Read the lesson anyway",
+    warmupRead: "Read the lesson",
+    warmupJump: "Go straight to the lesson",
+    part: "Part {{n}} of {{total}}",
+    partNext: "Next part",
+    partPrev: "Previous part",
   },
 
   error: {
