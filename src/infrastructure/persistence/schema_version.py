@@ -17,7 +17,7 @@ import inspect
 import json
 import os
 
-SCHEMA_VERSION = 21  # 1: spec 002 D1; 2: SQLite idx_attempts_user_id (D3, N1); 3: spec 003 L4;
+SCHEMA_VERSION = 22  # 1: spec 002 D1; 2: SQLite idx_attempts_user_id (D3, N1); 3: spec 003 L4;
 # 4: spec 005 K3 (katia_conversations, katia_messages);
 # 5: spec 006 X2 (exam_responses.selected_option);
 # 6: spec 008 T (items.subtopic, student_course_topic_elo_archive);
@@ -38,8 +38,9 @@ SCHEMA_VERSION = 21  # 1: spec 002 D1; 2: SQLite idx_attempts_user_id (D3, N1); 
 # 19: spec 006 OR (exam_template_organizers);
 # 20: spec 006 PA (active_exam_sessions.paper_by, paper_at; exam_sessions.paper;
 #     exam_paper_captures);
-# 21: spec 008 MB (items.owner_id, own_draft, own_correct_index, image_alt, image_size)
-MIGRATION_SOURCES_DIGEST = "cc73f0e972b5fa017b9c10e9b157619c5952bc925a6435186753186cc86bd4fa"
+# 21: spec 008 MB (items.owner_id, own_draft, own_correct_index, image_alt, image_size);
+# 22: spec 010 U1a (the twelve univ_ tables, univ_schema.py)
+MIGRATION_SOURCES_DIGEST = "0e3a15c350cb10b500480927771f19226024f3c4410fc065a04b225838e417a9"
 
 # Every method that issues DDL, or decides whether the migration may run, on both repositories.
 _MIGRATION_METHODS = (
@@ -71,6 +72,7 @@ _MIGRATION_METHODS = (
     "_create_exam_template_organizers",
     "_add_paper_sheets",
     "_add_own_items",
+    "_create_univ_tables",
 )
 
 # Spec 008 L (O-IL7): what the sync writes changed (retired_at, bank_difficulty), so every database

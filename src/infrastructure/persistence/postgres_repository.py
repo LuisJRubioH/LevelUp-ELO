@@ -28,6 +28,7 @@ from src.domain.bank.catalogue import course_entry, fingerprint_view
 from src.domain.bank.recalibration import sync_difficulty
 from src.infrastructure.persistence.course_blocks import CourseBlockConstraintError
 from src.infrastructure.persistence.times import _utc_text
+from src.infrastructure.persistence.univ_schema import UnivSchemaPostgres
 from src.infrastructure.persistence.schema_version import (
     REPAIR_GROUPS,
     SCHEMA_VERSION,
@@ -164,7 +165,7 @@ def _iso_day(value) -> str | None:
     return value.isoformat() if value is not None else None
 
 
-class PostgresRepository:
+class PostgresRepository(UnivSchemaPostgres):
     # The item bank the start syncs (spec 002 FR-016); a test points it at a copy.
     BANK_DIR = os.path.join("items", "bank")
 
@@ -1374,6 +1375,7 @@ class PostgresRepository:
         self._create_exam_template_organizers(cursor)
         self._add_paper_sheets(cursor)
         self._add_own_items(cursor)
+        self._create_univ_tables(cursor)
 
     def _add_imported_items(self, cursor):
         """Spec 008 IM (FR-050 … FR-055): the unseen questions the admin imports — `imported_at` and
