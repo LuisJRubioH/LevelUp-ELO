@@ -307,5 +307,401 @@
             "[Enfoque: Hacer]",
             "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
         ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q1",
+        "content": "Ana, Beatriz y Carlos visitan la biblioteca escolar. La maestra dice que hay aproximadamente 2010 libros e invita a adivinar el número exacto. Ana dijo 2010, Beatriz 1998 y Carlos 2015. La maestra dice que las diferencias entre lo que dijeron y el número exacto son 12, 7 y 5, pero no en ese orden. ¿Cuántos libros hay en la biblioteca?",
+        "difficulty": 700,
+        "topic": "Lógica",
+        "options": [
+            "$2022$",
+            "$2010$",
+            "$2003$",
+            "$2005$"
+        ],
+        "correct_option": "$2003$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q2",
+        "content": "En la suma $\\overline{77A} + \\overline{6BA} + \\overline{BBA} = \\overline{1AA7}$, las letras $A$ y $B$ representan dígitos. ¿Cuál es el valor de $A + B$?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "$12$",
+            "$15$",
+            "$14$",
+            "$13$"
+        ],
+        "correct_option": "$14$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q3",
+        "content": "Cada amigo de Humberto sumó el número del día y el número del mes de su cumpleaños, y a todos les dio 35. Todos los cumpleaños son diferentes. ¿Cuál es el número máximo de amigos que puede tener Humberto?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "$8$",
+            "$7$",
+            "$12$",
+            "$9$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q4",
+        "content": "Ana, Bere, Carmen, Daniel, Edgar y Francy tiraron un dado cada uno y todos obtuvieron números distintos. El número de Ana es el doble del de Bere y el triple del de Carmen. El número de Daniel es cuatro veces el de Edgar. ¿Qué número obtuvo Francy?",
+        "difficulty": 650,
+        "topic": "Lógica",
+        "options": [
+            "$5$",
+            "$3$",
+            "$1$",
+            "$4$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q5",
+        "content": "Mario dice que Norberto está mintiendo. Norberto dice que Gabriel está mintiendo. Gabriel dice que Norberto está mintiendo. José dice que Mario está mintiendo. ¿Cuántos de ellos están mintiendo?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "$2$",
+            "$4$",
+            "$3$",
+            "$1$"
+        ],
+        "correct_option": "$2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q6",
+        "content": "Tres dados normales se colocan uno sobre otro de modo que la suma de los puntos de cada par de caras en contacto es 5. Una de las caras visibles del dado de abajo (no la de encima ni la de debajo) muestra un solo punto. En un dado normal las caras opuestas suman 7. ¿Cuántos puntos muestra la cara superior del dado de arriba?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "$6$",
+            "$2$",
+            "$5$",
+            "$4$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q7",
+        "content": "En tres partidos, el equipo Tapitas de Caramanta anotó 3 goles y recibió 1. Ganó un partido, empató otro y perdió otro. ¿Cuál fue el resultado del partido que ganó?",
+        "difficulty": 750,
+        "topic": "Lógica",
+        "options": [
+            "3 a 1",
+            "2 a 1",
+            "3 a 0",
+            "2 a 0"
+        ],
+        "correct_option": "3 a 0",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q8",
+        "content": "En cuatro tarjetas están escritos los números 2, 5, 7 y 12, uno en cada tarjeta. Al respaldo de cada una hay una frase: «divisible por 7», «primo», «impar» y «mayor que 100». Ningún número cumple la frase escrita en el respaldo de su tarjeta. ¿Qué número está en la tarjeta con la frase «mayor que 100»?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "$2$",
+            "$12$",
+            "$7$",
+            "$5$"
+        ],
+        "correct_option": "$7$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q9",
+        "content": "César, Humberto y Gabriel corrieron una carrera. Al salir, César iba primero, Humberto segundo y Gabriel tercero. Durante la carrera, César y Humberto intercambiaron posiciones 9 veces; Humberto y Gabriel, 10 veces; y César y Gabriel, 11 veces. ¿En qué orden terminaron?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "Humberto, Gabriel, César",
+            "Gabriel, Humberto, César",
+            "César, Humberto, Gabriel",
+            "Humberto, César, Gabriel"
+        ],
+        "correct_option": "Humberto, Gabriel, César",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q10",
+        "content": "En un mes, tres de los martes cayeron en fechas pares. ¿Qué día de la semana fue el 21 de ese mes?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "Domingo",
+            "Martes",
+            "Jueves",
+            "Sábado"
+        ],
+        "correct_option": "Domingo",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q11",
+        "content": "Un cajero tiene varios fajos de billetes, cada uno por un total de \\$1 000 000. En cada fajo hay al menos un billete de \\$20 000 y al menos uno de \\$50 000, y no hay billetes de otro valor. Si no hay dos fajos con la misma cantidad de billetes de \\$20 000, ¿cuál es el máximo número de fajos que puede tener?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "$49$",
+            "$10$",
+            "$19$",
+            "$9$"
+        ],
+        "correct_option": "$9$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q12",
+        "content": "En un grupo de cinco amigos: Ana es más alta que Carla; Daniel es más bajo que Erika, pero más alto que Beatriz; Erika es más baja que Carla. ¿Quién es el más bajo de todos?",
+        "difficulty": 550,
+        "topic": "Lógica",
+        "options": [
+            "Erika",
+            "Carla",
+            "Daniel",
+            "Beatriz"
+        ],
+        "correct_option": "Beatriz",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q13",
+        "content": "Se forma un número de cinco dígitos usando una sola vez cada uno de los dígitos 1, 3, 5, 7 y 9, de modo que: el dígito de las unidades de mil es mayor que el de las centenas y mayor que el de las decenas de mil; el dígito de las unidades es mayor que el de las centenas; y el dígito de las decenas es mayor que el de las unidades. ¿Cuántos números cumplen esto?",
+        "difficulty": 1000,
+        "topic": "Lógica",
+        "options": [
+            "$12$",
+            "$9$",
+            "$16$",
+            "$6$"
+        ],
+        "correct_option": "$9$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q14",
+        "content": "Un examen tiene 50 preguntas de selección múltiple. Por cada respuesta correcta se suman 4 puntos, por cada incorrecta se resta 1 y las no contestadas valen 0. Jota respondió 45 preguntas y obtuvo 135 puntos. ¿Cuántas preguntas respondió incorrectamente?",
+        "difficulty": 700,
+        "topic": "Lógica",
+        "options": [
+            "$36$",
+            "$10$",
+            "$5$",
+            "$9$"
+        ],
+        "correct_option": "$9$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q15",
+        "content": "Un tren tiene doce vagones y cada vagón tiene el mismo número de compartimientos, numerados en orden desde la locomotora. Luis viaja en el tercer vagón, en el compartimiento número 18. Juanita viaja en el séptimo vagón, en el compartimiento número 50. ¿Cuántos compartimientos tiene cada vagón?",
+        "difficulty": 900,
+        "topic": "Lógica",
+        "options": [
+            "$8$",
+            "$6$",
+            "$7$",
+            "$9$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q16",
+        "content": "Dos gatos, Tony y Puchis, atraparon 42 ratones en tres días. Cada día Tony atrapa el doble de los que atrapó el día anterior, y Puchis atrapa dos más que el día anterior. Al final, los dos atraparon la misma cantidad en los tres días. ¿Cuántos ratones atraparon entre los dos el primer día?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "$6$",
+            "$5$",
+            "$3$",
+            "$8$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q17",
+        "content": "Un joven siempre dice la verdad los jueves y viernes, siempre miente los martes, y los demás días puede mentir o decir la verdad. Durante siete días seguidos se le pregunta su nombre; los primeros seis días responde, en orden: Juan, Roberto, Juan, Roberto, Pedro, Roberto. ¿Qué respondió el séptimo día?",
+        "difficulty": 1050,
+        "topic": "Lógica",
+        "options": [
+            "No se puede saber",
+            "Roberto",
+            "Pedro",
+            "Juan"
+        ],
+        "correct_option": "Juan",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q18",
+        "content": "Tres amigos viven en la misma calle: uno es médico, otro ingeniero y otro abogado. Sus apellidos son Rodríguez, Acevedo y Mendoza. El médico no tiene hermanos ni hermanas y es el más joven de los tres. Mendoza es mayor que el ingeniero y está casado con la hermana de Rodríguez. ¿Cuáles son los apellidos del médico, el ingeniero y el abogado, en ese orden?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "Mendoza, Rodríguez, Acevedo",
+            "Acevedo, Mendoza, Rodríguez",
+            "Acevedo, Rodríguez, Mendoza",
+            "Rodríguez, Acevedo, Mendoza"
+        ],
+        "correct_option": "Acevedo, Rodríguez, Mendoza",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q19",
+        "content": "Hay siete cartas con los números del 1 al 7, uno en cada carta. Una persona toma 3 cartas, otra toma 2 y sobran 2. La primera le dice a la segunda: «Estoy seguro de que la suma de los números de tus cartas es par». ¿Cuál es la suma de los números de las cartas de la primera persona?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "$9$",
+            "$16$",
+            "$15$",
+            "$12$"
+        ],
+        "correct_option": "$12$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q20",
+        "content": "Laura y Gabriel van a caminar al cerro Tusa. Al comenzar leen un letrero que dice que su destino está a 2 horas y 55 minutos caminando. Empiezan a las 12:00 del mediodía. A la 1:00 p. m. se sientan a descansar y leen otro letrero que dice que su destino está a 1 hora y 15 minutos. Después de su único descanso, de un cuarto de hora, siguen caminando a la misma velocidad de antes. ¿A qué hora llegan?",
+        "difficulty": 900,
+        "topic": "Lógica",
+        "options": [
+            "1:45 p. m.",
+            "2:15 p. m.",
+            "2:30 p. m.",
+            "2:00 p. m."
+        ],
+        "correct_option": "2:00 p. m.",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q21",
+        "content": "Los pulpos del Rey del Mar tienen 6, 7 u 8 patas. Los de 7 patas siempre mienten y los de 6 u 8 patas siempre dicen la verdad. Un día se encontraron cuatro pulpos. El azul dijo: «Entre todos tenemos 28 patas». El verde: «Entre todos tenemos 27 patas». El amarillo: «Entre todos tenemos 26 patas». El rojo: «Entre todos tenemos 25 patas». ¿De qué color es el pulpo que dijo la verdad?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "Azul",
+            "Verde",
+            "Rojo",
+            "Amarillo"
+        ],
+        "correct_option": "Verde",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Logica_T2015Log_Q22",
+        "content": "Andrés, Beatriz, Carlos y Delio se conocieron en un concierto en Envigado. Vienen de pueblos distintos: Girardota, Barbosa, Caldas y Guarne. Andrés y la persona de Guarne llegaron temprano el día del concierto, y ninguno de los dos ha estado nunca en Girardota ni en Caldas. Carlos no es de Guarne, pero llegó al mismo tiempo que la persona de Girardota. Delio y la persona de Girardota disfrutaron mucho el concierto. ¿De qué pueblo es Delio?",
+        "difficulty": 900,
+        "topic": "Lógica",
+        "options": [
+            "Girardota",
+            "Barbosa",
+            "Guarne",
+            "Caldas"
+        ],
+        "correct_option": "Guarne",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
     }
 ]

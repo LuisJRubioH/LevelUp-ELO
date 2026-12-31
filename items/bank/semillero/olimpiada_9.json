@@ -499,6 +499,924 @@
         ]
     },
     {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q1",
+        "content": "¿Cuál es el residuo que deja $x^{101} - 101$ cuando se divide por $x + 1$?",
+        "difficulty": 900,
+        "topic": "Polinomios",
+        "options": [
+            "$102$",
+            "$0$",
+            "$-102$",
+            "$-100$"
+        ],
+        "correct_option": "$-102$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q2",
+        "content": "La ecuación $x^2 - 4x + 1 = 0$ tiene dos raíces. ¿Cuál es la suma de las raíces?",
+        "difficulty": 550,
+        "topic": "Polinomios",
+        "options": [
+            "$4$",
+            "$-4$",
+            "$1$",
+            "$2$"
+        ],
+        "correct_option": "$4$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q3",
+        "content": "Las dos raíces de $(x + m)^2 + 2x = 0$ son iguales. ¿Cuál es el valor de $m$?",
+        "difficulty": 900,
+        "topic": "Polinomios",
+        "options": [
+            "$-\\frac{1}{2}$",
+            "$-1$",
+            "$0$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$-\\frac{1}{2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q4",
+        "content": "Si $b$ y $c$ son constantes y $(x + 2)(x + b) = x^2 + cx + 6$ para todo $x$, ¿cuál es el valor de $c$?",
+        "difficulty": 650,
+        "topic": "Polinomios",
+        "options": [
+            "$6$",
+            "$3$",
+            "$5$",
+            "$8$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q5",
+        "content": "Sean $f(x) = x^6 + 7x^3 - 8$ y $g(x) = (x^2 + x - 2)(x^2 + x + 1)$. Si $h(x)$ es un polinomio tal que $f(x) = g(x)\\,h(x)$, ¿cuál es el valor de $h(1)$?",
+        "difficulty": 950,
+        "topic": "Polinomios",
+        "options": [
+            "$7$",
+            "$4$",
+            "$1$",
+            "$3$"
+        ],
+        "correct_option": "$3$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q6",
+        "content": "Si $a$ y $b$ son enteros tales que $x^2 - x - 1$ es un factor de $ax^3 + bx + 1$, ¿cuál es el valor de $b$?",
+        "difficulty": 1050,
+        "topic": "Polinomios",
+        "options": [
+            "$2$",
+            "$1$",
+            "$-2$",
+            "$-1$"
+        ],
+        "correct_option": "$2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q7",
+        "content": "$P(x)$ es un polinomio lineal tal que $P(6) - P(2) = 12$. ¿Cuál es el valor de $P(12) - P(2)$?",
+        "difficulty": 700,
+        "topic": "Polinomios",
+        "options": [
+            "$24$",
+            "$18$",
+            "$30$",
+            "$36$"
+        ],
+        "correct_option": "$30$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q8",
+        "content": "Cuando el polinomio $P(x)$ se divide por $x - 19$ el residuo es $99$, y cuando se divide por $x - 99$ el residuo es $19$. ¿Cuál es el residuo cuando $P(x)$ se divide por $(x - 19)(x - 99)$?",
+        "difficulty": 1050,
+        "topic": "Polinomios",
+        "options": [
+            "$-x + 80$",
+            "$-x + 118$",
+            "$x + 118$",
+            "$x + 80$"
+        ],
+        "correct_option": "$-x + 118$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q9",
+        "content": "Sea $P(x)$ un polinomio con coeficientes enteros. El residuo cuando $P(x)$ se divide por $x - 3$ es $22$, y el residuo cuando se divide por $x - 22$ es $3$. Si $r(x)$ es el residuo cuando $P(x)$ se divide por $(x - 3)(x - 22)$, ¿cuál es el valor de $r(2015)$?",
+        "difficulty": 1100,
+        "topic": "Polinomios",
+        "options": [
+            "$2040$",
+            "$-2015$",
+            "$-1990$",
+            "$1990$"
+        ],
+        "correct_option": "$-1990$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q10",
+        "content": "Las raíces $r_1$ y $r_2$ de la ecuación $x^2 + px + q = 0$ satisfacen $r_1 - 2r_2 = 2$ y $2r_1 - 3r_2 = 5$. ¿Cuál es el valor de $p$?",
+        "difficulty": 850,
+        "topic": "Polinomios",
+        "options": [
+            "$-4$",
+            "$4$",
+            "$5$",
+            "$-5$"
+        ],
+        "correct_option": "$-5$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q11",
+        "content": "$P(x)$ es un polinomio de grado dos cuyas raíces son $-2$ y $4$. Además, $P(0) = 24$. ¿Cuál es el coeficiente de $x$ en $P(x)$?",
+        "difficulty": 800,
+        "topic": "Polinomios",
+        "options": [
+            "$-2$",
+            "$-6$",
+            "$6$",
+            "$24$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q12",
+        "content": "Las dos raíces de la ecuación cuadrática $x^2 - 33x + c = 0$ son números primos. ¿Cuál es el valor de $c$?",
+        "difficulty": 850,
+        "topic": "Polinomios",
+        "options": [
+            "$62$",
+            "$64$",
+            "$31$",
+            "$60$"
+        ],
+        "correct_option": "$62$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q13",
+        "content": "Las dos raíces de la ecuación cuadrática $x^2 - 85x + c = 0$ son números primos. ¿Cuál es el valor de $c$?",
+        "difficulty": 850,
+        "topic": "Polinomios",
+        "options": [
+            "$166$",
+            "$170$",
+            "$164$",
+            "$83$"
+        ],
+        "correct_option": "$166$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q14",
+        "content": "Si $P\\left(\\frac{x}{3}\\right) = x^2 + x + 1$, ¿cuál es la suma de todos los valores de $x$ para los cuales $P(3x) = 7$?",
+        "difficulty": 1000,
+        "topic": "Polinomios",
+        "options": [
+            "$-\\frac{1}{3}$",
+            "$\\frac{1}{9}$",
+            "$-\\frac{1}{9}$",
+            "$-1$"
+        ],
+        "correct_option": "$-\\frac{1}{9}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q15",
+        "content": "Si $a$, $b$, $c$, $d$ y $e$ son las raíces distintas de la ecuación $3x^5 + 8x^4 + 3x^2 - 4x + 1 = 0$, ¿cuál es el valor de $(1 - a)(1 - b)(1 - c)(1 - d)(1 - e)$?",
+        "difficulty": 1150,
+        "topic": "Polinomios",
+        "options": [
+            "$\\frac{11}{3}$",
+            "$11$",
+            "$-\\frac{11}{3}$",
+            "$\\frac{1}{3}$"
+        ],
+        "correct_option": "$\\frac{11}{3}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q16",
+        "content": "Las ecuaciones cuadráticas $2011x^2 + 2012x + 1 = 0$ y $x^2 + 2012x + 2011 = 0$ tienen una raíz en común. ¿Cuál es el producto de las raíces que no son comunes?",
+        "difficulty": 1000,
+        "topic": "Polinomios",
+        "options": [
+            "$2011$",
+            "$\\frac{1}{2011}$",
+            "$-2011$",
+            "$1$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q17",
+        "content": "Si $x^2 - 2x - 3$ es un factor de $x^4 + px^2 + q$, ¿cuál es el valor de $p$?",
+        "difficulty": 1000,
+        "topic": "Polinomios",
+        "options": [
+            "$-9$",
+            "$-8$",
+            "$-10$",
+            "$10$"
+        ],
+        "correct_option": "$-10$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q18",
+        "content": "Sean $p$ y $q$ las raíces de $x^2 - 6x + 2 = 0$. ¿Cuál es el valor de $\\frac{1}{p} + \\frac{1}{q}$?",
+        "difficulty": 650,
+        "topic": "Polinomios",
+        "options": [
+            "$\\frac{1}{3}$",
+            "$6$",
+            "$2$",
+            "$3$"
+        ],
+        "correct_option": "$3$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q19",
+        "content": "Un polinomio mónico $P(x)$ de grado cuatro cumple $P(1) = 10$, $P(2) = 20$ y $P(3) = 30$. ¿Cuál es el valor de $P(12) + P(-8)$?",
+        "difficulty": 1300,
+        "topic": "Polinomios",
+        "options": [
+            "$20000$",
+            "$19840$",
+            "$9920$",
+            "$19800$"
+        ],
+        "correct_option": "$19840$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Pol_Q20",
+        "content": "Sean $x_1$ y $x_2$ las raíces de $x^2 - x - 2014 = 0$, con $x_1 < x_2$, y sean $x_3$ y $x_4$ las raíces de $x^2 - 2x - 2014 = 0$, con $x_3 < x_4$. ¿Cuál es el valor de $(x_4 - x_2) + (x_3 - x_1)$?",
+        "difficulty": 950,
+        "topic": "Polinomios",
+        "options": [
+            "$2$",
+            "$0$",
+            "$-1$",
+            "$1$"
+        ],
+        "correct_option": "$1$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Operatoria de Polinomios]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q1",
+        "content": "Si $h(x) = 3x^2 - 2bx - 5$ y $h(-2) = 7$, ¿cuál es el valor de $b$?",
+        "difficulty": 600,
+        "topic": "Funciones",
+        "options": [
+            "$1$",
+            "$-1$",
+            "$0$",
+            "$3$"
+        ],
+        "correct_option": "$0$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q2",
+        "content": "Sea $f(x) = ax^2 - \\sqrt{2}$ para algún número positivo $a$. Si $f\\left(f(\\sqrt{2})\\right) = -\\sqrt{2}$, ¿cuál es el valor de $a$?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{\\sqrt{2}}{2}$",
+            "$\\sqrt{2}$",
+            "$2$"
+        ],
+        "correct_option": "$\\frac{\\sqrt{2}}{2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q3",
+        "content": "Sea $f$ un polinomio tal que $f(x^2 + 1) = x^4 + 5x^2 + 3$ para todo número real $x$. ¿Cuál es $f(x^2 - 1)$?",
+        "difficulty": 1050,
+        "topic": "Funciones",
+        "options": [
+            "$x^4 + 5x^2 - 3$",
+            "$x^4 + 3x^2 - 1$",
+            "$x^4 - x^2 + 3$",
+            "$x^4 + x^2 - 3$"
+        ],
+        "correct_option": "$x^4 + x^2 - 3$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q4",
+        "content": "Si $f(2x) = \\frac{2}{2 + x}$ para todo $x > 0$, ¿cuál es el valor de $2f(x)$?",
+        "difficulty": 950,
+        "topic": "Funciones",
+        "options": [
+            "$\\frac{8}{4 + x}$",
+            "$\\frac{4}{2 + x}$",
+            "$\\frac{4}{4 + x}$",
+            "$\\frac{2}{1 + x}$"
+        ],
+        "correct_option": "$\\frac{8}{4 + x}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q5",
+        "content": "Sea $f(n)$ el número de veces que aparece el dígito 1 cuando se escriben los números desde 1 hasta $n$. Por ejemplo, $f(8) = 1$, $f(9) = 1$, $f(10) = 2$, $f(11) = 4$ y $f(12) = 5$. ¿Cuál es el valor de $f(321)$?",
+        "difficulty": 1100,
+        "topic": "Funciones",
+        "options": [
+            "$172$",
+            "$173$",
+            "$163$",
+            "$153$"
+        ],
+        "correct_option": "$173$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q6",
+        "content": "Si $f(x) = ax^4 - bx^2 + x + 5$ y $f(-3) = 2$, ¿cuál es el valor de $f(3)$?",
+        "difficulty": 850,
+        "topic": "Funciones",
+        "options": [
+            "$-2$",
+            "$2$",
+            "$5$",
+            "$8$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q7",
+        "content": "Una función lineal $f$ cumple $f(1) = 3$ y $f(f(1)) = 7$. ¿Cuál es el valor de $f(f(5))$?",
+        "difficulty": 750,
+        "topic": "Funciones",
+        "options": [
+            "$15$",
+            "$23$",
+            "$11$",
+            "$21$"
+        ],
+        "correct_option": "$23$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q8",
+        "content": "Para todos los números positivos $a$ y $b$, una función $f$ cumple $f(ab) = f(a) + f(b)$. Si $f(5) = x$ y $f(7) = y$, ¿cuál es el valor de $f(245)$?",
+        "difficulty": 850,
+        "topic": "Funciones",
+        "options": [
+            "$xy^2$",
+            "$x + 2y$",
+            "$2x + y$",
+            "$x + y$"
+        ],
+        "correct_option": "$x + 2y$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q9",
+        "content": "Sea $f$ una función definida sobre los números enteros que cumple: $f(0) \\neq 0$, $f(1) = 3$ y $f(x)\\,f(y) = f(x + y) + f(x - y)$ para todos los enteros $x$ y $y$. ¿Cuál es el valor de $f(7)$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "options": [
+            "$2187$",
+            "$729$",
+            "$843$",
+            "$322$"
+        ],
+        "correct_option": "$843$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q10",
+        "content": "Sea $f(x) = \\log\\left(\\frac{1 + x}{1 - x}\\right)$ para $-1 < x < 1$. ¿A qué es igual $f\\left(\\frac{3x + x^3}{1 + 3x^2}\\right)$ en términos de $f(x)$?",
+        "difficulty": 1250,
+        "topic": "Funciones",
+        "options": [
+            "$f(x)^3$",
+            "$\\frac{f(x)}{3}$",
+            "$3f(x)$",
+            "$-f(x)$"
+        ],
+        "correct_option": "$3f(x)$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q11",
+        "content": "Una función $f$ cumple $f(m + 1) = m(-1)^m - 2f(m)$ para todo entero positivo $m$, y además $f(1) = f(10)$. ¿Cuál es el valor de $f(1) + f(2) + \\cdots + f(9)$?",
+        "difficulty": 1250,
+        "topic": "Funciones",
+        "options": [
+            "$-5$",
+            "$-\\frac{5}{2}$",
+            "$-\\frac{5}{3}$",
+            "$\\frac{5}{3}$"
+        ],
+        "correct_option": "$-\\frac{5}{3}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q12",
+        "content": "Si $f(x) = 2^x$, ¿para qué valor de $n$ se cumple $f^n(2) = 4^8$? (Aquí $f^n(x)$ significa aplicar $f$ $n$ veces: $f(f(\\cdots f(x)))$.)",
+        "difficulty": 900,
+        "topic": "Funciones",
+        "options": [
+            "$3$",
+            "$8$",
+            "$4$",
+            "$16$"
+        ],
+        "correct_option": "$3$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q13",
+        "content": "Una función $f$ está dada por la tabla: $f(1) = 2$, $f(2) = 4$, $f(3) = 1$, $f(4) = 5$, $f(5) = 3$. Si $x_0 = 2$ y $x_{n+1} = f(x_n)$, ¿cuál es el valor de $x_{2015}$?",
+        "difficulty": 850,
+        "topic": "Funciones",
+        "options": [
+            "$2$",
+            "$5$",
+            "$4$",
+            "$3$"
+        ],
+        "correct_option": "$2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q14",
+        "content": "Una función cumple, para cada entero $n$, $f(n + 1) = \\frac{f(n)}{1 + a\\,f(n)}$, donde $a$ es un número real. Si $f(1) = 1$ y $f(11) = \\frac{1}{2011}$, ¿cuál es el valor de $a$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "options": [
+            "$200$",
+            "$2010$",
+            "$\\frac{2010}{11}$",
+            "$201$"
+        ],
+        "correct_option": "$201$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q15",
+        "content": "Sea $g$ una función tal que $3g(x) + 2g(1 - x) = 9 + 2x$ para todo $x$. ¿Cuál es el valor de $g(2)$?",
+        "difficulty": 950,
+        "topic": "Funciones",
+        "options": [
+            "$3$",
+            "$7$",
+            "$\\frac{13}{3}$",
+            "$5$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q16",
+        "content": "Una función $f$ cumple $f(29 + x) = f(29 - x)$ para todo número real $x$. Si la ecuación $f(x) = 0$ tiene exactamente tres soluciones distintas $a$, $b$ y $c$, ¿cuál es el valor de $a + b + c$?",
+        "difficulty": 1050,
+        "topic": "Funciones",
+        "options": [
+            "$29$",
+            "$87$",
+            "$58$",
+            "$0$"
+        ],
+        "correct_option": "$87$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q17",
+        "content": "Una función $f$ cumple $f(1 + x) = f(1 - x)$ para todo número real $x$. Si la ecuación $f(x) = 0$ tiene exactamente cuatro raíces distintas, ¿cuál es la suma de esas raíces?",
+        "difficulty": 1000,
+        "topic": "Funciones",
+        "options": [
+            "$0$",
+            "$1$",
+            "$4$",
+            "$2$"
+        ],
+        "correct_option": "$4$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q18",
+        "content": "Sea $f(x) = \\frac{1}{1 - x}$, y sea $f^{k+1}(x) = f\\left(f^k(x)\\right)$, con $f^1(x) = f(x)$. ¿Cuál es el valor de $f^{2015}(2015)$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "options": [
+            "$2015$",
+            "$-\\frac{1}{2014}$",
+            "$\\frac{2014}{2015}$",
+            "$\\frac{2015}{2014}$"
+        ],
+        "correct_option": "$\\frac{2014}{2015}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q19",
+        "content": "Sea $f$ una función de los enteros no negativos en los reales positivos tal que $f(x + y) = f(x)\\,f(y)$ para todos los enteros no negativos $x$ y $y$. Si $f(19) = 524288k$, ¿cuánto vale $f(4)$ en términos de $k$?",
+        "difficulty": 1150,
+        "topic": "Funciones",
+        "options": [
+            "$16k$",
+            "$16k^{4/19}$",
+            "$16k^{19/4}$",
+            "$4k^{4/19}$"
+        ],
+        "correct_option": "$16k^{4/19}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q20",
+        "content": "Sea $f(x) = x^2 - 2$ y sea $f^n$ la función $f$ aplicada $n$ veces. ¿Cuál es el residuo de dividir $f^{24}(18)$ por $89$?",
+        "difficulty": 1350,
+        "topic": "Funciones",
+        "options": [
+            "$0$",
+            "$47$",
+            "$18$",
+            "$2$"
+        ],
+        "correct_option": "$47$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Fun_Q21",
+        "content": "En un arreglo triangular de números, los lados tienen los números $0, 1, 2, 3, \\dots$ y cada número del interior es la suma de los dos números adyacentes de la fila anterior (como en el triángulo de Pascal). Las filas 1 a 6 son: $0$; $1\\ 1$; $2\\ 2\\ 2$; $3\\ 4\\ 4\\ 3$; $4\\ 7\\ 8\\ 7\\ 4$; $5\\ 11\\ 15\\ 15\\ 11\\ 5$. Sea $f(n)$ la suma de los números de la fila $n$. ¿Cuál es el residuo de dividir $f(100)$ por $100$?",
+        "difficulty": 1200,
+        "topic": "Funciones",
+        "options": [
+            "$98$",
+            "$74$",
+            "$0$",
+            "$76$"
+        ],
+        "correct_option": "$74$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Funciones]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q5",
+        "content": "En 2013 Santiago descargó 200 canciones. En 2014 descargó 360 canciones, y cada canción le costó 32 centavos menos que en 2013. Si pagó lo mismo en los dos años, ¿cuánto cuesta descargar 480 canciones al precio de 2014?",
+        "difficulty": 850,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "\\$240",
+            "\\$192",
+            "\\$345,60",
+            "\\$153,60"
+        ],
+        "correct_option": "\\$192",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q6",
+        "content": "Juan tiene 33 años y sus dos hijos tienen 10 y 11 años. ¿Dentro de cuántos años la suma de las edades de los hijos será igual a la edad de Juan?",
+        "difficulty": 550,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "$12$",
+            "$6$",
+            "$11$",
+            "$22$"
+        ],
+        "correct_option": "$12$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q7",
+        "content": "Una caja con 30 bolitas pesa 650 gramos. Con 10 bolitas más, la caja pesa 800 gramos. ¿Cuánto pesa la caja vacía?",
+        "difficulty": 550,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "350 g",
+            "200 g",
+            "250 g",
+            "150 g"
+        ],
+        "correct_option": "200 g",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q8",
+        "content": "Nancy recogió 17 flores, cada una de 3 o de 4 pétalos. Si en total hay 57 pétalos, ¿cuántas flores de 4 pétalos recogió?",
+        "difficulty": 600,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "$7$",
+            "$11$",
+            "$5$",
+            "$6$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q9",
+        "content": "En una caja hay 20 lápices: azules, rojos y verdes. Hay 6 veces más azules que verdes, y hay menos rojos que azules. ¿Cuántos lápices rojos hay?",
+        "difficulty": 700,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "$12$",
+            "$6$",
+            "$2$",
+            "$13$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q10",
+        "content": "En una competencia de matemáticas participaron 30 niños y 20 niñas. Recibieron certificado el 10 % de los niños y el 20 % de las niñas. ¿Qué porcentaje de todos los participantes recibió certificado?",
+        "difficulty": 650,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "15 %",
+            "30 %",
+            "14 %",
+            "12 %"
+        ],
+        "correct_option": "14 %",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q11",
+        "content": "Juan y Pedro hacen la misma ruta. Juan trota la primera mitad a 6 km/h y corre el resto a 12 km/h, y tarda $x$ horas. Pedro camina la tercera parte de la ruta a 5 km/h y corre el resto a 15 km/h, y tarda $y$ horas. ¿A qué es igual $\\frac{x}{y}$?",
+        "difficulty": 950,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "$\\frac{8}{9}$",
+            "$\\frac{4}{3}$",
+            "$\\frac{9}{8}$",
+            "$1$"
+        ],
+        "correct_option": "$\\frac{9}{8}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q18",
+        "content": "En una fábrica, Juan arma 3 calculadoras en el mismo tiempo en que Gabriel arma 2, y Luis arma 3 en el tiempo en que Gabriel arma 1. ¿Cuántas calculadoras arman entre los tres en el tiempo en que Juan arma 9?",
+        "difficulty": 750,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "$33$",
+            "$18$",
+            "$24$",
+            "$27$"
+        ],
+        "correct_option": "$33$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q19",
+        "content": "En un club hay 60 hombres más que mujeres. En una asamblea con todos los socios, votaron a favor 298: el 50 % de las mujeres y el 30 % de los hombres. ¿Cuántos socios hombres hay en el club?",
+        "difficulty": 850,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "$410$",
+            "$350$",
+            "$298$",
+            "$470$"
+        ],
+        "correct_option": "$410$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Algebra_T2015Alg_Q20",
+        "content": "Se reparten \\$12 000 000 en dos cuentas de ahorro: en el banco A la tasa de interés anual es 11 % y en el banco B es 8,5 %. Si al final del año los intereses fueron \\$1 257 500, ¿cuánto dinero se depositó en el banco A?",
+        "difficulty": 950,
+        "topic": "Álgebra aplicada",
+        "options": [
+            "\\$6 000 000",
+            "\\$9 500 000",
+            "\\$7 000 000",
+            "\\$2 500 000"
+        ],
+        "correct_option": "\\$9 500 000",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Resolución de Problemas Aplicados]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
         "id": "OLI9-Noveno_Aritmetica_2012_F1_Q2",
         "content": "De las siguientes secuencias la única que está ordenada de menor a mayor es:",
         "difficulty": 750,
@@ -713,6 +1631,150 @@
         ]
     },
     {
+        "id": "OLI9-Noveno_Aritmetica_T2015Ari_Q5",
+        "content": "Un número primo $p$ se llama superprimo si $2p - 1$ también es primo. ¿Cuántos superprimos hay entre 1 y 100?",
+        "difficulty": 850,
+        "topic": "Números primos",
+        "options": [
+            "$7$",
+            "$6$",
+            "$8$",
+            "$10$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_T2015Ari_Q6",
+        "content": "¿Cuántos números primos de dos dígitos tienen sus dos dígitos primos?",
+        "difficulty": 650,
+        "topic": "Números primos",
+        "options": [
+            "$6$",
+            "$3$",
+            "$4$",
+            "$5$"
+        ],
+        "correct_option": "$4$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_T2015Ari_Q7",
+        "content": "Si $m$ y $n$ son enteros positivos, ¿cuántos pares ordenados $(m, n)$ con $m \\leq n$ cumplen que $(m + n)^2 + 2(m + n) - 35$ es un número primo?",
+        "difficulty": 1050,
+        "topic": "Números primos",
+        "options": [
+            "$5$",
+            "$6$",
+            "$1$",
+            "$3$"
+        ],
+        "correct_option": "$3$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_T2015Ari_Q30",
+        "content": "Si $ab = 1200$, donde $a$ es un entero y $b$ es un entero impar, ¿cuál es el mayor valor posible de $b$?",
+        "difficulty": 750,
+        "topic": "Divisores",
+        "options": [
+            "$75$",
+            "$25$",
+            "$15$",
+            "$1200$"
+        ],
+        "correct_option": "$75$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_T2015Ari_Q31",
+        "content": "Si $r$, $s$ y $t$ son tres enteros positivos distintos tales que $rst = 48$, ¿cuál es el menor valor posible de $r + s + t$?",
+        "difficulty": 800,
+        "topic": "Divisores",
+        "options": [
+            "$13$",
+            "$12$",
+            "$15$",
+            "$11$"
+        ],
+        "correct_option": "$12$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_T2015Ari_Q32",
+        "content": "Si $x$ y $y$ son enteros positivos con $x > y$ y $x + xy = 391$, ¿cuál es el valor de $x + y$?",
+        "difficulty": 850,
+        "topic": "Divisores",
+        "options": [
+            "$40$",
+            "$39$",
+            "$392$",
+            "$41$"
+        ],
+        "correct_option": "$39$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_T2015Ari_Q33",
+        "content": "El número $n$ es tal que la ecuación $2a + 3b = 4n$ tiene 20 soluciones con $a$ y $b$ enteros positivos. ¿En cuántas de esas soluciones $b$ es un número par?",
+        "difficulty": 1000,
+        "topic": "Ecuaciones con enteros",
+        "options": [
+            "$10$",
+            "$20$",
+            "$0$",
+            "$9$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Aritmetica_T2015Ari_Q34",
+        "content": "El mínimo común múltiplo de $A$ y $B$ es $1575$, y la razón $\\frac{A}{B}$ es $3 : 7$. ¿Cuál es su máximo común divisor?",
+        "difficulty": 800,
+        "topic": "MCD y MCM",
+        "options": [
+            "$105$",
+            "$225$",
+            "$25$",
+            "$75$"
+        ],
+        "correct_option": "$75$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Teoría de Números]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
         "id": "OLI9-ccs_9_01",
         "content": "Se tienen los dígitos 0, 1, 2, 3, 4 y 5 y se forman números de tres dígitos (cada dígito se usa una sola vez). ¿Cuántos de estos números son mayores que 240?",
         "difficulty": 1200,
@@ -876,6 +1938,780 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q1",
+        "content": "¿Cuántas permutaciones de las letras de la palabra MATH existen?",
+        "difficulty": 500,
+        "topic": "Permutaciones",
+        "options": [
+            "$4$",
+            "$24$",
+            "$16$",
+            "$12$"
+        ],
+        "correct_option": "$24$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q2",
+        "content": "¿Cuántas permutaciones de las letras de la palabra RETICULO existen?",
+        "difficulty": 600,
+        "topic": "Permutaciones",
+        "options": [
+            "$20\\,160$",
+            "$5040$",
+            "$64$",
+            "$40\\,320$"
+        ],
+        "correct_option": "$40\\,320$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q3a",
+        "content": "En un estante hay 5 libros de alemán, 7 de español y 8 de inglés, todos diferentes. ¿De cuántas formas se pueden poner los libros en el estante?",
+        "difficulty": 600,
+        "topic": "Permutaciones",
+        "options": [
+            "$5! \\cdot 7! \\cdot 8!$",
+            "$\\frac{20!}{5! \\cdot 7! \\cdot 8!}$",
+            "$20!$",
+            "$3! \\cdot 5! \\cdot 7! \\cdot 8!$"
+        ],
+        "correct_option": "$20!$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q3b",
+        "content": "En un estante hay 5 libros de alemán, 7 de español y 8 de inglés, todos diferentes. ¿De cuántas formas se pueden poner en el estante si los libros de cada idioma deben quedar juntos?",
+        "difficulty": 850,
+        "topic": "Permutaciones",
+        "options": [
+            "$20!$",
+            "$3 \\cdot 5! \\cdot 7! \\cdot 8!$",
+            "$5! \\cdot 7! \\cdot 8!$",
+            "$3! \\cdot 5! \\cdot 7! \\cdot 8!$"
+        ],
+        "correct_option": "$3! \\cdot 5! \\cdot 7! \\cdot 8!$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q3c",
+        "content": "En un estante hay 5 libros de alemán, 7 de español y 8 de inglés, todos diferentes. ¿De cuántas formas se pueden poner en el estante si los 5 libros de alemán deben quedar juntos?",
+        "difficulty": 850,
+        "topic": "Permutaciones",
+        "options": [
+            "$16!$",
+            "$15! \\cdot 5!$",
+            "$16! \\cdot 5!$",
+            "$20! - 5!$"
+        ],
+        "correct_option": "$16! \\cdot 5!$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q4",
+        "content": "¿Cuántos números de cinco cifras están formados solo por los dígitos 3 y 4?",
+        "difficulty": 600,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$10$",
+            "$32$",
+            "$64$",
+            "$25$"
+        ],
+        "correct_option": "$32$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q5",
+        "content": "¿Cuántos números de tres cifras se pueden formar con los dígitos del conjunto $\\{1, 3, 5, 7, 8, 9\\}$, si los dígitos se pueden repetir?",
+        "difficulty": 650,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$729$",
+            "$120$",
+            "$18$",
+            "$216$"
+        ],
+        "correct_option": "$216$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q6",
+        "content": "Se tienen las diez fichas con los dígitos $1, 1, 1, 3, 4, 5, 5, 6, 7, 7$. ¿Cuántos números pares de seis dígitos se pueden formar usando seis de estas fichas?",
+        "difficulty": 1250,
+        "topic": "Conteo con restricciones",
+        "options": [
+            "$1260$",
+            "$2500$",
+            "$3000$",
+            "$5040$"
+        ],
+        "correct_option": "$2500$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q7",
+        "content": "¿De cuántas formas se pueden sentar tres señores y dos señoras en cinco sillas?",
+        "difficulty": 550,
+        "topic": "Permutaciones",
+        "options": [
+            "$25$",
+            "$12$",
+            "$120$",
+            "$60$"
+        ],
+        "correct_option": "$120$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q8a",
+        "content": "Paco, Ramón, Francisco y Gabriel van a acampar. Tienen dos casetas distintas, una roja y una azul, y en cada caseta duermen dos niños. ¿De cuántas formas diferentes se pueden acomodar?",
+        "difficulty": 700,
+        "topic": "Combinaciones",
+        "options": [
+            "$6$",
+            "$12$",
+            "$24$",
+            "$3$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q8b",
+        "content": "¿Cuántas cédulas diferentes de 10 dígitos se pueden hacer, si cualquier dígito (también el 0) puede ir en cualquier posición?",
+        "difficulty": 600,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$10^{9}$",
+            "$10^{10}$",
+            "$9 \\cdot 10^9$",
+            "$10!$"
+        ],
+        "correct_option": "$10^{10}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q9",
+        "content": "Una placa de carro tiene tres letras seguidas de tres números. Si se usan las 26 letras del alfabeto, ¿cuántas placas se pueden hacer?",
+        "difficulty": 600,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$15\\,600\\,000$",
+            "$11\\,232\\,000$",
+            "$17\\,576\\,000$",
+            "$1\\,757\\,600$"
+        ],
+        "correct_option": "$17\\,576\\,000$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q10",
+        "content": "¿De cuántas formas se pueden sentar tres señores y tres señoras en seis sillas puestas en fila, si dos señores no pueden quedar uno al lado del otro?",
+        "difficulty": 1000,
+        "topic": "Permutaciones con restricción",
+        "options": [
+            "$144$",
+            "$36$",
+            "$720$",
+            "$72$"
+        ],
+        "correct_option": "$144$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q11",
+        "content": "Un restaurante ofrece tres postres y seis entradas, además de cierta cantidad de platos principales. Una cena consiste en una entrada, un plato principal y un postre. ¿Cuál es la menor cantidad de platos principales que debe ofrecer para que un cliente pueda cenar algo distinto cada noche durante un año de 365 días?",
+        "difficulty": 800,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$18$",
+            "$41$",
+            "$21$",
+            "$20$"
+        ],
+        "correct_option": "$21$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q12",
+        "content": "Una araña tiene una media y un zapato para cada una de sus ocho patas. En cada pata la media debe ponerse antes que el zapato. ¿En cuántos órdenes distintos puede ponerse las medias y los zapatos?",
+        "difficulty": 1250,
+        "topic": "Permutaciones con restricción",
+        "options": [
+            "$\\frac{16!}{2^8}$",
+            "$16!$",
+            "$2^8 \\cdot 8!$",
+            "$8! \\cdot 8!$"
+        ],
+        "correct_option": "$\\frac{16!}{2^8}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q13",
+        "content": "¿De cuántas formas se pueden ordenar las letras de la palabra MEDELLIN?",
+        "difficulty": 800,
+        "topic": "Permutaciones con repetición",
+        "options": [
+            "$40\\,320$",
+            "$5040$",
+            "$10\\,080$",
+            "$20\\,160$"
+        ],
+        "correct_option": "$10\\,080$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q14",
+        "content": "¿De cuántas formas se pueden ordenar las letras de la palabra MATEMATICAS?",
+        "difficulty": 950,
+        "topic": "Permutaciones con repetición",
+        "options": [
+            "$831\\,600$",
+            "$1\\,663\\,200$",
+            "$3\\,326\\,400$",
+            "$39\\,916\\,800$"
+        ],
+        "correct_option": "$1\\,663\\,200$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q15",
+        "content": "¿De cuántas formas se puede escribir el número 9 como suma de tres enteros positivos, si el orden de los sumandos no importa (por ejemplo, $1 + 3 + 5$ y $5 + 1 + 3$ cuentan como la misma)?",
+        "difficulty": 800,
+        "topic": "Conteo de particiones",
+        "options": [
+            "$7$",
+            "$28$",
+            "$10$",
+            "$6$"
+        ],
+        "correct_option": "$7$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q16",
+        "content": "¿Cuántos números de tres cifras son múltiplos de 9?",
+        "difficulty": 700,
+        "topic": "Conteo posicional",
+        "options": [
+            "$111$",
+            "$90$",
+            "$99$",
+            "$100$"
+        ],
+        "correct_option": "$100$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q17",
+        "content": "En una fiesta, cada hombre baila con exactamente tres mujeres y cada mujer baila con exactamente dos hombres. Si fueron doce hombres, ¿cuántas mujeres fueron a la fiesta?",
+        "difficulty": 750,
+        "topic": "Conteo doble",
+        "options": [
+            "$24$",
+            "$8$",
+            "$36$",
+            "$18$"
+        ],
+        "correct_option": "$18$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q18",
+        "content": "En un salón hay 12 hombres y 15 mujeres. ¿De cuántas formas se puede escoger un grupo de tres estudiantes?",
+        "difficulty": 750,
+        "topic": "Combinaciones",
+        "options": [
+            "$17\\,550$",
+            "$2925$",
+            "$81$",
+            "$2700$"
+        ],
+        "correct_option": "$2925$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q19",
+        "content": "Gilberto quiere comprar cuatro donas y puede escoger entre tres tipos: fresa, chocolate y glaseada. ¿De cuántas formas puede hacer su selección? (Puede repetir tipos.)",
+        "difficulty": 900,
+        "topic": "Combinaciones con repetición",
+        "options": [
+            "$15$",
+            "$81$",
+            "$64$",
+            "$12$"
+        ],
+        "correct_option": "$15$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Con_Q20",
+        "content": "Juan va a la panadería a comprar 6 panes, y venden 9 estilos de pan. ¿De cuántas maneras puede escoger sus seis panes, si puede repetir estilos?",
+        "difficulty": 1050,
+        "topic": "Combinaciones con repetición",
+        "options": [
+            "$84$",
+            "$3003$",
+            "$531\\,441$",
+            "$5005$"
+        ],
+        "correct_option": "$3003$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q1",
+        "content": "En un grupo de 10 hombres y 7 mujeres, ¿de cuántas formas se puede elegir un hombre y una mujer?",
+        "difficulty": 500,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$70$",
+            "$140$",
+            "$136$",
+            "$17$"
+        ],
+        "correct_option": "$70$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q2",
+        "content": "Se lanzan un dado verde y un dado azul. ¿De cuántas formas pueden caer?",
+        "difficulty": 500,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$21$",
+            "$36$",
+            "$6$",
+            "$12$"
+        ],
+        "correct_option": "$36$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q3",
+        "content": "Un examen de falso y verdadero tiene 10 preguntas. ¿De cuántas formas se puede responder, contestando todas?",
+        "difficulty": 550,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$20$",
+            "$1024$",
+            "$512$",
+            "$100$"
+        ],
+        "correct_option": "$1024$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q4",
+        "content": "Un examen de selección múltiple tiene 25 preguntas, cada una con cuatro opciones. ¿De cuántas formas se puede responder, contestando todas?",
+        "difficulty": 600,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$4^{25}$",
+            "$25^4$",
+            "$25 \\cdot 4!$",
+            "$100$"
+        ],
+        "correct_option": "$4^{25}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q5",
+        "content": "¿Cuántos números de seis dígitos que sean múltiplos de 5 se pueden formar con los dígitos del conjunto $\\{1, 2, 3, 4, 5, 6\\}$, si se permiten repeticiones?",
+        "difficulty": 750,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$120$",
+            "$7776$",
+            "$1296$",
+            "$46\\,656$"
+        ],
+        "correct_option": "$7776$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q6",
+        "content": "¿Cuántos números de cinco dígitos hay? (Un número de cinco dígitos no comienza por cero.)",
+        "difficulty": 550,
+        "topic": "Conteo posicional",
+        "options": [
+            "$89\\,999$",
+            "$99\\,999$",
+            "$100\\,000$",
+            "$90\\,000$"
+        ],
+        "correct_option": "$90\\,000$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q7",
+        "content": "Un número es palíndromo si se lee igual de izquierda a derecha que de derecha a izquierda, como $12321$. ¿Cuántos números palíndromos de cinco dígitos hay?",
+        "difficulty": 700,
+        "topic": "Conteo posicional",
+        "options": [
+            "$9000$",
+            "$1000$",
+            "$900$",
+            "$810$"
+        ],
+        "correct_option": "$900$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q8",
+        "content": "Un número es palíndromo si se lee igual de izquierda a derecha que de derecha a izquierda. ¿Cuántos números palíndromos de cinco dígitos son pares?",
+        "difficulty": 800,
+        "topic": "Conteo posicional",
+        "options": [
+            "$500$",
+            "$360$",
+            "$400$",
+            "$450$"
+        ],
+        "correct_option": "$400$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q9",
+        "content": "Si $n \\geq 2$, ¿cuántos enteros pares de $n$ dígitos hay?",
+        "difficulty": 850,
+        "topic": "Conteo posicional",
+        "options": [
+            "$9 \\cdot 10^{n-1}$",
+            "$4 \\cdot 10^{n-1}$",
+            "$45 \\cdot 10^{n-2}$",
+            "$5 \\cdot 10^{n-1}$"
+        ],
+        "correct_option": "$45 \\cdot 10^{n-2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q10",
+        "content": "En una clase de matemáticas hay 34 estudiantes y en la clase de Pedro hay 29. Si las dos clases van juntas a la sala de computadores, ¿cuántos estudiantes hay en la sala?",
+        "difficulty": 500,
+        "topic": "Principio aditivo de conteo",
+        "options": [
+            "$53$",
+            "$986$",
+            "$5$",
+            "$63$"
+        ],
+        "correct_option": "$63$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q11",
+        "content": "En un grupo de 10 hombres y 7 mujeres, ¿de cuántas formas se puede escoger una persona, que sea hombre o mujer?",
+        "difficulty": 500,
+        "topic": "Principio aditivo de conteo",
+        "options": [
+            "$10$",
+            "$70$",
+            "$17$",
+            "$3$"
+        ],
+        "correct_option": "$17$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q12",
+        "content": "Hay 5 problemas de geometría, 6 de aritmética y 8 de álgebra. ¿De cuántas formas se pueden escoger dos problemas que no sean de la misma área?",
+        "difficulty": 850,
+        "topic": "Principio aditivo de conteo",
+        "options": [
+            "$118$",
+            "$240$",
+            "$19$",
+            "$171$"
+        ],
+        "correct_option": "$118$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q13",
+        "content": "Para escribir todos los números de las páginas de un libro, empezando en 1, se usaron 1890 dígitos. ¿Cuántas páginas tiene el libro?",
+        "difficulty": 950,
+        "topic": "Conteo posicional",
+        "options": [
+            "$666$",
+            "$630$",
+            "$699$",
+            "$567$"
+        ],
+        "correct_option": "$666$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q14",
+        "content": "¿Cuántos números de cuatro dígitos, sin dígitos repetidos, se pueden formar con los dígitos $\\{0, 1, 2, 3, 4, 5\\}$, de modo que el número sea múltiplo de 3?",
+        "difficulty": 1150,
+        "topic": "Conteo con restricciones",
+        "options": [
+            "$96$",
+            "$72$",
+            "$300$",
+            "$120$"
+        ],
+        "correct_option": "$96$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q15",
+        "content": "De 40 personas, 28 trabajan y 16 estudian; 10 trabajan y estudian. ¿Cuántas de las 40 personas no trabajan ni estudian?",
+        "difficulty": 650,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$16$",
+            "$4$",
+            "$34$",
+            "$6$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q16",
+        "content": "De 40 niños, 30 tocan el piano, 27 tocan el violín y solo 5 no tocan ninguno de los dos. ¿Cuántos niños tocan el piano y el violín?",
+        "difficulty": 650,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$12$",
+            "$25$",
+            "$22$",
+            "$17$"
+        ],
+        "correct_option": "$22$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q17",
+        "content": "¿Cuántos enteros entre 1 y 1000, inclusive, no tienen ningún factor común (mayor que 1) con 1000?",
+        "difficulty": 1000,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$400$",
+            "$300$",
+            "$500$",
+            "$600$"
+        ],
+        "correct_option": "$400$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q18",
+        "content": "¿Cuántos números entre 1 y 500, inclusive, no son divisibles por 3, ni por 5, ni por 7?",
+        "difficulty": 1100,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$229$",
+            "$233$",
+            "$271$",
+            "$228$"
+        ],
+        "correct_option": "$229$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q19",
+        "content": "En un grupo de 30 personas, 8 hablan inglés, 12 español y 10 francés. Además, 5 hablan inglés y español, 5 español y francés, 7 inglés y francés, y 3 hablan los tres idiomas. ¿Cuántas de las 30 personas no hablan ninguno de estos idiomas?",
+        "difficulty": 950,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$14$",
+            "$11$",
+            "$16$",
+            "$13$"
+        ],
+        "correct_option": "$14$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Conteo_T2015Tec_Q20",
+        "content": "¿Cuántos de los primeros 100 enteros positivos se pueden escribir como suma de tres o menos elementos del conjunto $\\{3^0, 3^1, 3^2, 3^3, 3^4\\}$, si se permite usar la misma potencia más de una vez?",
+        "difficulty": 1250,
+        "topic": "Conteo con restricciones",
+        "options": [
+            "$55$",
+            "$35$",
+            "$40$",
+            "$31$"
+        ],
+        "correct_option": "$40$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
         ]
     },
     {
@@ -1167,6 +3003,766 @@
             "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
         ],
         "image_url": "items/images/UdeA89_2016_N2_Q16.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q1",
+        "content": "En la figura, el cuadrado $PQRS$ es de $3 \\times 3$. Los puntos $T$ y $U$ están sobre el lado $QR$, con $QT = TU = UR = 1$, y los puntos $V$ y $W$ están sobre el lado $RS$, con $RV = VW = WS = 1$. Los segmentos $TX$ y $UY$ son perpendiculares a $QR$, y $VY$ y $WX$ son perpendiculares a $RS$. ¿Cuál es la razón entre el área sombreada y el área no sombreada?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "$2 : 1$",
+            "$1 : 2$",
+            "$3 : 1$",
+            "$5 : 4$"
+        ],
+        "correct_option": "$2 : 1$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q1.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q2",
+        "content": "El cuadrado $PQRS$ tiene área $900$. El punto $M$ es el punto medio de $PQ$ y $N$ es el punto medio de $PS$. ¿Cuál es el área del triángulo $PMN$?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "$150$",
+            "$225$",
+            "$75$",
+            "$112{,}5$"
+        ],
+        "correct_option": "$112{,}5$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q2.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q3",
+        "content": "En la figura, el área del rectángulo $ABCD$ es $40$. ¿Cuál es el área del cuadrilátero $MBCN$?",
+        "difficulty": 650,
+        "topic": "Geometría",
+        "options": [
+            "$20$",
+            "$12$",
+            "$10$",
+            "$15$"
+        ],
+        "correct_option": "$15$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q3.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q4",
+        "content": "En el rectángulo $ABCD$, $M$ y $N$ son los puntos medios de $BC$ y $CD$. Si $CM = 4$ y $NC = 5$, ¿qué porcentaje del área del rectángulo está sombreado?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "75 %",
+            "87,5 %",
+            "80 %",
+            "90 %"
+        ],
+        "correct_option": "87,5 %",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q4.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q5",
+        "content": "En la figura, el triángulo $ABC$ es isósceles con $AB = AC$; $AG$ es perpendicular a $BC$; $D$ y $F$ son los puntos medios de $AB$ y $AC$, y $E$ es el punto donde se cortan $DF$ y $AG$. ¿Qué fracción del triángulo está sombreada?",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{8}$",
+            "$\\frac{1}{16}$"
+        ],
+        "correct_option": "$\\frac{1}{8}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q5.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q6",
+        "content": "En la figura, el cuadrado $ABCD$ tiene lado $2$, y $M$ y $N$ son los puntos medios de $BC$ y $CD$. ¿Cuál es el área de la región sombreada?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "$2$",
+            "$\\frac{3}{2}$",
+            "$1$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{3}{2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q6.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q7",
+        "content": "En el hexágono regular $ABCDEF$ de la figura se trazan las diagonales $BD$ y $FC$, que se cortan en $G$. ¿Cuál es la razón entre el área del cuadrilátero $FEDG$ y el área del triángulo $BCG$?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "options": [
+            "$5 : 1$",
+            "$6 : 1$",
+            "$4 : 1$",
+            "$3 : 1$"
+        ],
+        "correct_option": "$5 : 1$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q7.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q8",
+        "content": "La figura muestra un cuadrado dividido en cuadrados iguales y algunos triángulos isósceles. ¿Qué porcentaje del cuadrado está sombreado?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "40 %",
+            "44 %",
+            "36 %",
+            "50 %"
+        ],
+        "correct_option": "40 %",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q8.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q9",
+        "content": "En la figura, el cuadrado $ABCD$ tiene lados de longitud $4$. ¿Cuál es el área total sombreada?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "$10$",
+            "$8$",
+            "$6$",
+            "$7$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q9.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q10",
+        "content": "En la figura, $E$, $F$, $G$ y $H$ son los puntos medios de los lados $AB$, $BC$, $CD$ y $DA$ del cuadrado $ABCD$. ¿Qué fracción del cuadrado $ABCD$ es el área sombreada?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "$\\frac{1}{5}$",
+            "$\\frac{2}{9}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{6}$"
+        ],
+        "correct_option": "$\\frac{1}{5}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q10.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q11",
+        "content": "En el triángulo rectángulo $PQR$, $PQ = QR$. Los segmentos $QS$, $TU$ y $VW$ son perpendiculares a $PR$, y los segmentos $ST$ y $UV$ son perpendiculares a $QR$, como en la figura. ¿Qué fracción del triángulo $PQR$ está sombreada?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "$\\frac{1}{8}$",
+            "$\\frac{5}{64}$",
+            "$\\frac{5}{32}$",
+            "$\\frac{3}{16}$"
+        ],
+        "correct_option": "$\\frac{5}{32}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q11.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q12",
+        "content": "En la figura, $PQRS$ es un paralelogramo de área $40$, y $T$ y $V$ son los puntos medios de $PS$ y $RS$. ¿Cuál es el área del cuadrilátero $PRVT$?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "$10$",
+            "$30$",
+            "$15$",
+            "$20$"
+        ],
+        "correct_option": "$15$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q12.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q13",
+        "content": "Cada uno de los triángulos $PQR$ y $STU$ tiene área $1$. En el triángulo $PQR$, $U$, $W$ y $V$ son los puntos medios de los lados, y en el triángulo $STU$, $R$, $V$ y $W$ son los puntos medios de los lados. ¿Cuál es el área del paralelogramo $UVRW$?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{4}$",
+            "$1$",
+            "$\\frac{1}{3}$"
+        ],
+        "correct_option": "$\\frac{1}{2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q13.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q14",
+        "content": "La estrella de la figura se forma con dos triángulos equiláteros iguales. Si el área de toda la estrella es $36$, ¿cuál es el área de la región sombreada?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "$30$",
+            "$18$",
+            "$27$",
+            "$24$"
+        ],
+        "correct_option": "$27$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q14.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q15",
+        "content": "Un cuadrado se divide como muestra la figura. ¿Qué fracción del cuadrado está sombreada?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "$\\frac{3}{8}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{8}$",
+            "$\\frac{3}{16}$"
+        ],
+        "correct_option": "$\\frac{3}{16}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q15.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q16",
+        "content": "En la figura, $PQRS$ es un cuadrado de lado $8$. $X$ es el punto medio de $PQ$, y $Y$ y $Z$ son los puntos medios de $XR$ y $XS$. ¿Cuál es el área del trapecio $ZYRS$?",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "$24$",
+            "$32$",
+            "$16$",
+            "$48$"
+        ],
+        "correct_option": "$24$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q16.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q17",
+        "content": "Un hexágono regular está inscrito en un triángulo equilátero como muestra la figura. Si el hexágono tiene área $12$, ¿cuál es el área del triángulo?",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "$16$",
+            "$18$",
+            "$36$",
+            "$24$"
+        ],
+        "correct_option": "$18$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q17.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q18",
+        "content": "En la figura, los vértices de cada cuadrado son los puntos medios de los lados del cuadrado inmediatamente más grande. ¿Qué fracción del cuadrado más grande es el cuadrado más pequeño?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "$\\frac{1}{32}$",
+            "$\\frac{1}{64}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{1}{16}$"
+        ],
+        "correct_option": "$\\frac{1}{32}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q18.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q19",
+        "content": "En la figura, los vértices de cada cuadrado son los puntos medios de los lados del cuadrado inmediatamente más grande. Si el triángulo sombreado tiene área $6$, ¿cuál es el área del cuadrado más grande?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "options": [
+            "$192$",
+            "$96$",
+            "$768$",
+            "$384$"
+        ],
+        "correct_option": "$384$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q19.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q20",
+        "content": "En la figura, los vértices de cada triángulo son los puntos medios de los lados del triángulo inmediatamente más grande. ¿Qué fracción del triángulo más grande está sombreada?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "$\\frac{1}{3}$",
+            "$\\frac{5}{16}$",
+            "$\\frac{7}{16}$",
+            "$\\frac{1}{2}$"
+        ],
+        "correct_option": "$\\frac{7}{16}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q20.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Are_Q21",
+        "content": "En el rectángulo de la figura, cada división marcada en los lados mide $1$. ¿Cuál es el área sombreada?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "$16$",
+            "$20$",
+            "$18$",
+            "$22$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Perímetros y Áreas]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Are_Q21.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q1",
+        "content": "En la figura, los segmentos $PQ$ y $RS$ se cortan en $T$. ¿Cuál es el valor de $x$?",
+        "difficulty": 650,
+        "topic": "Geometría",
+        "options": [
+            "$30$",
+            "$40$",
+            "$20$",
+            "$50$"
+        ],
+        "correct_option": "$30$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q1.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q2",
+        "content": "En la figura, $PQR$ es un segmento y $QS = QT$. Si $\\angle QTS = 76^\\circ$, ¿cuál es el valor de $x$?",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "$52$",
+            "$45$",
+            "$26$",
+            "$38$"
+        ],
+        "correct_option": "$38$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q2.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q3",
+        "content": "En la figura, los puntos $R$ y $S$ están sobre el segmento $QT$; además, $\\angle PTQ = 62^\\circ$, $\\angle RPS = 34^\\circ$ y $\\angle QPR = x^\\circ$. ¿Cuál es el valor de $x$?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "$28$",
+            "$17$",
+            "$11$",
+            "$22$"
+        ],
+        "correct_option": "$11$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q3.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q5",
+        "content": "En la figura, el punto $R$ está sobre el segmento $QS$. ¿Cuál es la medida del ángulo $\\angle RPS$?",
+        "difficulty": 600,
+        "topic": "Geometría",
+        "options": [
+            "$27^\\circ$",
+            "$29^\\circ$",
+            "$37^\\circ$",
+            "$65^\\circ$"
+        ],
+        "correct_option": "$27^\\circ$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q5.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q6",
+        "content": "En la figura, el punto $Q$ está sobre el segmento $PR$. ¿Cuál es el valor de $x$?",
+        "difficulty": 550,
+        "topic": "Geometría",
+        "options": [
+            "$72$",
+            "$64$",
+            "$80$",
+            "$44$"
+        ],
+        "correct_option": "$72$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q6.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q7",
+        "content": "En la figura, $\\angle PQR = 48^\\circ$. ¿Cuál es la medida del ángulo $\\angle PMN$?",
+        "difficulty": 750,
+        "topic": "Geometría",
+        "options": [
+            "$42^\\circ$",
+            "$66^\\circ$",
+            "$48^\\circ$",
+            "$84^\\circ$"
+        ],
+        "correct_option": "$66^\\circ$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q7.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q8",
+        "content": "En la figura, el punto $E$ está sobre el segmento $AB$, y los triángulos $AED$ y $BEC$ son isósceles. Además, $\\angle DEC$ es el doble de $\\angle ADE$. ¿Cuál es la medida del ángulo $\\angle EBC$?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "$75^\\circ$",
+            "$60^\\circ$",
+            "$80^\\circ$",
+            "$70^\\circ$"
+        ],
+        "correct_option": "$75^\\circ$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q8.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q9",
+        "content": "En el triángulo $ABC$ de la figura, ¿cuál es el valor de $x + y$?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "$80$",
+            "$90$",
+            "$104$",
+            "$76$"
+        ],
+        "correct_option": "$90$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q9.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q10",
+        "content": "En la figura, ¿cuál es el valor de $x$?",
+        "difficulty": 650,
+        "topic": "Geometría",
+        "options": [
+            "$60$",
+            "$70$",
+            "$100$",
+            "$80$"
+        ],
+        "correct_option": "$80$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q10.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q11",
+        "content": "En la figura, ¿cuál es el valor de $x$?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "$81$",
+            "$67$",
+            "$54$",
+            "$59$"
+        ],
+        "correct_option": "$67$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q11.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q12",
+        "content": "En la figura, las flechas indican rectas paralelas. ¿Cuál es el valor de $x$?",
+        "difficulty": 700,
+        "topic": "Geometría",
+        "options": [
+            "$70$",
+            "$60$",
+            "$50$",
+            "$80$"
+        ],
+        "correct_option": "$60$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q12.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q13",
+        "content": "En la figura, el cuadrilátero grande es un paralelogramo. ¿Cuál es el valor de $x$?",
+        "difficulty": 800,
+        "topic": "Geometría",
+        "options": [
+            "$70$",
+            "$50$",
+            "$30$",
+            "$80$"
+        ],
+        "correct_option": "$70$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q13.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q14",
+        "content": "En la figura, los triángulos rectángulos $PQR$ y $STU$ se sobreponen de manera que $T$ y $Q$ están sobre el segmento $RU$. ¿Cuál es el valor de $x$?",
+        "difficulty": 900,
+        "topic": "Geometría",
+        "options": [
+            "$30$",
+            "$20$",
+            "$40$",
+            "$10$"
+        ],
+        "correct_option": "$20$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q14.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q15",
+        "content": "Los triángulos $ABC$ y $ABD$ son isósceles con $AB = AC = BD$, y $BD$ corta a $AC$ en $E$. Si $BD$ es perpendicular a $AC$, ¿cuánto vale $\\angle C + \\angle D$?",
+        "difficulty": 1100,
+        "topic": "Geometría",
+        "options": [
+            "$120^\\circ$",
+            "$150^\\circ$",
+            "$135^\\circ$",
+            "$90^\\circ$"
+        ],
+        "correct_option": "$135^\\circ$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q15.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q16",
+        "content": "En el triángulo $ABC$, $\\angle A = 100^\\circ$, $\\angle B = 50^\\circ$ y $\\angle C = 30^\\circ$; $AH$ es una altura y $BM$ es una mediana. ¿Cuál es la medida del ángulo $\\angle MHC$?",
+        "difficulty": 1050,
+        "topic": "Geometría",
+        "options": [
+            "$40^\\circ$",
+            "$30^\\circ$",
+            "$60^\\circ$",
+            "$50^\\circ$"
+        ],
+        "correct_option": "$30^\\circ$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q16.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q17",
+        "content": "En la figura, los triángulos $ABC$ y $PQR$ son equiláteros. ¿Cuál es la medida del ángulo $\\angle CXY$?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "$45^\\circ$",
+            "$35^\\circ$",
+            "$40^\\circ$",
+            "$50^\\circ$"
+        ],
+        "correct_option": "$40^\\circ$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q17.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q18",
+        "content": "En la figura, los cuadrados $ABCD$ y $DEFG$ tienen lados de igual longitud. ¿Cuál es la medida del ángulo $\\angle ADG$?",
+        "difficulty": 850,
+        "topic": "Geometría",
+        "options": [
+            "$140^\\circ$",
+            "$130^\\circ$",
+            "$150^\\circ$",
+            "$110^\\circ$"
+        ],
+        "correct_option": "$140^\\circ$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q18.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q19",
+        "content": "En la figura, $F$ está sobre la prolongación de $CA$. ¿Cuál es el valor de $x$?",
+        "difficulty": 950,
+        "topic": "Geometría",
+        "options": [
+            "$15$",
+            "$35$",
+            "$25$",
+            "$20$"
+        ],
+        "correct_option": "$15$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q19.png"
+    },
+    {
+        "id": "OLI9-Noveno_Geometria_T2015Ang_Q20",
+        "content": "En el triángulo rectángulo $ABC$ de la figura, $AX = AD$ y $CY = CD$. ¿Cuál es la medida del ángulo $\\angle XDY$?",
+        "difficulty": 1000,
+        "topic": "Geometría",
+        "options": [
+            "$45^\\circ$",
+            "$50^\\circ$",
+            "$30^\\circ$",
+            "$60^\\circ$"
+        ],
+        "correct_option": "$45^\\circ$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Ángulos]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ],
+        "image_url": "items/images/UdeA89_T2015_Ang_Q20.png"
     },
     {
         "id": "OLI9-ls_9_01",
@@ -1475,6 +4071,402 @@
         "tags": [
             "[Enfoque: Hacer]",
             "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q1",
+        "content": "Ana, Beatriz y Carlos visitan la biblioteca escolar. La maestra dice que hay aproximadamente 2010 libros e invita a adivinar el número exacto. Ana dijo 2010, Beatriz 1998 y Carlos 2015. La maestra dice que las diferencias entre lo que dijeron y el número exacto son 12, 7 y 5, pero no en ese orden. ¿Cuántos libros hay en la biblioteca?",
+        "difficulty": 700,
+        "topic": "Lógica",
+        "options": [
+            "$2022$",
+            "$2010$",
+            "$2003$",
+            "$2005$"
+        ],
+        "correct_option": "$2003$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q2",
+        "content": "En la suma $\\overline{77A} + \\overline{6BA} + \\overline{BBA} = \\overline{1AA7}$, las letras $A$ y $B$ representan dígitos. ¿Cuál es el valor de $A + B$?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "$12$",
+            "$15$",
+            "$14$",
+            "$13$"
+        ],
+        "correct_option": "$14$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q3",
+        "content": "Cada amigo de Humberto sumó el número del día y el número del mes de su cumpleaños, y a todos les dio 35. Todos los cumpleaños son diferentes. ¿Cuál es el número máximo de amigos que puede tener Humberto?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "$8$",
+            "$7$",
+            "$12$",
+            "$9$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q4",
+        "content": "Ana, Bere, Carmen, Daniel, Edgar y Francy tiraron un dado cada uno y todos obtuvieron números distintos. El número de Ana es el doble del de Bere y el triple del de Carmen. El número de Daniel es cuatro veces el de Edgar. ¿Qué número obtuvo Francy?",
+        "difficulty": 650,
+        "topic": "Lógica",
+        "options": [
+            "$5$",
+            "$3$",
+            "$1$",
+            "$4$"
+        ],
+        "correct_option": "$5$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q5",
+        "content": "Mario dice que Norberto está mintiendo. Norberto dice que Gabriel está mintiendo. Gabriel dice que Norberto está mintiendo. José dice que Mario está mintiendo. ¿Cuántos de ellos están mintiendo?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "$2$",
+            "$4$",
+            "$3$",
+            "$1$"
+        ],
+        "correct_option": "$2$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q6",
+        "content": "Tres dados normales se colocan uno sobre otro de modo que la suma de los puntos de cada par de caras en contacto es 5. Una de las caras visibles del dado de abajo (no la de encima ni la de debajo) muestra un solo punto. En un dado normal las caras opuestas suman 7. ¿Cuántos puntos muestra la cara superior del dado de arriba?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "$6$",
+            "$2$",
+            "$5$",
+            "$4$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q7",
+        "content": "En tres partidos, el equipo Tapitas de Caramanta anotó 3 goles y recibió 1. Ganó un partido, empató otro y perdió otro. ¿Cuál fue el resultado del partido que ganó?",
+        "difficulty": 750,
+        "topic": "Lógica",
+        "options": [
+            "3 a 1",
+            "2 a 1",
+            "3 a 0",
+            "2 a 0"
+        ],
+        "correct_option": "3 a 0",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q8",
+        "content": "En cuatro tarjetas están escritos los números 2, 5, 7 y 12, uno en cada tarjeta. Al respaldo de cada una hay una frase: «divisible por 7», «primo», «impar» y «mayor que 100». Ningún número cumple la frase escrita en el respaldo de su tarjeta. ¿Qué número está en la tarjeta con la frase «mayor que 100»?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "$2$",
+            "$12$",
+            "$7$",
+            "$5$"
+        ],
+        "correct_option": "$7$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q9",
+        "content": "César, Humberto y Gabriel corrieron una carrera. Al salir, César iba primero, Humberto segundo y Gabriel tercero. Durante la carrera, César y Humberto intercambiaron posiciones 9 veces; Humberto y Gabriel, 10 veces; y César y Gabriel, 11 veces. ¿En qué orden terminaron?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "Humberto, Gabriel, César",
+            "Gabriel, Humberto, César",
+            "César, Humberto, Gabriel",
+            "Humberto, César, Gabriel"
+        ],
+        "correct_option": "Humberto, Gabriel, César",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q10",
+        "content": "En un mes, tres de los martes cayeron en fechas pares. ¿Qué día de la semana fue el 21 de ese mes?",
+        "difficulty": 800,
+        "topic": "Lógica",
+        "options": [
+            "Domingo",
+            "Martes",
+            "Jueves",
+            "Sábado"
+        ],
+        "correct_option": "Domingo",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q11",
+        "content": "Un cajero tiene varios fajos de billetes, cada uno por un total de \\$1 000 000. En cada fajo hay al menos un billete de \\$20 000 y al menos uno de \\$50 000, y no hay billetes de otro valor. Si no hay dos fajos con la misma cantidad de billetes de \\$20 000, ¿cuál es el máximo número de fajos que puede tener?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "$49$",
+            "$10$",
+            "$19$",
+            "$9$"
+        ],
+        "correct_option": "$9$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q12",
+        "content": "En un grupo de cinco amigos: Ana es más alta que Carla; Daniel es más bajo que Erika, pero más alto que Beatriz; Erika es más baja que Carla. ¿Quién es el más bajo de todos?",
+        "difficulty": 550,
+        "topic": "Lógica",
+        "options": [
+            "Erika",
+            "Carla",
+            "Daniel",
+            "Beatriz"
+        ],
+        "correct_option": "Beatriz",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q13",
+        "content": "Se forma un número de cinco dígitos usando una sola vez cada uno de los dígitos 1, 3, 5, 7 y 9, de modo que: el dígito de las unidades de mil es mayor que el de las centenas y mayor que el de las decenas de mil; el dígito de las unidades es mayor que el de las centenas; y el dígito de las decenas es mayor que el de las unidades. ¿Cuántos números cumplen esto?",
+        "difficulty": 1000,
+        "topic": "Lógica",
+        "options": [
+            "$12$",
+            "$9$",
+            "$16$",
+            "$6$"
+        ],
+        "correct_option": "$9$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q14",
+        "content": "Un examen tiene 50 preguntas de selección múltiple. Por cada respuesta correcta se suman 4 puntos, por cada incorrecta se resta 1 y las no contestadas valen 0. Jota respondió 45 preguntas y obtuvo 135 puntos. ¿Cuántas preguntas respondió incorrectamente?",
+        "difficulty": 700,
+        "topic": "Lógica",
+        "options": [
+            "$36$",
+            "$10$",
+            "$5$",
+            "$9$"
+        ],
+        "correct_option": "$9$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q15",
+        "content": "Un tren tiene doce vagones y cada vagón tiene el mismo número de compartimientos, numerados en orden desde la locomotora. Luis viaja en el tercer vagón, en el compartimiento número 18. Juanita viaja en el séptimo vagón, en el compartimiento número 50. ¿Cuántos compartimientos tiene cada vagón?",
+        "difficulty": 900,
+        "topic": "Lógica",
+        "options": [
+            "$8$",
+            "$6$",
+            "$7$",
+            "$9$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q16",
+        "content": "Dos gatos, Tony y Puchis, atraparon 42 ratones en tres días. Cada día Tony atrapa el doble de los que atrapó el día anterior, y Puchis atrapa dos más que el día anterior. Al final, los dos atraparon la misma cantidad en los tres días. ¿Cuántos ratones atraparon entre los dos el primer día?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "$6$",
+            "$5$",
+            "$3$",
+            "$8$"
+        ],
+        "correct_option": "$8$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q17",
+        "content": "Un joven siempre dice la verdad los jueves y viernes, siempre miente los martes, y los demás días puede mentir o decir la verdad. Durante siete días seguidos se le pregunta su nombre; los primeros seis días responde, en orden: Juan, Roberto, Juan, Roberto, Pedro, Roberto. ¿Qué respondió el séptimo día?",
+        "difficulty": 1050,
+        "topic": "Lógica",
+        "options": [
+            "No se puede saber",
+            "Roberto",
+            "Pedro",
+            "Juan"
+        ],
+        "correct_option": "Juan",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q18",
+        "content": "Tres amigos viven en la misma calle: uno es médico, otro ingeniero y otro abogado. Sus apellidos son Rodríguez, Acevedo y Mendoza. El médico no tiene hermanos ni hermanas y es el más joven de los tres. Mendoza es mayor que el ingeniero y está casado con la hermana de Rodríguez. ¿Cuáles son los apellidos del médico, el ingeniero y el abogado, en ese orden?",
+        "difficulty": 850,
+        "topic": "Lógica",
+        "options": [
+            "Mendoza, Rodríguez, Acevedo",
+            "Acevedo, Mendoza, Rodríguez",
+            "Acevedo, Rodríguez, Mendoza",
+            "Rodríguez, Acevedo, Mendoza"
+        ],
+        "correct_option": "Acevedo, Rodríguez, Mendoza",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q19",
+        "content": "Hay siete cartas con los números del 1 al 7, uno en cada carta. Una persona toma 3 cartas, otra toma 2 y sobran 2. La primera le dice a la segunda: «Estoy seguro de que la suma de los números de tus cartas es par». ¿Cuál es la suma de los números de las cartas de la primera persona?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "$9$",
+            "$16$",
+            "$15$",
+            "$12$"
+        ],
+        "correct_option": "$12$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q20",
+        "content": "Laura y Gabriel van a caminar al cerro Tusa. Al comenzar leen un letrero que dice que su destino está a 2 horas y 55 minutos caminando. Empiezan a las 12:00 del mediodía. A la 1:00 p. m. se sientan a descansar y leen otro letrero que dice que su destino está a 1 hora y 15 minutos. Después de su único descanso, de un cuarto de hora, siguen caminando a la misma velocidad de antes. ¿A qué hora llegan?",
+        "difficulty": 900,
+        "topic": "Lógica",
+        "options": [
+            "1:45 p. m.",
+            "2:15 p. m.",
+            "2:30 p. m.",
+            "2:00 p. m."
+        ],
+        "correct_option": "2:00 p. m.",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q21",
+        "content": "Los pulpos del Rey del Mar tienen 6, 7 u 8 patas. Los de 7 patas siempre mienten y los de 6 u 8 patas siempre dicen la verdad. Un día se encontraron cuatro pulpos. El azul dijo: «Entre todos tenemos 28 patas». El verde: «Entre todos tenemos 27 patas». El amarillo: «Entre todos tenemos 26 patas». El rojo: «Entre todos tenemos 25 patas». ¿De qué color es el pulpo que dijo la verdad?",
+        "difficulty": 950,
+        "topic": "Lógica",
+        "options": [
+            "Azul",
+            "Verde",
+            "Rojo",
+            "Amarillo"
+        ],
+        "correct_option": "Verde",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "OLI9-Noveno_Logica_T2015Log_Q22",
+        "content": "Andrés, Beatriz, Carlos y Delio se conocieron en un concierto en Envigado. Vienen de pueblos distintos: Girardota, Barbosa, Caldas y Guarne. Andrés y la persona de Guarne llegaron temprano el día del concierto, y ninguno de los dos ha estado nunca en Girardota ni en Caldas. Carlos no es de Guarne, pero llegó al mismo tiempo que la persona de Girardota. Delio y la persona de Girardota disfrutaron mucho el concierto. ¿De qué pueblo es Delio?",
+        "difficulty": 900,
+        "topic": "Lógica",
+        "options": [
+            "Girardota",
+            "Barbosa",
+            "Guarne",
+            "Caldas"
+        ],
+        "correct_option": "Guarne",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[General: Inferencia y Deducción Lógica]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
         ]
     },
     {

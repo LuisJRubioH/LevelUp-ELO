@@ -164,5 +164,779 @@
             "[Enfoque: Hacer]",
             "[Fuente: Olimpiadas UdeA 2016, nivel 2]"
         ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q1",
+        "content": "¿Cuántas permutaciones de las letras de la palabra MATH existen?",
+        "difficulty": 500,
+        "topic": "Permutaciones",
+        "options": [
+            "$4$",
+            "$24$",
+            "$16$",
+            "$12$"
+        ],
+        "correct_option": "$24$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q2",
+        "content": "¿Cuántas permutaciones de las letras de la palabra RETICULO existen?",
+        "difficulty": 600,
+        "topic": "Permutaciones",
+        "options": [
+            "$20\\,160$",
+            "$5040$",
+            "$64$",
+            "$40\\,320$"
+        ],
+        "correct_option": "$40\\,320$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q3a",
+        "content": "En un estante hay 5 libros de alemán, 7 de español y 8 de inglés, todos diferentes. ¿De cuántas formas se pueden poner los libros en el estante?",
+        "difficulty": 600,
+        "topic": "Permutaciones",
+        "options": [
+            "$5! \\cdot 7! \\cdot 8!$",
+            "$\\frac{20!}{5! \\cdot 7! \\cdot 8!}$",
+            "$20!$",
+            "$3! \\cdot 5! \\cdot 7! \\cdot 8!$"
+        ],
+        "correct_option": "$20!$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q3b",
+        "content": "En un estante hay 5 libros de alemán, 7 de español y 8 de inglés, todos diferentes. ¿De cuántas formas se pueden poner en el estante si los libros de cada idioma deben quedar juntos?",
+        "difficulty": 850,
+        "topic": "Permutaciones",
+        "options": [
+            "$20!$",
+            "$3 \\cdot 5! \\cdot 7! \\cdot 8!$",
+            "$5! \\cdot 7! \\cdot 8!$",
+            "$3! \\cdot 5! \\cdot 7! \\cdot 8!$"
+        ],
+        "correct_option": "$3! \\cdot 5! \\cdot 7! \\cdot 8!$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q3c",
+        "content": "En un estante hay 5 libros de alemán, 7 de español y 8 de inglés, todos diferentes. ¿De cuántas formas se pueden poner en el estante si los 5 libros de alemán deben quedar juntos?",
+        "difficulty": 850,
+        "topic": "Permutaciones",
+        "options": [
+            "$16!$",
+            "$15! \\cdot 5!$",
+            "$16! \\cdot 5!$",
+            "$20! - 5!$"
+        ],
+        "correct_option": "$16! \\cdot 5!$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q4",
+        "content": "¿Cuántos números de cinco cifras están formados solo por los dígitos 3 y 4?",
+        "difficulty": 600,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$10$",
+            "$32$",
+            "$64$",
+            "$25$"
+        ],
+        "correct_option": "$32$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q5",
+        "content": "¿Cuántos números de tres cifras se pueden formar con los dígitos del conjunto $\\{1, 3, 5, 7, 8, 9\\}$, si los dígitos se pueden repetir?",
+        "difficulty": 650,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$729$",
+            "$120$",
+            "$18$",
+            "$216$"
+        ],
+        "correct_option": "$216$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q6",
+        "content": "Se tienen las diez fichas con los dígitos $1, 1, 1, 3, 4, 5, 5, 6, 7, 7$. ¿Cuántos números pares de seis dígitos se pueden formar usando seis de estas fichas?",
+        "difficulty": 1250,
+        "topic": "Conteo con restricciones",
+        "options": [
+            "$1260$",
+            "$2500$",
+            "$3000$",
+            "$5040$"
+        ],
+        "correct_option": "$2500$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q7",
+        "content": "¿De cuántas formas se pueden sentar tres señores y dos señoras en cinco sillas?",
+        "difficulty": 550,
+        "topic": "Permutaciones",
+        "options": [
+            "$25$",
+            "$12$",
+            "$120$",
+            "$60$"
+        ],
+        "correct_option": "$120$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q8a",
+        "content": "Paco, Ramón, Francisco y Gabriel van a acampar. Tienen dos casetas distintas, una roja y una azul, y en cada caseta duermen dos niños. ¿De cuántas formas diferentes se pueden acomodar?",
+        "difficulty": 700,
+        "topic": "Combinaciones",
+        "options": [
+            "$6$",
+            "$12$",
+            "$24$",
+            "$3$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q8b",
+        "content": "¿Cuántas cédulas diferentes de 10 dígitos se pueden hacer, si cualquier dígito (también el 0) puede ir en cualquier posición?",
+        "difficulty": 600,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$10^{9}$",
+            "$10^{10}$",
+            "$9 \\cdot 10^9$",
+            "$10!$"
+        ],
+        "correct_option": "$10^{10}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q9",
+        "content": "Una placa de carro tiene tres letras seguidas de tres números. Si se usan las 26 letras del alfabeto, ¿cuántas placas se pueden hacer?",
+        "difficulty": 600,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$15\\,600\\,000$",
+            "$11\\,232\\,000$",
+            "$17\\,576\\,000$",
+            "$1\\,757\\,600$"
+        ],
+        "correct_option": "$17\\,576\\,000$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q10",
+        "content": "¿De cuántas formas se pueden sentar tres señores y tres señoras en seis sillas puestas en fila, si dos señores no pueden quedar uno al lado del otro?",
+        "difficulty": 1000,
+        "topic": "Permutaciones con restricción",
+        "options": [
+            "$144$",
+            "$36$",
+            "$720$",
+            "$72$"
+        ],
+        "correct_option": "$144$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q11",
+        "content": "Un restaurante ofrece tres postres y seis entradas, además de cierta cantidad de platos principales. Una cena consiste en una entrada, un plato principal y un postre. ¿Cuál es la menor cantidad de platos principales que debe ofrecer para que un cliente pueda cenar algo distinto cada noche durante un año de 365 días?",
+        "difficulty": 800,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$18$",
+            "$41$",
+            "$21$",
+            "$20$"
+        ],
+        "correct_option": "$21$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q12",
+        "content": "Una araña tiene una media y un zapato para cada una de sus ocho patas. En cada pata la media debe ponerse antes que el zapato. ¿En cuántos órdenes distintos puede ponerse las medias y los zapatos?",
+        "difficulty": 1250,
+        "topic": "Permutaciones con restricción",
+        "options": [
+            "$\\frac{16!}{2^8}$",
+            "$16!$",
+            "$2^8 \\cdot 8!$",
+            "$8! \\cdot 8!$"
+        ],
+        "correct_option": "$\\frac{16!}{2^8}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q13",
+        "content": "¿De cuántas formas se pueden ordenar las letras de la palabra MEDELLIN?",
+        "difficulty": 800,
+        "topic": "Permutaciones con repetición",
+        "options": [
+            "$40\\,320$",
+            "$5040$",
+            "$10\\,080$",
+            "$20\\,160$"
+        ],
+        "correct_option": "$10\\,080$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q14",
+        "content": "¿De cuántas formas se pueden ordenar las letras de la palabra MATEMATICAS?",
+        "difficulty": 950,
+        "topic": "Permutaciones con repetición",
+        "options": [
+            "$831\\,600$",
+            "$1\\,663\\,200$",
+            "$3\\,326\\,400$",
+            "$39\\,916\\,800$"
+        ],
+        "correct_option": "$1\\,663\\,200$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q15",
+        "content": "¿De cuántas formas se puede escribir el número 9 como suma de tres enteros positivos, si el orden de los sumandos no importa (por ejemplo, $1 + 3 + 5$ y $5 + 1 + 3$ cuentan como la misma)?",
+        "difficulty": 800,
+        "topic": "Conteo de particiones",
+        "options": [
+            "$7$",
+            "$28$",
+            "$10$",
+            "$6$"
+        ],
+        "correct_option": "$7$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q16",
+        "content": "¿Cuántos números de tres cifras son múltiplos de 9?",
+        "difficulty": 700,
+        "topic": "Conteo posicional",
+        "options": [
+            "$111$",
+            "$90$",
+            "$99$",
+            "$100$"
+        ],
+        "correct_option": "$100$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q17",
+        "content": "En una fiesta, cada hombre baila con exactamente tres mujeres y cada mujer baila con exactamente dos hombres. Si fueron doce hombres, ¿cuántas mujeres fueron a la fiesta?",
+        "difficulty": 750,
+        "topic": "Conteo doble",
+        "options": [
+            "$24$",
+            "$8$",
+            "$36$",
+            "$18$"
+        ],
+        "correct_option": "$18$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q18",
+        "content": "En un salón hay 12 hombres y 15 mujeres. ¿De cuántas formas se puede escoger un grupo de tres estudiantes?",
+        "difficulty": 750,
+        "topic": "Combinaciones",
+        "options": [
+            "$17\\,550$",
+            "$2925$",
+            "$81$",
+            "$2700$"
+        ],
+        "correct_option": "$2925$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q19",
+        "content": "Gilberto quiere comprar cuatro donas y puede escoger entre tres tipos: fresa, chocolate y glaseada. ¿De cuántas formas puede hacer su selección? (Puede repetir tipos.)",
+        "difficulty": 900,
+        "topic": "Combinaciones con repetición",
+        "options": [
+            "$15$",
+            "$81$",
+            "$64$",
+            "$12$"
+        ],
+        "correct_option": "$15$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Con_Q20",
+        "content": "Juan va a la panadería a comprar 6 panes, y venden 9 estilos de pan. ¿De cuántas maneras puede escoger sus seis panes, si puede repetir estilos?",
+        "difficulty": 1050,
+        "topic": "Combinaciones con repetición",
+        "options": [
+            "$84$",
+            "$3003$",
+            "$531\\,441$",
+            "$5005$"
+        ],
+        "correct_option": "$3003$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q1",
+        "content": "En un grupo de 10 hombres y 7 mujeres, ¿de cuántas formas se puede elegir un hombre y una mujer?",
+        "difficulty": 500,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$70$",
+            "$140$",
+            "$136$",
+            "$17$"
+        ],
+        "correct_option": "$70$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q2",
+        "content": "Se lanzan un dado verde y un dado azul. ¿De cuántas formas pueden caer?",
+        "difficulty": 500,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$21$",
+            "$36$",
+            "$6$",
+            "$12$"
+        ],
+        "correct_option": "$36$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q3",
+        "content": "Un examen de falso y verdadero tiene 10 preguntas. ¿De cuántas formas se puede responder, contestando todas?",
+        "difficulty": 550,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$20$",
+            "$1024$",
+            "$512$",
+            "$100$"
+        ],
+        "correct_option": "$1024$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q4",
+        "content": "Un examen de selección múltiple tiene 25 preguntas, cada una con cuatro opciones. ¿De cuántas formas se puede responder, contestando todas?",
+        "difficulty": 600,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$4^{25}$",
+            "$25^4$",
+            "$25 \\cdot 4!$",
+            "$100$"
+        ],
+        "correct_option": "$4^{25}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q5",
+        "content": "¿Cuántos números de seis dígitos que sean múltiplos de 5 se pueden formar con los dígitos del conjunto $\\{1, 2, 3, 4, 5, 6\\}$, si se permiten repeticiones?",
+        "difficulty": 750,
+        "topic": "Principio multiplicativo",
+        "options": [
+            "$120$",
+            "$7776$",
+            "$1296$",
+            "$46\\,656$"
+        ],
+        "correct_option": "$7776$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q6",
+        "content": "¿Cuántos números de cinco dígitos hay? (Un número de cinco dígitos no comienza por cero.)",
+        "difficulty": 550,
+        "topic": "Conteo posicional",
+        "options": [
+            "$89\\,999$",
+            "$99\\,999$",
+            "$100\\,000$",
+            "$90\\,000$"
+        ],
+        "correct_option": "$90\\,000$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q7",
+        "content": "Un número es palíndromo si se lee igual de izquierda a derecha que de derecha a izquierda, como $12321$. ¿Cuántos números palíndromos de cinco dígitos hay?",
+        "difficulty": 700,
+        "topic": "Conteo posicional",
+        "options": [
+            "$9000$",
+            "$1000$",
+            "$900$",
+            "$810$"
+        ],
+        "correct_option": "$900$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q8",
+        "content": "Un número es palíndromo si se lee igual de izquierda a derecha que de derecha a izquierda. ¿Cuántos números palíndromos de cinco dígitos son pares?",
+        "difficulty": 800,
+        "topic": "Conteo posicional",
+        "options": [
+            "$500$",
+            "$360$",
+            "$400$",
+            "$450$"
+        ],
+        "correct_option": "$400$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q9",
+        "content": "Si $n \\geq 2$, ¿cuántos enteros pares de $n$ dígitos hay?",
+        "difficulty": 850,
+        "topic": "Conteo posicional",
+        "options": [
+            "$9 \\cdot 10^{n-1}$",
+            "$4 \\cdot 10^{n-1}$",
+            "$45 \\cdot 10^{n-2}$",
+            "$5 \\cdot 10^{n-1}$"
+        ],
+        "correct_option": "$45 \\cdot 10^{n-2}$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q10",
+        "content": "En una clase de matemáticas hay 34 estudiantes y en la clase de Pedro hay 29. Si las dos clases van juntas a la sala de computadores, ¿cuántos estudiantes hay en la sala?",
+        "difficulty": 500,
+        "topic": "Principio aditivo de conteo",
+        "options": [
+            "$53$",
+            "$986$",
+            "$5$",
+            "$63$"
+        ],
+        "correct_option": "$63$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q11",
+        "content": "En un grupo de 10 hombres y 7 mujeres, ¿de cuántas formas se puede escoger una persona, que sea hombre o mujer?",
+        "difficulty": 500,
+        "topic": "Principio aditivo de conteo",
+        "options": [
+            "$10$",
+            "$70$",
+            "$17$",
+            "$3$"
+        ],
+        "correct_option": "$17$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q12",
+        "content": "Hay 5 problemas de geometría, 6 de aritmética y 8 de álgebra. ¿De cuántas formas se pueden escoger dos problemas que no sean de la misma área?",
+        "difficulty": 850,
+        "topic": "Principio aditivo de conteo",
+        "options": [
+            "$118$",
+            "$240$",
+            "$19$",
+            "$171$"
+        ],
+        "correct_option": "$118$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q13",
+        "content": "Para escribir todos los números de las páginas de un libro, empezando en 1, se usaron 1890 dígitos. ¿Cuántas páginas tiene el libro?",
+        "difficulty": 950,
+        "topic": "Conteo posicional",
+        "options": [
+            "$666$",
+            "$630$",
+            "$699$",
+            "$567$"
+        ],
+        "correct_option": "$666$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q14",
+        "content": "¿Cuántos números de cuatro dígitos, sin dígitos repetidos, se pueden formar con los dígitos $\\{0, 1, 2, 3, 4, 5\\}$, de modo que el número sea múltiplo de 3?",
+        "difficulty": 1150,
+        "topic": "Conteo con restricciones",
+        "options": [
+            "$96$",
+            "$72$",
+            "$300$",
+            "$120$"
+        ],
+        "correct_option": "$96$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q15",
+        "content": "De 40 personas, 28 trabajan y 16 estudian; 10 trabajan y estudian. ¿Cuántas de las 40 personas no trabajan ni estudian?",
+        "difficulty": 650,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$16$",
+            "$4$",
+            "$34$",
+            "$6$"
+        ],
+        "correct_option": "$6$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q16",
+        "content": "De 40 niños, 30 tocan el piano, 27 tocan el violín y solo 5 no tocan ninguno de los dos. ¿Cuántos niños tocan el piano y el violín?",
+        "difficulty": 650,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$12$",
+            "$25$",
+            "$22$",
+            "$17$"
+        ],
+        "correct_option": "$22$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q17",
+        "content": "¿Cuántos enteros entre 1 y 1000, inclusive, no tienen ningún factor común (mayor que 1) con 1000?",
+        "difficulty": 1000,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$400$",
+            "$300$",
+            "$500$",
+            "$600$"
+        ],
+        "correct_option": "$400$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q18",
+        "content": "¿Cuántos números entre 1 y 500, inclusive, no son divisibles por 3, ni por 5, ni por 7?",
+        "difficulty": 1100,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$229$",
+            "$233$",
+            "$271$",
+            "$228$"
+        ],
+        "correct_option": "$229$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q19",
+        "content": "En un grupo de 30 personas, 8 hablan inglés, 12 español y 10 francés. Además, 5 hablan inglés y español, 5 español y francés, 7 inglés y francés, y 3 hablan los tres idiomas. ¿Cuántas de las 30 personas no hablan ninguno de estos idiomas?",
+        "difficulty": 950,
+        "topic": "Inclusión-exclusión",
+        "options": [
+            "$14$",
+            "$11$",
+            "$16$",
+            "$13$"
+        ],
+        "correct_option": "$14$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
+    },
+    {
+        "id": "Noveno_Conteo_T2015Tec_Q20",
+        "content": "¿Cuántos de los primeros 100 enteros positivos se pueden escribir como suma de tres o menos elementos del conjunto $\\{3^0, 3^1, 3^2, 3^3, 3^4\\}$, si se permite usar la misma potencia más de una vez?",
+        "difficulty": 1250,
+        "topic": "Conteo con restricciones",
+        "options": [
+            "$55$",
+            "$35$",
+            "$40$",
+            "$31$"
+        ],
+        "correct_option": "$40$",
+        "tags": [
+            "[Enfoque: Hacer]",
+            "[Específica: Conteo y Combinatoria]",
+            "[Fuente: Talleres Olimpiadas UdeA 2015, nivel 2]"
+        ]
     }
 ]
